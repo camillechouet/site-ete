@@ -480,6 +480,7 @@ def build_home() -> None:
     body = f"""<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/amden1.jpg)"><div class="wrap">
 <h1>{esc(home.get('title', SITE['name']))}</h1>
 <p>{esc(home.get('subtitle', SITE.get('tagline', '')))}</p>
+<p class="hero-stats">{len(ITEMS)} stations à comparer · des itinéraires, des lacs, des sommets</p>
 <div class="search">
 <input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off">
 <select id="grp" aria-label="{esc(VOC['group_label'])}"><option value="">{esc(VOC['group_label'])} : tous</option>{group_opts}</select>
@@ -488,6 +489,7 @@ def build_home() -> None:
 <div class="filters">{num_html}</div>
 </div></section>
 <main><div class="wrap">
+<h2 class="sect">Les stations à découvrir cet été</h2>
 <p class="count" id="count"></p>
 <p class="notice">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
 <div class="grid" id="grid">{''.join(card(it) for it in top)}</div>
@@ -687,6 +689,7 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
+.hero-stats{font-size:.95rem;opacity:.85;margin:0 0 22px}.sect{font-size:1.4rem;margin:8px 0 12px;color:#1b4332}
 .cnt{font-size:.85em;opacity:.8}.heb-list{list-style:none;padding:0}.heb-list li{padding:9px 0;border-bottom:1px solid var(--line)}
 .hero-img{background-size:cover;background-position:center 15%;padding:64px 0 56px;box-shadow:inset 0 -1px 0 rgba(255,255,255,.15)}
 .hero-img h1{font-size:clamp(2rem,6vw,3.1rem);letter-spacing:-.5px;text-shadow:0 2px 14px rgba(0,0,0,.35)}
