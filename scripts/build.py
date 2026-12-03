@@ -392,8 +392,8 @@ def card(it: dict) -> str:
                '<span class="illu">Photo d\'illustration</span>')
     chips = "".join(f'<span class="chip">{esc(fmt_field(f, it.get(f["key"])))}</span>'
                     for f in FIELDS if f.get("card") and it.get(f["key"]) is not None)
-    return (f'<div class="cw"><a class="card" href="{item_url(it)}">{img}{rating_badge(it)}<h3>{esc(it["name"])}</h3>'
-            f'<div class="sub">{esc(sub_line(it))}</div><div class="chips">{chips}</div></a>'
+    return (f'<div class="cw"><a class="card" href="{item_url(it)}"><div class="cph">{img}{rating_badge(it)}<div class="cov"><h3>{esc(it["name"])}</h3>'
+            f'<div class="sub">{esc(sub_line(it))}</div></div></div><div class="chips">{chips}</div></a>'
             f'<button class="fav-btn" type="button" data-fav="{esc(it["slug"])}" aria-label="Ajouter aux favoris">♡</button>'
             f'<a class="cmp-btn" href="/comparer/?s={esc(it["slug"])}" aria-label="Comparer">⚖</a></div>')
 
@@ -792,7 +792,7 @@ function render(){
   return true});
  list.sort(function(a,b){if(s==='route'){var ma=minutes(a),mb=minutes(b);return (ma==null?1e9:ma)-(mb==null?1e9:mb)}if(s==='photo')return ((a.p&&!a.i)?0:1)-((b.p&&!b.i)?0:1)||a.name.localeCompare(b.name,'fr');if(s==='name')return a.name.localeCompare(b.name,'fr');if(s==='rating')return (b.r||0)-(a.r||0)||a.name.localeCompare(b.name,'fr');return (b.n[s]||0)-(a.n[s]||0)});
  count.textContent=list.length+' résultat'+(list.length>1?'s':'');
- grid.innerHTML=list.slice(0,60).map(function(i){return '<div class="cw"><a class="card" href="/'+i.s+'/">'+(i.p?'<img class="thumb" src="'+i.p+'" alt="'+esc(i.name)+' en été" width="800" height="450" loading="lazy">'+(i.i?'<span class="illu">Photo d\'illustration</span>':''):'')+(i.r!=null?'<span class="badge">'+esc(i.r)+'</span>':'')+'<h3>'+esc(i.name)+'</h3><div class="sub">'+esc(i.sub)+'</div><div class="chips">'+i.chips.map(function(c){return '<span class="chip">'+esc(c)+'</span>'}).join('')+'</div></a><button class="fav-btn" type="button" data-fav="'+i.s+'" aria-label="Ajouter aux favoris">♡</button><a class="cmp-btn" href="/comparer/?s='+i.s+'" aria-label="Comparer">⚖</a></div>'}).join('')+(list.length>60?'<p class="count">… et '+(list.length-60)+' autres : affinez la recherche.</p>':'')
+ grid.innerHTML=list.slice(0,60).map(function(i){return '<div class="cw"><a class="card" href="/'+i.s+'/"><div class="cph">'+(i.p?'<img class="thumb" src="'+i.p+'" alt="'+esc(i.name)+' en été" width="800" height="450" loading="lazy">'+(i.i?'<span class="illu">Photo d\'illustration</span>':''):'')+(i.r!=null?'<span class="badge">'+esc(i.r)+'</span>':'')+'<div class="cov"><h3>'+esc(i.name)+'</h3><div class="sub">'+esc(i.sub)+'</div></div></div><div class="chips">'+i.chips.map(function(c){return '<span class="chip">'+esc(c)+'</span>'}).join('')+'</div></a><button class="fav-btn" type="button" data-fav="'+i.s+'" aria-label="Ajouter aux favoris">♡</button><a class="cmp-btn" href="/comparer/?s='+i.s+'" aria-label="Comparer">⚖</a></div>'}).join('')+(list.length>60?'<p class="count">… et '+(list.length-60)+' autres : affinez la recherche.</p>':'')
 }
 function go(){load(function(){nums.forEach(function(n){var k=n.getAttribute('data-num');if(!cuts[k])cuts[k]=tercile(k)});render()})}
 var timer;q.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(go,120)});
@@ -803,6 +803,12 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
+.cph{position:relative;margin:-16px -16px 12px;min-height:130px;border-radius:var(--r) var(--r) 0 0;overflow:hidden;background:linear-gradient(135deg,#2d6a4f,#95d5b2)}
+.cph .thumb{margin:0;width:100%;border-radius:0}
+.cph .badge{z-index:2}
+.cov{position:absolute;left:0;right:0;bottom:0;padding:44px 14px 12px;background:linear-gradient(transparent,rgba(12,36,26,.85));color:#fff}
+.cov h3{color:#fff;margin:0;padding:0;font-size:1.05rem}
+.cov .sub{color:#e5f3ea;padding:0}
 
 /* ===== Habillage MountainSummer (inspiré de SnowFinder) ===== */
 body{font-family:"DM Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f4faf6;color:#1b2a22}
