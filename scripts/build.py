@@ -300,6 +300,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc or SITE.get('description', ''))}">
 <link rel="canonical" href="{esc(canon)}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
 <meta name="theme-color" content="{esc(TH['header_bg'] if TH['header_bg'] != '#ffffff' else SITE.get('color', '#1d4ed8'))}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc or SITE.get('description', ''))}">
@@ -797,6 +798,33 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
+
+/* ===== Habillage MountainSummer (inspiré de SnowFinder) ===== */
+body{font-family:"DM Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f4faf6;color:#1b2a22}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;color:#1b4332;letter-spacing:-.2px}
+h1{font-weight:800}
+header.top{background:#fff;box-shadow:0 2px 14px rgba(18,58,42,.08);border-bottom:none}
+header.top nav a{font-weight:600;color:#1b4332}
+header.top nav a:hover{color:#2d6a4f}
+footer{background:#1b4332;color:#cfe8d8;border-top:none;padding:30px 0}
+footer a{color:#fff;opacity:.9}footer a:hover{opacity:1}
+.card{background:#fff;border:1px solid #d9eadf;border-radius:18px;padding:0 0 14px;overflow:hidden;box-shadow:0 6px 18px rgba(18,58,42,.08)}
+.card .thumb{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;margin:0 0 12px}
+.card h3{padding:0 14px;font-size:1.2rem;margin:0 0 2px}
+.card .sub{padding:0 14px;color:#6b7f74;font-size:14px}
+.card .chips{padding:0 14px}
+.card .badge{top:10px;left:10px;right:auto}
+.chip{background:#eaf5ee;color:#1b4332;border:1px solid #d3eadb}
+.btn{border-radius:999px;padding:11px 22px;font-weight:600;box-shadow:0 4px 12px rgba(45,106,79,.18)}
+.btn:hover{box-shadow:0 8px 18px rgba(45,106,79,.28)}
+.side-box{border-radius:18px;box-shadow:0 6px 18px rgba(18,58,42,.06)}
+.hero-img{background-color:#1b4332}
+.hero-img h1{font-family:"Playfair Display",Georgia,serif;font-weight:800}
+.hero-img .search input{border-radius:999px;padding:14px 20px}
+.sect{font-family:"Playfair Display",Georgia,serif}
+.tile{border-radius:18px}.panel{border-radius:18px}
+.pbtn{border-radius:16px}.reset{border-radius:999px}
+.mrow{border-radius:18px}
 .mlist{display:grid;gap:12px}.mrow{display:block;background:#fff;border:1px solid #d9eadf;border-radius:14px;padding:14px 16px;color:inherit;text-decoration:none;box-shadow:0 4px 14px rgba(18,58,42,.07)}
 .mrow:hover{box-shadow:0 10px 22px rgba(18,58,42,.14)}
 .mhead{display:flex;justify-content:space-between;align-items:center;gap:10px}.mname{font-weight:700;color:#1b4332}
