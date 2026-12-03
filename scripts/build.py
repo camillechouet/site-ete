@@ -318,7 +318,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/">{BRAND_HTML}</a>
-<nav><a href="/tous/">{esc(VOC['items'].capitalize())}</a><a href="/comparer/">Comparer</a><a href="/duels/">Duels</a><a href="/articles/">Articles</a><a href="/favoris/">Favoris</a></nav>
+<nav class="mainnav"><a href="/recherche/">Recherche</a><a href="/articles/">Actus &amp; bons plans</a><a href="/hebergement/">Hébergement</a><a href="/favoris/">Favoris <span class="cnt" id="fav-cnt"></span></a><a href="/comparer/">Comparer</a></nav>
 </div></header>
 {body}
 <footer><div class="wrap">
@@ -327,6 +327,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <p class="notice">{esc(CFG.get('legal', {}).get('data_notice', ''))}</p>
 </div></footer>
 <script src="/fav.js" defer></script>
+<script>document.addEventListener("DOMContentLoaded",function(){{try{{var n=JSON.parse(localStorage.getItem("ms-fav")||"[]").length;var e=document.getElementById("fav-cnt");if(e&&n)e.textContent="("+n+")"}}catch(x){{}}}});</script>
 <script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script>
 </body></html>
 """
@@ -642,6 +643,14 @@ def build_contact() -> None:
     write(DIST / "contact" / "index.html", page(f"Contact | {SITE['name']}", body, "/contact/", "Contactez MountainSummer."))
 
 
+def build_hebergement() -> None:
+    rows = "".join(f'<li><a href="{item_url(it)}">{esc(it["name"])}</a> · <a rel="nofollow sponsored" target="_blank" href="https://www.booking.com/searchresults.html?ss={quote(it["name"])}">voir les hébergements</a></li>' for it in sorted(ITEMS, key=lambda i: i["name"]))
+    body = (f'<main><div class="wrap"><p class="crumbs"><a href="/">Accueil</a> › Hébergement</p>'
+            '<h1>Hébergement</h1><p class="notice">Une recherche d\'hébergement pour chaque station. Certains liens sont des liens d\'affiliation : nous pouvons percevoir une commission, sans surcoût pour vous.</p>'
+            f'<ul class="heb-list">{rows}</ul></div></main>')
+    write(DIST / "hebergement" / "index.html", page(f"Hébergement | {SITE['name']}", body, "/hebergement/", "Trouvez où dormir dans chaque station de montagne en été."))
+
+
 def build_404() -> None:
     body = '<main><div class="wrap"><h1>Page introuvable</h1><p><a href="/">Retour à l\'accueil</a> ou <a href="/tous/">toutes les fiches</a>.</p></div></main>'
     write(DIST / "404.html", page(f"Page introuvable | {SITE['name']}", body, "/404.html", noindex=True))
@@ -678,6 +687,7 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
+.cnt{font-size:.85em;opacity:.8}.heb-list{list-style:none;padding:0}.heb-list li{padding:9px 0;border-bottom:1px solid var(--line)}
 .hero-img{background-size:cover;background-position:center 15%;padding:64px 0 56px;box-shadow:inset 0 -1px 0 rgba(255,255,255,.15)}
 .hero-img h1{font-size:clamp(2rem,6vw,3.1rem);letter-spacing:-.5px;text-shadow:0 2px 14px rgba(0,0,0,.35)}
 .hero-img p{font-size:1.08rem;max-width:620px}
@@ -830,7 +840,7 @@ def build_pwa() -> None:
 
 
 def build_sitemap(duels: list[dict], arts: list[dict]) -> int:
-    urls = ["/", "/tous/", "/duels/", "/articles/", "/comparer/", "/favoris/", "/recherche/"] + [item_url(i) for i in ITEMS] + [duel_url(d) for d in duels] + [f"/articles/{a['slug']}/" for a in arts]
+    urls = ["/", "/tous/", "/duels/", "/articles/", "/comparer/", "/favoris/", "/recherche/", "/hebergement/", "/contact/"] + [item_url(i) for i in ITEMS] + [duel_url(d) for d in duels] + [f"/articles/{a['slug']}/" for a in arts]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     xml += "".join(f"<url><loc>{esc(BASE + u)}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls)
     xml += "</urlset>\n"
@@ -867,7 +877,7 @@ def main() -> int:
     build_assets()
     for it in ITEMS:
         build_item(it)
-    build_home(); build_all_list(); build_duels(duels); build_articles(arts); build_legal(); build_contact(); build_404()
+    build_home(); build_all_list(); build_duels(duels); build_articles(arts); build_legal(); build_contact(); build_hebergement(); build_404()
     build_compare(); build_favs(); build_search()
     n = build_sitemap(duels, arts)
     import build_en
