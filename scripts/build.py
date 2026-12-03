@@ -519,7 +519,7 @@ def build_home() -> None:
             pc[p] = pc.get(p, 0) + 1
     pays_btns = "".join(f'<button type="button" class="pbtn" data-pays="{esc(p)}">{FLAGS.get(p, "🌍")} {esc(p)} <span>{n}</span></button>'
                         for p, n in sorted(pc.items(), key=lambda kv: -kv[1]))
-    body = f"""<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/amden1.jpg)"><div class="wrap">
+    body = f"""<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">
 <h1>{esc(home.get('title', SITE['name']))}</h1>
 <p>{esc(home.get('subtitle', SITE.get('tagline', '')))}</p>
 <p class="hero-stats">{len(ITEMS)} stations à comparer · des itinéraires, des lacs, des sommets</p>
@@ -741,7 +741,7 @@ def build_meteo() -> None:
     else:
         listing = ""
         notice = '<p class="notice">Les prévisions arrivent bientôt : la première mise à jour automatique est en cours.</p>'
-    body = (f'<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/amden1.jpg)"><div class="wrap">'
+    body = (f'<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">'
             '<h1>Météo des stations cet été</h1><p>La température du jour et les 7 prochains jours, station par station.</p>'
             '<div class="search"><input id="q" type="search" placeholder="Rechercher une station…" aria-label="Rechercher" autocomplete="off"></div>'
             '</div></section>'
@@ -916,7 +916,7 @@ fetch('/items.json').then(function(r){return r.json()}).then(function(x){d=x;
 
 
 def hero_block(h1: str, text: str) -> str:
-    return (f'<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/amden1.jpg)"><div class="wrap">'
+    return (f'<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">'
             f'<h1>{esc(h1)}</h1><p>{esc(text)}</p></div></section>')
 
 
@@ -968,7 +968,7 @@ def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
     pays_btns = "".join(f'<button type="button" class="pbtn" data-pays="{esc(p)}">{FLAGS.get(p, "🌍")} {esc(p)} <span>{n}</span></button>'
                         for p, n in sorted(pc.items(), key=lambda kv: -kv[1]))
     ad_slug = path.strip("/").replace("/", "-") or "home"
-    body = f"""<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/amden1.jpg)"><div class="wrap">
+    body = f"""<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">
 <h1>{esc(h1)}</h1><p>{esc(hero)}</p>
 <div class="search"><input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off"></div>
 </div></section>
