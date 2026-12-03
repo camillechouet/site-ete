@@ -609,18 +609,36 @@ def build_legal() -> None:
 
 def build_contact() -> None:
     endpoint = SITE.get("contact_endpoint", "")
+    css = (".ct-card{max-width:520px;margin:24px auto;background:#fff;border-radius:16px;padding:28px;box-shadow:0 10px 30px rgba(0,0,0,.08)}"
+           ".ct-card h1{font-size:26px;margin:0 0 6px;color:#1b4332}"
+           ".ct-sub{color:#6b7f74;font-size:14px;margin:0 0 20px}"
+           ".ct-card label{display:block;font-size:13px;font-weight:600;color:#1b4332;margin:14px 0 6px}"
+           ".ct-card input,.ct-card select,.ct-card textarea{width:100%;box-sizing:border-box;padding:11px 12px;border:1px solid #cfe3d7;border-radius:10px;background:#f6faf7;font:inherit;font-size:15px}"
+           ".ct-card textarea{min-height:130px;resize:vertical}"
+           ".ct-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:20px}"
+           ".ct-btn{padding:11px 20px;border-radius:10px;border:1px solid #cfe3d7;background:#fff;color:#1b4332;font:inherit;font-weight:600;cursor:pointer;text-decoration:none}"
+           ".ct-send{background:#2d6a4f;color:#fff;border-color:#2d6a4f}")
     if endpoint:
-        form = (f'<form class="contact-form" method="POST" action="{esc(endpoint)}">'
-                '<label>Votre nom<input name="nom" required></label>'
-                '<label>Votre email<input type="email" name="email" required></label>'
-                '<label>Votre message<textarea name="message" rows="6" required></textarea></label>'
+        form = (f'<form method="POST" action="{esc(endpoint)}">'
+                '<input type="hidden" name="_subject" value="Contact MountainSummer">'
+                '<label for="ct-sujet">Sujet</label>'
+                '<select id="ct-sujet" name="sujet">'
+                '<option>Question générale</option>'
+                '<option>Signaler une erreur sur une station</option>'
+                '<option>Suggérer une station</option>'
+                '<option>Autre</option></select>'
+                '<label for="ct-email">Votre email</label>'
+                '<input id="ct-email" type="email" name="email" placeholder="votre@email.fr" required>'
+                '<label for="ct-msg">Message</label>'
+                '<textarea id="ct-msg" name="message" placeholder="Votre message..." required></textarea>'
                 '<input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">'
-                '<button class="btn btn-primary" type="submit">Envoyer</button></form>')
+                '<div class="ct-actions"><a class="ct-btn" href="/">Annuler</a>'
+                '<button class="ct-btn ct-send" type="submit">Envoyer</button></div></form>')
     else:
         form = '<p>Le formulaire sera bientôt disponible.</p>'
-    body = (f'<main><div class="wrap"><h1>Contact</h1><div class="panel">'
-            '<p>Une question, une station à ajouter, une erreur à signaler ? Écrivez-nous.</p>'
-            f'{form}</div></div></main>')
+    body = ('<main><div class="ct-card"><h1>Nous contacter</h1>'
+            '<p class="ct-sub">Une question, une suggestion, une erreur à signaler ? On vous répond rapidement !</p>'
+            f'{form}</div></main><style>{css}</style>')
     write(DIST / "contact" / "index.html", page(f"Contact | {SITE['name']}", body, "/contact/", "Contactez MountainSummer."))
 
 
