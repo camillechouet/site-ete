@@ -318,7 +318,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/">{BRAND_HTML}</a>
-<nav class="mainnav"><a href="/recherche/">Recherche</a><a href="/articles/">Actus &amp; bons plans</a><a href="/hebergement/">Hébergement</a><a href="/favoris/">Favoris <span class="cnt" id="fav-cnt"></span></a><a href="/comparer/">Comparer</a></nav>
+<nav class="mainnav"><a href="/recherche/">Recherche</a><a href="/articles/">Actus &amp; bons plans</a><a href="/hebergement/">Hébergement</a><a href="/meteo/">Météo</a><a href="/favoris/">Favoris <span class="cnt" id="fav-cnt"></span></a><a href="/comparer/">Comparer</a></nav>
 </div></header>
 {body}
 <footer><div class="wrap">
@@ -669,6 +669,68 @@ def build_hebergement() -> None:
     write(DIST / "hebergement" / "index.html", page(f"Hébergement | {SITE['name']}", body, "/hebergement/", "Trouvez où dormir dans chaque station de montagne en été."))
 
 
+WMO_ICON = [(0, "☀️", "Ciel dégagé"), (3, "⛅", "Peu nuageux"), (48, "🌫️", "Brouillard"), (67, "🌧️", "Pluie"),
+            (77, "❄️", "Neige"), (82, "🌦️", "Averses"), (99, "⛈️", "Orage")]
+
+
+def wmo(code) -> tuple[str, str]:
+    if code is None:
+        return "·", ""
+    for lim, ic, lab in WMO_ICON:
+        if code <= lim:
+            return ic, lab
+    return "⛈️", "Orage"
+
+
+def build_meteo() -> None:
+    data = load_json(ROOT / "data" / "meteo.json", {"stations": {}})
+    st = data.get("stations", {})
+    FLAGS = {"France": "🇫🇷", "Autriche": "🇦🇹", "Suisse": "🇨🇭", "Italie": "🇮🇹", "Allemagne": "🇩🇪", "Espagne": "🇪🇸", "Andorre": "🇦🇩", "Slovénie": "🇸🇮"}
+    pc = {}
+    for it in ITEMS:
+        if it.get("pays"):
+            pc[it["pays"]] = pc.get(it["pays"], 0) + 1
+    pays_btns = "".join(f'<button type="button" class="pbtn" data-pays="{esc(p)}">{FLAGS.get(p, "🌍")} {esc(p)} <span>{n}</span></button>'
+                        for p, n in sorted(pc.items(), key=lambda kv: -kv[1]))
+    rows = []
+    for it in sorted(ITEMS, key=lambda i: i["name"]):
+        m = st.get(it["slug"])
+        if not m:
+            continue
+        ic, lab = wmo(m.get("code"))
+        t = "" if m.get("t") is None else f"{round(m['t'])}°"
+        days = "".join(
+            f'<span class="dday"><b>{esc(d["d"][8:10])}/{esc(d["d"][5:7])}</b>{wmo(d.get("code"))[0]}'
+            f'<em>{round(d["max"])}°</em> <small>{round(d["min"])}°</small></span>'
+            for d in m.get("days", []) if d.get("max") is not None and d.get("min") is not None)
+        rows.append(f'<a class="mrow" data-pays="{esc(it.get("pays", ""))}" data-name="{esc(it["name"].lower())}" href="{item_url(it)}">'
+                    f'<div class="mhead"><span class="mname">{esc(it["name"])}</span><span class="mnow" title="{esc(lab)}">{ic} <b>{t}</b></span></div>'
+                    f'<div class="mdays">{days}</div></a>')
+    updated = esc(data.get("updated", ""))
+    if rows:
+        listing = "".join(rows)
+        notice = f'<p class="notice">Données Open-Meteo, mises à jour chaque jour. Dernière mise à jour : {updated}.</p>'
+    else:
+        listing = ""
+        notice = '<p class="notice">Les prévisions arrivent bientôt : la première mise à jour automatique est en cours.</p>'
+    body = (f'<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/amden1.jpg)"><div class="wrap">'
+            '<h1>Météo des stations cet été</h1><p>La température du jour et les 7 prochains jours, station par station.</p>'
+            '<div class="search"><input id="q" type="search" placeholder="Rechercher une station…" aria-label="Rechercher" autocomplete="off"></div>'
+            '</div></section>'
+            '<main><div class="wrap layout"><aside class="side">'
+            f'<div class="side-box"><h3>Pays</h3><div class="pays-btns">{pays_btns}</div></div>'
+            '<button class="reset" id="reset" type="button">Réinitialiser les filtres</button>'
+            '</aside><section class="main"><h2 class="sect">Prévisions par station</h2>'
+            f'<p class="count" id="count"></p>{notice}<div class="mlist" id="mlist">{listing}</div></section></div></main>'
+            '<script>(function(){var q=document.getElementById("q"),rows=[].slice.call(document.querySelectorAll(".mrow")),btns=[].slice.call(document.querySelectorAll(".pbtn")),c=document.getElementById("count"),pays="";'
+            'function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}'
+            'function go(){var t=norm(q.value),n=0;rows.forEach(function(r){var ok=(!pays||r.getAttribute("data-pays")===pays)&&(!t||norm(r.getAttribute("data-name")).indexOf(t)>=0);r.style.display=ok?"":"none";if(ok)n++});c.textContent=n+" station"+(n>1?"s":"")}'
+            'btns.forEach(function(b){b.addEventListener("click",function(){pays=pays===b.getAttribute("data-pays")?"":b.getAttribute("data-pays");btns.forEach(function(x){x.classList.toggle("on",x.getAttribute("data-pays")===pays)});go()})});'
+            'document.getElementById("reset").addEventListener("click",function(){pays="";q.value="";btns.forEach(function(x){x.classList.remove("on")});go()});'
+            'q.addEventListener("input",go);go()})();</script>')
+    write(DIST / "meteo" / "index.html", page(f"Météo des stations | {SITE['name']}", body, "/meteo/", "Météo et prévisions à 7 jours pour chaque station de montagne en été."))
+
+
 def build_404() -> None:
     body = '<main><div class="wrap"><h1>Page introuvable</h1><p><a href="/">Retour à l\'accueil</a> ou <a href="/tous/">toutes les fiches</a>.</p></div></main>'
     write(DIST / "404.html", page(f"Page introuvable | {SITE['name']}", body, "/404.html", noindex=True))
@@ -709,6 +771,13 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
+.mlist{display:grid;gap:12px}.mrow{display:block;background:#fff;border:1px solid #d9eadf;border-radius:14px;padding:14px 16px;color:inherit;text-decoration:none;box-shadow:0 4px 14px rgba(18,58,42,.07)}
+.mrow:hover{box-shadow:0 10px 22px rgba(18,58,42,.14)}
+.mhead{display:flex;justify-content:space-between;align-items:center;gap:10px}.mname{font-weight:700;color:#1b4332}
+.mnow{font-size:18px}.mnow b{font-size:20px;color:#1b4332;margin-left:4px}
+.mdays{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.dday{display:flex;flex-direction:column;align-items:center;min-width:62px;padding:6px 4px;border-radius:10px;background:#f1f8f3;font-size:12px;color:#1b4332}
+.dday b{font-size:11px;color:#6b7f74}.dday em{font-style:normal;font-weight:700}.dday small{color:#6b7f74}
 .layout{display:grid;grid-template-columns:270px 1fr;gap:24px;align-items:start;padding-top:22px}
 .side{position:sticky;top:70px}
 .side-box{background:#fff;border:1px solid #d9eadf;border-radius:14px;padding:14px;margin-bottom:12px}
@@ -878,7 +947,7 @@ def build_pwa() -> None:
 
 
 def build_sitemap(duels: list[dict], arts: list[dict]) -> int:
-    urls = ["/", "/tous/", "/duels/", "/articles/", "/comparer/", "/favoris/", "/recherche/", "/hebergement/", "/contact/"] + [item_url(i) for i in ITEMS] + [duel_url(d) for d in duels] + [f"/articles/{a['slug']}/" for a in arts]
+    urls = ["/", "/tous/", "/duels/", "/articles/", "/comparer/", "/favoris/", "/recherche/", "/hebergement/", "/meteo/", "/contact/"] + [item_url(i) for i in ITEMS] + [duel_url(d) for d in duels] + [f"/articles/{a['slug']}/" for a in arts]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     xml += "".join(f"<url><loc>{esc(BASE + u)}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls)
     xml += "</urlset>\n"
@@ -915,7 +984,7 @@ def main() -> int:
     build_assets()
     for it in ITEMS:
         build_item(it)
-    build_home(); build_all_list(); build_duels(duels); build_articles(arts); build_legal(); build_contact(); build_hebergement(); build_404()
+    build_home(); build_all_list(); build_duels(duels); build_articles(arts); build_legal(); build_contact(); build_hebergement(); build_meteo(); build_404()
     build_compare(); build_favs(); build_search()
     n = build_sitemap(duels, arts)
     import build_en
