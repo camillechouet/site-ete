@@ -519,20 +519,8 @@ def build_home() -> None:
 
 
 def build_all_list() -> None:
-    by_letter: dict[str, list[dict]] = {}
-    for it in sorted(ITEMS, key=lambda x: slugify(x["name"])):
-        by_letter.setdefault(slugify(it["name"])[:1].upper(), []).append(it)
-    az = "".join(f'<a href="#l-{esc(l)}">{esc(l)}</a>' for l in by_letter)
-    sections = ""
-    for l, lst in by_letter.items():
-        lis = "".join(f'<li><a href="{item_url(it)}">{esc(it["name"])}</a> <span class="notice">{esc(sub_line(it))}</span></li>' for it in lst)
-        sections += f'<h2 id="l-{esc(l)}">{esc(l)}</h2><ul class="cols">{lis}</ul>'
-    body = f"""<main><div class="wrap">
-<p class="crumbs"><a href="/">Accueil</a> › {esc(VOC['items'].capitalize())}</p>
-<h1>Toutes les {esc(VOC['items'])} ({len(ITEMS)})</h1>
-<p class="az">{az}</p>{sections}</div></main>"""
-    write(DIST / "tous" / "index.html", page(f"Toutes les {VOC['items']} ({len(ITEMS)}) | {SITE['name']}", body, "/tous/",
-                                              f"Liste complète des {len(ITEMS)} {VOC['items']} : fiches détaillées et comparatifs."))
+    catalog_page(f"Toutes les {VOC['items']} ({len(ITEMS)})", "/tous/", f"Toutes les {VOC['items']} ({len(ITEMS)}) | {SITE['name']}",
+                 f"Liste complète des {len(ITEMS)} {VOC['items']} : fiches détaillées et comparatifs.", "Parcourez toutes les stations, filtrées par pays et par critères.")
 
 
 def duel_url(d: dict) -> str:
@@ -869,7 +857,7 @@ def build_favs() -> None:
     write(DIST / "favoris" / "index.html", page(f"Mes favoris | {SITE['name']}", body, "/favoris/", "Vos stations favorites, gardées sur votre appareil."))
 
 
-def build_search() -> None:
+def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
     has_data = lambda f: any(it.get(f["key"]) is not None for it in ITEMS)
     groups = sorted({it.get(GROUP_KEY) for it in ITEMS if GROUP_KEY and it.get(GROUP_KEY)})
     group_opts = "".join(f'<option value="{esc(g)}">{esc(g)}</option>' for g in groups)
@@ -880,22 +868,38 @@ def build_search() -> None:
     for f in FIELDS:
         if f.get("filter") and has_data(f):
             sort_opts += f'<option value="{esc(f["key"])}">{esc(f["label"])} ↓</option>'
-    body = f"""<section class="hero"><div class="wrap">
-<h1>Rechercher une {esc(VOC['items'])}</h1>
-<div class="search">
-<input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off">
-<select id="grp" aria-label="{esc(VOC['group_label'])}"><option value="">{esc(VOC['group_label'])} : tous</option>{group_opts}</select>
-<select id="sort" aria-label="Trier">{sort_opts}</select>
-</div>
-<div class="filters">{num_html}</div>
+    FLAGS = {"France": "🇫🇷", "Autriche": "🇦🇹", "Suisse": "🇨🇭", "Italie": "🇮🇹", "Allemagne": "🇩🇪", "Espagne": "🇪🇸", "Andorre": "🇦🇩", "Slovénie": "🇸🇮"}
+    pc = {}
+    for it in ITEMS:
+        if it.get("pays"):
+            pc[it["pays"]] = pc.get(it["pays"], 0) + 1
+    pays_btns = "".join(f'<button type="button" class="pbtn" data-pays="{esc(p)}">{FLAGS.get(p, "🌍")} {esc(p)} <span>{n}</span></button>'
+                        for p, n in sorted(pc.items(), key=lambda kv: -kv[1]))
+    body = f"""<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/amden1.jpg)"><div class="wrap">
+<h1>{esc(h1)}</h1><p>{esc(hero)}</p>
+<div class="search"><input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off"></div>
 </div></section>
-<main><div class="wrap">
+<main><div class="wrap layout">
+<aside class="side">
+<div class="side-box"><h3>Pays</h3><div class="pays-btns">{pays_btns}</div></div>
+<div class="side-box"><h3>Trier par</h3><select id="sort" aria-label="Trier">{sort_opts}</select></div>
+<div class="side-box"><h3>Domaine</h3><select id="grp" aria-label="{esc(VOC['group_label'])}"><option value="">{esc(VOC['group_label'])} : tous</option>{group_opts}</select></div>
+<div class="side-box"><h3>Filtres</h3>{num_html}</div>
+<button class="reset" id="reset" type="button">Réinitialiser les filtres</button>
+</aside>
+<section class="main">
 <p class="count" id="count"></p>
 <p class="notice">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
 <div class="grid" id="grid" data-all="1"></div>
+</section>
 </div></main>
 <script src="/app.js" defer></script>"""
-    write(DIST / "recherche" / "index.html", page(f"Recherche | {SITE['name']}", body, "/recherche/", f"Recherchez et filtrez les {len(ITEMS)} {VOC['items']}."))
+    write(DIST / path.strip("/") / "index.html", page(title, body, path, desc))
+
+
+def build_search() -> None:
+    catalog_page("Rechercher une " + VOC['items'], "/recherche/", f"Recherche | {SITE['name']}",
+                 f"Recherchez et filtrez les {len(ITEMS)} {VOC['items']}.", "Trouvez la station qui vous correspond : pays, altitude, randonnée, lacs.")
 
 
 def build_assets() -> None:
