@@ -55,7 +55,7 @@
   ]
  },
  "Courchevel": {
-  "activites": 28,
+  "activites": 29,
   "exemples": [
    "Tyroliennes",
    "Via ferrata de la Fraîche & tyroliennes",
@@ -105,7 +105,7 @@
   ]
  },
  "La Tania": {
-  "activites": 24,
+  "activites": 25,
   "exemples": [
    "Via ferrata de la Fraîche & tyroliennes",
    "Безопасная саночная зона в Альтипор (Altiport)",
@@ -124,13 +124,13 @@
   ]
  },
  "Megève": {
-  "activites": 21,
+  "activites": 20,
   "exemples": [
    "Luge",
-   "Course de luge chronométrée",
    "Pistes de luge du Bettex",
    "Espace luge à Cuchet",
-   "Espace luge à La Cry"
+   "Espace luge à La Cry",
+   "Laluge"
   ]
  },
  "Saint-Gervais": {
@@ -153,13 +153,13 @@
   ]
  },
  "Combloux": {
-  "activites": 24,
+  "activites": 23,
   "exemples": [
    "Luge",
-   "Course de luge chronométrée",
    "Pistes de luge du Bettex",
    "Espace luge à Cuchet",
-   "Espace luge à La Cry"
+   "Espace luge à La Cry",
+   "Laluge"
   ]
  },
  "Les Contamines-Montjoie": {
@@ -312,43 +312,43 @@
   ]
  },
  "La Clusaz": {
-  "activites": 19,
+  "activites": 20,
   "exemples": [
    "Piste de luge du Crêt",
    "Piste de luge L'écureuil aux Outalays",
-   "Luge au village",
-   "Luge aux Confins",
-   "Luge des Bois"
-  ]
- },
- "Le Grand-Bornand": {
-  "activites": 18,
-  "exemples": [
-   "Piste de luge",
-   "Piste de luge du Crêt",
-   "Piste de luge L'écureuil aux Outalays",
+   "Luge au Bossonnet",
    "Luge au village",
    "Luge aux Confins"
   ]
  },
- "La Giettaz": {
+ "Le Grand-Bornand": {
   "activites": 19,
   "exemples": [
+   "Piste de luge",
+   "Piste de luge du Crêt",
+   "Piste de luge L'écureuil aux Outalays",
+   "Luge au Bossonnet",
+   "Luge au village"
+  ]
+ },
+ "La Giettaz": {
+  "activites": 20,
+  "exemples": [
    "Aire de luge de l'Arrondine",
+   "Luge au Bossonnet",
    "Luge aux Confins",
    "Luge des Bois",
-   "Espace luge à Cuchet",
-   "Espace luge - Le Plan"
+   "Espace luge à Cuchet"
   ]
  },
  "Praz-sur-Arly": {
-  "activites": 22,
+  "activites": 21,
   "exemples": [
    "Piste de luge Logère",
-   "Course de luge chronométrée",
    "Aire de luge de l'Arrondine",
    "Espace luge à Cuchet",
-   "Crestvo'Luge"
+   "Crestvo'Luge",
+   "Espace luge à La Cry"
   ]
  },
  "Flumet": {
@@ -356,9 +356,9 @@
   "exemples": [
    "Piste de luge Logère",
    "Aire de luge de l'Arrondine",
-   "Luge'N'Troll",
    "Crestvo'Luge",
-   "Espace luge - Le Plan"
+   "Espace luge - Le Plan",
+   "Piste de luge des Evettes"
   ]
  },
  "Crest-Voland": {
@@ -366,9 +366,9 @@
   "exemples": [
    "Piste de luge Logère",
    "Aire de luge de l'Arrondine",
-   "Luge'N'Troll",
    "Crestvo'Luge",
-   "Piste de luge des Evettes"
+   "Piste de luge des Evettes",
+   "Piste de luge de l'aiglon"
   ]
  },
  "Notre-Dame-de-Bellecombe": {
@@ -376,9 +376,9 @@
   "exemples": [
    "Piste de luge Logère",
    "Aire de luge de l'Arrondine",
-   "Luge'N'Troll",
    "Crestvo'Luge",
-   "Espace luge - Le Plan"
+   "Espace luge - Le Plan",
+   "Piste de luge des Evettes"
   ]
  },
  "Les Saisies": {
@@ -386,9 +386,9 @@
   "exemples": [
    "Piste de luge Logère",
    "Aire de luge de l'Arrondine",
-   "Luge'N'Troll",
    "Crestvo'Luge",
-   "Piste de luge des Evettes"
+   "Piste de luge des Evettes",
+   "Piste de luge de l'aiglon"
   ]
  },
  "Arêches-Beaufort": {
@@ -426,7 +426,7 @@
   ]
  },
  "Peisey-Vallandry": {
-  "activites": 28,
+  "activites": 27,
   "exemples": [
    "La Tyrolienne de l'Aiguille Rouge",
    "Luge 1800 - La piste de luge à Arc 1800",
@@ -436,7 +436,7 @@
   ]
  },
  "Montchavin-Les Coches": {
-  "activites": 35,
+  "activites": 34,
   "exemples": [
    "Super Tyro Tyrolienne",
    "La Luge",
@@ -456,7 +456,7 @@
   ]
  },
  "Brides-les-Bains": {
-  "activites": 18,
+  "activites": 19,
   "exemples": [
    "Via ferrata de la Fraîche & tyroliennes",
    "Безопасная саночная зона в Альтипор (Altiport)",
@@ -1081,13 +1081,13 @@
   ]
  },
  "Saint-Lary-Soulan": {
-  "activites": 12,
+  "activites": 17,
   "exemples": [
-   "L'AVENTURE BRANCHÉE - ACCROBRANCHE",
-   "LOISIRS AVENTURES",
-   "PARCOURS AVENTURE DU MOUDANG",
-   "SAINT LARY AVENTURE PARK",
-   "LOC AVENTURE SPORT 2000"
+   "Bowling luge",
+   "Luge party à Val Louron",
+   "Luge party à Val Louron",
+   "Luge party à Val Louron",
+   "Luge party à Val Louron"
   ]
  },
  "Piau-Engaly": {
@@ -1140,13 +1140,13 @@
   ]
  },
  "Peyragudes": {
-  "activites": 5,
+  "activites": 9,
   "exemples": [
-   "L'AVENTURE BRANCHÉE - ACCROBRANCHE",
-   "L'AVENTURE BRANCHÉE",
-   "PARAPENTE LOURON",
-   "ECOLE DE PARAPENTE DE VAL LOURON",
-   "VIREVOLTE - ECOLE DE PARAPENTE DE LA VALLÉE DU LOURON"
+   "Luge party à Val Louron",
+   "Luge party à Val Louron",
+   "Luge party à Val Louron",
+   "Luge party à Val Louron",
+   "L'AVENTURE BRANCHÉE - ACCROBRANCHE"
   ]
  },
  "Luchon-Superbagnères": {
@@ -1160,13 +1160,13 @@
   ]
  },
  "Val-Louron": {
-  "activites": 9,
+  "activites": 14,
   "exemples": [
-   "L'AVENTURE BRANCHÉE - ACCROBRANCHE",
-   "LOC AVENTURE SPORT 2000",
-   "PARAPENTE SAINT LARY - JEAN PAUL",
-   "PARAPENTE LOURON",
-   "ECOLE DE PARAPENTE DE VAL LOURON"
+   "Bowling luge",
+   "Luge party à Val Louron",
+   "Luge party à Val Louron",
+   "Luge party à Val Louron",
+   "Luge party à Val Louron"
   ]
  },
  "Ax-3-Domaines": {
@@ -1363,13 +1363,13 @@
   ]
  },
  "La Planche des Belles Filles": {
-  "activites": 5,
+  "activites": 6,
   "exemples": [
+   "Luge au Ballon d'Alsace",
    "Piste de luge - au Langenberg",
    "Piste de luge - Col des Démineurs",
    "Ski ou luge au Ballon d'Alsace",
-   "Ballon d'Alsace Aventure",
-   "Parc aventure au Ballon d'Alsace"
+   "Ballon d'Alsace Aventure"
   ]
  },
  "La Bresse Lispach": {
@@ -1413,13 +1413,13 @@
   ]
  },
  "Bussang-Larcenaire": {
-  "activites": 7,
+  "activites": 6,
   "exemples": [
    "Aire de luge de Larcenaire",
-   "Luge au Ballon d'Alsace",
    "Chalet la Luge",
    "Cham'Vosges Aventures - Escalade",
-   "Cham'Vosges Aventures - Randonnée avec des ânes"
+   "Cham'Vosges Aventures - Randonnée avec des ânes",
+   "Cham'Vosges Aventures - Tir à l'arc"
   ]
  },
  "Métabief Mont d'Or": {
@@ -1431,10 +1431,11 @@
   ]
  },
  "Les Rousses": {
-  "activites": 2,
+  "activites": 3,
   "exemples": [
    "Circuits Jur'Aventures®",
-   "Via Ferrata de la Roche au Dade"
+   "Via Ferrata de la Roche au Dade",
+   "Conférence \"Seule, autour du monde à vélo, voilier et parapente\" de Sandrine Roy"
   ]
  },
  "Les Fourgs": {
@@ -1448,12 +1449,13 @@
   "exemples": []
  },
  "Espace Alpin Bellefontaine": {
-  "activites": 4,
+  "activites": 5,
   "exemples": [
    "Pistes de luges tubing",
    "Piste de luge à Saint-Laurent en Grandvaux",
    "Circuits Jur'Aventures®",
-   "Via Ferrata de la Roche au Dade"
+   "Via Ferrata de la Roche au Dade",
+   "Conférence \"Seule, autour du monde à vélo, voilier et parapente\" de Sandrine Roy"
   ]
  },
  "La Combe Saint-Pierre": {
@@ -1506,7 +1508,7 @@
   "exemples": []
  },
  "Chastreix-Sancy": {
-  "activites": 17,
+  "activites": 18,
   "exemples": [
    "Tyrolienne Fantasticable",
    "La Tyrolienne à virages du Mont-Dore",
@@ -1516,15 +1518,19 @@
   ]
  },
  "Chalmazel": {
-  "activites": 2,
+  "activites": 4,
   "exemples": [
+   "Espace de luge",
    "Via ferrata du rocher de l'Olme",
-   "Via ferrata des Gorges du Diable"
+   "Via ferrata des Gorges du Diable",
+   "Chalmazel, village sport Nature"
   ]
  },
  "La Loge des Gardes": {
-  "activites": 0,
-  "exemples": []
+  "activites": 1,
+  "exemples": [
+   "Via Sancti Martini - Section du département de l'Allier"
+  ]
  },
  "Laguiole": {
   "activites": 0,
@@ -1668,10 +1674,10 @@
   "activites": 9,
   "exemples": [
    "Piste de luge Logère",
-   "Luge'N'Troll",
    "Crestvo'Luge",
    "Piste de luge de l'aiglon",
-   "Piste de luge du Solaret"
+   "Piste de luge du Solaret",
+   "Luge'N'Troll"
   ]
  },
  "Aiguilles": {
