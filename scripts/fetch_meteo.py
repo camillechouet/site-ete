@@ -10,13 +10,14 @@ import sys
 import unicodedata
 import time
 import datetime as dt
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 API = "https://api.open-meteo.com/v1/forecast"
-BATCH = 40
+BATCH = 25
 
 
 def slugify(name):
@@ -34,6 +35,18 @@ def load(p, default):
 
 
 def fetch(lats, lons):
+    for attempt in range(5):
+        try:
+            return _fetch(lats, lons)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 4:
+                raise
+            wait = 60 * (attempt + 1)
+            print(f"429 : nouvelle tentative dans {wait} s", file=sys.stderr)
+            time.sleep(wait)
+
+
+def _fetch(lats, lons):
     q = urllib.parse.urlencode({
         "latitude": ",".join(f"{x:.4f}" for x in lats),
         "longitude": ",".join(f"{x:.4f}" for x in lons),
@@ -78,7 +91,7 @@ def main() -> int:
                         "code": daily["weather_code"][j],
                     })
                 out[slug] = {"t": cur.get("temperature_2m"), "code": cur.get("weather_code"), "days": days}
-            time.sleep(1)
+            time.sleep(8)
     except Exception as e:  # on garde les anciennes données
         print("Échec de la récupération, ancien fichier conservé :", e, file=sys.stderr)
         return 0
