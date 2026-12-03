@@ -1,0 +1,31 @@
+name: Météo (Open-Meteo)
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5 * * *"   # chaque jour
+
+permissions:
+  contents: write
+
+concurrency:
+  group: meteo
+  cancel-in-progress: true
+
+jobs:
+  meteo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Récupérer la météo
+        run: python3 scripts/fetch_meteo.py
+      - name: Enregistrer
+        run: |
+          git config user.name "meteo-auto"
+          git config user.email "meteo-auto@users.noreply.github.com"
+          git add data/meteo.json
+          if git diff --cached --quiet; then echo "Rien de nouveau"; else git commit -m "Météo : mise à jour quotidienne" && git pull --rebase -X theirs && git push; fi

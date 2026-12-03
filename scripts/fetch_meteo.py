@@ -1,0 +1,78 @@
+"""Récupère la météo (Open-Meteo, gratuit, sans clé) pour chaque station.
+
+Écrit data/meteo.json : {"updated": "...", "stations": {slug: {"t": temp actuelle, "code": code météo,
+"days": [{"d": "2026-12-03", "max": 12, "min": 3, "p": 40, "code": 61}, ...]}}}
+En cas d'échec, l'ancien fichier est conservé.
+"""
+import json
+import sys
+import time
+import datetime as dt
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+API = "https://api.open-meteo.com/v1/forecast"
+BATCH = 40
+
+
+def load(p, default):
+    try:
+        return json.loads(Path(p).read_text(encoding="utf-8"))
+    except Exception:
+        return default
+
+
+def fetch(lats, lons):
+    q = urllib.parse.urlencode({
+        "latitude": ",".join(f"{x:.4f}" for x in lats),
+        "longitude": ",".join(f"{x:.4f}" for x in lons),
+        "current": "temperature_2m,weather_code",
+        "daily": "temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code",
+        "timezone": "Europe/Paris",
+        "forecast_days": 7,
+    })
+    with urllib.request.urlopen(f"{API}?{q}", timeout=60) as r:
+        data = json.loads(r.read().decode("utf-8"))
+    return data if isinstance(data, list) else [data]
+
+
+def main() -> int:
+    items = load(ROOT / "data" / "items.json", [])
+    geo = load(ROOT / "data" / "geo.json", {})
+    old = load(ROOT / "data" / "meteo.json", {"stations": {}})
+    todo = [(i["slug"], geo[i["name"]]) for i in items if i.get("name") in geo]
+    out = {}
+    try:
+        for k in range(0, len(todo), BATCH):
+            chunk = todo[k:k + BATCH]
+            res = fetch([g["lat"] for _, g in chunk], [g["lon"] for _, g in chunk])
+            for (slug, _), r in zip(chunk, res):
+                cur = r.get("current", {})
+                daily = r.get("daily", {})
+                days = []
+                for j, d in enumerate(daily.get("time", [])):
+                    days.append({
+                        "d": d,
+                        "max": daily["temperature_2m_max"][j],
+                        "min": daily["temperature_2m_min"][j],
+                        "p": daily["precipitation_probability_max"][j],
+                        "code": daily["weather_code"][j],
+                    })
+                out[slug] = {"t": cur.get("temperature_2m"), "code": cur.get("weather_code"), "days": days}
+            time.sleep(1)
+    except Exception as e:  # on garde les anciennes données
+        print("Échec de la récupération, ancien fichier conservé :", e, file=sys.stderr)
+        return 0
+    if len(out) < len(todo) * 0.8:
+        print(f"Trop peu de réponses ({len(out)}/{len(todo)}) : fichier non remplacé", file=sys.stderr)
+        return 0
+    payload = {"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "stations": out}
+    (ROOT / "data" / "meteo.json").write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"Météo : {len(out)} stations")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
