@@ -318,14 +318,15 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/">{BRAND_HTML}</a>
-<nav><a href="/tous/">{esc(VOC['items'].capitalize())}</a><a href="/duels/">Duels</a><a href="/articles/">Articles</a></nav>
+<nav><a href="/tous/">{esc(VOC['items'].capitalize())}</a><a href="/comparer/">Comparer</a><a href="/duels/">Duels</a><a href="/articles/">Articles</a><a href="/favoris/">Favoris</a></nav>
 </div></header>
 {body}
 <footer><div class="wrap">
-<a href="/mentions-legales/">Mentions légales</a><a href="/tous/">Toutes les {esc(VOC['items'])}</a><a href="/duels/">Duels</a>
+<a href="/mentions-legales/">Mentions légales</a><a href="/tous/">Toutes les {esc(VOC['items'])}</a><a href="/comparer/">Comparer</a><a href="/recherche/">Recherche</a><a href="/favoris/">Favoris</a><a href="/duels/">Duels</a>
 <p class="notice">{esc(CFG.get('legal', {}).get('affiliate_notice', ''))}</p>
 <p class="notice">{esc(CFG.get('legal', {}).get('data_notice', ''))}</p>
 </div></footer>
+<script src="/fav.js" defer></script>
 <script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script>
 </body></html>
 """
@@ -445,6 +446,7 @@ def build_item(it: dict) -> None:
 {pts_html}
 {('<div class="panel"><h2 style="margin-top:0">Présentation</h2><p>' + esc(desc) + '</p></div>') if desc else ''}
 <p>{affiliate_buttons(it)}</p>
+<p><button class="btn alt" type="button" data-fav="{esc(it['slug'])}">♡ Ajouter aux favoris</button> <a class="btn alt" href="/comparer/?s={esc(it['slug'])}">Comparer cette station</a></p>
 <h2>{esc(VOC['items'].capitalize())} similaires</h2>
 <div class="grid">{sims}</div>
 </div></main>"""
@@ -462,14 +464,14 @@ def build_home() -> None:
     groups = sorted({it.get(GROUP_KEY) for it in ITEMS if GROUP_KEY and it.get(GROUP_KEY)})
     group_opts = "".join(f'<option value="{esc(g)}">{esc(g)}</option>' for g in groups)
     has_data = lambda f: any(it.get(f["key"]) is not None for it in ITEMS)
-    num_filters = [f for f in FIELDS if f.get("filter") and has_data(f)][:2]
+    num_filters = [f for f in FIELDS if f.get("filter") and has_data(f)][:4]
     num_html = ""
     for f in num_filters:
         num_html += (f'<select data-num="{esc(f["key"])}" aria-label="{esc(f["label"])}">'
                      f'<option value="">{esc(f["label"])}</option>'
                      f'<option value="small">Faible</option><option value="mid">Moyen</option><option value="big">Élevé</option></select>')
     has_rating = bool(RATING) and any(it.get(RATING["key"]) is not None for it in ITEMS)
-    sort_opts = ('<option value="rating">Mieux notées</option>' if has_rating else '') + '<option value="name">A → Z</option>'
+    sort_opts = ('<option value="rating">Mieux notées</option>' if has_rating else '') + '<option value="photo">Avec photo d&#39;abord</option><option value="name">A → Z</option>'
     for f in FIELDS:
         if f.get("filter") and has_data(f):
             sort_opts += f'<option value="{esc(f["key"])}">{esc(f["label"])} ↓</option>'
@@ -627,7 +629,7 @@ function render(){
   for(var k=0;k<nums.length;k++){var key=nums[k].getAttribute('data-num'),m=nums[k].value;if(!m)continue;var v=i.n[key];if(v==null)return false;var c=cuts[key];
    if(m==='small'&&!(v<=c[0]))return false;if(m==='mid'&&!(v>c[0]&&v<=c[1]))return false;if(m==='big'&&!(v>c[1]))return false}
   return true});
- list.sort(function(a,b){if(s==='name')return a.name.localeCompare(b.name,'fr');if(s==='rating')return (b.r||0)-(a.r||0)||a.name.localeCompare(b.name,'fr');return (b.n[s]||0)-(a.n[s]||0)});
+ list.sort(function(a,b){if(s==='photo')return ((a.p&&!a.i)?0:1)-((b.p&&!b.i)?0:1)||a.name.localeCompare(b.name,'fr');if(s==='name')return a.name.localeCompare(b.name,'fr');if(s==='rating')return (b.r||0)-(a.r||0)||a.name.localeCompare(b.name,'fr');return (b.n[s]||0)-(a.n[s]||0)});
  count.textContent=list.length+' résultat'+(list.length>1?'s':'');
  grid.innerHTML=list.slice(0,60).map(function(i){return '<a class="card" href="/'+i.s+'/">'+(i.p?'<img class="thumb" src="'+i.p+'" alt="'+esc(i.name)+' en été" width="800" height="450" loading="lazy">'+(i.i?'<span class="illu">Photo d\'illustration</span>':''):'')+(i.r!=null?'<span class="badge">'+esc(i.r)+'</span>':'')+'<h3>'+esc(i.name)+'</h3><div class="sub">'+esc(i.sub)+'</div><div class="chips">'+i.chips.map(function(c){return '<span class="chip">'+esc(c)+'</span>'}).join('')+'</div></a>'}).join('')+(list.length>60?'<p class="count">… et '+(list.length-60)+' autres : affinez la recherche.</p>':'')
 }
@@ -635,12 +637,109 @@ function go(){load(function(){nums.forEach(function(n){var k=n.getAttribute('dat
 var timer;q.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(go,120)});
 [grp,sort].concat(nums).forEach(function(e){e.addEventListener('change',go)});
 q.addEventListener('focus',function(){load(function(){})},{once:true});
-if(ini)go();
+if(ini||grid.getAttribute('data-all'))go();
 })();"""
 
 
+EXTRA_CSS = """
+.fav[aria-pressed=true]{background:var(--c);color:#fff}
+.cmp-sel{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.cmp-sel select{flex:1 1 220px;padding:10px 12px;border:1px solid #ccc;border-radius:10px;font:inherit;background:#fff}
+.cmp-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
+.cmp-table th,.cmp-table td{padding:10px 12px;border-bottom:1px solid #e5ece6;text-align:left;vertical-align:top}
+.cmp-table thead th{background:#eef6ef}
+.cmp-table td.lab{color:#555;width:32%}
+"""
+
+FAV_JS = r"""(function(){
+var K='ms-fav';
+function get(){try{return JSON.parse(localStorage.getItem(K)||'[]')}catch(e){return []}}
+function put(a){try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}}
+function paint(){document.querySelectorAll('[data-fav]').forEach(function(b){var on=get().indexOf(b.getAttribute('data-fav'))>=0;b.textContent=on?'♥ Dans mes favoris':'♡ Ajouter aux favoris';b.setAttribute('aria-pressed',on?'true':'false')})}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-fav]');if(!b)return;e.preventDefault();var s=b.getAttribute('data-fav'),a=get(),i=a.indexOf(s);if(i>=0)a.splice(i,1);else a.push(s);put(a);paint()});
+paint();
+var fl=document.getElementById('favlist');
+if(fl){fetch('/items.json').then(function(r){return r.json()}).then(function(d){var f=get();var list=d.filter(function(i){return f.indexOf(i.s)>=0});
+ fl.innerHTML=list.length?list.map(function(i){return '<a class="card" href="/'+i.s+'/">'+(i.p?'<img class="thumb" src="'+i.p+'" alt="" width="800" height="450" loading="lazy">':'')+'<h3>'+i.name.replace(/[&<>"]/g,'')+'</h3><div class="sub">'+i.sub.replace(/[&<>"]/g,'')+'</div></a>'}).join(''):'<p>Aucun favori pour l\'instant. Ouvrez une fiche et cliquez sur « Ajouter aux favoris ».</p>'})}
+})();"""
+
+CMP_JS = r"""(function(){
+var d=null,sel=[].slice.call(document.querySelectorAll('select.cmp')),out=document.getElementById('cmpout');
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function draw(){
+ var items=sel.map(function(s){return s.value}).filter(Boolean).map(function(v){return d.filter(function(i){return i.s===v})[0]}).filter(Boolean);
+ if(items.length<2){out.innerHTML='<p>Choisissez au moins 2 stations pour les comparer.</p>';return}
+ var keys=[];Object.keys(LBL).forEach(function(k){if(items.some(function(x){return x.f[k]!=null}))keys.push(k)});
+  var head='<tr><th></th>'+items.map(function(i){return '<th><a href="/'+i.s+'/">'+esc(i.name)+'</a></th>'}).join('')+'</tr>';
+ var rows='<tr><td class="lab">Sous-titre</td>'+items.map(function(i){return '<td>'+esc(i.sub)+'</td>'}).join('')+'</tr>';
+ if(items.some(function(i){return i.r!=null})) rows+='<tr><td class="lab">Note</td>'+items.map(function(i){return '<td>'+(i.r!=null?esc(i.r):'–')+'</td>'}).join('')+'</tr>';
+ keys.forEach(function(k){var lab=LBL[k]||k;rows+='<tr><td class="lab">'+esc(lab)+'</td>'+items.map(function(i){return '<td>'+(i.f[k]!=null?esc(i.f[k]):'–')+'</td>'}).join('')+'</tr>'});
+ out.innerHTML='<div style="overflow-x:auto"><table class="cmp-table"><thead>'+head+'</thead><tbody>'+rows+'</tbody></table></div>';
+}
+fetch('/items.json').then(function(r){return r.json()}).then(function(x){d=x;
+ sel.forEach(function(s,k){s.innerHTML='<option value="">— station '+(k+1)+' —</option>'+x.map(function(i){return '<option value="'+i.s+'">'+esc(i.name)+'</option>'}).join('');s.addEventListener('change',draw)});
+ var p=new URLSearchParams(location.search).get('s');if(p){p.split(',').forEach(function(v,k){if(sel[k])sel[k].value=v})}
+ draw();
+});
+})();"""
+
+
+def build_compare() -> None:
+    body = f"""<main><div class="wrap">
+<p class="crumbs"><a href="/">Accueil</a> › Comparer</p>
+<h1>Comparer des {esc(VOC['items'])}</h1>
+<p>Choisissez 2 ou 3 {esc(VOC['items'])} pour voir leurs chiffres côte à côte.</p>
+<div class="cmp-sel"><select class="cmp" aria-label="Station 1"></select><select class="cmp" aria-label="Station 2"></select><select class="cmp" aria-label="Station 3"></select></div>
+<div id="cmpout"></div>
+</div></main>
+<script>var LBL={json.dumps({f["key"]: f["label"] for f in FIELDS}, ensure_ascii=False)}</script>
+<script src="/compare.js" defer></script>"""
+    write(DIST / "compare.js", CMP_JS)
+    write(DIST / "comparer" / "index.html", page(f"Comparer des {VOC['items']} | {SITE['name']}", body, "/comparer/",
+                                                f"Comparez côte à côte jusqu'à 3 {VOC['items']} : altitude, randonnée, lacs, VTT, hébergements."))
+
+
+def build_favs() -> None:
+    body = """<main><div class="wrap">
+<p class="crumbs"><a href="/">Accueil</a> › Favoris</p>
+<h1>Mes favoris</h1>
+<p>Vos favoris sont gardés sur cet appareil uniquement.</p>
+<div class="grid" id="favlist"></div>
+</div></main>"""
+    write(DIST / "favoris" / "index.html", page(f"Mes favoris | {SITE['name']}", body, "/favoris/", "Vos stations favorites, gardées sur votre appareil."))
+
+
+def build_search() -> None:
+    has_data = lambda f: any(it.get(f["key"]) is not None for it in ITEMS)
+    groups = sorted({it.get(GROUP_KEY) for it in ITEMS if GROUP_KEY and it.get(GROUP_KEY)})
+    group_opts = "".join(f'<option value="{esc(g)}">{esc(g)}</option>' for g in groups)
+    num_html = "".join(f'<select data-num="{esc(f["key"])}" aria-label="{esc(f["label"])}"><option value="">{esc(f["label"])}</option>'
+                       f'<option value="small">Faible</option><option value="mid">Moyen</option><option value="big">Élevé</option></select>'
+                       for f in [f for f in FIELDS if f.get("filter") and has_data(f)][:4])
+    sort_opts = ('<option value="rating">Mieux notées</option>' if RATING else '') + '<option value="photo">Avec photo d&#39;abord</option><option value="name">A → Z</option>'
+    for f in FIELDS:
+        if f.get("filter") and has_data(f):
+            sort_opts += f'<option value="{esc(f["key"])}">{esc(f["label"])} ↓</option>'
+    body = f"""<section class="hero"><div class="wrap">
+<h1>Rechercher une {esc(VOC['items'])}</h1>
+<div class="search">
+<input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off">
+<select id="grp" aria-label="{esc(VOC['group_label'])}"><option value="">{esc(VOC['group_label'])} : tous</option>{group_opts}</select>
+<select id="sort" aria-label="Trier">{sort_opts}</select>
+</div>
+<div class="filters">{num_html}</div>
+</div></section>
+<main><div class="wrap">
+<p class="count" id="count"></p>
+<div class="grid" id="grid" data-all="1"></div>
+</div></main>
+<script src="/app.js" defer></script>"""
+    write(DIST / "recherche" / "index.html", page(f"Recherche | {SITE['name']}", body, "/recherche/", f"Recherchez et filtrez les {len(ITEMS)} {VOC['items']}."))
+
+
 def build_assets() -> None:
-    write(DIST / "style.css", CSS)
+    write(DIST / "style.css", CSS + EXTRA_CSS)
+    write(DIST / "fav.js", FAV_JS)
     write(DIST / "app.js", APP_JS)
     compact = []
     for it in ITEMS:
@@ -649,6 +748,7 @@ def build_assets() -> None:
             "s": it["slug"], "name": it["name"], "sub": sub_line(it), "g": it.get(GROUP_KEY, "") if GROUP_KEY else "",
             "r": it.get(RATING["key"]) if RATING else None, "chips": chips, "p": item_photo(it) or secours_photo(it), "i": 0 if item_photo(it) else 1,
             "n": {f["key"]: it.get(f["key"]) for f in FIELDS if isinstance(it.get(f["key"]), (int, float))},
+            "f": {f["key"]: fmt_field(f, it.get(f["key"])) for f in FIELDS if it.get(f["key"]) is not None},
         })
     write(DIST / "items.json", json.dumps(compact, ensure_ascii=False, separators=(",", ":")))
     if ASSETS.is_dir():
@@ -686,7 +786,7 @@ def build_pwa() -> None:
 
 
 def build_sitemap(duels: list[dict], arts: list[dict]) -> int:
-    urls = ["/", "/tous/", "/duels/", "/articles/"] + [item_url(i) for i in ITEMS] + [duel_url(d) for d in duels] + [f"/articles/{a['slug']}/" for a in arts]
+    urls = ["/", "/tous/", "/duels/", "/articles/", "/comparer/", "/favoris/", "/recherche/"] + [item_url(i) for i in ITEMS] + [duel_url(d) for d in duels] + [f"/articles/{a['slug']}/" for a in arts]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     xml += "".join(f"<url><loc>{esc(BASE + u)}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls)
     xml += "</urlset>\n"
@@ -724,6 +824,7 @@ def main() -> int:
     for it in ITEMS:
         build_item(it)
     build_home(); build_all_list(); build_duels(duels); build_articles(arts); build_legal(); build_404()
+    build_compare(); build_favs(); build_search()
     n = build_sitemap(duels, arts)
     print(f"OK : {len(ITEMS)} fiches, {len(duels)} duels, {len(arts)} articles, {n} URL dans le sitemap.")
     if args.check:
