@@ -391,8 +391,10 @@ def card(it: dict) -> str:
                '<span class="illu">Photo d\'illustration</span>')
     chips = "".join(f'<span class="chip">{esc(fmt_field(f, it.get(f["key"])))}</span>'
                     for f in FIELDS if f.get("card") and it.get(f["key"]) is not None)
-    return (f'<a class="card" href="{item_url(it)}">{img}{rating_badge(it)}<h3>{esc(it["name"])}</h3>'
-            f'<div class="sub">{esc(sub_line(it))}</div><div class="chips">{chips}</div></a>')
+    return (f'<div class="cw"><a class="card" href="{item_url(it)}">{img}{rating_badge(it)}<h3>{esc(it["name"])}</h3>'
+            f'<div class="sub">{esc(sub_line(it))}</div><div class="chips">{chips}</div></a>'
+            f'<button class="fav-btn" type="button" data-fav="{esc(it["slug"])}" aria-label="Ajouter aux favoris">♡</button>'
+            f'<a class="cmp-btn" href="/comparer/?s={esc(it["slug"])}" aria-label="Comparer">⚖</a></div>')
 
 
 def affiliate_buttons(it: dict, named: bool = False) -> str:
@@ -477,24 +479,38 @@ def build_home() -> None:
         if f.get("filter") and has_data(f):
             sort_opts += f'<option value="{esc(f["key"])}">{esc(f["label"])} ↓</option>'
     home = CFG.get("home", {})
+    FLAGS = {"France": "🇫🇷", "Autriche": "🇦🇹", "Suisse": "🇨🇭", "Italie": "🇮🇹", "Allemagne": "🇩🇪", "Espagne": "🇪🇸", "Andorre": "🇦🇩", "Slovénie": "🇸🇮"}
+    pc = {}
+    for it in ITEMS:
+        p = it.get("pays") or ""
+        if p:
+            pc[p] = pc.get(p, 0) + 1
+    pays_btns = "".join(f'<button type="button" class="pbtn" data-pays="{esc(p)}">{FLAGS.get(p, "🌍")} {esc(p)} <span>{n}</span></button>'
+                        for p, n in sorted(pc.items(), key=lambda kv: -kv[1]))
     body = f"""<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/amden1.jpg)"><div class="wrap">
 <h1>{esc(home.get('title', SITE['name']))}</h1>
 <p>{esc(home.get('subtitle', SITE.get('tagline', '')))}</p>
 <p class="hero-stats">{len(ITEMS)} stations à comparer · des itinéraires, des lacs, des sommets</p>
 <div class="search">
 <input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off">
-<select id="grp" aria-label="{esc(VOC['group_label'])}"><option value="">{esc(VOC['group_label'])} : tous</option>{group_opts}</select>
-<select id="sort" aria-label="Trier">{sort_opts}</select>
 </div>
-<div class="filters">{num_html}</div>
 </div></section>
-<main><div class="wrap">
+<main><div class="wrap layout">
+<aside class="side">
+<div class="side-box"><h3>Pays</h3><div class="pays-btns">{pays_btns}</div></div>
+<div class="side-box"><h3>Trier par</h3><select id="sort" aria-label="Trier">{sort_opts}</select></div>
+<div class="side-box"><h3>Domaine</h3><select id="grp" aria-label="{esc(VOC['group_label'])}"><option value="">{esc(VOC['group_label'])} : tous</option>{group_opts}</select></div>
+<div class="side-box"><h3>Filtres</h3>{num_html}</div>
+<button class="reset" id="reset" type="button">Réinitialiser les filtres</button>
+</aside>
+<section class="main">
 <h2 class="sect">Les stations à découvrir cet été</h2>
 <p class="count" id="count"></p>
 <p class="notice">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
 <div class="grid" id="grid">{''.join(card(it) for it in top)}</div>
 <noscript><p><a href="/tous/">Voir toutes les {esc(VOC['items'])}</a></p></noscript>
 <p><a class="btn alt" href="/tous/">Toutes les {esc(VOC['items'])}</a> <a class="btn alt" href="/duels/">Voir les duels</a></p>
+</section>
 </div></main>
 <script src="/app.js" defer></script>"""
     jl = ld({"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": BASE + "/",
@@ -668,17 +684,21 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return
 function load(cb){if(data)return cb();fetch('/items.json').then(function(r){return r.json()}).then(function(d){data=d;cb()})}
 function tercile(key){var v=data.map(function(i){return i.n[key]}).filter(function(x){return x!=null}).sort(function(a,b){return a-b});return [v[Math.floor(v.length/3)],v[Math.floor(2*v.length/3)]]}
 var cuts={};
+var pbtns=[].slice.call(document.querySelectorAll('.pbtn')),pays='',reset=document.getElementById('reset');
+pbtns.forEach(function(b){b.addEventListener('click',function(){pays=(pays===b.getAttribute('data-pays'))?'':b.getAttribute('data-pays');pbtns.forEach(function(x){x.classList.toggle('on',x.getAttribute('data-pays')===pays)});go()})});
+if(reset)reset.addEventListener('click',function(){pays='';pbtns.forEach(function(x){x.classList.remove('on')});q.value='';grp.value='';sort.value='rating';nums.forEach(function(n){n.value=''});go()});
 function render(){
  var t=norm(q.value),g=grp.value,s=sort.value;
  var list=data.filter(function(i){
   if(t&&norm(i.name+' '+i.sub).indexOf(t)<0)return false;
   if(g&&i.g!==g)return false;
+  if(pays&&i.pa!==pays)return false;
   for(var k=0;k<nums.length;k++){var key=nums[k].getAttribute('data-num'),m=nums[k].value;if(!m)continue;var v=i.n[key];if(v==null)return false;var c=cuts[key];
    if(m==='small'&&!(v<=c[0]))return false;if(m==='mid'&&!(v>c[0]&&v<=c[1]))return false;if(m==='big'&&!(v>c[1]))return false}
   return true});
  list.sort(function(a,b){if(s==='photo')return ((a.p&&!a.i)?0:1)-((b.p&&!b.i)?0:1)||a.name.localeCompare(b.name,'fr');if(s==='name')return a.name.localeCompare(b.name,'fr');if(s==='rating')return (b.r||0)-(a.r||0)||a.name.localeCompare(b.name,'fr');return (b.n[s]||0)-(a.n[s]||0)});
  count.textContent=list.length+' résultat'+(list.length>1?'s':'');
- grid.innerHTML=list.slice(0,60).map(function(i){return '<a class="card" href="/'+i.s+'/">'+(i.p?'<img class="thumb" src="'+i.p+'" alt="'+esc(i.name)+' en été" width="800" height="450" loading="lazy">'+(i.i?'<span class="illu">Photo d\'illustration</span>':''):'')+(i.r!=null?'<span class="badge">'+esc(i.r)+'</span>':'')+'<h3>'+esc(i.name)+'</h3><div class="sub">'+esc(i.sub)+'</div><div class="chips">'+i.chips.map(function(c){return '<span class="chip">'+esc(c)+'</span>'}).join('')+'</div></a>'}).join('')+(list.length>60?'<p class="count">… et '+(list.length-60)+' autres : affinez la recherche.</p>':'')
+ grid.innerHTML=list.slice(0,60).map(function(i){return '<div class="cw"><a class="card" href="/'+i.s+'/">'+(i.p?'<img class="thumb" src="'+i.p+'" alt="'+esc(i.name)+' en été" width="800" height="450" loading="lazy">'+(i.i?'<span class="illu">Photo d\'illustration</span>':''):'')+(i.r!=null?'<span class="badge">'+esc(i.r)+'</span>':'')+'<h3>'+esc(i.name)+'</h3><div class="sub">'+esc(i.sub)+'</div><div class="chips">'+i.chips.map(function(c){return '<span class="chip">'+esc(c)+'</span>'}).join('')+'</div></a><button class="fav-btn" type="button" data-fav="'+i.s+'" aria-label="Ajouter aux favoris">♡</button><a class="cmp-btn" href="/comparer/?s='+i.s+'" aria-label="Comparer">⚖</a></div>'}).join('')+(list.length>60?'<p class="count">… et '+(list.length-60)+' autres : affinez la recherche.</p>':'')
 }
 function go(){load(function(){nums.forEach(function(n){var k=n.getAttribute('data-num');if(!cuts[k])cuts[k]=tercile(k)});render()})}
 var timer;q.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(go,120)});
@@ -689,6 +709,21 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
+.layout{display:grid;grid-template-columns:270px 1fr;gap:24px;align-items:start;padding-top:22px}
+.side{position:sticky;top:70px}
+.side-box{background:#fff;border:1px solid #d9eadf;border-radius:14px;padding:14px;margin-bottom:12px}
+.side-box h3{margin:0 0 10px;font-size:15px;color:#1b4332}
+.side-box select{width:100%;padding:10px;border:1px solid #cfe3d7;border-radius:10px;background:#f6faf7;font:inherit}
+.side-box select+select,.side-box .filters select{margin-top:8px}
+.pays-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pbtn{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px;border:1px solid #cfe3d7;border-radius:12px;background:#f6faf7;font:inherit;font-size:13px;cursor:pointer;color:#1b4332}
+.pbtn span{font-size:11px;color:#6b7f74}.pbtn.on{background:#2d6a4f;color:#fff;border-color:#2d6a4f}.pbtn.on span{color:#dff3e6}
+.reset{width:100%;padding:11px;border:1px solid #e0a58f;border-radius:12px;background:#fff5f2;color:#b5452a;font:inherit;font-weight:600;cursor:pointer}
+.cw{position:relative}
+.fav-btn,.cmp-btn{position:absolute;top:10px;width:34px;height:34px;border-radius:50%;border:none;background:rgba(255,255,255,.92);color:#1b4332;display:flex;align-items:center;justify-content:center;font-size:17px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.2);cursor:pointer;z-index:2}
+.fav-btn{right:10px}.cmp-btn{right:52px}
+.fav-btn[aria-pressed=true]{background:#2d6a4f;color:#fff}
+@media(max-width:860px){.layout{grid-template-columns:1fr}.side{position:static}.pays-btns{grid-template-columns:repeat(4,1fr)}}
 .hero-stats{font-size:.95rem;opacity:.85;margin:0 0 22px}.sect{font-size:1.4rem;margin:8px 0 12px;color:#1b4332}
 .cnt{font-size:.85em;opacity:.8}.heb-list{list-style:none;padding:0}.heb-list li{padding:9px 0;border-bottom:1px solid var(--line)}
 .hero-img{background-size:cover;background-position:center 15%;padding:64px 0 56px;box-shadow:inset 0 -1px 0 rgba(255,255,255,.15)}
@@ -711,8 +746,8 @@ FAV_JS = r"""(function(){
 var K='ms-fav';
 function get(){try{return JSON.parse(localStorage.getItem(K)||'[]')}catch(e){return []}}
 function put(a){try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}}
-function paint(){document.querySelectorAll('[data-fav]').forEach(function(b){var on=get().indexOf(b.getAttribute('data-fav'))>=0;b.textContent=on?'♥ Dans mes favoris':'♡ Ajouter aux favoris';b.setAttribute('aria-pressed',on?'true':'false')})}
-document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-fav]');if(!b)return;e.preventDefault();var s=b.getAttribute('data-fav'),a=get(),i=a.indexOf(s);if(i>=0)a.splice(i,1);else a.push(s);put(a);paint()});
+function paint(){document.querySelectorAll('[data-fav]').forEach(function(b){var on=get().indexOf(b.getAttribute('data-fav'))>=0;if(b.classList.contains('fav-btn')){b.textContent=on?'♥':'♡';b.setAttribute('aria-pressed',on?'true':'false');return}b.textContent=on?'♥ Dans mes favoris':'♡ Ajouter aux favoris';b.setAttribute('aria-pressed',on?'true':'false')})}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-fav]');if(!b)return;e.preventDefault();e.stopPropagation();var s=b.getAttribute('data-fav'),a=get(),i=a.indexOf(s);if(i>=0)a.splice(i,1);else a.push(s);put(a);paint()});
 paint();
 var fl=document.getElementById('favlist');
 if(fl){fetch('/items.json').then(function(r){return r.json()}).then(function(d){var f=get();var list=d.filter(function(i){return f.indexOf(i.s)>=0});
@@ -802,7 +837,7 @@ def build_assets() -> None:
     for it in ITEMS:
         chips = [fmt_field(f, it.get(f["key"])) for f in FIELDS if f.get("card") and it.get(f["key"]) is not None]
         compact.append({
-            "s": it["slug"], "name": it["name"], "sub": sub_line(it), "g": it.get(GROUP_KEY, "") if GROUP_KEY else "",
+            "s": it["slug"], "name": it["name"], "sub": sub_line(it), "g": it.get(GROUP_KEY, "") if GROUP_KEY else "", "pa": it.get("pays", ""),
             "r": it.get(RATING["key"]) if RATING else None, "chips": chips, "p": item_photo(it) or secours_photo(it), "i": 0 if item_photo(it) else 1,
             "n": {f["key"]: it.get(f["key"]) for f in FIELDS if isinstance(it.get(f["key"]), (int, float))},
             "f": {f["key"]: fmt_field(f, it.get(f["key"])) for f in FIELDS if it.get(f["key"]) is not None},
