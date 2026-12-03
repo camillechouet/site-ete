@@ -476,7 +476,7 @@ def build_home() -> None:
         if f.get("filter") and has_data(f):
             sort_opts += f'<option value="{esc(f["key"])}">{esc(f["label"])} ↓</option>'
     home = CFG.get("home", {})
-    body = f"""<section class="hero"><div class="wrap">
+    body = f"""<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/amden1.jpg)"><div class="wrap">
 <h1>{esc(home.get('title', SITE['name']))}</h1>
 <p>{esc(home.get('subtitle', SITE.get('tagline', '')))}</p>
 <div class="search">
@@ -678,6 +678,13 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
+.hero-img{background-size:cover;background-position:center 15%;padding:64px 0 56px;box-shadow:inset 0 -1px 0 rgba(255,255,255,.15)}
+.hero-img h1{font-size:clamp(2rem,6vw,3.1rem);letter-spacing:-.5px;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.hero-img p{font-size:1.08rem;max-width:620px}
+.hero-img .search{box-shadow:0 14px 36px rgba(0,0,0,.25)}
+.grid .card{box-shadow:0 6px 18px rgba(18,58,42,.10);transition:transform .2s,box-shadow .2s}
+.grid .card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(18,58,42,.18)}
+
 .fav[aria-pressed=true]{background:var(--c);color:#fff}
 .cmp-sel{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
 .cmp-sel select{flex:1 1 220px;padding:10px 12px;border:1px solid #ccc;border-radius:10px;font:inherit;background:#fff}
