@@ -651,8 +651,8 @@ def build_contact() -> None:
 
 def build_hebergement() -> None:
     rows = "".join(f'<li><a href="{item_url(it)}">{esc(it["name"])}</a> · <a rel="nofollow sponsored" target="_blank" href="https://www.booking.com/searchresults.html?ss={quote(it["name"])}">voir les hébergements</a></li>' for it in sorted(ITEMS, key=lambda i: i["name"]))
-    body = (f'<main><div class="wrap"><p class="crumbs"><a href="/">Accueil</a> › Hébergement</p>'
-            '<h1>Hébergement</h1><p class="notice">Une recherche d\'hébergement pour chaque station. Certains liens sont des liens d\'affiliation : nous pouvons percevoir une commission, sans surcoût pour vous.</p>'
+    body = (hero_block("Hébergement", "Trouvez où dormir dans chaque station de montagne en été.") + '<main><div class="wrap">'
+            '<p class="notice">Une recherche d\'hébergement pour chaque station. Certains liens sont des liens d\'affiliation : nous pouvons percevoir une commission, sans surcoût pour vous.</p>'
             f'<ul class="heb-list">{rows}</ul></div></main>')
     write(DIST / "hebergement" / "index.html", page(f"Hébergement | {SITE['name']}", body, "/hebergement/", "Trouvez où dormir dans chaque station de montagne en été."))
 
@@ -832,11 +832,13 @@ fetch('/items.json').then(function(r){return r.json()}).then(function(x){d=x;
 })();"""
 
 
+def hero_block(h1: str, text: str) -> str:
+    return (f'<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/amden1.jpg)"><div class="wrap">'
+            f'<h1>{esc(h1)}</h1><p>{esc(text)}</p></div></section>')
+
+
 def build_compare() -> None:
-    body = f"""<main><div class="wrap">
-<p class="crumbs"><a href="/">Accueil</a> › Comparer</p>
-<h1>Comparer des {esc(VOC['items'])}</h1>
-<p>Choisissez 2 ou 3 {esc(VOC['items'])} pour voir leurs chiffres côte à côte.</p>
+    body = f"""{hero_block('Comparer des ' + VOC['items'], 'Choisissez 2 ou 3 ' + VOC['items'] + ' pour voir leurs chiffres côte à côte.')}<main><div class="wrap">
 <div class="cmp-sel"><select class="cmp" aria-label="Station 1"></select><select class="cmp" aria-label="Station 2"></select><select class="cmp" aria-label="Station 3"></select></div>
 <div id="cmpout"></div>
 </div></main>
@@ -848,10 +850,7 @@ def build_compare() -> None:
 
 
 def build_favs() -> None:
-    body = """<main><div class="wrap">
-<p class="crumbs"><a href="/">Accueil</a> › Favoris</p>
-<h1>Mes favoris</h1>
-<p>Vos favoris sont gardés sur cet appareil uniquement.</p>
+    body = hero_block("Mes favoris", "Vos favoris sont gardés sur cet appareil uniquement.") + """<main><div class="wrap">
 <div class="grid" id="favlist"></div>
 </div></main>"""
     write(DIST / "favoris" / "index.html", page(f"Mes favoris | {SITE['name']}", body, "/favoris/", "Vos stations favorites, gardées sur votre appareil."))
