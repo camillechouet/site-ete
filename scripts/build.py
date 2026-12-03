@@ -519,7 +519,7 @@ def build_home() -> None:
             pc[p] = pc.get(p, 0) + 1
     pays_btns = "".join(f'<button type="button" class="pbtn" data-pays="{esc(p)}">{FLAGS.get(p, "🌍")} {esc(p)} <span>{n}</span></button>'
                         for p, n in sorted(pc.items(), key=lambda kv: -kv[1]))
-    body = f"""<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">
+    body = f"""<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">
 <h1>{esc(home.get('title', SITE['name']))}</h1>
 <p>{esc(home.get('subtitle', SITE.get('tagline', '')))}</p>
 <p class="hero-stats">{len(ITEMS)} stations à comparer · des itinéraires, des lacs, des sommets</p>
@@ -741,7 +741,7 @@ def build_meteo() -> None:
     else:
         listing = ""
         notice = '<p class="notice">Les prévisions arrivent bientôt : la première mise à jour automatique est en cours.</p>'
-    body = (f'<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">'
+    body = (f'<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">'
             '<h1>Météo des stations cet été</h1><p>La température du jour et les 7 prochains jours, station par station.</p>'
             '<div class="search"><input id="q" type="search" placeholder="Rechercher une station…" aria-label="Rechercher" autocomplete="off"></div>'
             '</div></section>'
@@ -860,6 +860,7 @@ footer a{color:#fff;opacity:.9}footer a:hover{opacity:1}
 @media(max-width:860px){.layout{grid-template-columns:1fr}.side{position:static}.pays-btns{grid-template-columns:repeat(4,1fr)}}
 .hero-stats{font-size:.95rem;opacity:.85;margin:0 0 22px}.sect{font-size:1.4rem;margin:8px 0 12px;color:#1b4332}
 .cnt{font-size:.85em;opacity:.8}.heb-list{list-style:none;padding:0}.heb-list li{padding:9px 0;border-bottom:1px solid var(--line)}
+.hero-ete{position:relative}.hero-ete::after{content:"Photo : Jacquesverlaeken · CC BY-SA 3.0";position:absolute;right:10px;bottom:6px;font-size:10px;color:#fff;opacity:.5;pointer-events:none;z-index:1}
 .hero-img{background-size:cover;background-position:center 15%;padding:64px 0 56px;box-shadow:inset 0 -1px 0 rgba(255,255,255,.15)}
 .hero-img h1{font-size:clamp(2rem,6vw,3.1rem);letter-spacing:-.5px;text-shadow:0 2px 14px rgba(0,0,0,.35)}
 .hero-img p{font-size:1.08rem;max-width:620px}
@@ -916,7 +917,7 @@ fetch('/items.json').then(function(r){return r.json()}).then(function(x){d=x;
 
 
 def hero_block(h1: str, text: str) -> str:
-    return (f'<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">'
+    return (f'<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">'
             f'<h1>{esc(h1)}</h1><p>{esc(text)}</p></div></section>')
 
 
@@ -968,7 +969,7 @@ def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
     pays_btns = "".join(f'<button type="button" class="pbtn" data-pays="{esc(p)}">{FLAGS.get(p, "🌍")} {esc(p)} <span>{n}</span></button>'
                         for p, n in sorted(pc.items(), key=lambda kv: -kv[1]))
     ad_slug = path.strip("/").replace("/", "-") or "home"
-    body = f"""<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">
+    body = f"""<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">
 <h1>{esc(h1)}</h1><p>{esc(hero)}</p>
 <div class="search"><input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off"></div>
 </div></section>
