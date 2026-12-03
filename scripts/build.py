@@ -595,10 +595,12 @@ def build_articles(arts: list[dict]) -> None:
         jl = ld({"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "datePublished": a.get("date", TODAY),
                  "mainEntityOfPage": f"{BASE}{path}"})
         write(DIST / "articles" / a["slug"] / "index.html", page(f"{a['title']} | {SITE['name']}", body, path, a.get("excerpt", "")[:155], jl))
-    lis = "".join(f'<li><a href="/articles/{a["slug"]}/">{esc(a["title"])}</a> <span class="notice">{esc(a.get("date", ""))}</span></li>' for a in arts)
+    cards = "".join(f'<a class="card art-card" href="/articles/{a["slug"]}/"><h3>{esc(a["title"])}</h3>'
+                    f'<div class="sub">{esc(a.get("date", ""))}</div><p class="art-ex">{esc((a.get("excerpt") or "")[:160])}</p></a>' for a in arts)
     empty = "" if arts else "<p>Les premiers articles arrivent bientôt.</p>"
-    body = f'<main><div class="wrap"><p class="crumbs"><a href="/">Accueil</a> › Articles</p><h1>Articles</h1>{empty}<ul class="cols">{lis}</ul></div></main>'
-    write(DIST / "articles" / "index.html", page(f"Articles | {SITE['name']}", body, "/articles/", f"Guides et actualités sur les {VOC['items']}.", noindex=not arts))
+    body = (hero_block("Actus & bons plans", "Guides, actualités et bons plans pour préparer votre été en montagne.")
+            + f'<main><div class="wrap"><p class="crumbs"><a href="/">Accueil</a> › Actus &amp; bons plans</p>{empty}<div class="grid">{cards}</div></div></main>')
+    write(DIST / "articles" / "index.html", page(f"Actus & bons plans | {SITE['name']}", body, "/articles/", f"Guides et actualités sur les {VOC['items']}.", noindex=not arts))
 
 
 def build_legal() -> None:
@@ -791,7 +793,7 @@ EXTRA_CSS = """
 .grid .card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(18,58,42,.18)}
 
 .fav[aria-pressed=true]{background:var(--c);color:#fff}
-.cmp-sel{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.cmp-sel{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.art-card h3{margin:0 0 6px}.art-ex{font-size:14px;color:#4a5a52;margin:8px 0 0}.cmp-box{background:#fff;border:1px solid #d9eadf;border-radius:14px;padding:16px;margin:18px 0}
 .cmp-sel select{flex:1 1 220px;padding:10px 12px;border:1px solid #ccc;border-radius:10px;font:inherit;background:#fff}
 .cmp-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
 .cmp-table th,.cmp-table td{padding:10px 12px;border-bottom:1px solid #e5ece6;text-align:left;vertical-align:top}
@@ -839,7 +841,7 @@ def hero_block(h1: str, text: str) -> str:
 
 def build_compare() -> None:
     body = f"""{hero_block('Comparer des ' + VOC['items'], 'Choisissez 2 ou 3 ' + VOC['items'] + ' pour voir leurs chiffres côte à côte.')}<main><div class="wrap">
-<div class="cmp-sel"><select class="cmp" aria-label="Station 1"></select><select class="cmp" aria-label="Station 2"></select><select class="cmp" aria-label="Station 3"></select></div>
+<div class="cmp-box"><div class="cmp-sel"><select class="cmp" aria-label="Station 1"></select><select class="cmp" aria-label="Station 2"></select><select class="cmp" aria-label="Station 3"></select></div></div>
 <div id="cmpout"></div>
 </div></main>
 <script>var LBL={json.dumps({f["key"]: f["label"] for f in FIELDS}, ensure_ascii=False)}</script>
