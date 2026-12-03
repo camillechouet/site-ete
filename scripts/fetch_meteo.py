@@ -5,7 +5,9 @@
 En cas d'échec, l'ancien fichier est conservé.
 """
 import json
+import re
 import sys
+import unicodedata
 import time
 import datetime as dt
 import urllib.parse
@@ -15,6 +17,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 API = "https://api.open-meteo.com/v1/forecast"
 BATCH = 40
+
+
+def slugify(name):
+    s = unicodedata.normalize("NFD", name.lower())
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    return s or "fiche"
 
 
 def load(p, default):
@@ -42,7 +51,15 @@ def main() -> int:
     items = load(ROOT / "data" / "items.json", [])
     geo = load(ROOT / "data" / "geo.json", {})
     old = load(ROOT / "data" / "meteo.json", {"stations": {}})
-    todo = [(i["slug"], geo[i["name"]]) for i in items if i.get("name") in geo]
+    seen = {}
+    todo = []
+    for i in items:  # même logique de slug que scripts/build.py
+        base = slugify(i["name"])
+        n = seen.get(base, 0)
+        seen[base] = n + 1
+        slug = base if n == 0 else f"{base}-{n + 1}"
+        if i["name"] in geo:
+            todo.append((slug, geo[i["name"]]))
     out = {}
     try:
         for k in range(0, len(todo), BATCH):
