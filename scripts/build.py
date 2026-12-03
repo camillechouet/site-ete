@@ -439,7 +439,7 @@ def build_item(it: dict) -> None:
     body = f"""<main><div class="wrap">
 <p class="crumbs"><a href="/">Accueil</a> › <a href="/tous/">{esc(VOC['items'].capitalize())}</a> › {esc(it['name'])}</p>
 <h1>{esc(it['name'])}</h1>
-{('<img class="hero-photo" src="' + item_photo(it) + '" alt="' + esc(it['name']) + ' en été" width="1200" height="675">') if item_photo(it) else (('<div class="hero-wrap"><img class="hero-photo" src="' + secours_photo(it) + '" alt="Paysage de montagne en été (photo d\'illustration)" width="1200" height="675"><span class="illu">Photo d\'illustration</span></div>') if secours_photo(it) else '')}
+{('<img class="hero-photo" src="' + item_photo(it) + '" alt="' + esc(it['name']) + ' en été" width="1200" height="675">') if item_photo(it) else (('<div class="hero-wrap"><img class="hero-photo" src="' + secours_photo(it) + '" alt="Paysage de montagne en été (photo d&#39;illustration)" width="1200" height="675"><span class="illu">Photo d&#39;illustration</span></div>') if secours_photo(it) else '')}
 <p>{esc(it.get('summary', ''))}</p>
 <div class="panel"><table class="facts">{rows}</table></div>
 {pts_html}
