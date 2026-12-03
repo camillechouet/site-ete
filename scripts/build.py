@@ -428,30 +428,42 @@ def similar(it: dict, n: int = 4) -> list[dict]:
 
 def build_item(it: dict) -> None:
     path = item_url(it)
-    rows = "".join(f'<tr><th>{esc(f["label"])}</th><td>{esc(fmt_field(f, it.get(f["key"])))}</td></tr>'
-                   for f in FIELDS if it.get(f["key"]) is not None)
+    tiles = "".join(f'<div class="tile"><span>{esc(f["label"])}</span><b>{esc(fmt_field(f, it.get(f["key"])))}</b></div>'
+                    for f in FIELDS if it.get(f["key"]) is not None)
     if RATING and it.get(RATING["key"]) is not None:
-        rows = f'<tr><th>{esc(RATING["label"])}</th><td>{esc(it[RATING["key"]])} / {esc(RATING["max"])}</td></tr>' + rows
+        tiles = f'<div class="tile"><span>{esc(RATING["label"])}</span><b>{esc(it[RATING["key"]])} / {esc(RATING["max"])}</b></div>' + tiles
     if GROUP_KEY and it.get(GROUP_KEY):
-        rows = f'<tr><th>{esc(VOC["group_label"])}</th><td>{esc(it[GROUP_KEY])}</td></tr>' + rows
+        tiles = f'<div class="tile"><span>{esc(VOC["group_label"])}</span><b>{esc(it[GROUP_KEY])}</b></div>' + tiles
     pts = "".join(f"<li>{esc(p)}</li>" for p in it.get("points", []))
-    pts_html = f'<ul class="pts">{pts}</ul>' if pts else ""
+    pts_html = f'<div class="panel"><h2>Points forts</h2><ul class="pts">{pts}</ul></div>' if pts else ""
     sims = "".join(card(o) for o in similar(it))
     desc = it.get("description") or it.get("summary", "")
     title = f"{it['name']} : fiche, infos et avis | {SITE['name']}"
     meta = (it.get("summary") or desc)[:155]
-    body = f"""<main><div class="wrap">
-<p class="crumbs"><a href="/">Accueil</a> › <a href="/tous/">{esc(VOC['items'].capitalize())}</a> › {esc(it['name'])}</p>
+    photo = item_photo(it) or secours_photo(it)
+    illu = "" if item_photo(it) else '<span class="illu">Photo d\'illustration</span>'
+    bg = f"linear-gradient(180deg,rgba(18,58,42,.35),rgba(18,58,42,.9)),url({photo})" if photo else "linear-gradient(135deg,#2d6a4f,#1b4332)"
+    body = f"""<section class="hero hero-img hero-fiche" style="background-image:{bg}"><div class="wrap">
+<p class="crumbs crumbs-h"><a href="/">Accueil</a> › <a href="/tous/">{esc(VOC['items'].capitalize())}</a> › {esc(it['name'])}</p>
 <h1>{esc(it['name'])}</h1>
-{('<img class="hero-photo" src="' + item_photo(it) + '" alt="' + esc(it['name']) + ' en été" width="1200" height="675">') if item_photo(it) else (('<div class="hero-wrap"><img class="hero-photo" src="' + secours_photo(it) + '" alt="Paysage de montagne en été (photo d&#39;illustration)" width="1200" height="675"><span class="illu">Photo d&#39;illustration</span></div>') if secours_photo(it) else '')}
 <p>{esc(it.get('summary', ''))}</p>
-<div class="panel"><table class="facts">{rows}</table></div>
+</div></section>
+<main><div class="wrap layout fiche-layout">
+<section class="main">
+{('<img class="hero-photo" src="' + item_photo(it) + '" alt="' + esc(it['name']) + ' en été" width="1200" height="675">') if item_photo(it) else (('<div class="hero-wrap"><img class="hero-photo" src="' + secours_photo(it) + '" alt="Paysage de montagne en été (photo d&#39;illustration)" width="1200" height="675">' + illu + '</div>') if secours_photo(it) else '')}
+<div class="tiles">{tiles}</div>
 {pts_html}
-{('<div class="panel"><h2 style="margin-top:0">Présentation</h2><p>' + esc(desc) + '</p></div>') if desc else ''}
-<p>{affiliate_buttons(it)}</p>
-<p><button class="btn alt" type="button" data-fav="{esc(it['slug'])}">♡ Ajouter aux favoris</button> <a class="btn alt" href="/comparer/?s={esc(it['slug'])}">Comparer cette station</a></p>
-<h2>{esc(VOC['items'].capitalize())} similaires</h2>
+{('<div class="panel"><h2>Présentation</h2><p>' + esc(desc) + '</p></div>') if desc else ''}
+<h2 class="sect">{esc(VOC['items'].capitalize())} similaires</h2>
 <div class="grid">{sims}</div>
+</section>
+<aside class="side">
+<div class="side-box"><h3>Votre sélection</h3>
+<button class="btn alt full" type="button" data-fav="{esc(it['slug'])}">♡ Ajouter aux favoris</button>
+<a class="btn alt full" href="/comparer/?s={esc(it['slug'])}">⚖ Comparer cette station</a>
+<a class="btn alt full" href="/meteo/">☀️ Voir la météo</a></div>
+<div class="side-box"><h3>Où dormir</h3>{affiliate_buttons(it)}</div>
+</aside>
 </div></main>"""
     jl = ld({"@context": "https://schema.org", "@type": "Place", "name": it["name"], "description": meta,
              "url": f"{BASE}{path}"}) + breadcrumb_ld([("Accueil", "/"), (VOC["items"].capitalize(), "/tous/"), (it["name"], path)])
@@ -799,6 +811,11 @@ EXTRA_CSS = """
 .cmp-table th,.cmp-table td{padding:10px 12px;border-bottom:1px solid #e5ece6;text-align:left;vertical-align:top}
 .cmp-table thead th{background:#eef6ef}
 .cmp-table td.lab{color:#555;width:32%}
+.hero-fiche{padding:48px 0 44px}.crumbs-h{color:rgba(255,255,255,.85);font-size:14px;margin:0 0 12px}.crumbs-h a{color:#fff}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0}
+.tile{background:#fff;border:1px solid #d9eadf;border-radius:14px;padding:12px 14px;box-shadow:0 4px 12px rgba(18,58,42,.06)}.tile span{display:block;font-size:12px;color:#6b7f74}.tile b{font-size:16px;color:#1b4332}
+.fiche-layout .main{min-width:0}.btn.full{display:block;text-align:center;margin:8px 0}
+.panel{background:#fff;border:1px solid #d9eadf;border-radius:14px;padding:18px;margin:16px 0}
 """
 
 FAV_JS = r"""(function(){
