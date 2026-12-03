@@ -499,14 +499,14 @@ def build_home() -> None:
     groups = sorted({it.get(GROUP_KEY) for it in ITEMS if GROUP_KEY and it.get(GROUP_KEY)})
     group_opts = "".join(f'<option value="{esc(g)}">{esc(g)}</option>' for g in groups)
     has_data = lambda f: any(it.get(f["key"]) is not None for it in ITEMS)
-    num_filters = [f for f in FIELDS if f.get("filter") and has_data(f)][:4]
+    num_filters = [f for f in FIELDS if f.get("filter") and has_data(f)]
     num_html = ""
     for f in num_filters:
         num_html += (f'<select data-num="{esc(f["key"])}" aria-label="{esc(f["label"])}">'
                      f'<option value="">{esc(f["label"])}</option>'
                      f'<option value="small">Faible</option><option value="mid">Moyen</option><option value="big">Élevé</option></select>')
     has_rating = bool(RATING) and any(it.get(RATING["key"]) is not None for it in ITEMS)
-    sort_opts = ('<option value="rating">Mieux notées</option>' if has_rating else '') + '<option value="photo">Avec photo d&#39;abord</option><option value="name">A → Z</option>'
+    sort_opts = ('<option value="rating">Mieux notées</option>' if has_rating else '') + '<option value="route">Temps de route (ville choisie)</option><option value="photo">Avec photo d&#39;abord</option><option value="name">A → Z</option>'
     for f in FIELDS:
         if f.get("filter") and has_data(f):
             sort_opts += f'<option value="{esc(f["key"])}">{esc(f["label"])} ↓</option>'
@@ -530,9 +530,10 @@ def build_home() -> None:
 <main><div class="wrap layout">
 <aside class="side">
 <div class="side-box"><h3>Pays</h3><div class="pays-btns">{pays_btns}</div></div>
+{ROUTE_BOX}
 <div class="side-box"><h3>Trier par</h3><select id="sort" aria-label="Trier">{sort_opts}</select></div>
 <div class="side-box"><h3>Domaine</h3><select id="grp" aria-label="{esc(VOC['group_label'])}"><option value="">{esc(VOC['group_label'])} : tous</option>{group_opts}</select></div>
-<div class="side-box"><h3>Filtres</h3>{num_html}</div>
+<div class="side-box"><h3>Critères</h3>{num_html}</div>
 <button class="reset" id="reset" type="button">Réinitialiser les filtres</button>
 {ad_box("home")}
 </aside>
@@ -773,6 +774,9 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return
 function load(cb){if(data)return cb();fetch('/items.json').then(function(r){return r.json()}).then(function(d){data=d;cb()})}
 function tercile(key){var v=data.map(function(i){return i.n[key]}).filter(function(x){return x!=null}).sort(function(a,b){return a-b});return [v[Math.floor(v.length/3)],v[Math.floor(2*v.length/3)]]}
 var cuts={};
+var CITIES=__CITIES__,from=document.getElementById('from'),tmax=document.getElementById('tmax');
+function km(a,b,c,d){var R=6371,r=Math.PI/180,x=(c-a)*r,y=(d-b)*r,h=Math.sin(x/2)*Math.sin(x/2)+Math.cos(a*r)*Math.cos(c*r)*Math.sin(y/2)*Math.sin(y/2);return 2*R*Math.asin(Math.sqrt(h))}
+function minutes(i){if(!from||!from.value||i.la==null)return null;var ct=CITIES.filter(function(x){return x[0]===from.value})[0];if(!ct)return null;return Math.round(km(ct[1],ct[2],i.la,i.lo)*1.3/85*60)}
 var pbtns=[].slice.call(document.querySelectorAll('.pbtn')),pays='',reset=document.getElementById('reset');
 pbtns.forEach(function(b){b.addEventListener('click',function(){pays=(pays===b.getAttribute('data-pays'))?'':b.getAttribute('data-pays');pbtns.forEach(function(x){x.classList.toggle('on',x.getAttribute('data-pays')===pays)});go()})});
 if(reset)reset.addEventListener('click',function(){pays='';pbtns.forEach(function(x){x.classList.remove('on')});q.value='';grp.value='';sort.value='rating';nums.forEach(function(n){n.value=''});go()});
@@ -782,16 +786,17 @@ function render(){
   if(t&&norm(i.name+' '+i.sub).indexOf(t)<0)return false;
   if(g&&i.g!==g)return false;
   if(pays&&i.pa!==pays)return false;
+  if(tmax&&tmax.value){var mt=minutes(i);if(mt==null||mt>+tmax.value)return false}
   for(var k=0;k<nums.length;k++){var key=nums[k].getAttribute('data-num'),m=nums[k].value;if(!m)continue;var v=i.n[key];if(v==null)return false;var c=cuts[key];
    if(m==='small'&&!(v<=c[0]))return false;if(m==='mid'&&!(v>c[0]&&v<=c[1]))return false;if(m==='big'&&!(v>c[1]))return false}
   return true});
- list.sort(function(a,b){if(s==='photo')return ((a.p&&!a.i)?0:1)-((b.p&&!b.i)?0:1)||a.name.localeCompare(b.name,'fr');if(s==='name')return a.name.localeCompare(b.name,'fr');if(s==='rating')return (b.r||0)-(a.r||0)||a.name.localeCompare(b.name,'fr');return (b.n[s]||0)-(a.n[s]||0)});
+ list.sort(function(a,b){if(s==='route'){var ma=minutes(a),mb=minutes(b);return (ma==null?1e9:ma)-(mb==null?1e9:mb)}if(s==='photo')return ((a.p&&!a.i)?0:1)-((b.p&&!b.i)?0:1)||a.name.localeCompare(b.name,'fr');if(s==='name')return a.name.localeCompare(b.name,'fr');if(s==='rating')return (b.r||0)-(a.r||0)||a.name.localeCompare(b.name,'fr');return (b.n[s]||0)-(a.n[s]||0)});
  count.textContent=list.length+' résultat'+(list.length>1?'s':'');
  grid.innerHTML=list.slice(0,60).map(function(i){return '<div class="cw"><a class="card" href="/'+i.s+'/">'+(i.p?'<img class="thumb" src="'+i.p+'" alt="'+esc(i.name)+' en été" width="800" height="450" loading="lazy">'+(i.i?'<span class="illu">Photo d\'illustration</span>':''):'')+(i.r!=null?'<span class="badge">'+esc(i.r)+'</span>':'')+'<h3>'+esc(i.name)+'</h3><div class="sub">'+esc(i.sub)+'</div><div class="chips">'+i.chips.map(function(c){return '<span class="chip">'+esc(c)+'</span>'}).join('')+'</div></a><button class="fav-btn" type="button" data-fav="'+i.s+'" aria-label="Ajouter aux favoris">♡</button><a class="cmp-btn" href="/comparer/?s='+i.s+'" aria-label="Comparer">⚖</a></div>'}).join('')+(list.length>60?'<p class="count">… et '+(list.length-60)+' autres : affinez la recherche.</p>':'')
 }
 function go(){load(function(){nums.forEach(function(n){var k=n.getAttribute('data-num');if(!cuts[k])cuts[k]=tercile(k)});render()})}
 var timer;q.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(go,120)});
-[grp,sort].concat(nums).forEach(function(e){e.addEventListener('change',go)});
+[grp,sort,from,tmax].concat(nums).forEach(function(e){if(e)e.addEventListener('change',go)});
 q.addEventListener('focus',function(){load(function(){})},{once:true});
 if(ini||grid.getAttribute('data-all'))go();
 })();"""
@@ -864,7 +869,7 @@ footer a{color:#fff;opacity:.9}footer a:hover{opacity:1}
 .cmp-table thead th{background:#eef6ef}
 .cmp-table td.lab{color:#555;width:32%}
 .ad-box{border-color:#e6cf8a;background:linear-gradient(180deg,#fffbeb,#fff)}.ad-tag{display:inline-block;background:#f0c24b;color:#5a4300;font-size:11px;font-weight:700;padding:2px 9px;border-radius:99px;margin-bottom:8px}.ad-btn{display:block;text-align:center;margin:8px 0;background:#f0c24b;color:#3d2e00;border-color:#f0c24b}.ad-btn.alt{background:#fff;color:#3d2e00}
-.hero-fiche{padding:48px 0 44px}.crumbs-h{color:rgba(255,255,255,.85);font-size:14px;margin:0 0 12px}.crumbs-h a{color:#fff}
+.lbl{display:block;font-size:12px;color:#6b7f74;margin:10px 0 4px}.hero-fiche{padding:48px 0 44px}.crumbs-h{color:rgba(255,255,255,.85);font-size:14px;margin:0 0 12px}.crumbs-h a{color:#fff}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0}
 .tile{background:#fff;border:1px solid #d9eadf;border-radius:14px;padding:12px 14px;box-shadow:0 4px 12px rgba(18,58,42,.06)}.tile span{display:block;font-size:12px;color:#6b7f74}.tile b{font-size:16px;color:#1b4332}
 .fiche-layout .main{min-width:0}.btn.full{display:block;text-align:center;margin:8px 0}
@@ -928,14 +933,24 @@ def build_favs() -> None:
     write(DIST / "favoris" / "index.html", page(f"Mes favoris | {SITE['name']}", body, "/favoris/", "Vos stations favorites, gardées sur votre appareil."))
 
 
+CITIES = [("Paris", 48.8566, 2.3522), ("Lyon", 45.7640, 4.8357), ("Marseille", 43.2965, 5.3698), ("Lille", 50.6292, 3.0573), ("Bordeaux", 44.8378, -0.5792), ("Toulouse", 43.6047, 1.4442), ("Nantes", 47.2184, -1.5536), ("Strasbourg", 48.5734, 7.7521), ("Montpellier", 43.6108, 3.8767), ("Rennes", 48.1173, -1.6778), ("Genève", 46.2044, 6.1432), ("Bruxelles", 50.8503, 4.3517)]
+GEO = load_json(ROOT / "data" / "geo.json", {})
+ROUTE_BOX = ('<div class="side-box"><h3>Temps de route</h3>'
+             '<label class="lbl">Je pars de</label><select id="from"><option value="">— choisir une ville —</option>'
+             + "".join(f'<option value="{n}">{n}</option>' for n, _, _ in CITIES) + '</select>'
+             '<label class="lbl">Temps max</label><select id="tmax"><option value="">Pas de limite</option>'
+             '<option value="120">2 h</option><option value="180">3 h</option><option value="240">4 h</option><option value="360">6 h</option></select></div>')
+CITIES_JS = json.dumps([[n, la, lo] for n, la, lo in CITIES], ensure_ascii=False)
+
+
 def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
     has_data = lambda f: any(it.get(f["key"]) is not None for it in ITEMS)
     groups = sorted({it.get(GROUP_KEY) for it in ITEMS if GROUP_KEY and it.get(GROUP_KEY)})
     group_opts = "".join(f'<option value="{esc(g)}">{esc(g)}</option>' for g in groups)
     num_html = "".join(f'<select data-num="{esc(f["key"])}" aria-label="{esc(f["label"])}"><option value="">{esc(f["label"])}</option>'
                        f'<option value="small">Faible</option><option value="mid">Moyen</option><option value="big">Élevé</option></select>'
-                       for f in [f for f in FIELDS if f.get("filter") and has_data(f)][:4])
-    sort_opts = ('<option value="rating">Mieux notées</option>' if RATING else '') + '<option value="photo">Avec photo d&#39;abord</option><option value="name">A → Z</option>'
+                       for f in [f for f in FIELDS if f.get("filter") and has_data(f)])
+    sort_opts = ('<option value="rating">Mieux notées</option>' if RATING else '') + '<option value="route">Temps de route (ville choisie)</option><option value="photo">Avec photo d&#39;abord</option><option value="name">A → Z</option>'
     for f in FIELDS:
         if f.get("filter") and has_data(f):
             sort_opts += f'<option value="{esc(f["key"])}">{esc(f["label"])} ↓</option>'
@@ -954,9 +969,10 @@ def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
 <main><div class="wrap layout">
 <aside class="side">
 <div class="side-box"><h3>Pays</h3><div class="pays-btns">{pays_btns}</div></div>
+{ROUTE_BOX}
 <div class="side-box"><h3>Trier par</h3><select id="sort" aria-label="Trier">{sort_opts}</select></div>
 <div class="side-box"><h3>Domaine</h3><select id="grp" aria-label="{esc(VOC['group_label'])}"><option value="">{esc(VOC['group_label'])} : tous</option>{group_opts}</select></div>
-<div class="side-box"><h3>Filtres</h3>{num_html}</div>
+<div class="side-box"><h3>Critères</h3>{num_html}</div>
 <button class="reset" id="reset" type="button">Réinitialiser les filtres</button>
 {ad_box(ad_slug)}
 </aside>
@@ -975,15 +991,17 @@ def build_search() -> None:
                  f"Recherchez et filtrez les {len(ITEMS)} {VOC['items']}.", "Trouvez la station qui vous correspond : pays, altitude, randonnée, lacs.")
 
 
+
+
 def build_assets() -> None:
     write(DIST / "style.css", CSS + EXTRA_CSS)
     write(DIST / "fav.js", FAV_JS)
-    write(DIST / "app.js", APP_JS)
+    write(DIST / "app.js", APP_JS.replace("__CITIES__", CITIES_JS))
     compact = []
     for it in ITEMS:
         chips = [fmt_field(f, it.get(f["key"])) for f in FIELDS if f.get("card") and it.get(f["key"]) is not None]
         compact.append({
-            "s": it["slug"], "name": it["name"], "sub": sub_line(it), "g": it.get(GROUP_KEY, "") if GROUP_KEY else "", "pa": it.get("pays", ""),
+            "s": it["slug"], "name": it["name"], "sub": sub_line(it), "g": it.get(GROUP_KEY, "") if GROUP_KEY else "", "pa": it.get("pays", ""), "la": GEO.get(it["name"], {}).get("lat"), "lo": GEO.get(it["name"], {}).get("lon"),
             "r": it.get(RATING["key"]) if RATING else None, "chips": chips, "p": item_photo(it) or secours_photo(it), "i": 0 if item_photo(it) else 1,
             "n": {f["key"]: it.get(f["key"]) for f in FIELDS if isinstance(it.get(f["key"]), (int, float))},
             "f": {f["key"]: fmt_field(f, it.get(f["key"])) for f in FIELDS if it.get(f["key"]) is not None},

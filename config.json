@@ -83,7 +83,7 @@
       "label": "Activités (tyrolienne, luge d'été, parc aventure)",
       "unit": "",
       "type": "number",
-      "filter": false,
+      "filter": true,
       "card": false,
       "better": "high"
     },
@@ -92,7 +92,7 @@
       "label": "Activités nautiques sur lac",
       "unit": "",
       "type": "number",
-      "filter": false,
+      "filter": true,
       "card": false,
       "better": "high"
     },
@@ -101,15 +101,16 @@
       "label": "Température moyenne juillet-août",
       "unit": "°C",
       "type": "number",
-      "filter": false,
-      "card": false
+      "filter": true,
+      "card": false,
+      "better": "high"
     },
     {
       "key": "hebergements",
       "label": "Hébergements autour",
       "unit": "",
       "type": "number",
-      "filter": false,
+      "filter": true,
       "card": false,
       "better": "high"
     }
