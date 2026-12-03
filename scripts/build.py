@@ -828,6 +828,8 @@ def main() -> int:
     build_home(); build_all_list(); build_duels(duels); build_articles(arts); build_legal(); build_404()
     build_compare(); build_favs(); build_search()
     n = build_sitemap(duels, arts)
+    import build_en
+    build_en.run(DIST)
     print(f"OK : {len(ITEMS)} fiches, {len(duels)} duels, {len(arts)} articles, {n} URL dans le sitemap.")
     if args.check:
         bad = check_links()

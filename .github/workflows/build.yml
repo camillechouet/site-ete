@@ -9,6 +9,7 @@ on:
       - config.json
       - data/**
       - scripts/build.py
+      - scripts/build_en.py
       - scripts/generate_content.py
       - assets/**
       - .github/workflows/build.yml
