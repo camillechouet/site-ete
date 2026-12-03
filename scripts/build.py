@@ -397,10 +397,28 @@ def card(it: dict) -> str:
             f'<a class="cmp-btn" href="/comparer/?s={esc(it["slug"])}" aria-label="Comparer">⚖</a></div>')
 
 
+def cj_url(template: str, target: str, slug: str) -> str:
+    return template.replace("{target}", quote(target, safe="")).replace("{slug}", slug)
+
+
+def ad_box(slug: str = "home", name: str = "") -> str:
+    """Encart « Bon plan » (liens d'affiliation CJ : Booking et Expedia)."""
+    q = quote(name) if name else ""
+    booking = "https://www.booking.com/searchresults.fr.html?ss=" + (q or "France")
+    expedia = "https://www.expedia.fr/go/hotel/search/Destination/?CityName=" + (q or "France")
+    b = cj_url("https://www.tkqlhce.com/click-101709262-15734710?sid=ms-{slug}&url={target}", booking, slug)
+    e = cj_url("https://www.jdoqocy.com/click-101709262-13904689?sid=ms-{slug}&url={target}", expedia, slug)
+    return (f'<div class="side-box ad-box"><span class="ad-tag">Bon plan</span><h3>Séjours à prix réduit</h3>'
+            f'<p>Hôtels et séjours d\'été au meilleur prix.</p>'
+            f'<a class="btn ad-btn" href="{esc(b)}" rel="sponsored nofollow noopener" target="_blank">Booking : voir les offres</a>'
+            f'<a class="btn ad-btn alt" href="{esc(e)}" rel="sponsored nofollow noopener" target="_blank">Expedia : voir les offres</a></div>')
+
+
 def affiliate_buttons(it: dict, named: bool = False) -> str:
     out = []
     for a in CFG.get("affiliate", []):
-        url = a["url"].replace("{name_q}", quote(it["name"])).replace("{name}", it["name"])
+        target = a.get("target", "").replace("{name_q}", quote(it["name"])).replace("{name}", it["name"])
+        url = cj_url(a["url"], target, it["slug"]) if "{target}" in a["url"] else a["url"].replace("{name_q}", quote(it["name"])).replace("{name}", it["name"])
         out.append(f'<a class="btn" href="{esc(url)}" rel="{esc(a.get("rel", "sponsored nofollow noopener"))}" target="_blank">{esc(a["label"])}{esc(" : " + it["name"]) if named else ""}</a>')
     for extra in it.get("links", []):
         out.append(f'<a class="btn alt" href="{esc(extra["url"])}" rel="{esc(extra.get("rel", "noopener"))}" target="_blank">{esc(extra["label"])}</a>')
@@ -463,6 +481,7 @@ def build_item(it: dict) -> None:
 <a class="btn alt full" href="/comparer/?s={esc(it['slug'])}">⚖ Comparer cette station</a>
 <a class="btn alt full" href="/meteo/">☀️ Voir la météo</a></div>
 <div class="side-box"><h3>Où dormir</h3>{affiliate_buttons(it)}</div>
+{ad_box(it["slug"], it["name"])}
 </aside>
 </div></main>"""
     jl = ld({"@context": "https://schema.org", "@type": "Place", "name": it["name"], "description": meta,
@@ -514,6 +533,7 @@ def build_home() -> None:
 <div class="side-box"><h3>Domaine</h3><select id="grp" aria-label="{esc(VOC['group_label'])}"><option value="">{esc(VOC['group_label'])} : tous</option>{group_opts}</select></div>
 <div class="side-box"><h3>Filtres</h3>{num_html}</div>
 <button class="reset" id="reset" type="button">Réinitialiser les filtres</button>
+{ad_box("home")}
 </aside>
 <section class="main">
 <h2 class="sect">Les stations à découvrir cet été</h2>
@@ -663,8 +683,12 @@ def build_contact() -> None:
     write(DIST / "contact" / "index.html", page(f"Contact | {SITE['name']}", body, "/contact/", "Contactez MountainSummer."))
 
 
+def hb_links(it: dict) -> str:
+    return affiliate_buttons(it).replace('class="btn"', 'class="btn alt"')
+
+
 def build_hebergement() -> None:
-    rows = "".join(f'<li><a href="{item_url(it)}">{esc(it["name"])}</a> · <a rel="nofollow sponsored" target="_blank" href="https://www.booking.com/searchresults.html?ss={quote(it["name"])}">voir les hébergements</a></li>' for it in sorted(ITEMS, key=lambda i: i["name"]))
+    rows = "".join(f'<li><a href="{item_url(it)}">{esc(it["name"])}</a> · {hb_links(it)}</li>' for it in sorted(ITEMS, key=lambda i: i["name"]))
     body = (hero_block("Hébergement", "Trouvez où dormir dans chaque station de montagne en été.") + '<main><div class="wrap">'
             '<p class="notice">Une recherche d\'hébergement pour chaque station. Certains liens sont des liens d\'affiliation : nous pouvons percevoir une commission, sans surcoût pour vous.</p>'
             f'<ul class="heb-list">{rows}</ul></div></main>')
@@ -811,6 +835,7 @@ EXTRA_CSS = """
 .cmp-table th,.cmp-table td{padding:10px 12px;border-bottom:1px solid #e5ece6;text-align:left;vertical-align:top}
 .cmp-table thead th{background:#eef6ef}
 .cmp-table td.lab{color:#555;width:32%}
+.ad-box{border-color:#e6cf8a;background:linear-gradient(180deg,#fffbeb,#fff)}.ad-tag{display:inline-block;background:#f0c24b;color:#5a4300;font-size:11px;font-weight:700;padding:2px 9px;border-radius:99px;margin-bottom:8px}.ad-btn{display:block;text-align:center;margin:8px 0;background:#f0c24b;color:#3d2e00;border-color:#f0c24b}.ad-btn.alt{background:#fff;color:#3d2e00}
 .hero-fiche{padding:48px 0 44px}.crumbs-h{color:rgba(255,255,255,.85);font-size:14px;margin:0 0 12px}.crumbs-h a{color:#fff}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0}
 .tile{background:#fff;border:1px solid #d9eadf;border-radius:14px;padding:12px 14px;box-shadow:0 4px 12px rgba(18,58,42,.06)}.tile span{display:block;font-size:12px;color:#6b7f74}.tile b{font-size:16px;color:#1b4332}
@@ -893,6 +918,7 @@ def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
             pc[it["pays"]] = pc.get(it["pays"], 0) + 1
     pays_btns = "".join(f'<button type="button" class="pbtn" data-pays="{esc(p)}">{FLAGS.get(p, "🌍")} {esc(p)} <span>{n}</span></button>'
                         for p, n in sorted(pc.items(), key=lambda kv: -kv[1]))
+    ad_slug = path.strip("/").replace("/", "-") or "home"
     body = f"""<section class="hero hero-img" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/amden1.jpg)"><div class="wrap">
 <h1>{esc(h1)}</h1><p>{esc(hero)}</p>
 <div class="search"><input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off"></div>
@@ -904,6 +930,7 @@ def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
 <div class="side-box"><h3>Domaine</h3><select id="grp" aria-label="{esc(VOC['group_label'])}"><option value="">{esc(VOC['group_label'])} : tous</option>{group_opts}</select></div>
 <div class="side-box"><h3>Filtres</h3>{num_html}</div>
 <button class="reset" id="reset" type="button">Réinitialiser les filtres</button>
+{ad_box(ad_slug)}
 </aside>
 <section class="main">
 <p class="count" id="count"></p>

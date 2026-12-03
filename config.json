@@ -128,7 +128,8 @@
   "affiliate": [
     {
       "label": "Voir les hébergements",
-      "url": "https://www.booking.com/searchresults.html?ss={name_q}",
+      "url": "https://www.tkqlhce.com/click-101709262-15734710?sid=ms-{slug}&url={target}",
+      "target": "https://www.booking.com/searchresults.fr.html?ss={name_q}",
       "rel": "sponsored nofollow noopener"
     }
   ],
