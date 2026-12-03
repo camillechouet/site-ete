@@ -7,12 +7,13 @@
     "domain": "https://mountainsummer.fr",
     "lang": "fr",
     "color": "#2d6a4f",
-    "contact_email": "contact.snowfinder@gmail.com",
+    "contact_email": "",
     "analytics_id": "",
     "name_parts": [
       "Mountain",
       "Summer"
-    ]
+    ],
+    "contact_endpoint": ""
   },
   "theme": {
     "dark": "#95d5b2",
@@ -142,7 +143,6 @@
     "host": "GitHub Pages (GitHub Inc., Microsoft Corporation — 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis)",
     "affiliate_notice": "Certains liens sont des liens d'affiliation : nous pouvons percevoir une commission, sans surcoût pour vous.",
     "data_notice": "Données de randonnée, lacs et activités : © contributeurs OpenStreetMap (licence ODbL) et DATAtourisme (Licence Ouverte 2.0).",
-    "address": "929 chemin des Chaufournaies, 49500 Chazé-sur-Argos, France",
     "director": ""
   }
 }

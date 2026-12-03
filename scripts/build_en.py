@@ -18,7 +18,7 @@ DOMAIN = "https://mountainsummer.fr"
 PHRASES = [
     # navigation et libellés
     ("Accueil", "Home"), ("Toutes les stations", "All resorts"), ("Stations", "Resorts"),
-    ("Mentions légales", "Legal notice"), ("Recherche", "Search"), ("Comparer cette station", "Compare this resort"),
+    ("Mentions légales", "Legal notice"), ("Une question, une station à ajouter, une erreur à signaler ? Écrivez-nous.", "A question, a resort to add, an error to report? Write to us."), ("Le formulaire sera bientôt disponible.", "The form will be available soon."), ("Votre nom", "Your name"), ("Votre email", "Your email"), ("Votre message", "Your message"), ("Envoyer", "Send"), ("formulaire de contact", "contact form"), ("Contactez MountainSummer.", "Contact MountainSummer."), ("Recherche", "Search"), ("Comparer cette station", "Compare this resort"),
     ("Comparer des stations", "Compare resorts"), ("Comparer", "Compare"), ("Favoris", "Favourites"),
     ("Mes favoris", "My favourites"), ("Duels", "Duels"), ("Articles", "Articles"),
     ("Voir toutes les stations", "See all resorts"), ("Voir les duels", "See the duels"),

@@ -599,12 +599,29 @@ def build_legal() -> None:
     body = f"""<main><div class="wrap"><h1>Mentions légales</h1>
 <div class="panel"><p><strong>Éditeur :</strong> {esc(L.get('publisher', ''))} — SIRET {esc(L.get('siret', ''))}<br>
 {('<strong>Adresse :</strong> ' + esc(L['address']) + '<br>') if L.get('address') else ''}{('<strong>Directeur de la publication :</strong> ' + esc(L['director']) + '<br>') if L.get('director') else ''}
-<strong>Contact :</strong> {esc(SITE.get('contact_email', ''))}<br>
+<strong>Contact :</strong> <a href="/contact/">formulaire de contact</a>{(' · ' + esc(SITE['contact_email'])) if SITE.get('contact_email') else ''}<br>
 <strong>Hébergeur :</strong> {esc(L.get('host', ''))}</p>
 <p>{esc(L.get('affiliate_notice', ''))}</p>
 <p>{esc(L.get('data_notice', ''))}</p>
 <p>Les informations de ce site sont données à titre indicatif ; vérifiez-les auprès des sites officiels avant de réserver.</p></div></div></main>"""
     write(DIST / "mentions-legales" / "index.html", page(f"Mentions légales | {SITE['name']}", body, "/mentions-legales/", noindex=True))
+
+
+def build_contact() -> None:
+    endpoint = SITE.get("contact_endpoint", "")
+    if endpoint:
+        form = (f'<form class="contact-form" method="POST" action="{esc(endpoint)}">'
+                '<label>Votre nom<input name="nom" required></label>'
+                '<label>Votre email<input type="email" name="email" required></label>'
+                '<label>Votre message<textarea name="message" rows="6" required></textarea></label>'
+                '<input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">'
+                '<button class="btn btn-primary" type="submit">Envoyer</button></form>')
+    else:
+        form = '<p>Le formulaire sera bientôt disponible.</p>'
+    body = (f'<main><div class="wrap"><h1>Contact</h1><div class="panel">'
+            '<p>Une question, une station à ajouter, une erreur à signaler ? Écrivez-nous.</p>'
+            f'{form}</div></div></main>')
+    write(DIST / "contact" / "index.html", page(f"Contact | {SITE['name']}", body, "/contact/", "Contactez MountainSummer."))
 
 
 def build_404() -> None:
@@ -825,7 +842,7 @@ def main() -> int:
     build_assets()
     for it in ITEMS:
         build_item(it)
-    build_home(); build_all_list(); build_duels(duels); build_articles(arts); build_legal(); build_404()
+    build_home(); build_all_list(); build_duels(duels); build_articles(arts); build_legal(); build_contact(); build_404()
     build_compare(); build_favs(); build_search()
     n = build_sitemap(duels, arts)
     import build_en
