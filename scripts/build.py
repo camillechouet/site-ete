@@ -679,14 +679,14 @@ def build_home() -> None:
         if p:
             pc[p] = pc.get(p, 0) + 1
     pays_btns = pays_tiles(pc, FLAGS)
-    body = f"""<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">
+    body = f"""<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.12),rgba(18,58,42,.42)),url(/img/hero-ete.jpg)"><div class="wrap">
 <h1>{esc(home.get('title', SITE['name']))}</h1>
 <p>{esc(home.get('subtitle', SITE.get('tagline', '')))}</p>
 <p class="hero-stats">{len(ITEMS)} stations à comparer · des itinéraires, des lacs, des sommets</p>
 <div class="search">
 <input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off">
 </div>
-<div class="qchips"><button class="qchip" type="button" data-sort="rating">⭐ Mieux notées</button><button class="qchip" type="button" data-sort="rando_km">🥾 Randonnée</button><button class="qchip" type="button" data-sort="eau_baig">🌊 Lacs &amp; baignade</button><button class="qchip" type="button" data-sort="bp_km">🚵 Bike park</button><button class="qchip" type="button" data-sort="alt_max">🏔️ Haute altitude</button></div>
+<div class="qchips"><button class="qchip" type="button" data-sort="rating">⭐ Notées</button><button class="qchip" type="button" data-sort="rando_km">🥾 Rando</button><button class="qchip" type="button" data-sort="eau_baig">🌊 Lacs</button><button class="qchip" type="button" data-sort="bp_km">🚵 Bike park</button><button class="qchip" type="button" data-sort="alt_max">🏔️ Altitude</button></div>
 </div></section>
 <main><div class="wrap layout">
 <button class="filtre-btn" type="button" onclick="document.querySelector('.side-filtres').classList.toggle('open')">Filtres et tri</button>
@@ -963,7 +963,7 @@ def build_meteo() -> None:
     else:
         listing = ""
         notice = '<p class="notice">Les prévisions arrivent bientôt : la première mise à jour automatique est en cours.</p>'
-    body = (f'<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">'
+    body = (f'<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.12),rgba(18,58,42,.42)),url(/img/hero-ete.jpg)"><div class="wrap">'
             '<h1>Météo des stations cet été</h1><p>La température du jour et les 7 prochains jours, station par station.</p>'
             '<div class="search"><input id="q" type="search" placeholder="Rechercher une station…" aria-label="Rechercher" autocomplete="off"></div>'
             '</div></section>'
@@ -1027,7 +1027,7 @@ if(ini||grid.getAttribute('data-all'))go();
 EXTRA_CSS = """
 .hero-img h1,.hero-img h1 *,.hero-img p,.hero-img .hero-stats{color:#fff !important;text-shadow:0 2px 12px rgba(0,0,0,.45)}
 .topicons{margin-left:auto}
-@media (max-width:900px){.qchips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}.qchips::-webkit-scrollbar{display:none}.qchip{flex:0 0 auto;white-space:nowrap}}
+@media (max-width:900px){.qchips{flex-wrap:nowrap;gap:5px;overflow-x:auto;scrollbar-width:none}.qchips::-webkit-scrollbar{display:none}.qchip{flex:1 1 auto;white-space:nowrap;font-size:.74rem;padding:7px 8px;text-align:center}.hero-stats,.hero-img p+p{display:none}.hero-img{padding:26px 0 22px}}
 @media (max-width:900px){header.top .mainnav{display:none}header.top .wrap{padding:0 14px}}
 .sideads{display:block}
 .sideads-main{min-width:0}
@@ -1234,7 +1234,7 @@ PHOTOS_PAGES = ["hero-ete.jpg", "cimone1.jpg"]  # photos de fond des en-têtes d
 
 def hero_block(h1: str, text: str) -> str:
     photo = PHOTOS_PAGES[sum(map(ord, h1)) % len(PHOTOS_PAGES)]
-    return (f'<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/{photo})"><div class="wrap">'
+    return (f'<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.12),rgba(18,58,42,.42)),url(/img/{photo})"><div class="wrap">'
             f'<h1>{esc(h1)}</h1><p>{esc(text)}</p></div></section>')
 
 
@@ -1287,7 +1287,7 @@ def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
             pc[it["pays"]] = pc.get(it["pays"], 0) + 1
     pays_btns = pays_tiles(pc, FLAGS)
     ad_slug = path.strip("/").replace("/", "-") or "home"
-    body = f"""<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">
+    body = f"""<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.12),rgba(18,58,42,.42)),url(/img/hero-ete.jpg)"><div class="wrap">
 <h1>{esc(h1)}</h1><p>{esc(hero)}</p>
 <div class="search"><input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off"></div>
 </div></section>
