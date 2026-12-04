@@ -302,7 +302,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <html lang="{esc(SITE.get('lang', 'fr'))}">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc or SITE.get('description', ''))}">
 <link rel="canonical" href="{esc(canon)}">
@@ -881,6 +881,35 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
+html,body{max-width:100%;overflow-x:hidden}
+img{max-width:100%;height:auto}
+@media (max-width:600px){
+header .wrap,.nav-wrap{flex-wrap:wrap;gap:8px}
+nav a{font-size:.85rem}
+.hero-img{padding:36px 0 30px}
+.hero-img h1{font-size:1.85rem;line-height:1.15}
+.hero-img p{font-size:.98rem}
+.hero-stats{font-size:.9rem}
+.grid{grid-template-columns:1fr;gap:14px}
+.card{padding:12px}
+.card .thumb,.cph .thumb{aspect-ratio:4/3}
+.cov{padding:36px 12px 10px}
+.cov h3{font-size:1rem}
+.cov .sub{font-size:.82rem}
+.chips{gap:6px}
+.chip{font-size:.75rem}
+.card .badge,.cph .badge{top:8px;left:8px;right:auto;bottom:auto}
+.illu{top:40px;left:8px}
+.fav-btn,.cmp-btn{top:8px;width:30px;height:30px;font-size:14px}
+.fav-btn{right:8px}.cmp-btn{right:44px}
+.tiles{grid-template-columns:1fr 1fr;gap:8px}
+.tile b{font-size:1.05rem}
+.panel{padding:16px}
+#carte-map{height:300px!important}
+.pays-row .pbtn{font-size:.85rem;padding:8px 12px}
+.btn{padding:12px 16px}
+.fiche-layout .side{margin-top:8px}
+}
 .filtre-btn,.filtre-close{display:none}
 .pays-row{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none}
 .pays-row::-webkit-scrollbar{display:none}.pays-row .pbtn{flex:0 0 auto;white-space:nowrap}
