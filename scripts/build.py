@@ -740,38 +740,59 @@ def load_duels() -> list[dict]:
     return out
 
 
-def build_duels(duels: list[dict]) -> None:
-    for d in duels:
-        a, b = d["_a"], d["_b"]
-        rows, wa, wb = "", 0, 0
-        for f in FIELDS:
-            va, vb = a.get(f["key"]), b.get(f["key"])
-            ca = cb = ""
-            if isinstance(va, (int, float)) and isinstance(vb, (int, float)) and va != vb and f.get("better"):
-                a_wins = (va > vb) if f["better"] == "high" else (va < vb)
-                ca, cb = ("win", "") if a_wins else ("", "win")
-                wa += a_wins; wb += not a_wins
-            rows += f'<tr><th>{esc(f["label"])}</th><td class="{ca}">{esc(fmt_field(f, va))}</td><td class="{cb}">{esc(fmt_field(f, vb))}</td></tr>'
-        if RATING:
-            rows = (f'<tr><th>{esc(RATING["label"])}</th><td>{esc(a.get(RATING["key"], "–"))}</td><td>{esc(b.get(RATING["key"], "–"))}</td></tr>') + rows
-        if wa == wb:
-            auto = "Les deux sont au coude à coude sur les critères chiffrés."
-        else:
-            lead, n = (a, wa) if wa > wb else (b, wb)
-            auto = f"{lead['name']} l'emporte sur {n} critère{'s' if n > 1 else ''} chiffré{'s' if n > 1 else ''}."
-        title = d.get("title") or f"{a['name']} ou {b['name']} : le duel"
-        path = duel_url(d)
-        body = f"""<main><div class="wrap">
+def duel_html(d: dict, tr: dict | None = None) -> str:
+    """Page d'un duel ; avec tr (traduction), les textes sont remplacés par la version anglaise."""
+    a, b = d["_a"], d["_b"]
+    rows, wa, wb = "", 0, 0
+    for f in FIELDS:
+        va, vb = a.get(f["key"]), b.get(f["key"])
+        ca = cb = ""
+        if isinstance(va, (int, float)) and isinstance(vb, (int, float)) and va != vb and f.get("better"):
+            a_wins = (va > vb) if f["better"] == "high" else (va < vb)
+            ca, cb = ("win", "") if a_wins else ("", "win")
+            wa += a_wins; wb += not a_wins
+        rows += f'<tr><th>{esc(f["label"])}</th><td class="{ca}">{esc(fmt_field(f, va))}</td><td class="{cb}">{esc(fmt_field(f, vb))}</td></tr>'
+    if RATING:
+        rows = (f'<tr><th>{esc(RATING["label"])}</th><td>{esc(a.get(RATING["key"], "–"))}</td><td>{esc(b.get(RATING["key"], "–"))}</td></tr>') + rows
+    if wa == wb:
+        auto = "Les deux sont au coude à coude sur les critères chiffrés."
+        auto_en = "Both are neck and neck on the measured criteria."
+    else:
+        lead, n = (a, wa) if wa > wb else (b, wb)
+        auto = f"{lead['name']} l'emporte sur {n} critère{'s' if n > 1 else ''} chiffré{'s' if n > 1 else ''}."
+        auto_en = f"{lead['name']} wins on {n} measured criteri{'a' if n > 1 else 'on'}."
+    title = d.get("title") or f"{a['name']} ou {b['name']} : le duel"
+    intro = d.get("intro", "")
+    paras = d.get("paragraphs", [])
+    if tr:
+        title = tr.get("title") or title
+        intro = tr.get("intro") or intro
+        paras = tr.get("paragraphs") or paras
+        auto = auto_en
+    path = duel_url(d)
+    body = f"""<main><div class="wrap">
 <p class="crumbs"><a href="/">Accueil</a> › <a href="/duels/">Duels</a> › {esc(a['name'])} vs {esc(b['name'])}</p>
 <h1>{esc(title)}</h1>
-<p>{esc(d.get('intro', ''))}</p>
+<p>{esc(intro)}</p>
 <div class="panel"><table class="facts vs"><tr><th></th><th><a href="{item_url(a)}">{esc(a['name'])}</a></th><th><a href="{item_url(b)}">{esc(b['name'])}</a></th></tr>{rows}</table>
 <p class="notice">{esc(auto)} Les cases vertes indiquent le meilleur résultat sur chaque critère chiffré.</p></div>
-{''.join(f'<div class="panel"><p>{esc(p)}</p></div>' for p in d.get('paragraphs', []))}
+{''.join(f'<div class="panel"><p>{esc(p)}</p></div>' for p in paras)}
 <p>{affiliate_buttons(a, True)}{affiliate_buttons(b, True)}</p>
 </div></main>"""
-        jl = breadcrumb_ld([("Accueil", "/"), ("Duels", "/duels/"), (title, path)])
-        write(DIST / "duels" / d["slug"] / "index.html", page(f"{title} | {SITE['name']}", body, path, d.get("intro", "")[:155], jl))
+    jl = breadcrumb_ld([("Accueil", "/"), ("Duels", "/duels/"), (title, path)])
+    return page(f"{title} | {SITE['name']}", body, path, intro[:155], jl)
+
+
+def build_duels(duels: list[dict]) -> None:
+    import build_en
+    for d in duels:
+        path = duel_url(d)
+        write(DIST / "duels" / d["slug"] / "index.html", duel_html(d))
+        tr = EN_CONTENT["duels"].get(f"{d.get('a')}|{d.get('b')}")
+        if tr:
+            write(DIST / "en" / path.strip("/") / "index.html", build_en.french_to_english_page(duel_html(d, tr), path))
+
+
     lis = "".join(f'<li><a href="{duel_url(d)}">{esc(d.get("title") or d["_a"]["name"] + " ou " + d["_b"]["name"])}</a></li>' for d in duels)
     empty = "" if duels else "<p>Les premiers duels arrivent bientôt.</p>"
     body = f'<main><div class="wrap"><p class="crumbs"><a href="/">Accueil</a> › Duels</p><h1>Duels de {esc(VOC["items"])}</h1>{empty}<ul class="cols">{lis}</ul></div></main>'
@@ -808,15 +829,29 @@ def paragraphe_liens(texte: str) -> str:
     return "".join(morceaux)
 
 
+def article_html(a: dict, tr: dict | None = None) -> str:
+    t = tr or {}
+    title = t.get("title") or a["title"]
+    src = t.get("paragraphs") or a.get("paragraphs", [])
+    paras = "".join(f"<p>{paragraphe_liens(p)}</p>" for p in src)
+    path = f"/articles/{a['slug']}/"
+    body = f"""<main><div class="wrap"><p class="crumbs"><a href="/">Accueil</a> › <a href="/articles/">Articles</a></p>
+<h1>{esc(title)}</h1><p class="notice">{esc(a.get('date', ''))}</p>{paras}</div></main>"""
+    jl = ld({"@context": "https://schema.org", "@type": "Article", "headline": title, "datePublished": a.get("date", TODAY),
+             "mainEntityOfPage": f"{BASE}{path}"})
+    return page(f"{title} | {SITE['name']}", body, path, (t.get("excerpt") or a.get("excerpt", ""))[:155], jl)
+
+
 def build_articles(arts: list[dict]) -> None:
+    import build_en
     for a in arts:
-        paras = "".join(f"<p>{paragraphe_liens(p)}</p>" for p in a.get("paragraphs", []))
         path = f"/articles/{a['slug']}/"
-        body = f"""<main><div class="wrap"><p class="crumbs"><a href="/">Accueil</a> › <a href="/articles/">Articles</a></p>
-<h1>{esc(a['title'])}</h1><p class="notice">{esc(a.get('date', ''))}</p>{paras}</div></main>"""
-        jl = ld({"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "datePublished": a.get("date", TODAY),
-                 "mainEntityOfPage": f"{BASE}{path}"})
-        write(DIST / "articles" / a["slug"] / "index.html", page(f"{a['title']} | {SITE['name']}", body, path, a.get("excerpt", "")[:155], jl))
+        write(DIST / "articles" / a["slug"] / "index.html", article_html(a))
+        tr = EN_CONTENT["articles"].get(a["title"])
+        if tr:
+            write(DIST / "en" / path.strip("/") / "index.html", build_en.french_to_english_page(article_html(a, tr), path))
+
+
     cards = "".join(f'<a class="card art-card" href="/articles/{a["slug"]}/"><h3>{esc(a["title"])}</h3>'
                     f'<div class="sub">{esc(a.get("date", ""))}</div><p class="art-ex">{esc((a.get("excerpt") or "")[:160])}</p></a>' for a in arts)
     empty = "" if arts else "<p>Les premiers articles arrivent bientôt.</p>"
@@ -1221,6 +1256,7 @@ def build_favs() -> None:
 
 CITIES = [("Paris", 48.8566, 2.3522), ("Lyon", 45.7640, 4.8357), ("Marseille", 43.2965, 5.3698), ("Lille", 50.6292, 3.0573), ("Bordeaux", 44.8378, -0.5792), ("Toulouse", 43.6047, 1.4442), ("Nantes", 47.2184, -1.5536), ("Strasbourg", 48.5734, 7.7521), ("Montpellier", 43.6108, 3.8767), ("Rennes", 48.1173, -1.6778), ("Genève", 46.2044, 6.1432), ("Bruxelles", 50.8503, 4.3517)]
 GEO = load_json(ROOT / "data" / "geo.json", {})
+EN_CONTENT = load_json(ROOT / "data" / "en.json", {"duels": {}, "articles": {}})
 ROUTE_BOX = ('<div class="side-box"><h3>Temps de route</h3>'
              '<label class="lbl">Je pars de</label><select id="from"><option value="">— choisir une ville —</option>'
              + "".join(f'<option value="{n}">{n}</option>' for n, _, _ in CITIES) + '</select>'

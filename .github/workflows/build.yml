@@ -17,7 +17,7 @@ on:
     - cron: "30 6 3 * *"   # le 3 de chaque mois : republie avec les données fraîchement collectées
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -35,6 +35,16 @@ jobs:
           python-version: "3.11"
       - name: Générer duels et articles à partir des mesures
         run: python3 scripts/generate_content.py
+      - name: Traduire duels et articles en anglais (si la clé est présente)
+        env:
+          MS_ANTHROPIC_KEY: ${{ secrets.MS_ANTHROPIC_KEY }}
+        run: python3 scripts/translate_content.py
+      - name: Enregistrer les traductions
+        run: |
+          git config user.name "build-auto"
+          git config user.email "build-auto@users.noreply.github.com"
+          git add data/en.json
+          if git diff --cached --quiet; then echo "Rien de nouveau"; else git commit -m "Traductions anglaises : mise à jour" && git push; fi
       - name: Construire le site (et vérifier les liens)
         run: python3 scripts/build.py --check
       - uses: actions/upload-pages-artifact@v3
