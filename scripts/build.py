@@ -431,13 +431,31 @@ def secours_photo(it: dict) -> str:
     return f"/img/secours/{files[k]}"
 
 
+CARTE_CHIP = {
+    "alt_max": ("⛰️", ""), "rando_km": ("🥾", ""), "lacs_15km": ("🌊", "lacs"),
+    "bp_km": ("🚵", "de bike park"), "eau_baig": ("🏊", "zones de baignade"), "eau_riv": ("🏞️", "rivières"),
+    "act_tyro": ("🎢", "tyroliennes"), "act_luge": ("🛷", "luges d'été"), "act_parapente": ("🪂", "parapentes"),
+    "act_via": ("🧗", "via ferrata"), "remontees": ("🚠", "remontées"),
+}
+
+
+def chip_texte(f: dict, v) -> str:
+    """Texte d'une puce de carte : valeur seule pour les critères de base, avec émoji et nom pour les activités."""
+    if f["key"] in CARTE_CHIP and CARTE_CHIP[f["key"]][1]:
+        ic, nom = CARTE_CHIP[f["key"]]
+        if f.get("unit") == "km":
+            return f"{ic} {fmt_num(v)} km {nom}"
+        return f"{ic} {fmt_num(v)} {nom}"
+    return fmt_field(f, v)
+
+
 def card(it: dict) -> str:
     ph = item_photo(it)
     img = f'<img class="thumb" src="{ph}" alt="{esc(it["name"])} en été" width="800" height="450" loading="lazy">' if ph else ""
     if not ph and secours_photo(it):
         img = (f'<img class="thumb" src="{secours_photo(it)}" alt="Paysage de montagne en été (photo d\'illustration)" width="800" height="450" loading="lazy">'
                '<span class="illu">Photo d\'illustration</span>')
-    chips = "".join(f'<span class="chip">{esc(fmt_field(f, it.get(f["key"])))}</span>'
+    chips = "".join(f'<span class="chip">{esc(chip_texte(f, it.get(f["key"])))}</span>'
                     for f in FIELDS if f.get("card") and it.get(f["key"]) is not None)
     return (f'<div class="cw"><a class="card" href="{item_url(it)}"><div class="cph">{img}{rating_badge(it)}<div class="cov"><h3>{esc(it["name"])}</h3>'
             f'<div class="sub">{esc(sub_line(it))}</div></div></div><div class="chips">{chips}</div></a>'
@@ -1077,7 +1095,7 @@ body{padding-bottom:70px}
 .fbox summary{background:#eef7f1;border-bottom:1px solid #d9eadf}
 .fbox summary h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:.98rem}
 @media (max-width:600px){
-.grid{grid-template-columns:1fr 1fr;gap:9px}@media (min-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+.grid{grid-template-columns:1fr;gap:14px}@media (min-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
 .card .cov h3{font-size:.92rem}
 .card{border-radius:16px}
 }
@@ -1126,7 +1144,7 @@ nav a{font-size:.85rem}
 .cph{position:relative;margin:-16px -16px 12px;min-height:130px;border-radius:var(--r) var(--r) 0 0;overflow:hidden;background:linear-gradient(135deg,#2d6a4f,#95d5b2)}
 .cph .thumb{margin:0;width:100%;border-radius:0}
 .cph .badge{z-index:2}
-.cov{position:absolute;left:0;right:0;bottom:0;padding:44px 14px 12px;background:linear-gradient(transparent,rgba(12,36,26,.85));color:#fff}
+.cov{position:absolute;left:0;right:0;bottom:0;padding:56px 14px 12px;background:linear-gradient(transparent,rgba(12,36,26,.92) 60%);color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5)}
 .cov h3{color:#fff;margin:0;padding:0;font-size:1.05rem}
 .cov .sub{color:#e5f3ea;padding:0}
 
@@ -1334,7 +1352,7 @@ def build_assets() -> None:
     write(DIST / "app.js", APP_JS.replace("__CITIES__", CITIES_JS))
     compact = []
     for it in ITEMS:
-        chips = [fmt_field(f, it.get(f["key"])) for f in FIELDS if f.get("card") and it.get(f["key"]) is not None]
+        chips = [chip_texte(f, it.get(f["key"])) for f in FIELDS if f.get("card") and it.get(f["key"]) is not None]
         compact.append({
             "s": it["slug"], "name": it["name"], "sub": sub_line(it), "g": it.get(GROUP_KEY, "") if GROUP_KEY else "", "pa": it.get("pays", ""), "la": GEO.get(it["name"], {}).get("lat"), "lo": GEO.get(it["name"], {}).get("lon"),
             "r": it.get(RATING["key"]) if RATING else None, "chips": chips, "p": item_photo(it) or secours_photo(it), "i": 0 if item_photo(it) else 1,
