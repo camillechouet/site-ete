@@ -643,6 +643,18 @@ def carte_stations() -> str:
             '.bindTooltip(p[0]).on("click",function(){location.href=p[3]}).addTo(m)});})();</script>')
 
 
+def pays_tiles(pc: dict, flags: dict) -> str:
+    """Tuiles pays façon SnowFinder : 3 pays visibles, puis « +N Autres » qui déplie le reste."""
+    items = sorted(pc.items(), key=lambda kv: -kv[1])
+    out = ""
+    for i, (p, _n) in enumerate(items):
+        cls = "pbtn" if i < 3 else "pbtn pextra"
+        out += f'<button type="button" class="{cls}" data-pays="{esc(p)}"><b>{flags.get(p, "🌍")}</b><small>{esc(p)}</small></button>'
+    if len(items) > 3:
+        out += f'<button type="button" class="pbtn pmore" onclick="this.parentNode.classList.toggle(\'open\');this.hidden=true"><b>+{len(items) - 3}</b><small>Autres</small></button>'
+    return out
+
+
 def build_home() -> None:
     top = sorted(ITEMS, key=lambda it: (sort_key_rating(it), it["name"]))[: CFG.get("home", {}).get("top_n", 12)]
     groups = sorted({it.get(GROUP_KEY) for it in ITEMS if GROUP_KEY and it.get(GROUP_KEY)})
@@ -666,8 +678,7 @@ def build_home() -> None:
         p = it.get("pays") or ""
         if p:
             pc[p] = pc.get(p, 0) + 1
-    pays_btns = "".join(f'<button type="button" class="pbtn" data-pays="{esc(p)}">{FLAGS.get(p, "🌍")} {esc(p)} <span>{n}</span></button>'
-                        for p, n in sorted(pc.items(), key=lambda kv: -kv[1]))
+    pays_btns = pays_tiles(pc, FLAGS)
     body = f"""<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">
 <h1>{esc(home.get('title', SITE['name']))}</h1>
 <p>{esc(home.get('subtitle', SITE.get('tagline', '')))}</p>
@@ -693,7 +704,6 @@ def build_home() -> None:
 <h2 class="sect">Les stations à découvrir cet été</h2>
 <p class="count" id="count"></p>
 <p class="notice">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
-<div class="pays-row">{pays_btns}</div>
 <div class="grid" id="grid">{''.join(card(it) for it in top)}</div>
 <script>document.querySelectorAll('.qchip').forEach(function(b){{b.addEventListener('click',function(){{var s=document.getElementById('sort');if(s){{s.value=b.getAttribute('data-sort');s.dispatchEvent(new Event('change'))}}document.getElementById('grid').scrollIntoView({{behavior:'smooth'}})}})}});</script>
 {carte_stations()}
@@ -896,8 +906,7 @@ def build_meteo() -> None:
     for it in ITEMS:
         if it.get("pays"):
             pc[it["pays"]] = pc.get(it["pays"], 0) + 1
-    pays_btns = "".join(f'<button type="button" class="pbtn" data-pays="{esc(p)}">{FLAGS.get(p, "🌍")} {esc(p)} <span>{n}</span></button>'
-                        for p, n in sorted(pc.items(), key=lambda kv: -kv[1]))
+    pays_btns = pays_tiles(pc, FLAGS)
     rows = []
     for it in sorted(ITEMS, key=lambda i: i["name"]):
         m = st.get(it["slug"])
@@ -1022,7 +1031,7 @@ body{padding-bottom:70px}
 .fbox summary{background:#eef7f1;border-bottom:1px solid #d9eadf}
 .fbox summary h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:.98rem}
 @media (max-width:600px){
-.grid{grid-template-columns:1fr 1fr;gap:9px}
+.grid{grid-template-columns:1fr 1fr;gap:9px}@media (min-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
 .card .cov h3{font-size:.92rem}
 .card{border-radius:16px}
 }
@@ -1114,9 +1123,9 @@ footer a{color:#fff;opacity:.9}footer a:hover{opacity:1}
 .side-box h3{margin:0 0 10px;font-size:15px;color:#1b4332}
 .side-box select{width:100%;padding:10px;border:1px solid #cfe3d7;border-radius:10px;background:#f6faf7;font:inherit}
 .side-box select+select,.side-box .filters select{margin-top:8px}
-.pays-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pays-btns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pays-btns .pextra{display:none}.pays-btns.open .pextra{display:flex}.pays-btns.open .pmore{display:none}
 .pbtn{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px;border:1px solid #cfe3d7;border-radius:12px;background:#f6faf7;font:inherit;font-size:13px;cursor:pointer;color:#1b4332}
-.pbtn span{font-size:11px;color:#6b7f74}.pbtn.on{background:#2d6a4f;color:#fff;border-color:#2d6a4f}.pbtn.on span{color:#dff3e6}
+.pbtn b{font-size:18px;line-height:1}.pbtn small{font-size:10.5px;color:#4a6357;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pbtn span{display:none}.pbtn.on{background:#2d6a4f;color:#fff;border-color:#2d6a4f}.pbtn.on span{color:#dff3e6}
 .reset{width:100%;padding:11px;border:1px solid #e0a58f;border-radius:12px;background:#fff5f2;color:#b5452a;font:inherit;font-weight:600;cursor:pointer}
 .cw{position:relative}
 .fav-btn,.cmp-btn{position:absolute;top:10px;width:34px;height:34px;border-radius:50%;border:none;background:rgba(255,255,255,.92);color:#1b4332;display:flex;align-items:center;justify-content:center;font-size:17px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.2);cursor:pointer;z-index:2}
@@ -1236,8 +1245,7 @@ def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
     for it in ITEMS:
         if it.get("pays"):
             pc[it["pays"]] = pc.get(it["pays"], 0) + 1
-    pays_btns = "".join(f'<button type="button" class="pbtn" data-pays="{esc(p)}">{FLAGS.get(p, "🌍")} {esc(p)} <span>{n}</span></button>'
-                        for p, n in sorted(pc.items(), key=lambda kv: -kv[1]))
+    pays_btns = pays_tiles(pc, FLAGS)
     ad_slug = path.strip("/").replace("/", "-") or "home"
     body = f"""<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">
 <h1>{esc(h1)}</h1><p>{esc(hero)}</p>
