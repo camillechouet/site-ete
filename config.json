@@ -115,6 +115,60 @@
       "better": "high"
     },
     {
+      "key": "act_parapente",
+      "label": "Parapente",
+      "unit": "",
+      "type": "number",
+      "filter": true,
+      "card": false,
+      "better": "high"
+    },
+    {
+      "key": "act_luge",
+      "label": "Luge d'été",
+      "unit": "",
+      "type": "number",
+      "filter": true,
+      "card": false,
+      "better": "high"
+    },
+    {
+      "key": "act_tyro",
+      "label": "Tyrolienne et accrobranche",
+      "unit": "",
+      "type": "number",
+      "filter": true,
+      "card": false,
+      "better": "high"
+    },
+    {
+      "key": "act_via",
+      "label": "Via ferrata et escalade",
+      "unit": "",
+      "type": "number",
+      "filter": true,
+      "card": false,
+      "better": "high"
+    },
+    {
+      "key": "act_vtt",
+      "label": "VTT et bike park",
+      "unit": "",
+      "type": "number",
+      "filter": true,
+      "card": false,
+      "better": "high"
+    },
+    {
+      "key": "act_rafting",
+      "label": "Rafting et canyoning",
+      "unit": "",
+      "type": "number",
+      "filter": true,
+      "card": false,
+      "better": "high"
+    },
+    {
       "key": "nautique",
       "label": "Activités nautiques sur lac",
       "unit": "",

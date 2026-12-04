@@ -12,7 +12,7 @@ DATA = Path(__file__).resolve().parent.parent / "data"
 API = "https://api.datatourisme.fr/v1/catalog"
 KEY = os.environ.get("DATATOURISME_KEY", "").strip()
 RAYON = "8km"
-TERMES = ["tyrolienne", "luge", "accrobranche", "aventure", "via ferrata", "parapente"]
+TERMES = ["tyrolienne", "luge", "accrobranche", "aventure", "via ferrata", "parapente", "vtt", "bike park", "rafting", "canyoning", "escalade"]
 PAUSE = 4.2
 REFRESH = os.environ.get("REFRESH") == "1"
 
@@ -111,10 +111,11 @@ def main() -> int:
     echecs = 0
     for n, it in enumerate(cibles, 1):
         name = it["name"]
-        if name in res:
+        if name in res and "termes" in res[name]:  # station déjà collectée avec la liste actuelle
             continue
         g = geo[name]
         trouves: dict[str, str] = {}
+        par_terme: dict[str, int] = {}
         ok = False
         for t in TERMES:
             d = appel({"search": t, "geo_distance": f"{g['lat']},{g['lon']},{RAYON}",
@@ -128,17 +129,19 @@ def main() -> int:
                 vus_sample = True
                 print("  exemple de réponse :", json.dumps(d, ensure_ascii=False)[:1500], flush=True)
                 (DATA / "dt_sample.json").write_text(json.dumps(objs[:2], ensure_ascii=False, indent=1), encoding="utf-8")
-            racine = t.split()[0]
+            n_t = 0
             for o in objs:
-                if any(racine in x for x in textes(o)):
+                if any(t in x for x in textes(o)):
+                    n_t += 1
                     trouves[str(o.get("uuid") or o.get("id") or nom(o))] = nom(o)
+            par_terme[t] = n_t
         if not ok:
             echecs += 1
             if echecs >= 3 and not res:
                 print("Trop d'échecs d'affilée, arrêt.", file=sys.stderr)
                 return 1
             continue
-        res[name] = {"activites": len(trouves), "exemples": list(trouves.values())[:5]}
+        res[name] = {"activites": len(trouves), "exemples": list(trouves.values())[:5], "termes": par_terme}
         if n % 10 == 0:
             print(f"  {n}/{len(cibles)}", flush=True)
             cache_p.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")

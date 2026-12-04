@@ -2,6 +2,11 @@ name: Collecte des activités (DATAtourisme)
 
 on:
   workflow_dispatch:
+    inputs:
+      refresh:
+        description: "Tout recollecter (sinon : seulement les stations pas encore à jour)"
+        type: boolean
+        default: false
   push:
     paths:
       - scripts/collect_datatourisme.py
@@ -28,7 +33,7 @@ jobs:
       - name: Collecte DATAtourisme
         env:
           DATATOURISME_KEY: ${{ secrets.DATATOURISME_KEY }}
-          REFRESH: ${{ github.event_name == 'schedule' && '1' || '0' }}
+          REFRESH: ${{ inputs.refresh && '1' || '0' }}
         run: python3 scripts/collect_datatourisme.py
       - name: Enregistrer les données
         if: always()

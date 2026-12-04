@@ -89,6 +89,13 @@ def load_items() -> list[dict]:
         n = (dt.get(it["name"]) or {}).get("activites")
         if n is not None:
             it["activites"] = max(int(it.get("activites") or 0), n)
+    groupes = {"act_parapente": ["parapente"], "act_luge": ["luge"], "act_tyro": ["tyrolienne", "accrobranche"],
+               "act_via": ["via ferrata", "escalade"], "act_vtt": ["vtt", "bike park"], "act_rafting": ["rafting", "canyoning"]}
+    for it in items:  # types d'activités comptées par DATAtourisme (data/datatourisme.json, champ « termes »)
+        t = dt.get(it["name"], {}).get("termes")
+        if t:
+            for cle, termes in groupes.items():
+                it[cle] = sum(t.get(x, 0) for x in termes)
     alt = load_json(ROOT / "data" / "altitude.json", {})
     rem = load_json(ROOT / "data" / "remontees.json", {"stations": {}})["stations"]
     for it in items:  # altitude du village et remontées mécaniques (data/altitude.json, data/remontees.json)
