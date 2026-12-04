@@ -442,24 +442,35 @@ def cj_url(template: str, target: str, slug: str) -> str:
     return template.replace("{target}", quote(target, safe="")).replace("{slug}", slug)
 
 
-def ad_box(slug: str = "home", name: str = "") -> str:
-    """Encarts « Bon plan » façon SnowFinder : photo, badge, bouton doré. Booking et Expedia sont des liens CJ d'affiliation."""
+def _ad_cards(slug: str = "home", name: str = "") -> list[str]:
+    """Cartes « Bon plan » façon SnowFinder : photo, badge, bouton doré. Booking et Expedia sont des liens CJ d'affiliation."""
     q = quote(name) if name else ""
     booking = "https://www.booking.com/searchresults.fr.html?ss=" + (q or "France")
     expedia = "https://www.expedia.fr/go/hotel/search/Destination/?CityName=" + (q or "France")
     b = cj_url("https://www.tkqlhce.com/click-101709262-15734710?sid=ms-{slug}&url={target}", booking, slug)
     e = cj_url("https://www.jdoqocy.com/click-101709262-13904689?sid=ms-{slug}&url={target}", expedia, slug)
     air = "https://www.airbnb.fr/s/" + (q or "Alpes") + "/homes"
-    offres = [(b, "secours-01.jpg", "Booking.com", "Hôtels et appartements au meilleur prix", "Voir l'offre"),
-              (e, "secours-04.jpg", "Expedia", "Séjours et hôtels à prix réduit", "Voir l'offre"),
-              (air, "secours-07.jpg", "Airbnb", "Chalets et logements entre particuliers", "Voir l'offre"),
-              ("https://www.clubmed.fr/", "secours-09.jpg", "Club Med", "Séjours tout compris en montagne", "Voir l'offre")]
-    cartes = "".join(
-        f'<a class="ad-card" href="{esc(u)}" rel="sponsored nofollow noopener" target="_blank" style="background-image:url(/img/secours/{img})">'
-        f'<span class="ad-tag">BON PLAN</span><span class="ad-txt"><b>{esc(n)}</b><small>{esc(d)}</small>'
-        f'<span class="ad-btn">{esc(btn)} →</span></span></a>' for u, img, n, d, btn in offres)
-    return (f'<div class="ad-box"><h3 class="ad-h">Où dormir</h3>{cartes}'
+    offres = [(b, "secours-01.jpg", "Booking.com", "Hôtels et appartements au meilleur prix"),
+              (e, "secours-04.jpg", "Expedia", "Séjours et hôtels à prix réduit"),
+              (air, "secours-07.jpg", "Airbnb", "Chalets et logements entre particuliers"),
+              ("https://www.clubmed.fr/", "secours-09.jpg", "Club Med", "Séjours tout compris en montagne")]
+    return [f'<a class="ad-card" href="{esc(u)}" rel="sponsored nofollow noopener" target="_blank" style="background-image:url(/img/secours/{img})">'
+            f'<span class="ad-tag">BON PLAN</span><span class="ad-txt"><b>{esc(n)}</b><small>{esc(d)}</small>'
+            f'<span class="ad-btn">Voir l\'offre →</span></span></a>' for u, img, n, d in offres]
+
+
+def ad_box(slug: str = "home", name: str = "") -> str:
+    """Encarts bons plans dans la colonne de filtres."""
+    return (f'<div class="ad-box"><h3 class="ad-h">Où dormir</h3>{"".join(_ad_cards(slug, name))}'
             f'<p class="notice">Liens d\'affiliation : nous pouvons percevoir une commission, sans surcoût pour vous.</p></div>')
+
+
+def ad_sides(slug: str, content: str) -> str:
+    """Page avec encarts bons plans de chaque côté (écran large), comme le comparateur SnowFinder."""
+    c = _ad_cards(slug)
+    gauche = f'<aside class="ad-col" aria-label="Bons plans">{c[0]}{c[1]}</aside>'
+    droite = f'<aside class="ad-col" aria-label="Bons plans">{c[2]}{c[3]}</aside>'
+    return f'<main><div class="wrap sideads">{gauche}<div class="sideads-main">{content}</div>{droite}</div></main>'
 
 
 def affiliate_buttons(it: dict, named: bool = False) -> str:
@@ -970,6 +981,14 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
+.sideads{display:block}
+.sideads-main{min-width:0}
+.ad-col{display:none}
+@media(min-width:901px){
+.sideads{display:grid;grid-template-columns:200px minmax(0,1fr) 200px;gap:22px;align-items:start}
+.ad-col{display:flex;flex-direction:column;gap:14px;position:sticky;top:84px;margin-top:20px}
+.ad-col .ad-card{min-height:200px}
+}
 .qchips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .qchip{font:inherit;font-size:.88rem;font-weight:600;color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:8px 14px;cursor:pointer;backdrop-filter:blur(4px)}
 .qchip:hover{background:rgba(255,255,255,.28)}
@@ -1172,22 +1191,23 @@ def hero_block(h1: str, text: str) -> str:
 
 
 def build_compare() -> None:
-    body = f"""{hero_block('Comparer des ' + VOC['items'], 'Choisissez 2 ou 3 ' + VOC['items'] + ' pour voir leurs chiffres côte à côte.')}<main><div class="wrap">
-<div class="cmp-box"><div class="cmp-sel"><select class="cmp" aria-label="Station 1"></select><select class="cmp" aria-label="Station 2"></select><select class="cmp" aria-label="Station 3"></select></div></div>
-<div id="cmpout"></div>
-</div></main>
-<script>var LBL={json.dumps({f["key"]: f["label"] for f in FIELDS}, ensure_ascii=False)}</script>
-<script src="/compare.js" defer></script>"""
+    contenu = ('<div class="wrap">'
+               '<div class="cmp-box"><div class="cmp-sel"><select class="cmp" aria-label="Station 1"></select><select class="cmp" aria-label="Station 2"></select><select class="cmp" aria-label="Station 3"></select></div></div>'
+               '<div id="cmpout"></div></div>')
+    body = (hero_block('Comparer des ' + VOC['items'], 'Choisissez 2 ou 3 ' + VOC['items'] + ' pour voir leurs chiffres côte à côte.')
+            + ad_sides("comparer", contenu)
+            + '\n<script>var LBL=' + json.dumps({f["key"]: f["label"] for f in FIELDS}, ensure_ascii=False) + '</script>'
+            + '\n<script src="/compare.js" defer></script>')
     write(DIST / "compare.js", CMP_JS)
     write(DIST / "comparer" / "index.html", page(f"Comparer des {VOC['items']} | {SITE['name']}", body, "/comparer/",
                                                 f"Comparez côte à côte jusqu'à 3 {VOC['items']} : altitude, randonnée, lacs, VTT, hébergements."))
 
 
 def build_favs() -> None:
-    body = hero_block("Mes favoris", "Vos favoris sont gardés sur cet appareil uniquement.") + """<main><div class="wrap">
-<div class="grid" id="favlist"></div>
-</div></main>"""
+    contenu = '<div class="wrap"><div class="grid" id="favlist"></div></div>'
+    body = hero_block("Mes favoris", "Vos favoris sont gardés sur cet appareil uniquement.") + ad_sides("favoris", contenu)
     write(DIST / "favoris" / "index.html", page(f"Mes favoris | {SITE['name']}", body, "/favoris/", "Vos stations favorites, gardées sur votre appareil."))
+
 
 
 CITIES = [("Paris", 48.8566, 2.3522), ("Lyon", 45.7640, 4.8357), ("Marseille", 43.2965, 5.3698), ("Lille", 50.6292, 3.0573), ("Bordeaux", 44.8378, -0.5792), ("Toulouse", 43.6047, 1.4442), ("Nantes", 47.2184, -1.5536), ("Strasbourg", 48.5734, 7.7521), ("Montpellier", 43.6108, 3.8767), ("Rennes", 48.1173, -1.6778), ("Genève", 46.2044, 6.1432), ("Bruxelles", 50.8503, 4.3517)]
