@@ -320,6 +320,13 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
         ga = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={esc(gid)}"></script>'
               f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{esc(gid)}');</script>")
     robots = '<meta name="robots" content="noindex">' if noindex else ""
+    sec = {"rech": path in ("/", "/tous/", "/recherche/"), "act": path.startswith("/articles"), "met": path.startswith("/meteo"), "heb": path.startswith("/hebergement")}
+    on = {k: " on" if v else "" for k, v in sec.items()}
+    bottom_nav = ('<nav class="sfbn" aria-label="Navigation principale">'
+                  f'<a href="/recherche/" class="main{on["rech"]}"><span class="ic">🔍</span><span>Recherche</span></a>'
+                  f'<a href="/articles/" class="{on["act"].strip()}"><span class="ic">📰</span><span>Actu et bons plans</span></a>'
+                  f'<a href="/meteo/" class="{on["met"].strip()}"><span class="ic">☀️</span><span>Météo</span></a>'
+                  f'<a href="/hebergement/" class="{on["heb"].strip()}"><span class="ic">🛏️</span><span>Hébergement</span></a></nav>')
     return f"""<!doctype html>
 <html lang="{esc(SITE.get('lang', 'fr'))}">
 <head>
@@ -366,7 +373,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <p class="notice" style="color:rgba(255,255,255,.5);text-align:center">{esc(CFG.get('legal', {}).get('affiliate_notice', ''))}</p>
 <p class="notice" style="color:rgba(255,255,255,.5);text-align:center">{esc(CFG.get('legal', {}).get('data_notice', ''))}</p>
 </div></footer>
-<nav class="sfbn" aria-label="Navigation principale"><a href="/recherche/">🔍 Recherche</a><a href="/articles/">📰 Actu et bons plans</a><a href="/meteo/">☀️ Météo</a><a href="/hebergement/">🛏️ Hébergement</a></nav>
+{bottom_nav}
 <script src="/fav.js" defer></script>
 <script>document.addEventListener("DOMContentLoaded",function(){{try{{var n=JSON.parse(localStorage.getItem("ms-fav")||"[]").length;var e=document.getElementById("fav-cnt");if(e&&n)e.textContent="("+n+")";var e2=document.getElementById("fav-cnt2");if(e2&&n)e2.textContent=n}}catch(x){{}}}});</script>
 <script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script>
@@ -1194,6 +1201,7 @@ footer a{color:#fff;opacity:.9}footer a:hover{opacity:1}
 .tile{background:#fff;border:1px solid #d9eadf;border-radius:14px;padding:12px 14px;box-shadow:0 4px 12px rgba(18,58,42,.06)}.tile span{display:block;font-size:12px;color:#6b7f74}.tile b{font-size:16px;color:#1b4332}
 .fiche-layout .main{min-width:0}.btn.full{display:block;text-align:center;margin:8px 0}
 .panel{background:#fff;border:1px solid #d9eadf;border-radius:14px;padding:18px;margin:16px 0}
+@media (max-width:900px){.sfbn{display:flex;position:fixed;left:0;right:0;bottom:0;height:auto;padding:8px 6px max(8px,env(safe-area-inset-bottom));background:#fff;border-top:1px solid #d9eadf;z-index:45;box-shadow:0 -6px 18px rgba(18,58,42,.10);align-items:flex-end;justify-content:space-around}.sfbn a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 2px;border-radius:14px;color:#2f4a3c;text-decoration:none;font-size:.72rem;font-weight:600;line-height:1.1;margin:0 2px;background:none}.sfbn a .ic{font-size:1.35rem;line-height:1}.sfbn a.on{background:#2d6a4f;color:#fff}.sfbn a.main{padding:0;margin:0 2px}.sfbn a.main .ic{width:58px;height:58px;border-radius:50%;background:#2d6a4f;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-top:-26px;box-shadow:0 6px 16px rgba(18,58,42,.35);border:4px solid #fff;box-sizing:border-box}.sfbn a.main span:last-child{color:#1b4332;margin-top:2px}.sfbn a.main.on span:last-child{color:#1b4332}.sfbn a.main.on .ic{background:#1b4332}}
 """
 
 FAV_JS = r"""(function(){
