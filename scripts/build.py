@@ -348,6 +348,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <header class="top"><div class="wrap">
 <a class="brand" href="/">{BRAND_HTML}</a>
 <nav class="mainnav"><a href="/recherche/">Recherche</a><a href="/articles/">Actus &amp; bons plans</a><a href="/hebergement/">Hébergement</a><a href="/meteo/">Météo</a><a href="/favoris/">Favoris <span class="cnt" id="fav-cnt"></span></a><a href="/comparer/">Comparer</a></nav>
+<div class="topicons"><a class="topic" href="/comparer/" aria-label="Comparer">⚖️</a><a class="topic" href="/favoris/" aria-label="Mes favoris">⭐ <span id="fav-cnt2"></span></a></div>
 </div></header>
 {body}
 <footer style="background:#1b4332;color:rgba(255,255,255,.75);padding:44px 24px 28px;margin-top:60px"><div style="max-width:900px;margin:0 auto">
@@ -367,7 +368,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 </div></footer>
 <nav class="sfbn" aria-label="Navigation principale"><a href="/">Accueil</a><a href="/tous/">Stations</a><a href="/meteo/">Météo</a><a href="/comparer/">Comparer</a><a href="/favoris/">Favoris</a></nav>
 <script src="/fav.js" defer></script>
-<script>document.addEventListener("DOMContentLoaded",function(){{try{{var n=JSON.parse(localStorage.getItem("ms-fav")||"[]").length;var e=document.getElementById("fav-cnt");if(e&&n)e.textContent="("+n+")"}}catch(x){{}}}});</script>
+<script>document.addEventListener("DOMContentLoaded",function(){{try{{var n=JSON.parse(localStorage.getItem("ms-fav")||"[]").length;var e=document.getElementById("fav-cnt");if(e&&n)e.textContent="("+n+")";var e2=document.getElementById("fav-cnt2");if(e2&&n)e2.textContent=n}}catch(x){{}}}});</script>
 <script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script>
 </body></html>
 """
@@ -442,16 +443,22 @@ def cj_url(template: str, target: str, slug: str) -> str:
 
 
 def ad_box(slug: str = "home", name: str = "") -> str:
-    """Encart « Bon plan » (liens d'affiliation CJ : Booking et Expedia)."""
+    """Encart « Où dormir » : mêmes partenaires que SnowFinder (Booking, Expedia, Airbnb, Club Med).
+    Booking et Expedia sont des liens d'affiliation CJ ; Airbnb et Club Med sont des liens simples."""
     q = quote(name) if name else ""
     booking = "https://www.booking.com/searchresults.fr.html?ss=" + (q or "France")
     expedia = "https://www.expedia.fr/go/hotel/search/Destination/?CityName=" + (q or "France")
     b = cj_url("https://www.tkqlhce.com/click-101709262-15734710?sid=ms-{slug}&url={target}", booking, slug)
     e = cj_url("https://www.jdoqocy.com/click-101709262-13904689?sid=ms-{slug}&url={target}", expedia, slug)
-    return (f'<div class="side-box ad-box"><span class="ad-tag">Bon plan</span><h3>Séjours à prix réduit</h3>'
-            f'<p>Hôtels et séjours d\'été au meilleur prix.</p>'
-            f'<a class="btn ad-btn" href="{esc(b)}" rel="sponsored nofollow noopener" target="_blank">Booking : voir les offres</a>'
-            f'<a class="btn ad-btn alt" href="{esc(e)}" rel="sponsored nofollow noopener" target="_blank">Expedia : voir les offres</a></div>')
+    air = "https://www.airbnb.fr/s/" + (q or "Alpes") + "/homes"
+    offres = [(b, "🏨", "Booking.com", "Hôtels & appartements", "sponsored nofollow noopener"),
+              (e, "✈️", "Expedia", "Séjours & hôtels", "sponsored nofollow noopener"),
+              (air, "🏡", "Airbnb", "Chalets & logements", "nofollow noopener"),
+              ("https://www.clubmed.fr/", "🌴", "Club Med", "Séjours tout compris", "nofollow noopener")]
+    liens = "".join(f'<a class="heberg-partner" href="{esc(u)}" rel="{r}" target="_blank"><span class="hp-logo">{ic}</span>'
+                    f'<span class="hp-txt"><b>{esc(n)}</b><small>{esc(d)}</small></span></a>' for u, ic, n, d, r in offres)
+    return (f'<div class="side-box ad-box"><h3>Où dormir</h3>{liens}'
+            f'<p class="notice">Certains liens sont des liens d\'affiliation : nous pouvons percevoir une commission, sans surcoût pour vous.</p></div>')
 
 
 def affiliate_buttons(it: dict, named: bool = False) -> str:
@@ -960,6 +967,12 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
+.topicons{display:flex;gap:8px;align-items:center}
+.topic{font-size:1.1rem;text-decoration:none;background:#eef7f1;border:1px solid #cfe5d6;border-radius:99px;padding:4px 12px;color:#1b4332;font-weight:700}
+.heberg-partner{display:flex;align-items:center;gap:10px;padding:10px;border:1px solid #cfe5d6;border-radius:14px;margin-bottom:8px;text-decoration:none;background:#fff;color:#1b4332}
+.heberg-partner:hover{background:#f4faf6}
+.hp-logo{font-size:1.3rem;width:40px;height:40px;background:#eef7f1;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:0 0 40px}
+.hp-txt b{display:block;font-size:.95rem}.hp-txt small{display:block;color:#5c6f63;font-size:.8rem}
 body{background:linear-gradient(rgba(238,247,241,.93),rgba(238,247,241,.97)),url(/img/hero-ete.jpg) center top/cover fixed}
 .panel,.side-box,.card,.tile,.fbox,.carte{background:#fff;border:1px solid #cfe5d6;box-shadow:0 6px 20px rgba(18,58,42,.10)}
 .sect{border-left:4px solid #52b788;padding-left:12px}
