@@ -106,6 +106,33 @@
       "better": "high"
     },
     {
+      "key": "bp_km",
+      "label": "Km de pistes bike park",
+      "unit": "km",
+      "type": "number",
+      "filter": true,
+      "card": false,
+      "better": "high"
+    },
+    {
+      "key": "bp_dh_km",
+      "label": "Km de descente VTT",
+      "unit": "km",
+      "type": "number",
+      "filter": true,
+      "card": false,
+      "better": "high"
+    },
+    {
+      "key": "bp_pistes_dh",
+      "label": "Pistes de descente VTT",
+      "unit": "",
+      "type": "number",
+      "filter": true,
+      "card": false,
+      "better": "high"
+    },
+    {
       "key": "activites",
       "label": "Activités (tyrolienne, luge d'été, parc aventure)",
       "unit": "",

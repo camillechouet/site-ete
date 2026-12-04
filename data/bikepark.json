@@ -1,0 +1,10 @@
+{
+  "Alpe d'Huez": {"bp_pistes_dh": 25, "note": "25 pistes de descente, 8 pistes d'enduro, 6 itinéraires rando et 4 boucles découverte.", "source": "https://www.vojomag.com/news/le-bike-park-de-lalpe-dhuez-veut-accueillir-tous-les-vetetistes/"},
+  "Méribel": {"bp_km": 200, "bp_dh_km": 35, "note": "Près de 200 km de pistes balisées : 35 km de descente, 101 km d'enduro, 59 km de VAE. Été 2026 : 4 juillet – 29 août.", "source": "https://www.meribel.net/station-ete/experience-cyclable-et-vtt/"},
+  "Les Deux Alpes": {"bp_km": 138, "note": "29 pistes pour plus de 138 km de parcours, 6 remontées dont 4 ouvertes en grande saison.", "source": "https://www.belambra.fr/guides/destinations/2-alpes/bike-park-vtt-les-deux-alpes"},
+  "Les Arcs": {"bp_km": 200, "bp_pistes_dh": 7, "note": "200 km de pistes balisées, 7 pistes de descente, 8 parcours enduro. Ouverture 7j/7 du 4 juillet au 31 août 2026.", "source": "https://guide-ski.fr/?p=1897"},
+  "Tignes": {"bp_km": 220, "note": "Bike Park Tignes Val d'Isère : 220 km de pistes balisées, accessibles en remontées mécaniques l'été.", "source": "https://www.belambra.fr/guides/destinations/tignes/location-vtt-tignes"},
+  "Superdévoluy": {"bp_dh_km": 50, "note": "Bike Park du Dévoluy : 50 km de descente. Ouvert du 4 juillet au 28 août 2026.", "source": "https://www.frequence-sud.fr/art-111105-le_bike_park_du_devoluy_se_reinvente__pistes_renouvelees__nouvelles_zones_et_ouverture_le_4_juillet_saint-etienne-en-devoluy"},
+  "La Plagne": {"note": "Bike park ouvert tous les jours du 5 juillet au 30 août 2026, avec près d'une quinzaine de remontées adaptées aux vélos.", "source": "https://guide-ski.fr/?p=2724"},
+  "La Clusaz": {"note": "Bike park avec plusieurs pistes de descente et itinéraires enduro. Ouverture quotidienne du 1er juillet au 30 août 2026.", "source": "https://guide-ski.fr/?p=1714"}
+}

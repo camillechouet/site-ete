@@ -96,6 +96,14 @@ def load_items() -> list[dict]:
         if t:
             for cle, termes in groupes.items():
                 it[cle] = sum(t.get(x, 0) for x in termes)
+    bp = load_json(ROOT / "data" / "bikepark.json", {})  # bike park : chiffres relevés sur les sites officiels et la presse, avec source
+    for it in items:
+        if it["name"] in bp:
+            for cle in ("bp_km", "bp_dh_km", "bp_pistes_dh"):
+                if cle in bp[it["name"]]:
+                    it[cle] = bp[it["name"]][cle]
+            it["bp_note"] = bp[it["name"]].get("note", "")
+            it["bp_source"] = bp[it["name"]].get("source", "")
     alt = load_json(ROOT / "data" / "altitude.json", {})
     rem = load_json(ROOT / "data" / "remontees.json", {"stations": {}})["stations"]
     for it in items:  # altitude du village et remontées mécaniques (data/altitude.json, data/remontees.json)
@@ -469,6 +477,14 @@ EAU = load_json(ROOT / "data" / "eau.json", {"stations": {}})["stations"]
 EAU_LABEL = {"lac": "Lac", "rivière": "Rivière", "baignade": "Zone de baignade"}
 
 
+def bp_html(it: dict) -> str:
+    """Section « Bike park » de la fiche, avec la source de chaque chiffre."""
+    if not it.get("bp_note"):
+        return ""
+    src = f' <a href="{esc(it["bp_source"])}" rel="nofollow noopener" target="_blank">Source</a>' if it.get("bp_source") else ""
+    return f'<div class="panel"><h2>Bike park</h2><p>{esc(it["bp_note"])}{src}</p></div>'
+
+
 def eau_html(it: dict) -> str:
     """Section « Eau et baignade » de la fiche : ce que c'est et si l'on peut se baigner."""
     e = EAU.get(it["name"])
@@ -514,6 +530,7 @@ def build_item(it: dict) -> None:
 {('<img class="hero-photo" src="' + item_photo(it) + '" alt="' + esc(it['name']) + ' en été" width="1200" height="675">') if item_photo(it) else (('<div class="hero-wrap"><img class="hero-photo" src="' + secours_photo(it) + '" alt="Paysage de montagne en été (photo d&#39;illustration)" width="1200" height="675">' + illu + '</div>') if secours_photo(it) else '')}
 <div class="tiles">{tiles}</div>
 {pts_html}
+{bp_html(it)}
 {eau_html(it)}
 {('<div class="panel"><h2>Présentation</h2><p>' + esc(desc) + '</p></div>') if desc else ''}
 <h2 class="sect">{esc(VOC['items'].capitalize())} similaires</h2>

@@ -16,6 +16,11 @@ KEEP_FR = ("/duels", "/articles")
 DOMAIN = "https://mountainsummer.fr"
 
 PHRASES = [
+    ("Km de pistes bike park", "Bike park trail km"),
+    ("Km de descente VTT", "Downhill MTB km"),
+    ("Pistes de descente VTT", "Downhill MTB trails"),
+    ("Bike park", "Bike park"),
+    ("Source", "Source"),
     ("Parapente", "Paragliding"),
     ("Luge d'été", "Summer luge"),
     ("Tyrolienne et accrobranche", "Zip line and treetop course"),
