@@ -960,7 +960,7 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
-body{background:#eef7f1}
+body{background:linear-gradient(rgba(238,247,241,.93),rgba(238,247,241,.97)),url(/img/hero-ete.jpg) center top/cover fixed}
 .panel,.side-box,.card,.tile,.fbox,.carte{background:#fff;border:1px solid #cfe5d6;box-shadow:0 6px 20px rgba(18,58,42,.10)}
 .sect{border-left:4px solid #52b788;padding-left:12px}
 @media (min-width:901px){.layout{grid-template-columns:230px minmax(0,1fr)}}
@@ -1134,8 +1134,12 @@ fetch('/items.json').then(function(r){return r.json()}).then(function(x){d=x;
 })();"""
 
 
+PHOTOS_PAGES = ["hero-ete.jpg", "cimone1.jpg"]  # photos de fond des en-têtes de page (en alternance)
+
+
 def hero_block(h1: str, text: str) -> str:
-    return (f'<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/hero-ete.jpg)"><div class="wrap">'
+    photo = PHOTOS_PAGES[sum(map(ord, h1)) % len(PHOTOS_PAGES)]
+    return (f'<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.55),rgba(18,58,42,.93)),url(/img/{photo})"><div class="wrap">'
             f'<h1>{esc(h1)}</h1><p>{esc(text)}</p></div></section>')
 
 
