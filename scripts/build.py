@@ -365,6 +365,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <p class="notice" style="color:rgba(255,255,255,.5);text-align:center">{esc(CFG.get('legal', {}).get('affiliate_notice', ''))}</p>
 <p class="notice" style="color:rgba(255,255,255,.5);text-align:center">{esc(CFG.get('legal', {}).get('data_notice', ''))}</p>
 </div></footer>
+<nav class="sfbn" aria-label="Navigation principale"><a href="/">Accueil</a><a href="/tous/">Stations</a><a href="/meteo/">Météo</a><a href="/comparer/">Comparer</a><a href="/favoris/">Favoris</a></nav>
 <script src="/fav.js" defer></script>
 <script>document.addEventListener("DOMContentLoaded",function(){{try{{var n=JSON.parse(localStorage.getItem("ms-fav")||"[]").length;var e=document.getElementById("fav-cnt");if(e&&n)e.textContent="("+n+")"}}catch(x){{}}}});</script>
 <script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script>
@@ -959,6 +960,18 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
+body{background:#eef7f1}
+.panel,.side-box,.card,.tile,.fbox,.carte{background:#fff;border:1px solid #cfe5d6;box-shadow:0 6px 20px rgba(18,58,42,.10)}
+.sect{border-left:4px solid #52b788;padding-left:12px}
+@media (min-width:901px){.layout{grid-template-columns:230px minmax(0,1fr)}}
+.sfbn{display:none}
+@media (max-width:900px){
+.sfbn{display:flex;position:fixed;left:0;right:0;bottom:0;height:58px;background:#fff;border-top:2px solid #cfe5d6;z-index:45;box-shadow:0 -4px 14px rgba(18,58,42,.08)}
+.sfbn a{flex:1;display:flex;align-items:center;justify-content:center;color:#1b4332;text-decoration:none;font-weight:600;font-size:.82rem}
+.sfbn a:first-child{color:#fff;background:#2d6a4f;margin:6px 4px;border-radius:99px}
+body{padding-bottom:70px}
+.filtre-btn{bottom:72px}
+}
 .fbox summary{background:#eef7f1;border-bottom:1px solid #d9eadf}
 .fbox summary h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:.98rem}
 @media (max-width:600px){

@@ -16,6 +16,9 @@ KEEP_FR = ("/duels", "/articles")
 DOMAIN = "https://mountainsummer.fr"
 
 PHRASES = [
+    ("Navigation principale", "Main navigation"),
+    ("Accueil", "Home"),
+    ("Stations", "Resorts"),
     ("Le guide des stations de montagne en été", "The summer mountain resort guide"),
     ("Chaque jour", "Daily"),
     ("Gratuit", "Free"),
