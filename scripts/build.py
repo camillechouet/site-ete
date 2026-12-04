@@ -375,6 +375,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 </div></footer>
 {bottom_nav}
 <script src="/fav.js" defer></script>
+<script src="/pays.js" defer></script>
 <script>document.addEventListener("DOMContentLoaded",function(){{try{{var n=JSON.parse(localStorage.getItem("ms-fav")||"[]").length;var e=document.getElementById("fav-cnt");if(e&&n)e.textContent="("+n+")";var e2=document.getElementById("fav-cnt2");if(e2&&n)e2.textContent=n}}catch(x){{}}}});</script>
 <script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script>
 </body></html>
@@ -663,6 +664,51 @@ def carte_stations() -> str:
             'L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:12,attribution:"© OpenStreetMap"}).addTo(m);'
             'P.forEach(function(p){L.circleMarker([p[1],p[2]],{radius:7,color:"#1b4332",fillColor:"#52b788",fillOpacity:.9,weight:2})'
             '.bindTooltip(p[0]).on("click",function(){location.href=p[3]}).addTo(m)});})();</script>')
+
+
+PAYS_JS = """(function(){
+var K='ms-pays',M='ms-pays-manuel',C={FR:'France',AT:'Autriche',CH:'Suisse',IT:'Italie',DE:'Allemagne',ES:'Espagne',AD:'Andorre',SI:'Slovénie',LI:'Liechtenstein'};
+var PAYS=['France','Autriche','Suisse','Italie','Allemagne','Espagne','Andorre','Slovénie','Liechtenstein'];
+var FL={France:'🇫🇷',Autriche:'🇦🇹',Suisse:'🇨🇭',Italie:'🇮🇹',Allemagne:'🇩🇪',Espagne:'🇪🇸',Andorre:'🇦🇩','Slovénie':'🇸🇮',Liechtenstein:'🇱🇮'};
+function get(){try{return localStorage.getItem(K)}catch(e){return null}}
+function set(p){try{localStorage.setItem(K,p)}catch(e){}}
+function boutons(){return [].slice.call(document.querySelectorAll('.pbtn[data-pays]'))}
+function appliquer(p){
+  var on=boutons().filter(function(b){return b.classList.contains('on')})[0];
+  if(on&&on.getAttribute('data-pays')!==p)on.click();
+  if(p&&p!=='Tous'){var b=boutons().filter(function(x){return x.getAttribute('data-pays')===p})[0];if(b&&!b.classList.contains('on'))b.click()}
+  if(sel)sel.value=p||'Tous';
+}
+var sel=null;
+function barre(){
+  var c=document.getElementById('count');if(!c||document.getElementById('ms-pays-sel'))return;
+  var w=document.createElement('label');w.className='pays-sel';
+  w.innerHTML='<span id="ms-pays-ic"></span><select id="ms-pays-sel" aria-label="Pays"><option value="Tous">Tous les pays</option>'+PAYS.map(function(p){return '<option value="'+p+'">'+p+'</option>'}).join('')+'</select>';
+  c.parentNode.insertBefore(w,c);sel=document.getElementById('ms-pays-sel');
+  sel.addEventListener('change',function(){set(sel.value);try{localStorage.setItem(M,'1')}catch(e){};appliquer(sel.value)});
+  document.getElementById('ms-pays-ic').textContent=FL[get()]||'🌍';
+}
+function init(){
+  barre();
+  var p=get();
+  if(!p){
+    var reg=((navigator.language||'fr-FR').split('-')[1]||'FR').toUpperCase();
+    p=C[reg]||'France';set(p);
+    fetch('https://api.country.is/').then(function(r){return r.json()}).then(function(d){
+      var n=C[d&&d.country];var manuel=null;try{manuel=localStorage.getItem(M)}catch(e){}
+      if(n&&!manuel){set(n);appliquer(n);var ic=document.getElementById('ms-pays-ic');if(ic)ic.textContent=FL[n]||'🌍'}
+    }).catch(function(){});
+  }
+  appliquer(p);
+  var ic2=document.getElementById('ms-pays-ic');if(ic2)ic2.textContent=FL[p]||'🌍';
+  document.addEventListener('click',function(e){
+    var b=e.target&&e.target.closest?e.target.closest('.pbtn[data-pays]'):null;if(!b)return;
+    setTimeout(function(){var on=boutons().filter(function(x){return x.classList.contains('on')})[0];
+      set(on?on.getAttribute('data-pays'):'Tous');try{localStorage.setItem(M,'1')}catch(e){};
+      if(sel)sel.value=on?on.getAttribute('data-pays'):'Tous';var ic3=document.getElementById('ms-pays-ic');if(ic3)ic3.textContent=FL[on?on.getAttribute('data-pays'):'']||'🌍'},0)});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();"""
 
 
 def pays_tiles(pc: dict, flags: dict) -> str:
@@ -1213,6 +1259,7 @@ footer a{color:#fff;opacity:.9}footer a:hover{opacity:1}
 .panel{background:#fff;border:1px solid #d9eadf;border-radius:14px;padding:18px;margin:16px 0}
 @media (max-width:900px){.sfbn{display:flex;position:fixed;left:0;right:0;bottom:0;height:auto;padding:8px 6px max(8px,env(safe-area-inset-bottom));background:#fff;border-top:1px solid #d9eadf;z-index:45;box-shadow:0 -6px 18px rgba(18,58,42,.10);align-items:flex-end;justify-content:space-around}.sfbn a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 2px;border-radius:14px;color:#2f4a3c;text-decoration:none;font-size:.72rem;font-weight:600;line-height:1.1;margin:0 2px;background:none}.sfbn a .ic{font-size:1.35rem;line-height:1}.sfbn a.on{background:#2d6a4f;color:#fff}.sfbn a.main{padding:0;margin:0 2px}.sfbn a.main .ic{width:58px;height:58px;border-radius:50%;background:#2d6a4f;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-top:-26px;box-shadow:0 6px 16px rgba(18,58,42,.35);border:4px solid #fff;box-sizing:border-box}.sfbn a.main span:last-child{color:#1b4332;margin-top:2px}.sfbn a.main.on span:last-child{color:#1b4332}.sfbn a.main.on .ic{background:#1b4332}}
 .mdays{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.dday{font-size:.72rem;text-align:center;min-width:0}.dday b,.dday small{display:block}.dday em{font-style:normal;font-weight:700;display:block}@media (max-width:600px){.dday{font-size:.66rem}.dday em{font-size:.78rem}}
+.pays-sel{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid #cfe5d6;border-radius:99px;padding:4px 10px;font-weight:600;color:#1b4332;margin-left:8px}.pays-sel select{border:0;background:transparent;font:inherit;color:#1b4332;cursor:pointer}
 """
 
 FAV_JS = r"""(function(){
@@ -1342,6 +1389,7 @@ def build_search() -> None:
 def build_assets() -> None:
     write(DIST / "style.css", CSS + EXTRA_CSS)
     write(DIST / "fav.js", FAV_JS)
+    write(DIST / "pays.js", PAYS_JS)
     write(DIST / "app.js", APP_JS.replace("__CITIES__", CITIES_JS))
     compact = []
     for it in ITEMS:
