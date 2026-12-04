@@ -523,6 +523,51 @@ def sort_key_rating(it: dict):
     return -(it.get(RATING["key"]) or 0) if RATING else 0
 
 
+CRIT_GROUPES = [("Altitude et randonnée", ["alt_max", "rando_km", "vtt_km"]),
+                ("Lacs et eau", ["lacs_15km", "eau_riv", "eau_baig", "nautique"]),
+                ("Activités et hébergement", ["activites", "hebergements"]),
+                ("Climat", ["temp_ete"])]
+
+
+def crit_boxes(filters: list) -> str:
+    """Critères en encarts pliables, chacun avec son nombre de critères."""
+    par_cle = {f["key"]: f for f in filters}
+    out, vus = "", set()
+    for titre, cles in CRIT_GROUPES + [("Autres critères", [f["key"] for f in filters])]:
+        fs = [par_cle[k] for k in cles if k in par_cle and k not in vus]
+        if not fs:
+            continue
+        vus.update(f["key"] for f in fs)
+        sel = "".join(
+            f'<select data-num="{esc(f["key"])}" aria-label="{esc(f["label"])}">'
+            f'<option value="">{esc(f["label"])}</option>'
+            f'<option value="small">Faible</option><option value="mid">Moyen</option><option value="big">Élevé</option></select>'
+            for f in fs)
+        n = len(fs)
+        out += (f'<details class="side-box fbox" open><summary><h3>{esc(titre)}</h3>'
+                f'<span class="fcount">{n} critère{"s" if n > 1 else ""}</span></summary>{sel}</details>')
+    return out
+
+
+def carte_stations() -> str:
+    """Carte Leaflet de toutes les stations (coordonnées de data/geo.json), chaque point mène à sa fiche."""
+    pins = []
+    for it in ITEMS:
+        g = GEO.get(it["name"]) or {}
+        if g.get("lat") is not None:
+            pins.append([it["name"], g["lat"], g["lon"], item_url(it), it.get("pays") or ""])
+    return ('<div class="panel carte"><h2>Carte des stations</h2>'
+            '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">'
+            '<div id="carte-map" style="height:420px;border-radius:18px;overflow:hidden"></div>'
+            '<p class="notice">Touchez un point pour ouvrir la fiche. Fond de carte © OpenStreetMap.</p></div>'
+            '<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>'
+            '<script>(function(){var P=' + json.dumps(pins, ensure_ascii=False) + ';'
+            'var m=L.map("carte-map",{scrollWheelZoom:false}).setView([45.5,6.5],5);'
+            'L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:12,attribution:"© OpenStreetMap"}).addTo(m);'
+            'P.forEach(function(p){L.circleMarker([p[1],p[2]],{radius:7,color:"#1b4332",fillColor:"#52b788",fillOpacity:.9,weight:2})'
+            '.bindTooltip(p[0]).on("click",function(){location.href=p[3]}).addTo(m)});})();</script>')
+
+
 def build_home() -> None:
     top = sorted(ITEMS, key=lambda it: (sort_key_rating(it), it["name"]))[: CFG.get("home", {}).get("top_n", 12)]
     groups = sorted({it.get(GROUP_KEY) for it in ITEMS if GROUP_KEY and it.get(GROUP_KEY)})
@@ -562,7 +607,7 @@ def build_home() -> None:
 {ROUTE_BOX}
 <div class="side-box"><h3>Trier par</h3><select id="sort" aria-label="Trier">{sort_opts}</select></div>
 <div class="side-box"><h3>Domaine</h3><select id="grp" aria-label="{esc(VOC['group_label'])}"><option value="">{esc(VOC['group_label'])} : tous</option>{group_opts}</select></div>
-<div class="side-box"><h3>Critères</h3>{num_html}</div>
+{crit_boxes(num_filters)}
 <button class="reset" id="reset" type="button">Réinitialiser les filtres</button>
 {ad_box("home")}
 </aside>
@@ -571,6 +616,7 @@ def build_home() -> None:
 <p class="count" id="count"></p>
 <p class="notice">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
 <div class="grid" id="grid">{''.join(card(it) for it in top)}</div>
+{carte_stations()}
 <noscript><p><a href="/tous/">Voir toutes les {esc(VOC['items'])}</a></p></noscript>
 <p><a class="btn alt" href="/tous/">Toutes les {esc(VOC['items'])}</a> <a class="btn alt" href="/duels/">Voir les duels</a></p>
 </section>
@@ -832,6 +878,11 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
+.fbox{padding:0}.fbox summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:14px 16px}
+.fbox summary::-webkit-details-marker{display:none}.fbox summary h3{margin:0}
+.fbox select{margin:0 16px 12px;width:calc(100% - 32px)}
+.fcount{background:#e6f2ea;color:#1b4332;border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600}
+.carte{margin-top:24px}
 .cph{position:relative;margin:-16px -16px 12px;min-height:130px;border-radius:var(--r) var(--r) 0 0;overflow:hidden;background:linear-gradient(135deg,#2d6a4f,#95d5b2)}
 .cph .thumb{margin:0;width:100%;border-radius:0}
 .cph .badge{z-index:2}
@@ -1008,7 +1059,7 @@ def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
 {ROUTE_BOX}
 <div class="side-box"><h3>Trier par</h3><select id="sort" aria-label="Trier">{sort_opts}</select></div>
 <div class="side-box"><h3>Domaine</h3><select id="grp" aria-label="{esc(VOC['group_label'])}"><option value="">{esc(VOC['group_label'])} : tous</option>{group_opts}</select></div>
-<div class="side-box"><h3>Critères</h3>{num_html}</div>
+{crit_boxes([f for f in FIELDS if f.get("filter") and any(it.get(f["key"]) is not None for it in ITEMS)])}
 <button class="reset" id="reset" type="button">Réinitialiser les filtres</button>
 {ad_box(ad_slug)}
 </aside>
