@@ -686,7 +686,7 @@ def build_home() -> None:
 <div class="search">
 <input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off">
 </div>
-<div class="qchips"><button class="qchip" type="button" data-sort="rating">⭐ Notées</button><button class="qchip" type="button" data-sort="rando_km">🥾 Rando</button><button class="qchip" type="button" data-sort="eau_baig">🌊 Lacs</button><button class="qchip" type="button" data-sort="bp_km">🚵 Bike park</button><button class="qchip" type="button" data-sort="alt_max">🏔️ Altitude</button></div>
+<div class="qchips"><button class="qchip" type="button" data-sort="rating"><span class="em">⭐ </span>Notées</button><button class="qchip" type="button" data-sort="rando_km"><span class="em">🥾 </span>Rando</button><button class="qchip" type="button" data-sort="eau_baig"><span class="em">🌊 </span>Lacs</button><button class="qchip" type="button" data-sort="bp_km"><span class="em">🚵 </span>Bike park</button><button class="qchip" type="button" data-sort="alt_max"><span class="em">🏔️ </span>Altitude</button></div>
 </div></section>
 <main><div class="wrap layout">
 <button class="filtre-btn" type="button" onclick="document.querySelector('.side-filtres').classList.toggle('open')">Filtres et tri</button>
@@ -703,7 +703,7 @@ def build_home() -> None:
 <section class="main">
 <h2 class="sect">Les stations à découvrir cet été</h2>
 <p class="count" id="count"></p>
-<p class="notice">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
+<p class="notice info-long">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
 <div class="grid" id="grid">{''.join(card(it) for it in top)}</div>
 <script>document.querySelectorAll('.qchip').forEach(function(b){{b.addEventListener('click',function(){{var s=document.getElementById('sort');if(s){{s.value=b.getAttribute('data-sort');s.dispatchEvent(new Event('change'))}}document.getElementById('grid').scrollIntoView({{behavior:'smooth'}})}})}});</script>
 {carte_stations()}
@@ -1027,7 +1027,7 @@ if(ini||grid.getAttribute('data-all'))go();
 EXTRA_CSS = """
 .hero-img h1,.hero-img h1 *,.hero-img p,.hero-img .hero-stats{color:#fff !important;text-shadow:0 2px 12px rgba(0,0,0,.45)}
 .topicons{margin-left:auto}
-@media (max-width:900px){.qchips{flex-wrap:nowrap;gap:5px;overflow-x:auto;scrollbar-width:none}.qchips::-webkit-scrollbar{display:none}.qchip{flex:1 1 auto;white-space:nowrap;font-size:.74rem;padding:7px 8px;text-align:center}.hero-stats,.hero-img p+p{display:none}.hero-img{padding:26px 0 22px}}
+@media (max-width:900px){.info-long{display:none}.hero-ete p{display:none}.hero-img h1{font-size:1.6rem}.qchip .em{display:none}.qchips{flex-wrap:nowrap;gap:5px;overflow-x:auto;scrollbar-width:none}.qchips::-webkit-scrollbar{display:none}.qchip{flex:1 1 0;min-width:0;white-space:nowrap;font-size:.7rem;padding:7px 4px;text-align:center}.hero-stats,.hero-img p+p{display:none}.hero-img{padding:26px 0 22px}}
 @media (max-width:900px){header.top .mainnav{display:none}header.top .wrap{padding:0 14px}}
 .sideads{display:block}
 .sideads-main{min-width:0}
@@ -1305,7 +1305,7 @@ def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
 </aside>
 <section class="main">
 <p class="count" id="count"></p>
-<p class="notice">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
+<p class="notice info-long">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
 <div class="grid" id="grid" data-all="1"></div>
 </section>
 </div></main>
