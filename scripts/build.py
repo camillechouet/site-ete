@@ -881,6 +881,13 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
+.fbox summary{background:#eef7f1;border-bottom:1px solid #d9eadf}
+.fbox summary h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:.98rem}
+@media (max-width:600px){
+.grid{grid-template-columns:1fr 1fr;gap:9px}
+.card .cov h3{font-size:.92rem}
+.card{border-radius:16px}
+}
 html,body{max-width:100%;overflow-x:hidden}
 img{max-width:100%;height:auto}
 @media (max-width:600px){
@@ -890,7 +897,6 @@ nav a{font-size:.85rem}
 .hero-img h1{font-size:1.85rem;line-height:1.15}
 .hero-img p{font-size:.98rem}
 .hero-stats{font-size:.9rem}
-.grid{grid-template-columns:1fr;gap:14px}
 .card{padding:12px}
 .card .thumb,.cph .thumb{aspect-ratio:4/3}
 .cov{padding:36px 12px 10px}
