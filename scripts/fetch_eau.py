@@ -12,8 +12,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 API = "https://overpass-api.de/api/interpreter"
+MIROIRS = [API, "https://overpass.kumi.systems/api/interpreter", "https://overpass.private.coffee/api/interpreter"]
+CACHE = ROOT / "data" / "eau_cache.json"
 RAYON = 15000  # mètres
-BATCH = 12
+BATCH = 6
 UA = {"User-Agent": "MountainSummer/1.0 (contact.mountainsummer@gmail.com)"}
 
 
@@ -42,14 +44,15 @@ def query(stations):
         parts.append(f'nwr{a}["bathing"];')
     q = "[out:json][timeout:180];(" + "".join(parts) + ");out center tags;"
     body = urllib.parse.urlencode({"data": q}).encode()
-    for attempt in range(4):
+    for attempt in range(6):
+        url = MIROIRS[attempt % len(MIROIRS)]
         try:
-            req = urllib.request.Request(API, data=body, headers=UA)
+            req = urllib.request.Request(url, data=body, headers=UA)
             with urllib.request.urlopen(req, timeout=240) as r:
                 return json.loads(r.read().decode("utf-8")).get("elements", [])
         except (urllib.error.URLError, urllib.error.HTTPError, ValueError) as e:
-            print(f"Overpass : {e} (essai {attempt + 1})", file=sys.stderr)
-            time.sleep(60 * (attempt + 1))
+            print(f"Overpass ({url}) : {e} (essai {attempt + 1})", file=sys.stderr)
+            time.sleep(30 * (attempt + 1))
     raise RuntimeError("Overpass indisponible")
 
 
@@ -70,37 +73,39 @@ def main() -> int:
     geo = load(ROOT / "data" / "geo.json", {})
     old = load(ROOT / "data" / "eau.json", {"stations": {}})
     stations = [(n, (g["lat"], g["lon"])) for n, g in geo.items() if g.get("lat") is not None]
-    res = {}
-    try:
-        for i in range(0, len(stations), BATCH):
-            lot = stations[i:i + BATCH]
+    res = load(CACHE, {})  # reprise : les stations déjà traitées (y compris lors d'un passage précédent) sont gardées
+    a_faire = [x for x in stations if x[0] not in res]
+    for i in range(0, len(a_faire), BATCH):
+        lot = a_faire[i:i + BATCH]
+        try:
             els = query(lot)
-            for name, (la, lo) in lot:
-                seen, items = set(), []
-                for el in els:
-                    c = el.get("center") or {"lat": el.get("lat"), "lon": el.get("lon")}
-                    if c.get("lat") is None:
-                        continue
-                    d = km(la, lo, c["lat"], c["lon"])
-                    if d > RAYON / 1000:
-                        continue
-                    nom, kind, baig = classer(el)
-                    if not nom or nom in seen:
-                        continue
-                    seen.add(nom)
-                    items.append({"nom": nom, "type": kind, "baignade": baig, "km": round(d, 1)})
-                items.sort(key=lambda x: x["km"])
-                res[name] = {"items": items[:8], "lacs": sum(x["type"] == "lac" for x in items),
-                             "rivieres": sum(x["type"] == "rivière" for x in items),
-                             "baignade": sum(x["baignade"] for x in items)}
-            print(f"{min(i + BATCH, len(stations))}/{len(stations)}", file=sys.stderr)
-            time.sleep(10)
-    except RuntimeError as e:
-        print(f"Échec : {e}. Ancien fichier conservé.", file=sys.stderr)
-        return 1
+        except RuntimeError as e:
+            print(f"Lot ignoré (reprise au prochain passage) : {e}", file=sys.stderr)
+            continue
+        for name, (la, lo) in lot:
+            seen, items = set(), []
+            for el in els:
+                c = el.get("center") or {"lat": el.get("lat"), "lon": el.get("lon")}
+                if c.get("lat") is None:
+                    continue
+                d = km(la, lo, c["lat"], c["lon"])
+                if d > RAYON / 1000:
+                    continue
+                nom, kind, baig = classer(el)
+                if not nom or nom in seen:
+                    continue
+                seen.add(nom)
+                items.append({"nom": nom, "type": kind, "baignade": baig, "km": round(d, 1)})
+            items.sort(key=lambda x: x["km"])
+            res[name] = {"items": items[:8], "lacs": sum(x["type"] == "lac" for x in items),
+                         "rivieres": sum(x["type"] == "rivière" for x in items),
+                         "baignade": sum(x["baignade"] for x in items)}
+        CACHE.write_text(json.dumps(res, ensure_ascii=False), encoding="utf-8")
+        print(f"{len(res)}/{len(stations)}", file=sys.stderr)
+        time.sleep(10)
     if len(res) < 0.8 * len(stations):
-        print("Trop peu de stations : ancien fichier conservé.", file=sys.stderr)
-        return 1
+        print(f"Encore {len(res)}/{len(stations)} : fichier public non mis à jour, la reprise continuera.", file=sys.stderr)
+        return 0
     out = {"updated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "stations": res}
     (ROOT / "data" / "eau.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"OK : {len(res)} stations", file=sys.stderr)

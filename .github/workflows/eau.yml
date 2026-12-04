@@ -24,8 +24,9 @@ jobs:
       - name: Récupérer les points d'eau
         run: python3 scripts/fetch_eau.py
       - name: Enregistrer
+        if: always()
         run: |
           git config user.name "eau-auto"
           git config user.email "eau-auto@users.noreply.github.com"
-          git add data/eau.json
+          for f in data/eau.json data/eau_cache.json; do [ -f "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then echo "Rien de nouveau"; else git commit -m "Points d'eau : mise à jour hebdomadaire" && git pull --rebase -X theirs && git push; fi

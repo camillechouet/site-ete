@@ -13,13 +13,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ELEV = "https://api.open-meteo.com/v1/elevation"
 OVERPASS = "https://overpass-api.de/api/interpreter"
+MIROIRS = [OVERPASS, "https://overpass.kumi.systems/api/interpreter", "https://overpass.private.coffee/api/interpreter"]
+CACHE = ROOT / "data" / "remontees_cache.json"
 UA = {"User-Agent": "MountainSummer/1.0 (contact.mountainsummer@gmail.com)"}
 RAYON = 10000
 BATCH_ELEV = 100
-BATCH_OSM = 12
+BATCH_OSM = 6
 
 
-def load(p, default):
+def load(p, default):  # noqa
     try:
         return json.loads(Path(p).read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -61,21 +63,27 @@ def remontees_lot(lot):
              for _, (la, lo) in lot]
     q = "[out:json][timeout:180];(" + "".join(parts) + ");out center tags;"
     body = urllib.parse.urlencode({"data": q}).encode()
-    for attempt in range(4):
+    for attempt in range(6):
+        url = MIROIRS[attempt % len(MIROIRS)]
         try:
-            with urllib.request.urlopen(urllib.request.Request(OVERPASS, data=body, headers=UA), timeout=240) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, data=body, headers=UA), timeout=240) as r:
                 return json.loads(r.read().decode("utf-8")).get("elements", [])
         except (urllib.error.URLError, urllib.error.HTTPError, ValueError) as e:
-            print(f"Overpass : {e} (essai {attempt + 1})", file=sys.stderr)
-            time.sleep(60 * (attempt + 1))
+            print(f"Overpass ({url}) : {e} (essai {attempt + 1})", file=sys.stderr)
+            time.sleep(30 * (attempt + 1))
     raise RuntimeError("Overpass indisponible")
 
 
 def remontees(stations):
-    res = {}
-    for i in range(0, len(stations), BATCH_OSM):
-        lot = stations[i:i + BATCH_OSM]
-        els = remontees_lot(lot)
+    res = load(CACHE, {})  # reprise entre deux passages
+    a_faire = [x for x in stations if x[0] not in res]
+    for i in range(0, len(a_faire), BATCH_OSM):
+        lot = a_faire[i:i + BATCH_OSM]
+        try:
+            els = remontees_lot(lot)
+        except RuntimeError as e:
+            print(f"Lot ignoré (reprise au prochain passage) : {e}", file=sys.stderr)
+            continue
         for name, (la, lo) in lot:
             vus, noms = set(), []
             for el in els:
@@ -90,6 +98,7 @@ def remontees(stations):
                 if t.get("name"):
                     noms.append(t["name"])
             res[name] = {"n": len(vus), "noms": noms[:8]}
+        CACHE.write_text(json.dumps(res, ensure_ascii=False), encoding="utf-8")
         time.sleep(10)
     return res
 
