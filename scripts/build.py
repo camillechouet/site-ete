@@ -445,6 +445,28 @@ def similar(it: dict, n: int = 4) -> list[dict]:
 
 # ── Pages ────────────────────────────────────────────────────────────────────
 
+EAU = load_json(ROOT / "data" / "eau.json", {"stations": {}})["stations"]
+EAU_LABEL = {"lac": "Lac", "rivière": "Rivière", "baignade": "Zone de baignade"}
+
+
+def eau_html(it: dict) -> str:
+    """Section « Eau et baignade » de la fiche : ce que c'est et si l'on peut se baigner."""
+    e = EAU.get(it["name"])
+    if not e or not e.get("items"):
+        return ""
+    if e.get("baignade"):
+        verdict = "Baignade possible : au moins une zone de baignade est signalée à moins de 15 km."
+    else:
+        verdict = ("Baignade : aucune zone de baignade signalée à moins de 15 km. "
+                   "Un lac ou une rivière peut être baignable sans être signalé : renseignez-vous sur place.")
+    lignes = "".join(
+        f"<li><b>{esc(x['nom'])}</b> · {esc(EAU_LABEL.get(x['type'], x['type']))} · {str(x['km']).replace('.', ',')} km"
+        f"{' · baignade signalée' if x['baignade'] else ''}</li>" for x in e["items"])
+    return (f'<div class="panel"><h2>Eau et baignade</h2><p>{esc(verdict)}</p>'
+            f'<ul class="pts">{lignes}</ul>'
+            f'<p class="notice">Source : OpenStreetMap (© contributeurs, ODbL). Lacs, rivières et zones de baignade signalés à moins de 15 km.</p></div>')
+
+
 def build_item(it: dict) -> None:
     path = item_url(it)
     tiles = "".join(f'<div class="tile"><span>{esc(f["label"])}</span><b>{esc(fmt_field(f, it.get(f["key"])))}</b></div>'
@@ -472,6 +494,7 @@ def build_item(it: dict) -> None:
 {('<img class="hero-photo" src="' + item_photo(it) + '" alt="' + esc(it['name']) + ' en été" width="1200" height="675">') if item_photo(it) else (('<div class="hero-wrap"><img class="hero-photo" src="' + secours_photo(it) + '" alt="Paysage de montagne en été (photo d&#39;illustration)" width="1200" height="675">' + illu + '</div>') if secours_photo(it) else '')}
 <div class="tiles">{tiles}</div>
 {pts_html}
+{eau_html(it)}
 {('<div class="panel"><h2>Présentation</h2><p>' + esc(desc) + '</p></div>') if desc else ''}
 <h2 class="sect">{esc(VOC['items'].capitalize())} similaires</h2>
 <div class="grid">{sims}</div>
