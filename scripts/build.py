@@ -89,6 +89,12 @@ def load_items() -> list[dict]:
         n = (dt.get(it["name"]) or {}).get("activites")
         if n is not None:
             it["activites"] = max(int(it.get("activites") or 0), n)
+    eau = load_json(ROOT / "data" / "eau.json", {"stations": {}})["stations"]
+    for it in items:  # points d'eau à 15 km : rivières et zones de baignade (data/eau.json)
+        e = eau.get(it["name"])
+        if e:
+            it["eau_riv"] = e.get("rivieres", 0)
+            it["eau_baig"] = e.get("baignade", 0)
     seen: dict[str, int] = {}
     for it in items:
         base = slugify(it["name"])

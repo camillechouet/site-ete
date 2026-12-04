@@ -70,6 +70,24 @@
       "better": "high"
     },
     {
+      "key": "eau_riv",
+      "label": "Rivières à moins de 15 km",
+      "unit": "",
+      "type": "number",
+      "filter": true,
+      "card": false,
+      "better": "high"
+    },
+    {
+      "key": "eau_baig",
+      "label": "Zones de baignade à moins de 15 km",
+      "unit": "",
+      "type": "number",
+      "filter": true,
+      "card": false,
+      "better": "high"
+    },
+    {
       "key": "vtt_km",
       "label": "VTT (itinéraires et bike park)",
       "unit": "km",

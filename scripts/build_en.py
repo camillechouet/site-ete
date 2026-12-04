@@ -16,6 +16,8 @@ KEEP_FR = ("/duels", "/articles")
 DOMAIN = "https://mountainsummer.fr"
 
 PHRASES = [
+    ("Rivières à moins de 15 km", "Rivers within 15 km"),
+    ("Zones de baignade à moins de 15 km", "Swimming areas within 15 km"),
     ("Eau et baignade", "Water and swimming"),
     ("Baignade possible : au moins une zone de baignade est signalée à moins de 15 km.", "Swimming possible: at least one swimming area is listed within 15 km."),
     ("Baignade : aucune zone de baignade signalée à moins de 15 km. ", "Swimming: no swimming area listed within 15 km. "),
