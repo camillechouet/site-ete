@@ -1,0 +1,46 @@
+name: Contrôle du site en ligne
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"     # chaque lundi matin
+  workflow_run:               # et après chaque mise en ligne du site
+    workflows: ["Construire et publier le site"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Contrôler les pages en ligne
+        id: controle
+        continue-on-error: true
+        run: python3 scripts/check_live.py | tee resultat.txt
+      - name: Signaler un problème (une seule fois)
+        if: steps.controle.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh issue list --state open --label controle-site --json number --jq '.[0].number' | grep -q .; then
+            echo "Un signalement est déjà ouvert."
+          else
+            gh label create controle-site --color B60205 2>/dev/null || true
+            gh issue create --title "Contrôle du site : problème détecté" --label controle-site --body-file resultat.txt
+          fi
+      - name: Fermer le signalement si tout est revenu
+        if: steps.controle.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for n in $(gh issue list --state open --label controle-site --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "Tout est revenu à la normale."
+          done
