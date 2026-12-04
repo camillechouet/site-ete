@@ -974,8 +974,8 @@ def build_meteo() -> None:
         days = "".join(
             f'<span class="dday"><b>{esc(d["d"][8:10])}/{esc(d["d"][5:7])}</b>{wmo(d.get("code"))[0]}'
             f'<em>{round(d["max"])}°</em> <small>{round(d["min"])}°</small></span>'
-            for d in m.get("days", []) if d.get("max") is not None and d.get("min") is not None)
-        rows.append(f'<a class="mrow" data-pays="{esc(it.get("pays", ""))}" data-name="{esc(it["name"].lower())}" href="{item_url(it)}">'
+            for d in m.get("days", [])[:5] if d.get("max") is not None and d.get("min") is not None)
+        rows.append(f'<a class="mrow" data-slug="{esc(it["slug"])}" data-pays="{esc(it.get("pays", ""))}" data-name="{esc(it["name"].lower())}" href="{item_url(it)}">'
                     f'<div class="mhead"><span class="mname">{esc(it["name"])}</span><span class="mnow" title="{esc(lab)}">{ic} <b>{t}</b></span></div>'
                     f'<div class="mdays">{days}</div></a>')
     updated = esc(data.get("updated", ""))
@@ -986,20 +986,15 @@ def build_meteo() -> None:
         listing = ""
         notice = '<p class="notice">Les prévisions arrivent bientôt : la première mise à jour automatique est en cours.</p>'
     body = (f'<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.12),rgba(18,58,42,.42)),url(/img/hero-ete.jpg)"><div class="wrap">'
-            '<h1>Météo des stations cet été</h1><p>La température du jour et les 7 prochains jours, station par station.</p>'
+            '<h1>Météo de mes favoris</h1><p>La température du jour et les 5 prochains jours.</p>'
             '<div class="search"><input id="q" type="search" placeholder="Rechercher une station…" aria-label="Rechercher" autocomplete="off"></div>'
             '</div></section>'
             '<main><div class="wrap layout"><aside class="side">'
             f'<div class="side-box"><h3>Pays</h3><div class="pays-btns">{pays_btns}</div></div>'
             '<button class="reset" id="reset" type="button">Réinitialiser les filtres</button>'
             '</aside><section class="main"><h2 class="sect">Prévisions par station</h2>'
-            f'<p class="count" id="count"></p>{notice}<div class="mlist" id="mlist">{listing}</div></section></div></main>'
-            '<script>(function(){var q=document.getElementById("q"),rows=[].slice.call(document.querySelectorAll(".mrow")),btns=[].slice.call(document.querySelectorAll(".pbtn")),c=document.getElementById("count"),pays="";'
-            'function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}'
-            'function go(){var t=norm(q.value),n=0;rows.forEach(function(r){var ok=(!pays||r.getAttribute("data-pays")===pays)&&(!t||norm(r.getAttribute("data-name")).indexOf(t)>=0);r.style.display=ok?"":"none";if(ok)n++});c.textContent=n+" station"+(n>1?"s":"")}'
-            'btns.forEach(function(b){b.addEventListener("click",function(){pays=pays===b.getAttribute("data-pays")?"":b.getAttribute("data-pays");btns.forEach(function(x){x.classList.toggle("on",x.getAttribute("data-pays")===pays)});go()})});'
-            'document.getElementById("reset").addEventListener("click",function(){pays="";q.value="";btns.forEach(function(x){x.classList.remove("on")});go()});'
-            'q.addEventListener("input",go);go()})();</script>')
+            f'<p class="count" id="count"></p>{notice}<div class="panel" id="vide"><p>Aucune station en favori. Touchez ♡ sur une fiche pour la retrouver ici.</p><p><a class="btn alt" href="/tous/">Voir les stations</a></p></div><div class="mlist" id="mlist">{listing}</div></section></div></main>'
+            '<script>(function(){var q=document.getElementById("q"),list=document.getElementById("mlist"),rows=[].slice.call(document.querySelectorAll(".mrow")),btns=[].slice.call(document.querySelectorAll(".pbtn")),c=document.getElementById("count"),vide=document.getElementById("vide"),pays="";var favs=[];try{favs=JSON.parse(localStorage.getItem("ms-fav")||"[]")}catch(e){}function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}favs.forEach(function(s){rows.forEach(function(r){if(r.getAttribute("data-slug")===s)list.appendChild(r)})});function go(){var t=norm(q.value),n=0;rows.forEach(function(r){var ok=favs.indexOf(r.getAttribute("data-slug"))>=0&&(!pays||r.getAttribute("data-pays")===pays)&&(!t||norm(r.getAttribute("data-name")).indexOf(t)>=0);r.style.display=ok?"":"none";if(ok)n++});vide.style.display=favs.length?"none":"";c.textContent=favs.length?n+" station"+(n>1?"s":"")+" en favori":""}btns.forEach(function(b){b.addEventListener("click",function(){pays=pays===b.getAttribute("data-pays")?"":b.getAttribute("data-pays");btns.forEach(function(x){x.classList.toggle("on",x.getAttribute("data-pays")===pays)});go()})});document.getElementById("reset").addEventListener("click",function(){pays="";q.value="";btns.forEach(function(x){x.classList.remove("on")});go()});q.addEventListener("input",go);go()})();</script>')
     write(DIST / "meteo" / "index.html", page(f"Météo des stations | {SITE['name']}", body, "/meteo/", "Météo et prévisions à 7 jours pour chaque station de montagne en été."))
 
 
@@ -1217,6 +1212,7 @@ footer a{color:#fff;opacity:.9}footer a:hover{opacity:1}
 .fiche-layout .main{min-width:0}.btn.full{display:block;text-align:center;margin:8px 0}
 .panel{background:#fff;border:1px solid #d9eadf;border-radius:14px;padding:18px;margin:16px 0}
 @media (max-width:900px){.sfbn{display:flex;position:fixed;left:0;right:0;bottom:0;height:auto;padding:8px 6px max(8px,env(safe-area-inset-bottom));background:#fff;border-top:1px solid #d9eadf;z-index:45;box-shadow:0 -6px 18px rgba(18,58,42,.10);align-items:flex-end;justify-content:space-around}.sfbn a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 2px;border-radius:14px;color:#2f4a3c;text-decoration:none;font-size:.72rem;font-weight:600;line-height:1.1;margin:0 2px;background:none}.sfbn a .ic{font-size:1.35rem;line-height:1}.sfbn a.on{background:#2d6a4f;color:#fff}.sfbn a.main{padding:0;margin:0 2px}.sfbn a.main .ic{width:58px;height:58px;border-radius:50%;background:#2d6a4f;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-top:-26px;box-shadow:0 6px 16px rgba(18,58,42,.35);border:4px solid #fff;box-sizing:border-box}.sfbn a.main span:last-child{color:#1b4332;margin-top:2px}.sfbn a.main.on span:last-child{color:#1b4332}.sfbn a.main.on .ic{background:#1b4332}}
+.mdays{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.dday{font-size:.72rem;text-align:center;min-width:0}.dday b,.dday small{display:block}.dday em{font-style:normal;font-weight:700;display:block}@media (max-width:600px){.dday{font-size:.66rem}.dday em{font-size:.78rem}}
 """
 
 FAV_JS = r"""(function(){
