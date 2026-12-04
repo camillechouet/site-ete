@@ -350,10 +350,20 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <nav class="mainnav"><a href="/recherche/">Recherche</a><a href="/articles/">Actus &amp; bons plans</a><a href="/hebergement/">Hébergement</a><a href="/meteo/">Météo</a><a href="/favoris/">Favoris <span class="cnt" id="fav-cnt"></span></a><a href="/comparer/">Comparer</a></nav>
 </div></header>
 {body}
-<footer><div class="wrap">
-<a href="/mentions-legales/">Mentions légales</a><a href="/tous/">Toutes les {esc(VOC['items'])}</a><a href="/comparer/">Comparer</a><a href="/recherche/">Recherche</a><a href="/favoris/">Favoris</a><a href="/duels/">Duels</a>
-<p class="notice">{esc(CFG.get('legal', {}).get('affiliate_notice', ''))}</p>
-<p class="notice">{esc(CFG.get('legal', {}).get('data_notice', ''))}</p>
+<footer style="background:#1b4332;color:rgba(255,255,255,.75);padding:44px 24px 28px;margin-top:60px"><div style="max-width:900px;margin:0 auto">
+<div style="display:flex;align-items:center;gap:12px;margin-bottom:24px;justify-content:center">
+<div style="background:rgba(255,255,255,.14);border-radius:10px;width:40px;height:40px;display:flex;align-items:center;justify-content:center"><img src="/logo-pin.png" alt="" width="24" height="28" style="display:block"></div>
+<div><div style="font-family:'DM Serif Display',serif;font-size:1.3rem;color:white">{esc(SITE['name'])}</div>
+<div style="font-size:.7rem;color:rgba(255,255,255,.45);margin-top:1px">Le guide des stations de montagne en été</div></div></div>
+<div style="display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-bottom:22px;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.1)">
+<div style="text-align:center"><div style="font-family:'DM Serif Display',serif;font-size:1.5rem;color:white">{len(ITEMS)}</div><div style="font-size:.66rem;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.05em">Stations</div></div>
+<div style="text-align:center"><div style="font-family:'DM Serif Display',serif;font-size:1.5rem;color:white">{len({it.get('pays') for it in ITEMS if it.get('pays')})}</div><div style="font-size:.66rem;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.05em">Pays</div></div>
+<div style="text-align:center"><div style="font-family:'DM Serif Display',serif;font-size:1.5rem;color:white">Chaque jour</div><div style="font-size:.66rem;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.05em">Météo</div></div>
+<div style="text-align:center"><div style="font-family:'DM Serif Display',serif;font-size:1.5rem;color:white">100%</div><div style="font-size:.66rem;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.05em">Gratuit</div></div></div>
+<div style="display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-bottom:16px;font-size:.82rem">
+<a href="/" style="color:rgba(255,255,255,.55);text-decoration:none">Accueil</a><a href="/tous/" style="color:rgba(255,255,255,.55);text-decoration:none">Toutes les {esc(VOC['items'])}</a><a href="/comparer/" style="color:rgba(255,255,255,.55);text-decoration:none">Comparateur</a><a href="/meteo/" style="color:rgba(255,255,255,.55);text-decoration:none">Météo</a><a href="/hebergement/" style="color:rgba(255,255,255,.55);text-decoration:none">Hébergements</a><a href="/articles/" style="color:rgba(255,255,255,.55);text-decoration:none">Actus &amp; bons plans</a><a href="/duels/" style="color:rgba(255,255,255,.55);text-decoration:none">Duels</a><a href="/favoris/" style="color:rgba(255,255,255,.55);text-decoration:none">Mes favoris</a><a href="/contact/" style="color:rgba(255,255,255,.55);text-decoration:none">Contact</a><a href="/mentions-legales/" style="color:rgba(255,255,255,.55);text-decoration:none">Mentions légales</a></div>
+<p class="notice" style="color:rgba(255,255,255,.5);text-align:center">{esc(CFG.get('legal', {}).get('affiliate_notice', ''))}</p>
+<p class="notice" style="color:rgba(255,255,255,.5);text-align:center">{esc(CFG.get('legal', {}).get('data_notice', ''))}</p>
 </div></footer>
 <script src="/fav.js" defer></script>
 <script>document.addEventListener("DOMContentLoaded",function(){{try{{var n=JSON.parse(localStorage.getItem("ms-fav")||"[]").length;var e=document.getElementById("fav-cnt");if(e&&n)e.textContent="("+n+")"}}catch(x){{}}}});</script>
