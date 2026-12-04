@@ -16,6 +16,8 @@ KEEP_FR = ("/duels", "/articles")
 DOMAIN = "https://mountainsummer.fr"
 
 PHRASES = [
+    ("Filtres et tri", "Filters and sort"),
+    ("Voir les stations", "See resorts"),
     ("Carte des stations", "Resort map"),
     ("Touchez un point pour ouvrir la fiche. Fond de carte © OpenStreetMap.", "Tap a dot to open the page. Map background © OpenStreetMap."),
     ("Altitude et randonnée", "Altitude and hiking"),

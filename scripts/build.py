@@ -602,7 +602,9 @@ def build_home() -> None:
 </div>
 </div></section>
 <main><div class="wrap layout">
-<aside class="side">
+<button class="filtre-btn" type="button" onclick="document.querySelector('.side-filtres').classList.toggle('open')">Filtres et tri</button>
+<aside class="side side-filtres">
+<button class="filtre-close" type="button" onclick="document.querySelector('.side-filtres').classList.remove('open')">Voir les stations</button>
 <div class="side-box"><h3>Pays</h3><div class="pays-btns">{pays_btns}</div></div>
 {ROUTE_BOX}
 <div class="side-box"><h3>Trier par</h3><select id="sort" aria-label="Trier">{sort_opts}</select></div>
@@ -615,6 +617,7 @@ def build_home() -> None:
 <h2 class="sect">Les stations à découvrir cet été</h2>
 <p class="count" id="count"></p>
 <p class="notice">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
+<div class="pays-row">{pays_btns}</div>
 <div class="grid" id="grid">{''.join(card(it) for it in top)}</div>
 {carte_stations()}
 <noscript><p><a href="/tous/">Voir toutes les {esc(VOC['items'])}</a></p></noscript>
@@ -878,6 +881,15 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
+.filtre-btn,.filtre-close{display:none}
+.pays-row{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none}
+.pays-row::-webkit-scrollbar{display:none}.pays-row .pbtn{flex:0 0 auto;white-space:nowrap}
+@media (max-width:900px){
+.filtre-btn{display:block;position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:40;background:#1b4332;color:#fff;border:0;border-radius:99px;padding:12px 22px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer}
+.side-filtres{display:none;position:fixed;left:0;right:0;bottom:0;top:auto;max-height:82vh;overflow:auto;background:#f4faf6;z-index:50;border-radius:18px 18px 0 0;padding:14px;box-shadow:0 -10px 30px rgba(0,0,0,.25)}
+.side-filtres.open{display:block}
+.filtre-close{display:block;width:100%;margin-bottom:12px;background:#1b4332;color:#fff;border:0;border-radius:99px;padding:12px;font-weight:700;cursor:pointer}
+}
 .fbox{padding:0}.fbox summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:14px 16px}
 .fbox summary::-webkit-details-marker{display:none}.fbox summary h3{margin:0}
 .fbox select{margin:0 16px 12px;width:calc(100% - 32px)}
@@ -1054,7 +1066,9 @@ def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
 <div class="search"><input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off"></div>
 </div></section>
 <main><div class="wrap layout">
-<aside class="side">
+<button class="filtre-btn" type="button" onclick="document.querySelector('.side-filtres').classList.toggle('open')">Filtres et tri</button>
+<aside class="side side-filtres">
+<button class="filtre-close" type="button" onclick="document.querySelector('.side-filtres').classList.remove('open')">Voir les stations</button>
 <div class="side-box"><h3>Pays</h3><div class="pays-btns">{pays_btns}</div></div>
 {ROUTE_BOX}
 <div class="side-box"><h3>Trier par</h3><select id="sort" aria-label="Trier">{sort_opts}</select></div>
