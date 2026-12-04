@@ -366,7 +366,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <p class="notice" style="color:rgba(255,255,255,.5);text-align:center">{esc(CFG.get('legal', {}).get('affiliate_notice', ''))}</p>
 <p class="notice" style="color:rgba(255,255,255,.5);text-align:center">{esc(CFG.get('legal', {}).get('data_notice', ''))}</p>
 </div></footer>
-<nav class="sfbn" aria-label="Navigation principale"><a href="/">Accueil</a><a href="/tous/">Stations</a><a href="/meteo/">Météo</a><a href="/comparer/">Comparer</a><a href="/favoris/">Favoris</a></nav>
+<nav class="sfbn" aria-label="Navigation principale"><a href="/recherche/">Recherche</a><a href="/articles/">Actu et bons plans</a><a href="/meteo/">Météo</a><a href="/hebergement/">Hébergement</a></nav>
 <script src="/fav.js" defer></script>
 <script>document.addEventListener("DOMContentLoaded",function(){{try{{var n=JSON.parse(localStorage.getItem("ms-fav")||"[]").length;var e=document.getElementById("fav-cnt");if(e&&n)e.textContent="("+n+")";var e2=document.getElementById("fav-cnt2");if(e2&&n)e2.textContent=n}}catch(x){{}}}});</script>
 <script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script>
@@ -1025,6 +1025,7 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
+@media (max-width:900px){header.top .mainnav{display:none}header.top .wrap{padding:0 14px}}
 .sideads{display:block}
 .sideads-main{min-width:0}
 .ad-col{display:none}
