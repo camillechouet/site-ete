@@ -16,6 +16,8 @@ KEEP_FR = ("/duels", "/articles")
 DOMAIN = "https://mountainsummer.fr"
 
 PHRASES = [
+    ("Altitude du village (minimum)", "Village altitude (minimum)"),
+    ("Remontées mécaniques à 10 km", "Ski lifts within 10 km"),
     ("Filtres et tri", "Filters and sort"),
     ("Voir les stations", "See resorts"),
     ("Carte des stations", "Resort map"),

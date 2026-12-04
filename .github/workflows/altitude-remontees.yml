@@ -1,0 +1,31 @@
+name: Altitudes et remontées mécaniques
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 4 1 * *"   # le 1er de chaque mois
+
+permissions:
+  contents: write
+
+concurrency:
+  group: altitude-remontees
+  cancel-in-progress: true
+
+jobs:
+  donnees:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Récupérer altitudes et remontées
+        run: python3 scripts/fetch_altitude_remontees.py
+      - name: Enregistrer
+        run: |
+          git config user.name "donnees-auto"
+          git config user.email "donnees-auto@users.noreply.github.com"
+          git add data/altitude.json data/remontees.json
+          if git diff --cached --quiet; then echo "Rien de nouveau"; else git commit -m "Altitudes et remontées : mise à jour mensuelle" && git pull --rebase -X theirs && git push; fi

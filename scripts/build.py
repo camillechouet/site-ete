@@ -89,6 +89,13 @@ def load_items() -> list[dict]:
         n = (dt.get(it["name"]) or {}).get("activites")
         if n is not None:
             it["activites"] = max(int(it.get("activites") or 0), n)
+    alt = load_json(ROOT / "data" / "altitude.json", {})
+    rem = load_json(ROOT / "data" / "remontees.json", {"stations": {}})["stations"]
+    for it in items:  # altitude du village et remontées mécaniques (data/altitude.json, data/remontees.json)
+        if it["name"] in alt:
+            it["alt_min"] = alt[it["name"]]
+        if it["name"] in rem:
+            it["remontees"] = rem[it["name"]].get("n", 0)
     eau = load_json(ROOT / "data" / "eau.json", {"stations": {}})["stations"]
     for it in items:  # points d'eau à 15 km : rivières et zones de baignade (data/eau.json)
         e = eau.get(it["name"])
