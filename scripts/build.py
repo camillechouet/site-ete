@@ -431,21 +431,18 @@ def secours_photo(it: dict) -> str:
     return f"/img/secours/{files[k]}"
 
 
-CARTE_CHIP = {
-    "alt_max": ("⛰️", ""), "rando_km": ("🥾", ""), "lacs_15km": ("🌊", "lacs"),
-    "bp_km": ("🚵", "de bike park"), "eau_baig": ("🏊", "zones de baignade"), "eau_riv": ("🏞️", "rivières"),
-    "act_tyro": ("🎢", "tyroliennes"), "act_luge": ("🛷", "luges d'été"), "act_parapente": ("🪂", "parapentes"),
-    "act_via": ("🧗", "via ferrata"), "remontees": ("🚠", "remontées"),
+CARTE_PRESENCE = {
+    "bp_km": ("🚵", "Bike park"), "eau_baig": ("🏊", "Baignade"), "eau_riv": ("🏞️", "Rivières"),
+    "act_tyro": ("🎢", "Tyrolienne"), "act_luge": ("🛷", "Luge d'été"), "act_parapente": ("🪂", "Parapente"),
+    "act_via": ("🧗", "Via ferrata"), "remontees": ("🚠", "Remontées"),
 }
 
 
 def chip_texte(f: dict, v) -> str:
-    """Texte d'une puce de carte : valeur seule pour les critères de base, avec émoji et nom pour les activités."""
-    if f["key"] in CARTE_CHIP and CARTE_CHIP[f["key"]][1]:
-        ic, nom = CARTE_CHIP[f["key"]]
-        if f.get("unit") == "km":
-            return f"{ic} {fmt_num(v)} km {nom}"
-        return f"{ic} {fmt_num(v)} {nom}"
+    """Puce de carte : pour les activités, seulement leur présence (émoji + nom) ; sinon la valeur formatée."""
+    if f["key"] in CARTE_PRESENCE:
+        ic, nom = CARTE_PRESENCE[f["key"]]
+        return f"{ic} {nom}"
     return fmt_field(f, v)
 
 
@@ -1131,7 +1128,7 @@ nav a{font-size:.85rem}
 .pays-row{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none}
 .pays-row::-webkit-scrollbar{display:none}.pays-row .pbtn{flex:0 0 auto;white-space:nowrap}
 @media (max-width:900px){
-.filtre-btn{display:block;position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:40;background:#1b4332;color:#fff;border:0;border-radius:99px;padding:12px 22px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer}
+.filtre-btn{display:block;position:fixed;left:50%;transform:translateX(-50%);bottom:92px;z-index:46;background:#1b4332;color:#fff;border:0;border-radius:99px;padding:12px 22px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer}
 .side-filtres{display:none;position:fixed;left:0;right:0;bottom:0;top:auto;max-height:82vh;overflow:auto;background:#f4faf6;z-index:50;border-radius:18px 18px 0 0;padding:14px;box-shadow:0 -10px 30px rgba(0,0,0,.25)}
 .side-filtres.open{display:block}
 .filtre-close{display:block;width:100%;margin-bottom:12px;background:#1b4332;color:#fff;border:0;border-radius:99px;padding:12px;font-weight:700;cursor:pointer}
