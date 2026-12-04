@@ -398,7 +398,7 @@ def rating_badge(it: dict) -> str:
 
 
 def sub_line(it: dict) -> str:
-    parts = [it.get(k) for k in (REGION_KEY, GROUP_KEY) if k and it.get(k)]
+    parts = [it.get(k) for k in (REGION_KEY,) if k and it.get(k)]
     out: list[str] = []
     for p in parts:
         if not any(p in o or o in p for o in out):
@@ -443,22 +443,23 @@ def cj_url(template: str, target: str, slug: str) -> str:
 
 
 def ad_box(slug: str = "home", name: str = "") -> str:
-    """Encart « Où dormir » : mêmes partenaires que SnowFinder (Booking, Expedia, Airbnb, Club Med).
-    Booking et Expedia sont des liens d'affiliation CJ ; Airbnb et Club Med sont des liens simples."""
+    """Encarts « Bon plan » façon SnowFinder : photo, badge, bouton doré. Booking et Expedia sont des liens CJ d'affiliation."""
     q = quote(name) if name else ""
     booking = "https://www.booking.com/searchresults.fr.html?ss=" + (q or "France")
     expedia = "https://www.expedia.fr/go/hotel/search/Destination/?CityName=" + (q or "France")
     b = cj_url("https://www.tkqlhce.com/click-101709262-15734710?sid=ms-{slug}&url={target}", booking, slug)
     e = cj_url("https://www.jdoqocy.com/click-101709262-13904689?sid=ms-{slug}&url={target}", expedia, slug)
     air = "https://www.airbnb.fr/s/" + (q or "Alpes") + "/homes"
-    offres = [(b, "🏨", "Booking.com", "Hôtels & appartements", "sponsored nofollow noopener"),
-              (e, "✈️", "Expedia", "Séjours & hôtels", "sponsored nofollow noopener"),
-              (air, "🏡", "Airbnb", "Chalets & logements", "nofollow noopener"),
-              ("https://www.clubmed.fr/", "🌴", "Club Med", "Séjours tout compris", "nofollow noopener")]
-    liens = "".join(f'<a class="heberg-partner" href="{esc(u)}" rel="{r}" target="_blank"><span class="hp-logo">{ic}</span>'
-                    f'<span class="hp-txt"><b>{esc(n)}</b><small>{esc(d)}</small></span></a>' for u, ic, n, d, r in offres)
-    return (f'<div class="side-box ad-box"><h3>Où dormir</h3>{liens}'
-            f'<p class="notice">Certains liens sont des liens d\'affiliation : nous pouvons percevoir une commission, sans surcoût pour vous.</p></div>')
+    offres = [(b, "secours-01.jpg", "Booking.com", "Hôtels et appartements au meilleur prix", "Voir l'offre"),
+              (e, "secours-04.jpg", "Expedia", "Séjours et hôtels à prix réduit", "Voir l'offre"),
+              (air, "secours-07.jpg", "Airbnb", "Chalets et logements entre particuliers", "Voir l'offre"),
+              ("https://www.clubmed.fr/", "secours-09.jpg", "Club Med", "Séjours tout compris en montagne", "Voir l'offre")]
+    cartes = "".join(
+        f'<a class="ad-card" href="{esc(u)}" rel="sponsored nofollow noopener" target="_blank" style="background-image:url(/img/secours/{img})">'
+        f'<span class="ad-tag">BON PLAN</span><span class="ad-txt"><b>{esc(n)}</b><small>{esc(d)}</small>'
+        f'<span class="ad-btn">{esc(btn)} →</span></span></a>' for u, img, n, d, btn in offres)
+    return (f'<div class="ad-box"><h3 class="ad-h">Où dormir</h3>{cartes}'
+            f'<p class="notice">Liens d\'affiliation : nous pouvons percevoir une commission, sans surcoût pour vous.</p></div>')
 
 
 def affiliate_buttons(it: dict, named: bool = False) -> str:
@@ -663,6 +664,7 @@ def build_home() -> None:
 <div class="search">
 <input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off">
 </div>
+<div class="qchips"><button class="qchip" type="button" data-sort="rating">⭐ Mieux notées</button><button class="qchip" type="button" data-sort="rando_km">🥾 Randonnée</button><button class="qchip" type="button" data-sort="eau_baig">🌊 Lacs &amp; baignade</button><button class="qchip" type="button" data-sort="bp_km">🚵 Bike park</button><button class="qchip" type="button" data-sort="alt_max">🏔️ Haute altitude</button></div>
 </div></section>
 <main><div class="wrap layout">
 <button class="filtre-btn" type="button" onclick="document.querySelector('.side-filtres').classList.toggle('open')">Filtres et tri</button>
@@ -671,7 +673,7 @@ def build_home() -> None:
 <div class="side-box"><h3>Pays</h3><div class="pays-btns">{pays_btns}</div></div>
 {ROUTE_BOX}
 <div class="side-box"><h3>Trier par</h3><select id="sort" aria-label="Trier">{sort_opts}</select></div>
-<div class="side-box"><h3>Domaine</h3><select id="grp" aria-label="{esc(VOC['group_label'])}"><option value="">{esc(VOC['group_label'])} : tous</option>{group_opts}</select></div>
+<select id="grp" hidden></select>
 {crit_boxes(num_filters)}
 <button class="reset" id="reset" type="button">Réinitialiser les filtres</button>
 {ad_box("home")}
@@ -682,6 +684,7 @@ def build_home() -> None:
 <p class="notice">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
 <div class="pays-row">{pays_btns}</div>
 <div class="grid" id="grid">{''.join(card(it) for it in top)}</div>
+<script>document.querySelectorAll('.qchip').forEach(function(b){{b.addEventListener('click',function(){{var s=document.getElementById('sort');if(s){{s.value=b.getAttribute('data-sort');s.dispatchEvent(new Event('change'))}}document.getElementById('grid').scrollIntoView({{behavior:'smooth'}})}})}});</script>
 {carte_stations()}
 <noscript><p><a href="/tous/">Voir toutes les {esc(VOC['items'])}</a></p></noscript>
 <p><a class="btn alt" href="/tous/">Toutes les {esc(VOC['items'])}</a> <a class="btn alt" href="/duels/">Voir les duels</a></p>
@@ -967,6 +970,18 @@ if(ini||grid.getAttribute('data-all'))go();
 
 
 EXTRA_CSS = """
+.qchips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.qchip{font:inherit;font-size:.88rem;font-weight:600;color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:8px 14px;cursor:pointer;backdrop-filter:blur(4px)}
+.qchip:hover{background:rgba(255,255,255,.28)}
+.ad-box{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+.ad-h{margin:0;color:#1b4332}
+.ad-card{position:relative;display:block;min-height:150px;border-radius:18px;overflow:hidden;text-decoration:none;background:#2d6a4f center/cover;color:#fff;box-shadow:0 8px 22px rgba(18,58,42,.18)}
+.ad-card::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,58,42,.05) 20%,rgba(18,58,42,.88) 100%)}
+.ad-tag{position:absolute;top:10px;left:10px;z-index:1;background:#f2c94c;color:#1b4332;font-size:.66rem;font-weight:800;letter-spacing:.06em;border-radius:99px;padding:4px 9px}
+.ad-txt{position:absolute;left:12px;right:12px;bottom:12px;z-index:1;display:flex;flex-direction:column;gap:3px}
+.ad-txt b{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.15rem;line-height:1.15}
+.ad-txt small{font-size:.8rem;opacity:.92}
+.ad-btn{align-self:flex-start;margin-top:6px;background:#f2c94c;color:#1b4332;font-weight:700;font-size:.82rem;border-radius:99px;padding:7px 14px}
 .topicons{display:flex;gap:8px;align-items:center}
 .topic{font-size:1.1rem;text-decoration:none;background:#eef7f1;border:1px solid #cfe5d6;border-radius:99px;padding:4px 12px;color:#1b4332;font-weight:700}
 .heberg-partner{display:flex;align-items:center;gap:10px;padding:10px;border:1px solid #cfe5d6;border-radius:14px;margin-bottom:8px;text-decoration:none;background:#fff;color:#1b4332}
@@ -1215,7 +1230,7 @@ def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
 <div class="side-box"><h3>Pays</h3><div class="pays-btns">{pays_btns}</div></div>
 {ROUTE_BOX}
 <div class="side-box"><h3>Trier par</h3><select id="sort" aria-label="Trier">{sort_opts}</select></div>
-<div class="side-box"><h3>Domaine</h3><select id="grp" aria-label="{esc(VOC['group_label'])}"><option value="">{esc(VOC['group_label'])} : tous</option>{group_opts}</select></div>
+<select id="grp" hidden></select>
 {crit_boxes([f for f in FIELDS if f.get("filter") and any(it.get(f["key"]) is not None for it in ITEMS)])}
 <button class="reset" id="reset" type="button">Réinitialiser les filtres</button>
 {ad_box(ad_slug)}
