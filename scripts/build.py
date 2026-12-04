@@ -642,7 +642,7 @@ def crit_boxes(filters: list) -> str:
             f'<option value="small">Faible</option><option value="mid">Moyen</option><option value="big">Élevé</option></select>'
             for f in fs)
         n = len(fs)
-        out += (f'<details class="side-box fbox" open><summary><h3>{esc(titre)}</h3>'
+        out += (f'<details class="side-box fbox"><summary><h3>{esc(titre)}</h3>'
                 f'<span class="fcount">{n} critère{"s" if n > 1 else ""}</span></summary>{sel}</details>')
     return out
 
@@ -670,42 +670,52 @@ PAYS_JS = """(function(){
 var K='ms-pays',M='ms-pays-manuel',C={FR:'France',AT:'Autriche',CH:'Suisse',IT:'Italie',DE:'Allemagne',ES:'Espagne',AD:'Andorre',SI:'Slovénie',LI:'Liechtenstein'};
 var PAYS=['France','Autriche','Suisse','Italie','Allemagne','Espagne','Andorre','Slovénie','Liechtenstein'];
 var FL={France:'🇫🇷',Autriche:'🇦🇹',Suisse:'🇨🇭',Italie:'🇮🇹',Allemagne:'🇩🇪',Espagne:'🇪🇸',Andorre:'🇦🇩','Slovénie':'🇸🇮',Liechtenstein:'🇱🇮'};
-function get(){try{return localStorage.getItem(K)}catch(e){return null}}
-function set(p){try{localStorage.setItem(K,p)}catch(e){}}
+function lire(){try{var v=localStorage.getItem(K);if(v===null)return null;if(v.charAt(0)==='[')return JSON.parse(v);return v?[v]:[]}catch(e){return null}}
+function ecrire(a){try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}}
+function marquer(){try{localStorage.setItem(M,'1')}catch(e){}}
+function estManuel(){try{return !!localStorage.getItem(M)}catch(e){return false}}
 function boutons(){return [].slice.call(document.querySelectorAll('.pbtn[data-pays]'))}
-function appliquer(p){
-  var on=boutons().filter(function(b){return b.classList.contains('on')})[0];
-  if(on&&on.getAttribute('data-pays')!==p)on.click();
-  if(p&&p!=='Tous'){var b=boutons().filter(function(x){return x.getAttribute('data-pays')===p})[0];if(b&&!b.classList.contains('on'))b.click()}
-  if(sel)sel.value=p||'Tous';
+function choisis(){return boutons().filter(function(b){return b.classList.contains('on')}).map(function(b){return b.getAttribute('data-pays')})}
+function affiche(){
+  var a=choisis();
+  var ic=document.getElementById('ms-pays-ic');if(ic)ic.textContent=a.length?a.map(function(p){return FL[p]||''}).join(''):'🌍';
+  var s=document.getElementById('ms-pays-sel');if(s)s.value=a.length===1?a[0]:(a.length?'__m':'Tous');
+  var m=document.getElementById('memo');if(m)m.hidden=!estManuel();
 }
-var sel=null;
+function appliquer(a){
+  boutons().forEach(function(b){b.classList.toggle('on',a.indexOf(b.getAttribute('data-pays'))>=0)});
+  affiche();
+  document.dispatchEvent(new Event('ms-pays'));
+}
 function barre(){
   var c=document.getElementById('count');if(!c||document.getElementById('ms-pays-sel'))return;
   var w=document.createElement('label');w.className='pays-sel';
-  w.innerHTML='<span id="ms-pays-ic"></span><select id="ms-pays-sel" aria-label="Pays"><option value="Tous">Tous les pays</option>'+PAYS.map(function(p){return '<option value="'+p+'">'+p+'</option>'}).join('')+'</select>';
-  c.parentNode.insertBefore(w,c);sel=document.getElementById('ms-pays-sel');
-  sel.addEventListener('change',function(){set(sel.value);try{localStorage.setItem(M,'1')}catch(e){};appliquer(sel.value)});
-  document.getElementById('ms-pays-ic').textContent=FL[get()]||'🌍';
+  w.innerHTML='<span id="ms-pays-ic"></span><select id="ms-pays-sel" aria-label="Pays"><option value="Tous">Tous les pays</option>'+PAYS.map(function(p){return '<option value="'+p+'">'+p+'</option>'}).join('')+'<option value="__m" disabled hidden>Plusieurs pays</option></select>';
+  c.parentNode.insertBefore(w,c);
+  document.getElementById('ms-pays-sel').addEventListener('change',function(e){
+    var v=e.target.value;if(v==='__m')return;
+    var a=v==='Tous'?[]:[v];ecrire(a);marquer();appliquer(a);
+  });
+}
+function surClic(e){
+  var t=e.target;if(!t||!t.closest)return;
+  var b=t.closest('.pbtn[data-pays]'),r=t.closest('#reset,#reset-top');
+  if(!b&&!r)return;
+  setTimeout(function(){var a=r?[]:choisis();ecrire(a);marquer();affiche()},0);
 }
 function init(){
   barre();
-  var p=get();
-  if(!p){
+  var p=lire();
+  if(p===null){
     var reg=((navigator.language||'fr-FR').split('-')[1]||'FR').toUpperCase();
-    p=C[reg]||'France';set(p);
+    p=[C[reg]||'France'];ecrire(p);
     fetch('https://api.country.is/').then(function(r){return r.json()}).then(function(d){
-      var n=C[d&&d.country];var manuel=null;try{manuel=localStorage.getItem(M)}catch(e){}
-      if(n&&!manuel){set(n);appliquer(n);var ic=document.getElementById('ms-pays-ic');if(ic)ic.textContent=FL[n]||'🌍'}
+      var n=C[d&&d.country];
+      if(n&&!estManuel()){ecrire([n]);appliquer([n])}
     }).catch(function(){});
   }
   appliquer(p);
-  var ic2=document.getElementById('ms-pays-ic');if(ic2)ic2.textContent=FL[p]||'🌍';
-  document.addEventListener('click',function(e){
-    var b=e.target&&e.target.closest?e.target.closest('.pbtn[data-pays]'):null;if(!b)return;
-    setTimeout(function(){var on=boutons().filter(function(x){return x.classList.contains('on')})[0];
-      set(on?on.getAttribute('data-pays'):'Tous');try{localStorage.setItem(M,'1')}catch(e){};
-      if(sel)sel.value=on?on.getAttribute('data-pays'):'Tous';var ic3=document.getElementById('ms-pays-ic');if(ic3)ic3.textContent=FL[on?on.getAttribute('data-pays'):'']||'🌍'},0)});
+  document.addEventListener('click',surClic);
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();"""
@@ -721,6 +731,32 @@ def pays_tiles(pc: dict, flags: dict) -> str:
     if len(items) > 3:
         out += f'<button type="button" class="pbtn pmore" onclick="this.parentNode.classList.toggle(\'open\');this.hidden=true"><b>+{len(items) - 3}</b><small>Autres</small></button>'
     return out
+
+
+SF_TOG = "var a=document.querySelector('.side-filtres'),s=document.querySelector('.sf-scrim');a.classList.toggle('open');s.classList.toggle('open')"
+
+
+def filtre_sheet(pays_btns: str, sort_opts: str, crit_html: str, ad_html: str) -> str:
+    """Feuille « Filtres » façon SnowFinder : en-tête Valider / Réinitialiser, pays, tri, critères, pubs."""
+    return (
+        f'<button class="filtre-btn" type="button" onclick="{SF_TOG}">Filtres et tri</button>'
+        f'<div class="sf-scrim" onclick="{SF_TOG}"></div>'
+        '<aside class="side side-filtres" aria-label="Filtres et tri">'
+        '<div class="sf-head"><div class="row"><h2>Filtres</h2>'
+        f'<button class="sf-x" type="button" aria-label="Fermer" onclick="{SF_TOG}">✕</button></div>'
+        '<div class="sf-btns">'
+        f'<button class="sf-valider" type="button" onclick="{SF_TOG}">✓ Valider</button>'
+        '<button class="sf-reset" id="reset-top" type="button">✕ Réinitialiser</button></div></div>'
+        '<div class="side-box"><h3>Pays <span class="memo" id="memo" hidden>choix mémorisé</span></h3>'
+        f'<div class="pays-btns">{pays_btns}</div></div>'
+        f'{ROUTE_BOX}'
+        '<details class="side-box fbox" open><summary><h3>Trier par</h3></summary>'
+        f'<select id="sort" aria-label="Trier">{sort_opts}</select></details>'
+        '<select id="grp" hidden></select>'
+        f'{crit_html}'
+        '<button class="reset" id="reset" type="button">Réinitialiser les filtres</button>'
+        f'{ad_html}</aside>'
+    )
 
 
 def build_home() -> None:
@@ -757,17 +793,7 @@ def build_home() -> None:
 <div class="qchips"><button class="qchip" type="button" data-sort="rating"><span class="em">⭐ </span>Notées</button><button class="qchip" type="button" data-sort="rando_km"><span class="em">🥾 </span>Rando</button><button class="qchip" type="button" data-sort="eau_baig"><span class="em">🌊 </span>Lacs</button><button class="qchip" type="button" data-sort="bp_km"><span class="em">🚵 </span>Bike park</button><button class="qchip" type="button" data-sort="alt_max"><span class="em">🏔️ </span>Altitude</button></div>
 </div></section>
 <main><div class="wrap layout">
-<button class="filtre-btn" type="button" onclick="document.querySelector('.side-filtres').classList.toggle('open')">Filtres et tri</button>
-<aside class="side side-filtres">
-<button class="filtre-close" type="button" onclick="document.querySelector('.side-filtres').classList.remove('open')">Voir les stations</button>
-<div class="side-box"><h3>Pays</h3><div class="pays-btns">{pays_btns}</div></div>
-{ROUTE_BOX}
-<div class="side-box"><h3>Trier par</h3><select id="sort" aria-label="Trier">{sort_opts}</select></div>
-<select id="grp" hidden></select>
-{crit_boxes(num_filters)}
-<button class="reset" id="reset" type="button">Réinitialiser les filtres</button>
-{ad_box("home")}
-</aside>
+{filtre_sheet(pays_btns, sort_opts, crit_boxes(num_filters), ad_box("home"))}
 <section class="main">
 <h2 class="sect">Les stations à découvrir cet été</h2>
 <p class="count" id="count"></p>
@@ -1040,7 +1066,7 @@ def build_meteo() -> None:
             '<button class="reset" id="reset" type="button">Réinitialiser les filtres</button>'
             '</aside><section class="main"><h2 class="sect">Prévisions par station</h2>'
             f'<p class="count" id="count"></p>{notice}<div class="panel" id="vide"><p>Aucune station en favori. Touchez ♡ sur une fiche pour la retrouver ici.</p><p><a class="btn alt" href="/tous/">Voir les stations</a></p></div><div class="mlist" id="mlist">{listing}</div></section></div></main>'
-            '<script>(function(){var q=document.getElementById("q"),list=document.getElementById("mlist"),rows=[].slice.call(document.querySelectorAll(".mrow")),btns=[].slice.call(document.querySelectorAll(".pbtn")),c=document.getElementById("count"),vide=document.getElementById("vide"),pays="";var favs=[];try{favs=JSON.parse(localStorage.getItem("ms-fav")||"[]")}catch(e){}function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}favs.forEach(function(s){rows.forEach(function(r){if(r.getAttribute("data-slug")===s)list.appendChild(r)})});function go(){var t=norm(q.value),n=0;rows.forEach(function(r){var ok=favs.indexOf(r.getAttribute("data-slug"))>=0&&(!pays||r.getAttribute("data-pays")===pays)&&(!t||norm(r.getAttribute("data-name")).indexOf(t)>=0);r.style.display=ok?"":"none";if(ok)n++});vide.style.display=favs.length?"none":"";c.textContent=favs.length?n+" station"+(n>1?"s":"")+" en favori":""}btns.forEach(function(b){b.addEventListener("click",function(){pays=pays===b.getAttribute("data-pays")?"":b.getAttribute("data-pays");btns.forEach(function(x){x.classList.toggle("on",x.getAttribute("data-pays")===pays)});go()})});document.getElementById("reset").addEventListener("click",function(){pays="";q.value="";btns.forEach(function(x){x.classList.remove("on")});go()});q.addEventListener("input",go);go()})();</script>')
+            '<script>(function(){var q=document.getElementById("q"),list=document.getElementById("mlist"),rows=[].slice.call(document.querySelectorAll(".mrow")),btns=[].slice.call(document.querySelectorAll(".pbtn[data-pays]")),c=document.getElementById("count"),vide=document.getElementById("vide"),pays="";var favs=[];try{favs=JSON.parse(localStorage.getItem("ms-fav")||"[]")}catch(e){}function ps(){return btns.filter(function(x){return x.classList.contains("on")}).map(function(x){return x.getAttribute("data-pays")})}function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}favs.forEach(function(s){rows.forEach(function(r){if(r.getAttribute("data-slug")===s)list.appendChild(r)})});function go(){var t=norm(q.value),n=0;rows.forEach(function(r){var ok=favs.indexOf(r.getAttribute("data-slug"))>=0&&(!ps().length||ps().indexOf(r.getAttribute("data-pays"))>=0)&&(!t||norm(r.getAttribute("data-name")).indexOf(t)>=0);r.style.display=ok?"":"none";if(ok)n++});vide.style.display=favs.length?"none":"";c.textContent=favs.length?n+" station"+(n>1?"s":"")+" en favori":""}btns.forEach(function(b){b.addEventListener("click",function(){b.classList.toggle("on");go()})});document.getElementById("reset").addEventListener("click",function(){pays="";q.value="";btns.forEach(function(x){x.classList.remove("on")});go()});q.addEventListener("input",go);document.addEventListener("ms-pays",go);go()})();</script>')
     write(DIST / "meteo" / "index.html", page(f"Météo des stations | {SITE['name']}", body, "/meteo/", "Météo et prévisions à 7 jours pour chaque station de montagne en été."))
 
 
@@ -1062,15 +1088,16 @@ var cuts={};
 var CITIES=__CITIES__,from=document.getElementById('from'),tmax=document.getElementById('tmax');
 function km(a,b,c,d){var R=6371,r=Math.PI/180,x=(c-a)*r,y=(d-b)*r,h=Math.sin(x/2)*Math.sin(x/2)+Math.cos(a*r)*Math.cos(c*r)*Math.sin(y/2)*Math.sin(y/2);return 2*R*Math.asin(Math.sqrt(h))}
 function minutes(i){if(!from||!from.value||i.la==null)return null;var ct=CITIES.filter(function(x){return x[0]===from.value})[0];if(!ct)return null;return Math.round(km(ct[1],ct[2],i.la,i.lo)*1.3/85*60)}
-var pbtns=[].slice.call(document.querySelectorAll('.pbtn')),pays='',reset=document.getElementById('reset');
-pbtns.forEach(function(b){b.addEventListener('click',function(){pays=(pays===b.getAttribute('data-pays'))?'':b.getAttribute('data-pays');pbtns.forEach(function(x){x.classList.toggle('on',x.getAttribute('data-pays')===pays)});go()})});
-if(reset)reset.addEventListener('click',function(){pays='';pbtns.forEach(function(x){x.classList.remove('on')});q.value='';grp.value='';sort.value='rating';nums.forEach(function(n){n.value=''});go()});
+var pbtns=[].slice.call(document.querySelectorAll('.pbtn[data-pays]')),resets=[].slice.call(document.querySelectorAll('#reset,#reset-top'));
+function paysSel(){return pbtns.filter(function(x){return x.classList.contains('on')}).map(function(x){return x.getAttribute('data-pays')})}
+pbtns.forEach(function(b){b.addEventListener('click',function(){b.classList.toggle('on');go()})});
+resets.forEach(function(r){r.addEventListener('click',function(){pbtns.forEach(function(x){x.classList.remove('on')});q.value='';grp.value='';sort.value='rating';nums.forEach(function(n){n.value=''});go()})});
 function render(){
  var t=norm(q.value),g=grp.value,s=sort.value;
  var list=data.filter(function(i){
   if(t&&norm(i.name+' '+i.sub).indexOf(t)<0)return false;
   if(g&&i.g!==g)return false;
-  if(pays&&i.pa!==pays)return false;
+  var pl=paysSel();if(pl.length&&pl.indexOf(i.pa)<0)return false;
   if(tmax&&tmax.value){var mt=minutes(i);if(mt==null||mt>+tmax.value)return false}
   for(var k=0;k<nums.length;k++){var key=nums[k].getAttribute('data-num'),m=nums[k].value;if(!m)continue;var v=i.n[key];if(v==null)return false;var c=cuts[key];
    if(m==='small'&&!(v<=c[0]))return false;if(m==='mid'&&!(v>c[0]&&v<=c[1]))return false;if(m==='big'&&!(v>c[1]))return false}
@@ -1080,10 +1107,11 @@ function render(){
  grid.innerHTML=list.slice(0,60).map(function(i){return '<div class="cw"><a class="card" href="/'+i.s+'/"><div class="cph">'+(i.p?'<img class="thumb" src="'+i.p+'" alt="'+esc(i.name)+' en été" width="800" height="450" loading="lazy">'+(i.i?'<span class="illu">Photo d\'illustration</span>':''):'')+(i.r!=null?'<span class="badge">'+esc(i.r)+'</span>':'')+'<div class="cov"><h3>'+esc(i.name)+'</h3><div class="sub">'+esc(i.sub)+'</div></div></div><div class="chips">'+i.chips.map(function(c){return '<span class="chip">'+esc(c)+'</span>'}).join('')+'</div></a><button class="fav-btn" type="button" data-fav="'+i.s+'" aria-label="Ajouter aux favoris">♡</button><a class="cmp-btn" href="/comparer/?s='+i.s+'" aria-label="Comparer">⚖</a></div>'}).join('')+(list.length>60?'<p class="count">… et '+(list.length-60)+' autres : affinez la recherche.</p>':'')
 }
 function go(){load(function(){nums.forEach(function(n){var k=n.getAttribute('data-num');if(!cuts[k])cuts[k]=tercile(k)});render()})}
+document.addEventListener('ms-pays',function(){go()});
 var timer;q.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(go,120)});
 [grp,sort,from,tmax].concat(nums).forEach(function(e){if(e)e.addEventListener('change',go)});
 q.addEventListener('focus',function(){load(function(){})},{once:true});
-if(ini||grid.getAttribute('data-all'))go();
+if(ini||grid.getAttribute('data-all')||document.querySelector('.pbtn.on'))go();
 })();"""
 
 
@@ -1260,7 +1288,7 @@ footer a{color:#fff;opacity:.9}footer a:hover{opacity:1}
 @media (max-width:900px){.sfbn{display:flex;position:fixed;left:0;right:0;bottom:0;height:auto;padding:8px 6px max(8px,env(safe-area-inset-bottom));background:#fff;border-top:1px solid #d9eadf;z-index:45;box-shadow:0 -6px 18px rgba(18,58,42,.10);align-items:flex-end;justify-content:space-around}.sfbn a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 2px;border-radius:14px;color:#2f4a3c;text-decoration:none;font-size:.72rem;font-weight:600;line-height:1.1;margin:0 2px;background:none}.sfbn a .ic{font-size:1.35rem;line-height:1}.sfbn a.on{background:#2d6a4f;color:#fff}.sfbn a.main{padding:0;margin:0 2px}.sfbn a.main .ic{width:58px;height:58px;border-radius:50%;background:#2d6a4f;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-top:-26px;box-shadow:0 6px 16px rgba(18,58,42,.35);border:4px solid #fff;box-sizing:border-box}.sfbn a.main span:last-child{color:#1b4332;margin-top:2px}.sfbn a.main.on span:last-child{color:#1b4332}.sfbn a.main.on .ic{background:#1b4332}}
 .mdays{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.dday{font-size:.72rem;text-align:center;min-width:0}.dday b,.dday small{display:block}.dday em{font-style:normal;font-weight:700;display:block}@media (max-width:600px){.dday{font-size:.66rem}.dday em{font-size:.78rem}}
 .pays-sel{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid #cfe5d6;border-radius:99px;padding:4px 10px;font-weight:600;color:#1b4332;margin-left:8px}.pays-sel select{border:0;background:transparent;font:inherit;color:#1b4332;cursor:pointer}
-@media (max-width:900px){aside.side.side-filtres{position:fixed;left:0;right:0;bottom:0;top:auto;margin:0}aside.side.side-filtres.open{display:block}.filtre-btn{display:block}.filtre-close{display:block;width:100%;margin:0 0 12px;padding:14px;border:0;border-radius:99px;background:#1b4332;color:#fff;font-weight:700;font-size:1rem;cursor:pointer}}
+@media (max-width:900px){.sf-head,.sf-scrim{display:none}aside.side.side-filtres{display:block;position:fixed;top:0;left:0;bottom:0;right:auto;width:min(88vw,400px);height:100vh;max-height:none;overflow-y:auto;-webkit-overflow-scrolling:touch;margin:0;padding:0 16px 40px;background:#fff;z-index:60;border-radius:0 18px 18px 0;box-shadow:8px 0 30px rgba(0,0,0,.25);transform:translateX(-106%);transition:transform .25s ease}aside.side.side-filtres.open{transform:none}.sf-scrim{display:block;position:fixed;inset:0;background:rgba(18,40,30,.45);z-index:55;opacity:0;pointer-events:none;transition:opacity .2s}.sf-scrim.open{opacity:1;pointer-events:auto}.sf-head{display:block;position:sticky;top:0;z-index:2;background:#fff;margin:0 -16px 14px;padding:16px 16px 12px;border-bottom:1px solid #dcebe1}.sf-head .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.sf-head h2{margin:0;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.6rem;color:#1b4332}.sf-x{border:0;background:none;font-size:1.5rem;color:#4a6357;cursor:pointer;padding:4px 8px}.sf-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}.sf-btns button{border:0;border-radius:99px;padding:12px 8px;font-weight:700;font-size:.95rem;cursor:pointer}.sf-valider{background:#2d6a4f;color:#fff}.sf-reset{background:#fdecea;color:#b3261e}.side-filtres .side-box,.side-filtres details.fbox{border:1px solid #d9eadf;border-radius:14px;padding:14px;margin:0 0 10px;background:#f6faf7}.side-filtres details.fbox summary{list-style:none;display:flex;justify-content:space-between;align-items:center;cursor:pointer;margin:-14px -14px 0;padding:14px}.side-filtres details.fbox summary::-webkit-details-marker{display:none}.side-filtres details.fbox summary::after{content:"▸";color:#2d6a4f}.side-filtres details.fbox[open] summary::after{content:"▾"}.side-filtres details.fbox[open] summary{margin-bottom:10px}.side-filtres .reset{display:none}.memo{font-size:.78rem;font-weight:400;color:#6b8577;margin-left:8px}}
 """
 
 FAV_JS = r"""(function(){
@@ -1359,17 +1387,7 @@ def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
 <div class="search"><input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off"></div>
 </div></section>
 <main><div class="wrap layout">
-<button class="filtre-btn" type="button" onclick="document.querySelector('.side-filtres').classList.toggle('open')">Filtres et tri</button>
-<aside class="side side-filtres">
-<button class="filtre-close" type="button" onclick="document.querySelector('.side-filtres').classList.remove('open')">Voir les stations</button>
-<div class="side-box"><h3>Pays</h3><div class="pays-btns">{pays_btns}</div></div>
-{ROUTE_BOX}
-<div class="side-box"><h3>Trier par</h3><select id="sort" aria-label="Trier">{sort_opts}</select></div>
-<select id="grp" hidden></select>
-{crit_boxes([f for f in FIELDS if f.get("filter") and any(it.get(f["key"]) is not None for it in ITEMS)])}
-<button class="reset" id="reset" type="button">Réinitialiser les filtres</button>
-{ad_box(ad_slug)}
-</aside>
+{filtre_sheet(pays_btns, sort_opts, crit_boxes([f for f in FIELDS if f.get("filter") and any(it.get(f["key"]) is not None for it in ITEMS)]), ad_box(ad_slug))}
 <section class="main">
 <p class="count" id="count"></p>
 <p class="notice info-long">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
