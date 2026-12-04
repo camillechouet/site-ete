@@ -477,6 +477,19 @@ EAU = load_json(ROOT / "data" / "eau.json", {"stations": {}})["stations"]
 EAU_LABEL = {"lac": "Lac", "rivière": "Rivière", "baignade": "Zone de baignade"}
 
 
+def bp_tile(it: dict) -> str:
+    """Tuile « Bike park » : oui ou non recensé, avec le nombre approximatif de pistes quand il est connu."""
+    if not it.get("bp_note"):
+        return '<div class="tile"><span>Bike park</span><b>Non recensé</b></div>'
+    if it.get("bp_pistes_dh"):
+        detail = f"Oui, environ {it['bp_pistes_dh']} pistes de descente"
+    elif it.get("bp_dh_km"):
+        detail = f"Oui, environ {it['bp_dh_km']} km de descente"
+    else:
+        detail = "Oui"
+    return f'<div class="tile"><span>Bike park</span><b>{esc(detail)}</b></div>'
+
+
 def bp_html(it: dict) -> str:
     """Section « Bike park » de la fiche, avec la source de chaque chiffre."""
     if not it.get("bp_note"):
@@ -511,6 +524,7 @@ def build_item(it: dict) -> None:
         tiles = f'<div class="tile"><span>{esc(RATING["label"])}</span><b>{esc(it[RATING["key"]])} / {esc(RATING["max"])}</b></div>' + tiles
     if GROUP_KEY and it.get(GROUP_KEY):
         tiles = f'<div class="tile"><span>{esc(VOC["group_label"])}</span><b>{esc(it[GROUP_KEY])}</b></div>' + tiles
+    tiles = bp_tile(it) + tiles
     pts = "".join(f"<li>{esc(p)}</li>" for p in it.get("points", []))
     pts_html = f'<div class="panel"><h2>Points forts</h2><ul class="pts">{pts}</ul></div>' if pts else ""
     sims = "".join(card(o) for o in similar(it))
@@ -729,9 +743,32 @@ def load_articles() -> list[dict]:
     return sorted(arts, key=lambda a: a.get("date", ""), reverse=True)
 
 
+_NOMS_LIENS = sorted({it["name"] for it in ITEMS if len(it["name"]) >= 5}, key=len, reverse=True)
+_RE_NOMS = re.compile(r"(?<![\w-])(" + "|".join(re.escape(n) for n in _NOMS_LIENS) + r")(?![\w-])") if _NOMS_LIENS else None
+_URL_PAR_NOM = {it["name"]: item_url(it) for it in ITEMS}
+
+
+def paragraphe_liens(texte: str) -> str:
+    """Échappe un paragraphe et relie chaque première mention d'une station à sa fiche."""
+    if not _RE_NOMS:
+        return esc(texte)
+    morceaux, vus, reste = [], set(), texte
+    pos = 0
+    for m in _RE_NOMS.finditer(texte):
+        nom = m.group(1)
+        if nom in vus:
+            continue
+        vus.add(nom)
+        morceaux.append(esc(texte[pos:m.start()]))
+        morceaux.append(f'<a href="{_URL_PAR_NOM[nom]}">{esc(nom)}</a>')
+        pos = m.end()
+    morceaux.append(esc(texte[pos:]))
+    return "".join(morceaux)
+
+
 def build_articles(arts: list[dict]) -> None:
     for a in arts:
-        paras = "".join(f"<p>{esc(p)}</p>" for p in a.get("paragraphs", []))
+        paras = "".join(f"<p>{paragraphe_liens(p)}</p>" for p in a.get("paragraphs", []))
         path = f"/articles/{a['slug']}/"
         body = f"""<main><div class="wrap"><p class="crumbs"><a href="/">Accueil</a> › <a href="/articles/">Articles</a></p>
 <h1>{esc(a['title'])}</h1><p class="notice">{esc(a.get('date', ''))}</p>{paras}</div></main>"""
