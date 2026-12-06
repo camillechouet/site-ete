@@ -890,7 +890,9 @@ def build_duels(duels: list[dict]) -> None:
     lis = "".join(f'<li><a href="{duel_url(d)}">{esc(d.get("title") or d["_a"]["name"] + " ou " + d["_b"]["name"])}</a></li>' for d in duels)
     empty = "" if duels else "<p>Les premiers duels arrivent bientôt.</p>"
     body = f'<main><div class="wrap"><p class="crumbs"><a href="/">Accueil</a> › Duels</p><h1>Duels de {esc(VOC["items"])}</h1>{empty}<ul class="cols">{lis}</ul></div></main>'
-    write(DIST / "duels" / "index.html", page(f"Duels de {VOC['items']} | {SITE['name']}", body, "/duels/", f"Comparez deux {VOC['items']} face à face.", noindex=not duels))
+    h = page(f"Duels de {VOC['items']} | {SITE['name']}", body, "/duels/", f"Comparez deux {VOC['items']} face à face.", noindex=not duels)
+    write(DIST / "duels" / "index.html", h)
+    write(DIST / "en" / "duels" / "index.html", build_en.french_to_english_page(h, "/duels/"))
 
 
 def load_articles() -> list[dict]:
@@ -951,7 +953,9 @@ def build_articles(arts: list[dict]) -> None:
     empty = "" if arts else "<p>Les premiers articles arrivent bientôt.</p>"
     body = (hero_block("Actus & bons plans", "Guides, actualités et bons plans pour préparer votre été en montagne.")
             + f'<main><div class="wrap"><p class="crumbs"><a href="/">Accueil</a> › Actus &amp; bons plans</p>{empty}<div class="grid">{cards}</div></div></main>')
-    write(DIST / "articles" / "index.html", page(f"Actus & bons plans | {SITE['name']}", body, "/articles/", f"Guides et actualités sur les {VOC['items']}.", noindex=not arts))
+    h = page(f"Actus & bons plans | {SITE['name']}", body, "/articles/", f"Guides et actualités sur les {VOC['items']}.", noindex=not arts)
+    write(DIST / "articles" / "index.html", h)
+    write(DIST / "en" / "articles" / "index.html", build_en.french_to_english_page(h, "/articles/"))
 
 
 def build_legal() -> None:

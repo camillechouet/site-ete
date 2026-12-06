@@ -16,6 +16,15 @@ KEEP_FR = ("/duels", "/articles")
 DOMAIN = "https://mountainsummer.fr"
 
 PHRASES = [
+    ("Duels de stations", "Station duels"),
+    ("Duels", "Duels"),
+    ("Comparez deux stations face à face.", "Compare two stations head to head."),
+    ("Les premiers duels arrivent bientôt.", "The first duels are coming soon."),
+    ("Les premiers articles arrivent bientôt.", "The first articles are coming soon."),
+    ("Guides et actualités sur les stations.", "Guides and news about the stations."),
+    ("Guides, actualités et bons plans pour préparer votre été en montagne.", "Guides, news and deals to plan your summer in the mountains."),
+    ("Actus &amp; bons plans", "News &amp; deals"),
+    ("Actus & bons plans", "News & deals"),
     ("Actu et bons plans", "News & deals"),
     ("Mieux notées", "Best rated"),
     ("Randonnée", "Hiking"),
