@@ -1007,10 +1007,21 @@ def hb_links(it: dict) -> str:
 
 
 def build_hebergement() -> None:
-    rows = "".join(f'<li><a href="{item_url(it)}">{esc(it["name"])}</a> · {hb_links(it)}</li>' for it in sorted(ITEMS, key=lambda i: i["name"]))
+    rows = "".join(f'<li data-pays="{esc(it.get("pays") or "")}"><a href="{item_url(it)}">{esc(it["name"])}</a> · {hb_links(it)}</li>' for it in sorted(ITEMS, key=lambda i: i["name"]))
+    flags = {"France": "🇫🇷", "Autriche": "🇦🇹", "Suisse": "🇨🇭", "Italie": "🇮🇹", "Allemagne": "🇩🇪", "Espagne": "🇪🇸", "Andorre": "🇦🇩", "Slovénie": "🇸🇮"}
+    pc = {}
+    for it in ITEMS:
+        if it.get("pays"):
+            pc[it["pays"]] = pc.get(it["pays"], 0) + 1
+    pays_btns = pays_tiles(pc, flags)
+    filtre_js = ("<script>(function(){function f(){var s=[].slice.call(document.querySelectorAll('.pbtn[data-pays].on')).map(function(b){return b.getAttribute('data-pays')});"
+                 "var n=0;[].slice.call(document.querySelectorAll('.heb-list li')).forEach(function(li){var ok=!s.length||s.indexOf(li.getAttribute('data-pays'))>=0;li.hidden=!ok;if(ok)n++});"
+                 "var c=document.getElementById('count');if(c)c.textContent=n+' station'+(n>1?'s':'')}"
+                 "document.addEventListener('ms-pays',f);document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.pbtn[data-pays]'))setTimeout(f,0)});f()})();</script>")
     body = (hero_block("Hébergement", "Trouvez où dormir dans chaque station de montagne en été.") + '<main><div class="wrap">'
+            f'<div class="pays-btns">{pays_btns}</div><p class="count" id="count"></p>'
             '<p class="notice">Une recherche d\'hébergement pour chaque station. Certains liens sont des liens d\'affiliation : nous pouvons percevoir une commission, sans surcoût pour vous.</p>'
-            f'<ul class="heb-list">{rows}</ul></div></main>')
+            f'<ul class="heb-list">{rows}</ul></div></main>{filtre_js}')
     write(DIST / "hebergement" / "index.html", page(f"Hébergement | {SITE['name']}", body, "/hebergement/", "Trouvez où dormir dans chaque station de montagne en été."))
 
 
