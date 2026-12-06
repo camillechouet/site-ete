@@ -469,29 +469,132 @@
   "548661f84c49d37fb0e88637b11db2f89efbbb07": "12. Schlick 2000 (Stubaital, Tyrol, Austria): 4.9 / 5",
   "0acd7d4ff2becc05e8d13ac027121c797dc5f494": "13. Selva di Val Gardena (Val Gardena, South Tyrol, Italy): 4.9 / 5",
   "eac1b60ff32aeb032aa43df73d7fefd591becaf5": "14. Serfaus (Upper Inn Valley, Tyrol, Austria): 4.9 / 5",
-  "32eefa90d6b5ed8ddfbdbbf4d9906b4b34a090ca": "15. St. Moritz (Upper Engadine, Graubünden, Switzerland): 4.9 / 5"
+  "32eefa90d6b5ed8ddfbdbbf4d9906b4b34a090ca": "15. St. Moritz (Upper Engadine, Graubünden, Switzerland): 4.9 / 5",
+  "f83a8b70c146eb89cd843ab4a589a75668040da8": "Outdoor activities listed: 80 around Les Houches, versus 59 around Chamonix.",
+  "2d260ca27eacb65d28a792e2188f9babd25d8812": "Chamonix or Valloire: which resort to choose in summer?",
+  "5962f41a79dc78a47749b94fdc6a348dd23420da": "Chamonix and Valloire compared on hiking, mountain biking, lakes, activities and accommodation.",
+  "f994cad7bccc61b0a223fb62f7a6633a15e34f2a": "Hiking trails: 297 km around Chamonix, versus 145 km around Valloire.",
+  "b3a164dc44dd5ae2c8f89bc58e7c057c286af345": "Lakes within 15 km: 132 around Valloire, versus 27 around Chamonix.",
+  "f3eafa5d3948f164b72253ac4c812647b02fea65": "Outdoor activities listed: 59 around Chamonix, versus 32 around Valloire.",
+  "15e6b656a19a7f5812ab28610e6bf71580eaff6c": "Accommodation within 8 km: 332 around Valloire, versus 106 around Chamonix.",
+  "3e7c952c56d9ab917ae3fecd53b25582b0776cc6": "Altitude: Chamonix rises to 3,842 m, compared with 2,600 m for Valloire.",
+  "1a779371371bac02184863115fe11be379d7abfe": "On overall rating, Chamonix and Valloire are tied (4.9 / 5).",
+  "e18a0c624af2e9f65bed90bbc998a13dbb76d1ee": "Choose Chamonix if you prioritise hiking and activities (zip line, toboggan, adventure park).",
+  "eea58ba00fc05aba156ace7b9c4728c23e54953b": "Choose Valloire if you prioritise lakes and choice of accommodation.",
+  "cd06392dc17ac6e4780e8e4b17160c88b4db75f0": "Les Houches or Valloire: which resort to choose in summer?",
+  "a3473d90cdee780f7916cf089c111ed7754b522a": "Les Houches and Valloire compared on hiking, mountain biking, lakes, activities and accommodation.",
+  "cfd4dca7c80f45a38e9292aaa026ddcefc25fbc3": "Hiking trails: 275 km around Les Houches, versus 145 km around Valloire.",
+  "359a0ce32a3a8cc7563ea1fe6f25c91fff643b6a": "Lakes within 15 km: 132 around Valloire, versus 32 around Les Houches.",
+  "333beca044adc4c24ef97ed74a957e5299e4de4d": "Outdoor activities listed: 80 around Les Houches, versus 32 around Valloire.",
+  "b930c95c701632214ba6d0853920f64fa467738a": "Accommodation within 8 km: 332 around Valloire, versus 126 around Les Houches.",
+  "f083aac565e9ed4311dacd490225810f5ced65d4": "Altitude: Valloire rises to 2,600 m, compared with 1,900 m for Les Houches.",
+  "78c4c5a25fa5b2106e7d089892c4c7a62b73473d": "On overall rating, Les Houches and Valloire are tied (4.9 / 5).",
+  "13f486bae77c14399a616d410acf72a723bf9e13": "Choose Les Houches if you prioritise activities (zip line, toboggan, adventure park) and hiking.",
+  "ca07443ac70f37d47f52efa63298467d50687787": "On overall rating, Valloire and Valmeinier are tied (4.9 / 5).",
+  "d866b367c464249d90b34e788ef655f895bceb1f": "Valmeinier or Aussois: which resort to choose in summer?",
+  "5fbf21a5d2eff7b523f34898f407ebb64370ae40": "Valmeinier and Aussois compared on hiking, mountain biking, lakes, activities and accommodation.",
+  "91c652f018aa1c60c727dcf1399fcc909685db0f": "Hiking trails: 165 km around Aussois, versus 136 km around Valmeinier.",
+  "c33d5ee1d39b4dcd8a11d2da502e3155ab9339da": "Hiking and mountain biking trails: 40 km around Aussois, versus 34 km around Valmeinier.",
+  "4dd9a0b748414b4a29fcdf546f3bbd83dcb965e2": "Lakes within 15 km: 151 around Valmeinier, versus 59 around Aussois.",
+  "c2dd6c016aeff99d3fbc5c94ff2c0ec19e2ed518": "Outdoor activities listed: 48 around Aussois, versus 34 around Valmeinier.",
+  "62a37627910e8898d4ec6aeb6c866803efc6938e": "Accommodation within 8 km: 352 around Valmeinier, versus 92 around Aussois.",
+  "7b58b387ba88a902b047a08a6ef6a164f457d707": "On overall rating, Valmeinier and Aussois are tied (4.9 / 5).",
+  "8cde2f27fb6a9c8caf8c49ca49afb971d25e011a": "Choose Aussois if you prioritise activities (zip line, toboggan, adventure park) and hiking.",
+  "ed073289a82ee44cf58adc88b8a590200b9c09d4": "Aussois or Avoriaz: which resort to choose in summer?",
+  "d9382e37e44ecafcf34fadb159af4d491c8fb22d": "Aussois and Avoriaz compared on hiking, mountain biking, lakes, activities and accommodation.",
+  "5ad7b92a810a4b49ed9b15eb9ad5d0b28fa3fa88": "Hiking trails and mountain-bike tracks: 88 km around Avoriaz, versus 40 km around Aussois.",
+  "d26c742c4516aee559ac3a1bfd703174ac496980": "Lakes within 15 km: 59 around Aussois, versus 16 around Avoriaz.",
+  "8554b1b237ff97e1b119624b0cdbaef92ba0fb57": "Listed outdoor activities: 48 around Aussois, versus 15 around Avoriaz.",
+  "9c429d793e84a1a49a2f21dd6a8dabe28dab2ab2": "Accommodation within 8 km: 258 around Avoriaz, versus 92 around Aussois.",
+  "ed4c9c7e2ab1db44fc728e65c563b102fb0aaf93": "Altitude: Aussois rises to 2 750 m, versus 2 277 m for Avoriaz.",
+  "4d6d7debe36e3a45a4d212307c8568e7821ea514": "For overall rating, Aussois (4,9 / 5) edges out Avoriaz (4,8 / 5).",
+  "23760658d2fbccc9069365821288c2c16c5d99e2": "Choose Aussois if you prioritise lakes and activities (zip line, summer luge, adventure park).",
+  "3e0fb8a02c2020bcfa92fb7d6073af0b7b493884": "Avoriaz or Chamrousse: which resort to choose in summer?",
+  "034a678c29f7cb9cde01a283e343ba7b9c39e96a": "Avoriaz and Chamrousse compared on hiking, mountain biking, lakes, activities and accommodation.",
+  "52c54bcab9a152c41f6e15b3b72b82cf307044e6": "Hiking trails: 188 km around Avoriaz, versus 136 km around Chamrousse.",
+  "cbb4d58a69e5da16e96b0fd97ee7add4a87d80fc": "Hiking trails and mountain-bike tracks: 88 km around Avoriaz, versus 50 km around Chamrousse.",
+  "19c3fa66431c42f2b92714d1a5433a5d106485a7": "Lakes within 15 km: 38 around Chamrousse, versus 16 around Avoriaz.",
+  "5c68e1e0011dff16262c42798cf4605ae636b297": "Listed outdoor activities: 26 around Chamrousse, versus 15 around Avoriaz.",
+  "f74f5820e8383107323c4d7578c14404df16c59d": "Accommodation within 8 km: 258 around Avoriaz, versus 68 around Chamrousse.",
+  "8d07e53942a00998b677cb2192960ee34794e41f": "For overall rating, Avoriaz and Chamrousse are tied (4,8 / 5).",
+  "0cec78ab60aa268e1f5c4650e1e4e93b0be93040": "Choose Chamrousse if you prioritise lakes and activities (zip line, summer luge, adventure park).",
+  "8ceda17046d617a24cc445eea59e9db3d1bb083e": "Chamrousse or Les Deux Alpes: which resort to choose in summer?",
+  "a9aed91072e69f3f1016cae06a4c2cc59028b7fd": "Chamrousse and Les Deux Alpes compared on hiking, mountain biking, lakes, activities and accommodation.",
+  "3cec91e63db4c712457aca4d18119a4bf7a64e60": "Lakes within 15 km: 38 around Chamrousse, versus 31 around Les Deux Alpes.",
+  "af5cecf46139c925e945c30ebaad07812efb41d3": "Listed outdoor activities: 26 around Chamrousse, versus 13 around Les Deux Alpes.",
+  "eb432445c9003cfd7105937a14ea430f6d65a76a": "Altitude: Les Deux Alpes rises to 3 568 m, versus 2 250 m for Chamrousse.",
+  "13a7bea162f39a245c074e629d4bf838db257ebe": "For overall rating, Chamrousse and Les Deux Alpes are tied (4,8 / 5).",
+  "a4671840cf68b4bb267f051bb57ab1c9d1a15d5b": "Choose Chamrousse if you prioritise activities (zip line, summer luge, adventure park) and lakes.",
+  "eae274fb63b52585e5a61b4675a000d53731440a": "Choose Les Deux Alpes if you prioritise the freshness of high altitude.",
+  "543fcc2c77b87322a6683efbd011c6e251d1f7a4": "Verbier or Laax: which resort to choose in summer?",
+  "e6db8bc9860500d2a70792869cf835c332191a29": "Verbier and Laax compared on hiking, mountain biking, lakes, activities and accommodation.",
+  "63398a4262593f6453beae5c86dd916c02b5889a": "Hiking trails: 228 km around Verbier, versus 151 km around Laax.",
+  "95ff9de7f0500341e93d7a51f63b1b41dd1b8f71": "Trails and mountain-bike tracks: 97 km around Laax, versus 58 km around Verbier.",
+  "379b704641e82e18182c7483daf93af731e298d1": "Lakes within 15 km: 9 around Laax, versus 7 around Verbier.",
+  "c8c8907278d7aec8947a5db9dfd377b5111e1d0d": "Outdoor activities listed: 2 around Laax, versus 0 around Verbier.",
+  "64b233d866417f93cbe22babf158ffe24ff4ec22": "Accommodation within 8 km: 215 around Verbier, versus 53 around Laax.",
+  "3e840a27b0cbb493a08bd462bb5f803ed7f18467": "On the overall rating, Verbier and Laax are tied (4.8 / 5).",
+  "6b0e010e0ca69c62ba7af791e6a55d3a1325881f": "Choose Laax if you prioritise activities (zip line, tobogganing, adventure park) and mountain biking.",
+  "eed140ecc9c4b0bacb9e009bd2322a37200c15f8": "Laax or Flims: which resort to choose in summer?",
+  "f59509f62562d6f3dba3de6f419a94261c64907b": "Laax and Flims compared on hiking, mountain biking, lakes, activities and accommodation.",
+  "30d2efceafd821658a1d4762e3fcebc1c6b92d07": "Hiking trails: 180 km around Flims, versus 151 km around Laax.",
+  "fcfea4a4f808cce290ddf385a5361d56b32311d8": "Mountain bike trails and tracks: 117 km around Flims, versus 97 km around Laax.",
+  "dec35d5b28e672e1ea9952c0b57e05b6d1c52daf": "Accommodation within 8 km: 53 around Laax, versus 45 around Flims.",
+  "3fca9423ca5c464b6ba7dddb0054cedb4392dd98": "On the overall rating, Laax and Flims are tied (4.8 / 5).",
+  "3d895817301b21d4a784b36ff724a00997c3fc76": "Choose Laax if you prioritise the choice of accommodation.",
+  "27d09d61fe600a9587394e050fd8a963e2328a24": "Choose Flims if you prioritise mountain biking and hiking.",
+  "1005b5456750201d359ad9116da077c064b5a519": "Outdoor activities listed: 59 around Chamonix, versus 1 around St. Moritz.",
+  "da9c2017202da0f941d43092a2c6be840f8572d4": "Outdoor activities listed: 59 around Chamonix, versus 3 around Serfaus.",
+  "bcced07750dd5bb428582286fc41d2c45599fcdc": "Outdoor activities listed: 59 around Chamonix, versus 1 around Bardonecchia.",
+  "e401714b4843f6c5f943fb5d0dd50a7772c5d372": "8. Val d'Isère (Tarentaise, Savoie): 3,456 m",
+  "4ead7f54dc8550c508a8bf6b951f27d227395334": "9. Tignes (Tarentaise, Savoie): 3,456 m",
+  "f60c648f86797304c9aeced5098cf3a415d62fac": "1. Les Houches (Mont-Blanc, Haute-Savoie): 80 activities",
+  "9c6d3923788cf25e6e74f467605c887158430d57": "2. Courchevel (Les 3 Vallées, Savoie): 61 activities",
+  "9c8575d1e64274bde9ad4a91c8e75ea7a5f7bee7": "3. Chamonix (Mont-Blanc, Haute-Savoie): 59 activities",
+  "e2b6d82c4a0fc95fb66efd005bd66416fc749445": "4. Montchavin-Les Coches (Tarentaise, Savoie): 56 activities",
+  "37c783edabd7d9bf5e328a9578ef4d1bdfe75fd3": "5. Ventron (Vosges): 56 activities",
+  "f834af7fb2bd9bb2f273cbc881fb69c37311c6b6": "6. La Bresse Lispach (Vosges): 55 activities",
+  "3bbef4cf3ad89ae39e9ca48fa4ee883cb38cabcd": "7. La Plagne (Tarentaise, Savoie): 54 activities",
+  "076c4d62205bc9a247bdeb76bf5903758d120df0": "8. La Norma (Maurienne, Savoie): 52 activities",
+  "b51e1ce1f214ca43afd118753ff32a3055137fb9": "9. Morillon (Grand Massif, Haute-Savoie): 51 activities",
+  "08b223964f4d928b922fa1c88fe1be62e99a1f88": "10. Gérardmer (Vosges): 50 activities",
+  "57d095fc858f624e92f1bc663a4fda88398e35b2": "2. Les Houches (Mont-Blanc, Haute-Savoie): rating 4.9 / 5",
+  "9f080b6595cf1bc3cbde7c3a0074eb26880250eb": "3. Valloire (Galibier-Thabor, Savoie): rating 4.9 / 5",
+  "048cd604bb03850eaa4c994dceec27206be60acc": "4. Valmeinier (Galibier-Thabor, Savoie): rating 4.9 / 5",
+  "03400a3a49bda2a248800c14fe37569b67d70fa2": "5. Aussois (Haute-Maurienne, Savoie): rating 4.9 / 5",
+  "bdfdfe56f2fb57122529d42bcaf9dec03ed5552c": "6. Avoriaz (Portes du Soleil, Haute-Savoie): rating 4.8 / 5",
+  "dea7306d9fba124a4de5ce295af72df3c99f27d5": "7. Chamrousse (Belledonne, Isère): rating 4.8 / 5",
+  "bd4225004f54aef97ca3ef4c13c4862acf37c9c0": "8. Les Deux Alpes (Isère): rating 4.8 / 5",
+  "8cddd0d0707176ff8b5e16fe57f1fa48aa0a8bdf": "9. Serre Chevalier (Hautes-Alpes): rating 4.8 / 5",
+  "9f79bfd1d4e45761f2417b47b918ddd42d5131ac": "10. Montgenèvre (La Voie Lactée, Hautes-Alpes): rating 4.8 / 5",
+  "9c0ed86c914bfb02b39a39dbc4d7c53a6fb3680f": "4. Laax (Surselva, Grisons, Switzerland): rating 4.8 / 5",
+  "6d70d97d3d89e28d498ba18d49e21fca6e9aaf90": "5. Flims (Surselva, Grisons, Switzerland): rating 4.8 / 5",
+  "19bd873df000debdf3992ad804282347a4d5feb0": "6. La Tzoumaz (Riddes, Valais, Switzerland): rating 4.7 / 5",
+  "85c056200ae804c69e97206fc9a31d1cce93b997": "7. Aletsch Arena (Goms, Valais, Switzerland): rating 4.7 / 5",
+  "7b3ddd1e50c6e9b95aed5d5559c89b31cb396a1d": "8. Bürchen-Moosalp (Vispertal, Valais, Switzerland): rating 4.7 / 5",
+  "2d6292b168d4f30d55471d15c36dc703cd2ad9a2": "9. Lenzerheide (Albula, Grisons, Switzerland): rating 4.7 / 5",
+  "e8e0f10a462ba982acb29032cea448ad8b4c1679": "2. Axamer Lizum (Innsbruck, Tyrol, Austria): 4.9 / 5",
+  "27dbb23c8f71bd3a598b1f94e2dbf32df234e374": "3. Bardonecchia (Val di Susa, Piedmont, Italy): 4.9 / 5",
+  "605c2322625e68497f10d43fa64c09f89496b0ee": "4. Campitello di Fassa (Val di Fassa, Trentino, Italy): 4.9 / 5",
+  "64df52ca6c67b452c11d4b14d048629a1972e8c5": "5. Chamonix (Mont-Blanc, Haute-Savoie): 4.9 / 5",
+  "969c7f37d46c033ca1f7fc98b6e57146b061ab5a": "6. Garmisch-Partenkirchen (Werdenfels, Bavaria, Germany): 4.9 / 5",
+  "00e5a19cbe5422a6e1f7ba5e70050622f34177c8": "7. Les Houches (Mont-Blanc, Haute-Savoie): 4.9 / 5",
+  "c5fc1d137c465c7ae28e03994d18d3fa97560c92": "8. Meran 2000 (Merano, South Tyrol, Italy): 4.9 / 5",
+  "ee180052f1cc66f6e83410decffef9102f4ca810": "9. Ortisei (Val Gardena, South Tyrol, Italy): 4.9 / 5",
+  "9f6b738356755892caa448e1605a6ae4e5d599d1": "10. Schlick 2000 (Stubaital, Tyrol, Austria): 4.9 / 5",
+  "a81fd5ccf3b01dbf5f4f311fab54e1064448d829": "11. Selva di Val Gardena (Val Gardena, South Tyrol, Italy): 4.9 / 5",
+  "20356fd98ad808475f9ac7d699c7bd07b1e8ea2f": "12. Serfaus (Upper Inn Valley, Tyrol, Austria): 4.9 / 5",
+  "43cdb7fdf00d07cc2cb3837a4cbf7fd9a92dd9f6": "13. St. Moritz (Upper Engadine, Grisons, Switzerland): 4.9 / 5",
+  "7c5bf0258dfd07c372c5c7528446a9f6a4fec445": "14. Valloire (Galibier-Thabor, Savoie): 4.9 / 5",
+  "90bd164707a51c9a921930b30e56c32136182b8a": "15. Valmeinier (Galibier-Thabor, Savoie): 4.9 / 5"
  },
  "duels": {
-  "chamonix|avoriaz": {
-   "title": "Chamonix or Avoriaz: which resort should you choose in summer?",
-   "intro": "Chamonix and Avoriaz compared on hiking, mountain biking, lakes, activities and accommodation.",
-   "paragraphs": [
-    "Hiking trails: 297 km around Chamonix, versus 188 km around Avoriaz.",
-    "Trails and MTB tracks: 88 km around Avoriaz, versus 36 km around Chamonix.",
-    "Lakes within 15 km: 27 around Chamonix, versus 16 around Avoriaz.",
-    "Listed outdoor activities: 15 around Chamonix, versus 9 around Avoriaz.",
-    "Accommodation within 8 km: 258 around Avoriaz, versus 106 around Chamonix.",
-    "Overall rating: Chamonix and Avoriaz are tied (4,9 / 5).",
-    "Choose Chamonix if you prioritise lakes and the cool air of high altitude.",
-    "Choose Avoriaz if you prioritise choice of accommodation and mountain biking."
-   ]
-  },
   "chamonix|les-houches": {
    "title": "Chamonix or Les Houches: which resort should you choose in summer?",
    "intro": "Chamonix and Les Houches compared on hiking, mountain biking, lakes, activities and accommodation.",
    "paragraphs": [
     "Lakes within 15 km: 32 around Les Houches, versus 27 around Chamonix.",
-    "Listed outdoor activities: 23 around Les Houches, versus 15 around Chamonix.",
+    "Outdoor activities listed: 80 around Les Houches, versus 59 around Chamonix.",
     "Accommodation within 8 km: 126 around Les Houches, versus 106 around Chamonix.",
     "Altitude: Chamonix rises to 3 842 m, versus 1 900 m for Les Houches.",
     "Overall rating: Chamonix and Les Houches are tied (4,9 / 5).",
@@ -499,81 +602,93 @@
     "Choose Les Houches if you prioritise activities (zip line, tobogganing, adventure park) and choice of accommodation."
    ]
   },
-  "avoriaz|les-houches": {
-   "title": "Avoriaz or Les Houches: which resort should you choose in summer?",
-   "intro": "Avoriaz and Les Houches compared on hiking, mountain biking, lakes, activities and accommodation.",
+  "chamonix|valloire": {
+   "title": "Chamonix or Valloire: which resort to choose in summer?",
+   "intro": "Chamonix and Valloire compared on hiking, mountain biking, lakes, activities and accommodation.",
    "paragraphs": [
-    "Hiking trails: 275 km around Les Houches, versus 188 km around Avoriaz.",
-    "Trails and MTB tracks: 88 km around Avoriaz, versus 33 km around Les Houches.",
-    "Lakes within 15 km: 32 around Les Houches, versus 16 around Avoriaz.",
-    "Listed outdoor activities: 23 around Les Houches, versus 9 around Avoriaz.",
-    "Accommodation within 8 km: 258 around Avoriaz, versus 126 around Les Houches.",
-    "Overall rating: Avoriaz and Les Houches are tied (4,9 / 5).",
-    "Choose Avoriaz if you prioritise mountain biking and choice of accommodation.",
-    "Choose Les Houches if you prioritise activities (zip line, tobogganing, adventure park) and lakes."
+    "Hiking trails: 297 km around Chamonix, versus 145 km around Valloire.",
+    "Lakes within 15 km: 132 around Valloire, versus 27 around Chamonix.",
+    "Outdoor activities listed: 59 around Chamonix, versus 32 around Valloire.",
+    "Accommodation within 8 km: 332 around Valloire, versus 106 around Chamonix.",
+    "Altitude: Chamonix rises to 3,842 m, compared with 2,600 m for Valloire.",
+    "On overall rating, Chamonix and Valloire are tied (4.9 / 5).",
+    "Choose Chamonix if you prioritise hiking and activities (zip line, toboggan, adventure park).",
+    "Choose Valloire if you prioritise lakes and choice of accommodation."
    ]
   },
-  "les-houches|aussois": {
-   "title": "Les Houches or Aussois: which resort should you choose in summer?",
-   "intro": "Les Houches and Aussois compared on hiking, mountain biking, lakes, activities and accommodation.",
+  "les-houches|valloire": {
+   "title": "Les Houches or Valloire: which resort to choose in summer?",
+   "intro": "Les Houches and Valloire compared on hiking, mountain biking, lakes, activities and accommodation.",
    "paragraphs": [
-    "Hiking trails: 275 km around Les Houches, versus 165 km around Aussois.",
-    "Mountain biking trails and tracks: 40 km around Aussois, versus 33 km around Les Houches.",
-    "Lakes within 15 km: 59 around Aussois, versus 32 around Les Houches.",
-    "Accommodation within 8 km: 126 around Les Houches, versus 92 around Aussois.",
-    "Altitude: Aussois rises to 2,750 m, versus 1,900 m for Les Houches.",
-    "On overall rating, Les Houches and Aussois are tied (4.9 / 5).",
-    "Choose Les Houches if you prioritise hiking and choice of accommodation.",
-    "Choose Aussois if you prioritise lakes and the cool air of altitude."
-   ]
-  },
-  "aussois|montgenevre": {
-   "title": "Aussois or Montgenèvre: which resort to choose in summer?",
-   "intro": "Aussois and Montgenèvre compared on hiking, mountain biking, lakes, activities and accommodation.",
-   "paragraphs": [
-    "Hiking trails: 213 km around Montgenèvre, versus 165 km around Aussois.",
-    "Mountain biking trails and tracks: 247 km around Montgenèvre, versus 40 km around Aussois.",
-    "Lakes within 15 km: 59 around Aussois, versus 27 around Montgenèvre.",
-    "Listed outdoor activities: 21 around Aussois, versus 9 around Montgenèvre.",
-    "Accommodation within 8 km: 92 around Aussois, versus 60 around Montgenèvre.",
-    "On overall rating, Aussois and Montgenèvre are tied (4.9 / 5).",
-    "Choose Aussois if you prioritise activities (zip line, tobogganing, adventure park) and lakes.",
-    "Choose Montgenèvre if you prioritise mountain biking and hiking."
-   ]
-  },
-  "montgenevre|valloire": {
-   "title": "Montgenèvre or Valloire: which resort to choose in summer?",
-   "intro": "Montgenèvre and Valloire compared on hiking, mountain biking, lakes, activities and accommodation.",
-   "paragraphs": [
-    "Hiking trails: 213 km around Montgenèvre, versus 145 km around Valloire.",
-    "Mountain biking trails and tracks: 247 km around Montgenèvre, versus 35 km around Valloire.",
-    "Lakes within 15 km: 132 around Valloire, versus 27 around Montgenèvre.",
-    "Listed outdoor activities: 14 around Valloire, versus 9 around Montgenèvre.",
-    "Accommodation within 8 km: 332 around Valloire, versus 60 around Montgenèvre.",
-    "On overall rating, Montgenèvre (4.9 / 5) edges out Valloire (4.8 / 5).",
-    "Choose Montgenèvre if you prioritise mountain biking and hiking.",
-    "Choose Valloire if you prioritise choice of accommodation and lakes."
+    "Hiking trails: 275 km around Les Houches, versus 145 km around Valloire.",
+    "Lakes within 15 km: 132 around Valloire, versus 32 around Les Houches.",
+    "Outdoor activities listed: 80 around Les Houches, versus 32 around Valloire.",
+    "Accommodation within 8 km: 332 around Valloire, versus 126 around Les Houches.",
+    "Altitude: Valloire rises to 2,600 m, compared with 1,900 m for Les Houches.",
+    "On overall rating, Les Houches and Valloire are tied (4.9 / 5).",
+    "Choose Les Houches if you prioritise activities (zip line, toboggan, adventure park) and hiking.",
+    "Choose Valloire if you prioritise lakes and choice of accommodation."
    ]
   },
   "valloire|valmeinier": {
    "title": "Valloire or Valmeinier: which resort to choose in summer?",
    "intro": "Valloire and Valmeinier compared on hiking, mountain biking, lakes, activities and accommodation.",
    "paragraphs": [
-    "On overall rating, Valloire and Valmeinier are tied (4.8 / 5)."
+    "On overall rating, Valloire and Valmeinier are tied (4.9 / 5)."
    ]
   },
-  "valmeinier|chamrousse": {
-   "title": "Valmeinier or Chamrousse: which resort to choose in summer?",
-   "intro": "Valmeinier and Chamrousse compared for hiking, mountain biking, lakes, activities and accommodation.",
+  "valmeinier|aussois": {
+   "title": "Valmeinier or Aussois: which resort to choose in summer?",
+   "intro": "Valmeinier and Aussois compared on hiking, mountain biking, lakes, activities and accommodation.",
    "paragraphs": [
-    "Hiking trails and mountain-bike tracks: 50 km around Chamrousse, versus 34 km around Valmeinier.",
-    "Lakes within 15 km: 151 around Valmeinier, versus 38 around Chamrousse.",
-    "Listed outdoor activities: 16 around Chamrousse, versus 13 around Valmeinier.",
-    "Accommodation within 8 km: 352 around Valmeinier, versus 68 around Chamrousse.",
-    "Altitude: Valmeinier rises to 2,600 m, compared with 2,250 m for Chamrousse.",
-    "On overall rating, Valmeinier and Chamrousse are tied (4.8 / 5).",
+    "Hiking trails: 165 km around Aussois, versus 136 km around Valmeinier.",
+    "Hiking and mountain biking trails: 40 km around Aussois, versus 34 km around Valmeinier.",
+    "Lakes within 15 km: 151 around Valmeinier, versus 59 around Aussois.",
+    "Outdoor activities listed: 48 around Aussois, versus 34 around Valmeinier.",
+    "Accommodation within 8 km: 352 around Valmeinier, versus 92 around Aussois.",
+    "On overall rating, Valmeinier and Aussois are tied (4.9 / 5).",
     "Choose Valmeinier if you prioritise choice of accommodation and lakes.",
-    "Choose Chamrousse if you prioritise mountain biking and activities (zip-lining, luge, adventure park)."
+    "Choose Aussois if you prioritise activities (zip line, toboggan, adventure park) and hiking."
+   ]
+  },
+  "aussois|avoriaz": {
+   "title": "Aussois or Avoriaz: which resort to choose in summer?",
+   "intro": "Aussois and Avoriaz compared on hiking, mountain biking, lakes, activities and accommodation.",
+   "paragraphs": [
+    "Hiking trails and mountain-bike tracks: 88 km around Avoriaz, versus 40 km around Aussois.",
+    "Lakes within 15 km: 59 around Aussois, versus 16 around Avoriaz.",
+    "Listed outdoor activities: 48 around Aussois, versus 15 around Avoriaz.",
+    "Accommodation within 8 km: 258 around Avoriaz, versus 92 around Aussois.",
+    "Altitude: Aussois rises to 2 750 m, versus 2 277 m for Avoriaz.",
+    "For overall rating, Aussois (4,9 / 5) edges out Avoriaz (4,8 / 5).",
+    "Choose Aussois if you prioritise lakes and activities (zip line, summer luge, adventure park).",
+    "Choose Avoriaz if you prioritise choice of accommodation and mountain biking."
+   ]
+  },
+  "avoriaz|chamrousse": {
+   "title": "Avoriaz or Chamrousse: which resort to choose in summer?",
+   "intro": "Avoriaz and Chamrousse compared on hiking, mountain biking, lakes, activities and accommodation.",
+   "paragraphs": [
+    "Hiking trails: 188 km around Avoriaz, versus 136 km around Chamrousse.",
+    "Hiking trails and mountain-bike tracks: 88 km around Avoriaz, versus 50 km around Chamrousse.",
+    "Lakes within 15 km: 38 around Chamrousse, versus 16 around Avoriaz.",
+    "Listed outdoor activities: 26 around Chamrousse, versus 15 around Avoriaz.",
+    "Accommodation within 8 km: 258 around Avoriaz, versus 68 around Chamrousse.",
+    "For overall rating, Avoriaz and Chamrousse are tied (4,8 / 5).",
+    "Choose Avoriaz if you prioritise choice of accommodation and mountain biking.",
+    "Choose Chamrousse if you prioritise lakes and activities (zip line, summer luge, adventure park)."
+   ]
+  },
+  "chamrousse|les-deux-alpes": {
+   "title": "Chamrousse or Les Deux Alpes: which resort to choose in summer?",
+   "intro": "Chamrousse and Les Deux Alpes compared on hiking, mountain biking, lakes, activities and accommodation.",
+   "paragraphs": [
+    "Lakes within 15 km: 38 around Chamrousse, versus 31 around Les Deux Alpes.",
+    "Listed outdoor activities: 26 around Chamrousse, versus 13 around Les Deux Alpes.",
+    "Altitude: Les Deux Alpes rises to 3 568 m, versus 2 250 m for Chamrousse.",
+    "For overall rating, Chamrousse and Les Deux Alpes are tied (4,8 / 5).",
+    "Choose Chamrousse if you prioritise activities (zip line, summer luge, adventure park) and lakes.",
+    "Choose Les Deux Alpes if you prioritise the freshness of high altitude."
    ]
   },
   "st-moritz|champery-les-crosets-champoussin-morgins": {
@@ -616,18 +731,30 @@
     "Choose Verbier if you prefer hiking and a choice of accommodation."
    ]
   },
-  "verbier|flims": {
-   "title": "Verbier or Flims: which resort should you choose in summer?",
-   "intro": "Verbier and Flims compared on hiking, mountain biking, lakes, activities and accommodation.",
+  "verbier|laax": {
+   "title": "Verbier or Laax: which resort to choose in summer?",
+   "intro": "Verbier and Laax compared on hiking, mountain biking, lakes, activities and accommodation.",
    "paragraphs": [
-    "Hiking trails: 228 km around Verbier, versus 180 km around Flims.",
-    "Mountain biking trails and tracks: 117 km around Flims, versus 58 km around Verbier.",
-    "Lakes within 15 km: 9 around Flims, versus 7 around Verbier.",
-    "Listed outdoor activities: 2 around Flims, versus 0 around Verbier.",
-    "Accommodation within 8 km: 215 around Verbier, versus 45 around Flims.",
-    "For overall rating, Verbier and Flims are tied (4,8 / 5).",
+    "Hiking trails: 228 km around Verbier, versus 151 km around Laax.",
+    "Trails and mountain-bike tracks: 97 km around Laax, versus 58 km around Verbier.",
+    "Lakes within 15 km: 9 around Laax, versus 7 around Verbier.",
+    "Outdoor activities listed: 2 around Laax, versus 0 around Verbier.",
+    "Accommodation within 8 km: 215 around Verbier, versus 53 around Laax.",
+    "On the overall rating, Verbier and Laax are tied (4.8 / 5).",
     "Choose Verbier if you prioritise choice of accommodation and hiking.",
-    "Choose Flims if you prefer mountain biking and activities (zip-lining, tobogganing, adventure park)."
+    "Choose Laax if you prioritise activities (zip line, tobogganing, adventure park) and mountain biking."
+   ]
+  },
+  "laax|flims": {
+   "title": "Laax or Flims: which resort to choose in summer?",
+   "intro": "Laax and Flims compared on hiking, mountain biking, lakes, activities and accommodation.",
+   "paragraphs": [
+    "Hiking trails: 180 km around Flims, versus 151 km around Laax.",
+    "Mountain bike trails and tracks: 117 km around Flims, versus 97 km around Laax.",
+    "Accommodation within 8 km: 53 around Laax, versus 45 around Flims.",
+    "On the overall rating, Laax and Flims are tied (4.8 / 5).",
+    "Choose Laax if you prioritise the choice of accommodation.",
+    "Choose Flims if you prioritise mountain biking and hiking."
    ]
   },
   "flims|la-tzoumaz": {
@@ -670,15 +797,6 @@
     "In overall rating, Aletsch Arena and Bürchen-Moosalp are tied (4.7 / 5).",
     "Choose Aletsch Arena if you prioritize the choice of accommodation and mountain biking.",
     "Choose Bürchen-Moosalp if you prioritize activities (zip line, tobogganing, adventure park)."
-   ]
-  },
-  "burchen-moosalp|lenzerheide": {
-   "title": "Bürchen-Moosalp or Lenzerheide: which resort to choose in summer?",
-   "intro": "Bürchen-Moosalp and Lenzerheide compared on hiking, mountain biking, lakes, activities and accommodation.",
-   "paragraphs": [
-    "Mountain-bike trails and tracks: 150 km around Lenzerheide, versus 69 km around Bürchen-Moosalp.",
-    "In overall rating, Bürchen-Moosalp and Lenzerheide are tied (4.7 / 5).",
-    "Choose Lenzerheide if you prioritize mountain biking."
    ]
   },
   "serfaus|axamer-lizum": {
@@ -884,7 +1002,7 @@
     "Hiking trails: 297 km around Chamonix, versus 150 km around St. Moritz.",
     "Mountain bike trails and tracks: 93 km around St. Moritz, versus 36 km around Chamonix.",
     "Lakes within 15 km: 42 around St. Moritz, versus 27 around Chamonix.",
-    "Listed outdoor activities: 15 around Chamonix, versus 1 around St. Moritz.",
+    "Outdoor activities listed: 59 around Chamonix, versus 1 around St. Moritz.",
     "Altitude: Chamonix rises to 3,842 m, versus 3,057 m for St. Moritz.",
     "For the overall rating, Chamonix and St. Moritz are tied (4.9 / 5).",
     "Choose Chamonix if you prioritise activities (zip-lining, tobogganing, adventure park) and hiking.",
@@ -898,7 +1016,7 @@
     "Hiking trails: 297 km around Chamonix, versus 93 km around Serfaus.",
     "Mountain bike trails and tracks: 93 km around Serfaus, versus 36 km around Chamonix.",
     "Lakes within 15 km: 27 around Chamonix, versus 23 around Serfaus.",
-    "Listed outdoor activities: 15 around Chamonix, versus 3 around Serfaus.",
+    "Outdoor activities listed: 59 around Chamonix, versus 3 around Serfaus.",
     "Accommodation within 8 km: 466 around Serfaus, versus 106 around Chamonix.",
     "For the overall rating, Chamonix and Serfaus are tied (4.9 / 5).",
     "Choose Chamonix if you prioritise activities (zip-lining, tobogganing, adventure park) and hiking.",
@@ -911,7 +1029,7 @@
    "paragraphs": [
     "Mountain bike trails and tracks: 168 km around Bardonecchia, versus 36 km around Chamonix.",
     "Lakes within 15 km: 107 around Bardonecchia, versus 27 around Chamonix.",
-    "Listed outdoor activities: 15 around Chamonix, versus 1 around Bardonecchia.",
+    "Outdoor activities listed: 59 around Chamonix, versus 1 around Bardonecchia.",
     "Accommodation within 8 km: 106 around Chamonix, versus 23 around Bardonecchia.",
     "Altitude: Chamonix rises to 3,842 m, versus 2,800 m for Bardonecchia.",
     "For the overall rating, Chamonix and Bardonecchia are tied (4.9 / 5).",
@@ -1045,8 +1163,8 @@
     "5. Saas-Fee (Saastal, Valais, Switzerland): 3,573 m",
     "6. Les Deux Alpes (Isère): 3,568 m",
     "7. La Grave - La Meije (Hautes-Alpes): 3,568 m",
-    "8. Tignes (Tarentaise, Savoie): 3,456 m",
-    "9. Val d'Isère (Tarentaise, Savoie): 3,456 m",
+    "8. Val d'Isère (Tarentaise, Savoie): 3,456 m",
+    "9. Tignes (Tarentaise, Savoie): 3,456 m",
     "10. Glacier du Pitztal (Pitztal, Tyrol, Austria): 3,440 m",
     "The figures are measured automatically from OpenStreetMap and DATAtourisme maps, around the centre of each resort. They give an order of magnitude, not a guarantee: check with the tourist office before setting out."
    ]
@@ -1056,16 +1174,16 @@
    "excerpt": "Zip line, summer luge, adventure park, via ferrata, paragliding: the French resorts with the best offering.",
    "paragraphs": [
     "The French resorts offering the most outdoor activities listed within 8 km (zip line, luge, adventure park, via ferrata, paragliding).",
-    "1. Montchavin-Les Coches (Tarentaise, Savoie): 34 activities",
-    "2. La Plagne (Tarentaise, Savoie): 29 activities",
-    "3. Courchevel (Les 3 Vallées, Savoie): 29 activities",
-    "4. Morillon (Grand Massif, Haute-Savoie): 28 activities",
-    "5. Peisey-Vallandry (Tarentaise, Savoie): 27 activities",
-    "6. Méribel (Les 3 Vallées, Savoie): 25 activities",
-    "7. La Tania (Les 3 Vallées, Savoie): 25 activities",
-    "8. Les Houches (Mont-Blanc, Haute-Savoie): 23 activities",
-    "9. Combloux (Évasion Mont-Blanc, Haute-Savoie): 23 activities",
-    "10. Aussois (Haute-Maurienne, Savoie): 21 activities",
+    "1. Les Houches (Mont-Blanc, Haute-Savoie): 80 activities",
+    "2. Courchevel (Les 3 Vallées, Savoie): 61 activities",
+    "3. Chamonix (Mont-Blanc, Haute-Savoie): 59 activities",
+    "4. Montchavin-Les Coches (Tarentaise, Savoie): 56 activities",
+    "5. Ventron (Vosges): 56 activities",
+    "6. La Bresse Lispach (Vosges): 55 activities",
+    "7. La Plagne (Tarentaise, Savoie): 54 activities",
+    "8. La Norma (Maurienne, Savoie): 52 activities",
+    "9. Morillon (Grand Massif, Haute-Savoie): 51 activities",
+    "10. Gérardmer (Vosges): 50 activities",
     "The figures are measured automatically from OpenStreetMap and DATAtourisme maps, around the centre of each resort. They give an order of magnitude, not a guarantee: check with the tourist office before setting out."
    ]
   },
@@ -1075,15 +1193,15 @@
    "paragraphs": [
     "Our ranking of resorts in France for summer, based on the overall score out of 5 calculated from measurements around each resort.",
     "1. Chamonix (Mont-Blanc, Haute-Savoie): rating 4.9 / 5",
-    "2. Avoriaz (Portes du Soleil, Haute-Savoie): rating 4.9 / 5",
-    "3. Les Houches (Mont-Blanc, Haute-Savoie): rating 4.9 / 5",
-    "4. Aussois (Haute-Maurienne, Savoie): rating 4.9 / 5",
-    "5. Montgenèvre (La Voie Lactée, Hautes-Alpes): rating 4.9 / 5",
-    "6. Valloire (Galibier-Thabor, Savoie): rating 4.8 / 5",
-    "7. Valmeinier (Galibier-Thabor, Savoie): rating 4.8 / 5",
-    "8. Chamrousse (Belledonne, Isère): rating 4.8 / 5",
-    "9. Les Deux Alpes (Isère): rating 4.8 / 5",
-    "10. Serre Chevalier (Hautes-Alpes): rating 4.8 / 5",
+    "2. Les Houches (Mont-Blanc, Haute-Savoie): rating 4.9 / 5",
+    "3. Valloire (Galibier-Thabor, Savoie): rating 4.9 / 5",
+    "4. Valmeinier (Galibier-Thabor, Savoie): rating 4.9 / 5",
+    "5. Aussois (Haute-Maurienne, Savoie): rating 4.9 / 5",
+    "6. Avoriaz (Portes du Soleil, Haute-Savoie): rating 4.8 / 5",
+    "7. Chamrousse (Belledonne, Isère): rating 4.8 / 5",
+    "8. Les Deux Alpes (Isère): rating 4.8 / 5",
+    "9. Serre Chevalier (Hautes-Alpes): rating 4.8 / 5",
+    "10. Montgenèvre (La Voie Lactée, Hautes-Alpes): rating 4.8 / 5",
     "The figures are measured automatically from OpenStreetMap and DATAtourisme maps, around the centre of each resort. They give an order of magnitude, not a guarantee: check with the tourist office before setting out."
    ]
   },
@@ -1095,12 +1213,12 @@
     "1. St. Moritz (Upper Engadine, Grisons, Switzerland): rating 4.9 / 5",
     "2. Champéry - Les Crosets - Champoussin - Morgins (Valais, Switzerland): rating 4.8 / 5",
     "3. Verbier (Val de Bagnes, Valais, Switzerland): rating 4.8 / 5",
-    "4. Flims (Surselva, Grisons, Switzerland): rating 4.8 / 5",
-    "5. La Tzoumaz (Riddes, Valais, Switzerland): rating 4,7 / 5",
-    "6. Aletsch Arena (Goms, Valais, Switzerland): rating 4,7 / 5",
-    "7. Bürchen-Moosalp (Vispertal, Valais, Switzerland): rating 4,7 / 5",
-    "8. Lenzerheide (Albula, Grisons, Switzerland): rating 4,7 / 5",
-    "9. Laax (Surselva, Grisons, Switzerland): rating 4,7 / 5",
+    "4. Laax (Surselva, Grisons, Switzerland): rating 4.8 / 5",
+    "5. Flims (Surselva, Grisons, Switzerland): rating 4.8 / 5",
+    "6. La Tzoumaz (Riddes, Valais, Switzerland): rating 4.7 / 5",
+    "7. Aletsch Arena (Goms, Valais, Switzerland): rating 4.7 / 5",
+    "8. Bürchen-Moosalp (Vispertal, Valais, Switzerland): rating 4.7 / 5",
+    "9. Lenzerheide (Albula, Grisons, Switzerland): rating 4.7 / 5",
     "10. Falera (Surselva, Grisons, Switzerland): rating 4,7 / 5",
     "The figures are measured automatically from OpenStreetMap and DATAtourisme maps, around the centre of each resort. They give an order of magnitude, not a guarantee: check with the tourist office before setting out."
    ]
@@ -1147,20 +1265,20 @@
    "paragraphs": [
     "The overall ranking, across all countries, based on the rating out of 5: hiking (25%), mountain biking, lakes and activities (15% each), accommodation, water sports and altitude (10% each).",
     "1. Aussois (Haute-Maurienne, Savoie): 4.9 / 5",
-    "2. Avoriaz (Portes du Soleil, Haute-Savoie): 4.9 / 5",
-    "3. Axamer Lizum (Innsbruck, Tyrol, Austria): 4.9 / 5",
-    "4. Bardonecchia (Val di Susa, Piedmont, Italy): 4.9 / 5",
-    "5. Campitello di Fassa (Val di Fassa, Trentino, Italy): 4.9 / 5",
-    "6. Chamonix (Mont-Blanc, Haute-Savoie): 4.9 / 5",
-    "7. Garmisch-Partenkirchen (Werdenfels, Bavaria, Germany): 4.9 / 5",
-    "8. Les Houches (Mont-Blanc, Haute-Savoie): 4.9 / 5",
-    "9. Meran 2000 (Merano, South Tyrol, Italy): 4.9 / 5",
-    "10. Montgenèvre (La Voie Lactée, Hautes-Alpes): 4.9 / 5",
-    "11. Ortisei (Val Gardena, South Tyrol, Italy): 4.9 / 5",
-    "12. Schlick 2000 (Stubaital, Tyrol, Austria): 4.9 / 5",
-    "13. Selva di Val Gardena (Val Gardena, South Tyrol, Italy): 4.9 / 5",
-    "14. Serfaus (Upper Inn Valley, Tyrol, Austria): 4.9 / 5",
-    "15. St. Moritz (Upper Engadine, Graubünden, Switzerland): 4.9 / 5",
+    "2. Axamer Lizum (Innsbruck, Tyrol, Austria): 4.9 / 5",
+    "3. Bardonecchia (Val di Susa, Piedmont, Italy): 4.9 / 5",
+    "4. Campitello di Fassa (Val di Fassa, Trentino, Italy): 4.9 / 5",
+    "5. Chamonix (Mont-Blanc, Haute-Savoie): 4.9 / 5",
+    "6. Garmisch-Partenkirchen (Werdenfels, Bavaria, Germany): 4.9 / 5",
+    "7. Les Houches (Mont-Blanc, Haute-Savoie): 4.9 / 5",
+    "8. Meran 2000 (Merano, South Tyrol, Italy): 4.9 / 5",
+    "9. Ortisei (Val Gardena, South Tyrol, Italy): 4.9 / 5",
+    "10. Schlick 2000 (Stubaital, Tyrol, Austria): 4.9 / 5",
+    "11. Selva di Val Gardena (Val Gardena, South Tyrol, Italy): 4.9 / 5",
+    "12. Serfaus (Upper Inn Valley, Tyrol, Austria): 4.9 / 5",
+    "13. St. Moritz (Upper Engadine, Grisons, Switzerland): 4.9 / 5",
+    "14. Valloire (Galibier-Thabor, Savoie): 4.9 / 5",
+    "15. Valmeinier (Galibier-Thabor, Savoie): 4.9 / 5",
     "The figures are measured automatically from OpenStreetMap and DATAtourisme maps, around the centre of each resort. They give an order of magnitude, not a guarantee: check with the tourist office before setting out."
    ]
   }
