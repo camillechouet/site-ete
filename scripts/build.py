@@ -669,7 +669,7 @@ def carte_stations() -> str:
 PAYS_JS = """(function(){
 var K='ms-pays',M='ms-pays-manuel',C={FR:'France',AT:'Autriche',CH:'Suisse',IT:'Italie',DE:'Allemagne',ES:'Espagne',AD:'Andorre',SI:'Slovénie',LI:'Liechtenstein'};
 var PAYS=['France','Autriche','Suisse','Italie','Allemagne','Espagne','Andorre','Slovénie','Liechtenstein'];
-var FL={France:'🇫🇷',Autriche:'🇦🇹',Suisse:'🇨🇭',Italie:'🇮🇹',Allemagne:'🇩🇪',Espagne:'🇪🇸',Andorre:'🇦🇩','Slovénie':'🇸🇮',Liechtenstein:'🇱🇮'};
+var FL=__FLAGS__;
 function lire(){try{var v=localStorage.getItem(K);if(v===null)return null;if(v.charAt(0)==='[')return JSON.parse(v);return v?[v]:[]}catch(e){return null}}
 function ecrire(a){try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}}
 function marquer(){try{localStorage.setItem(M,'1')}catch(e){}}
@@ -678,7 +678,7 @@ function boutons(){return [].slice.call(document.querySelectorAll('.pbtn[data-pa
 function choisis(){return boutons().filter(function(b){return b.classList.contains('on')}).map(function(b){return b.getAttribute('data-pays')})}
 function affiche(){
   var a=choisis();
-  var ic=document.getElementById('ms-pays-ic');if(ic)ic.textContent=a.length?a.map(function(p){return FL[p]||''}).join(''):'🌍';
+  var ic=document.getElementById('ms-pays-ic');if(ic)ic.innerHTML=a.length?a.map(function(p){return FL[p]||''}).join(''):'<span class="ms-globe">🌍</span>';
   var s=document.getElementById('ms-pays-sel');if(s)s.value=a.length===1?a[0]:(a.length?'__m':'Tous');
   var m=document.getElementById('memo');if(m)m.hidden=!estManuel();
 }
@@ -721,13 +721,37 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();"""
 
 
+def _h3(a, b, c):
+    return f'<rect width="30" height="6.67" y="0" fill="{a}"/><rect width="30" height="6.67" y="6.67" fill="{b}"/><rect width="30" height="6.67" y="13.33" fill="{c}"/>'
+
+
+def _v3(a, b, c):
+    return f'<rect width="10" height="20" x="0" fill="{a}"/><rect width="10" height="20" x="10" fill="{b}"/><rect width="10" height="20" x="20" fill="{c}"/>'
+
+
+FLAG_RECTS = {  # drapeaux en SVG (comme SnowFinder) : affichage identique sur Windows et téléphone
+    "FR": _v3("#0055A4", "#fff", "#EF4135"), "IT": _v3("#009246", "#fff", "#CE2B37"), "AD": _v3("#10069F", "#FEDD00", "#D50032"),
+    "CH": '<rect width="30" height="20" fill="#DA291C"/><rect x="13" y="4" width="4" height="12" fill="#fff"/><rect x="9" y="8" width="12" height="4" fill="#fff"/>',
+    "ES": '<rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/>',
+    "AT": _h3("#C8102E", "#fff", "#C8102E"), "DE": _h3("#000", "#DD0000", "#FFCE00"), "SI": _h3("#fff", "#005DA4", "#ED1C24"),
+    "LI": '<rect width="30" height="10" fill="#002B7F"/><rect y="10" width="30" height="10" fill="#CE1126"/>',
+}
+PAYS_CODE = {"France": "FR", "Autriche": "AT", "Suisse": "CH", "Italie": "IT", "Allemagne": "DE", "Espagne": "ES", "Andorre": "AD", "Slovénie": "SI", "Liechtenstein": "LI"}
+
+
+def flag_svg(pays: str) -> str:
+    code = PAYS_CODE.get(pays, "")
+    rects = FLAG_RECTS.get(code, '<rect width="30" height="20" fill="#ccc"/>')
+    return f'<svg viewBox="0 0 30 20" aria-hidden="true" focusable="false">{rects}</svg>'
+
+
 def pays_tiles(pc: dict, flags: dict) -> str:
     """Tuiles pays façon SnowFinder : 3 pays visibles, puis « +N Autres » qui déplie le reste."""
     items = sorted(pc.items(), key=lambda kv: -kv[1])
     out = ""
     for i, (p, _n) in enumerate(items):
         cls = "pbtn" if i < 3 else "pbtn pextra"
-        out += f'<button type="button" class="{cls}" data-pays="{esc(p)}"><b>{flags.get(p, "🌍")}</b><small>{esc(p)}</small></button>'
+        out += f'<button type="button" class="{cls}" data-pays="{esc(p)}"><b>{flag_svg(p)}</b><small>{esc(p)}</small></button>'
     if len(items) > 3:
         out += f'<button type="button" class="pbtn pmore" onclick="this.parentNode.classList.toggle(\'open\');this.hidden=true"><b>+{len(items) - 3}</b><small>Autres</small></button>'
     return out
@@ -1422,6 +1446,9 @@ def build_search() -> None:
 
 
 SF_HERO_CSS = """
+.pbtn b svg{width:30px;height:20px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12);display:block;margin:0 auto 2px}
+#ms-pays-ic svg{width:20px;height:14px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12);vertical-align:middle;margin-right:2px}
+#ms-pays-ic{display:inline-flex;align-items:center}
 .sf-hero{position:relative;padding:72px 16px 64px;text-align:center;background-size:cover;background-position:center 40%;color:#fff}
 .sf-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,58,42,.35),rgba(18,58,42,.62))}
 .sf-hero-in{position:relative;max-width:700px;margin:0 auto}
@@ -1440,7 +1467,7 @@ SF_HERO_CSS = """
 def build_assets() -> None:
     write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS)
     write(DIST / "fav.js", FAV_JS)
-    write(DIST / "pays.js", PAYS_JS)
+    write(DIST / "pays.js", PAYS_JS.replace("__FLAGS__", json.dumps({p: flag_svg(p) for p in PAYS_CODE}, ensure_ascii=False)))
     write(DIST / "app.js", APP_JS.replace("__CITIES__", CITIES_JS))
     compact = []
     for it in ITEMS:
