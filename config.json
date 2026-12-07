@@ -71,7 +71,7 @@
     },
     {
       "key": "lacs_15km",
-      "label": "Lacs à moins de 15 km",
+      "label": "Lacs et étangs à moins de 15 km (OpenStreetMap)",
       "unit": "",
       "type": "number",
       "filter": true,

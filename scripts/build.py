@@ -470,14 +470,36 @@ def chip_texte(f: dict, v) -> str:
     return fmt_field(f, v)
 
 
+CARD_CHIPS = [
+    ("rando_km", lambda v: f"🥾 {_fr(v)} km de sentiers"),
+    ("alt_max", lambda v: f"⛰ {_fr(v)} m d'altitude"),
+    ("eau_baig", lambda v: "🏊 Baignade"),
+    ("act_tyro", lambda v: "🎢 Tyrolienne"),
+    ("act_luge", lambda v: "🛷 Luge d'été"),
+    ("remontees", lambda v: "🚠 Remontées"),
+]
+
+
+def card_chips(it: dict, n: int = 3) -> list[str]:
+    """Au plus n puces lisibles sur la vignette, dans un ordre fixe, seulement si la valeur est présente."""
+    out = []
+    for k, fn in CARD_CHIPS:
+        v = it.get(k)
+        if v is None or (isinstance(v, (int, float)) and v <= 0):
+            continue
+        out.append(fn(v))
+        if len(out) == n:
+            break
+    return out
+
+
 def card(it: dict) -> str:
     ph = item_photo(it)
     img = f'<img class="thumb" src="{ph}" alt="{esc(it["name"])} en été" width="800" height="450" loading="lazy">' if ph else ""
     if not ph and secours_photo(it):
         img = (f'<img class="thumb" src="{secours_photo(it)}" alt="Paysage de montagne en été (photo d\'illustration)" width="800" height="450" loading="lazy">'
                '<span class="illu">Photo d\'illustration</span>')
-    chips = "".join(f'<span class="chip">{esc(chip_texte(f, it.get(f["key"])))}</span>'
-                    for f in FIELDS if f.get("card") and it.get(f["key"]) is not None)
+    chips = "".join(f'<span class="chip">{esc(t)}</span>' for t in card_chips(it))
     return (f'<div class="cw"><a class="card" href="{item_url(it)}"><div class="cph">{img}{rating_badge(it)}<div class="cov"><h3>{esc(it["name"])}</h3>'
             f'<div class="sub">{esc(sub_line(it))}</div></div></div><div class="chips">{chips}</div></a>'
             f'<button class="fav-btn" type="button" data-fav="{esc(it["slug"])}" aria-label="Ajouter aux favoris">♡</button>'
@@ -608,7 +630,7 @@ def apercu_html(it: dict) -> str:
     if it.get("vtt_km") is not None:
         rondes.append(("#2a6f97", f"{str(it['vtt_km']).replace('.', ',')} km", "VTT"))
     if it.get("lacs_15km") is not None:
-        rondes.append(("#1d6fa3", str(it["lacs_15km"]), "Lacs < 15 km"))
+        rondes.append(("#1d6fa3", str(it["lacs_15km"]), "Lacs et étangs < 15 km"))
     if it.get("alt_max") is not None:
         rondes.append(("#b7791f", f"{it['alt_max']} m", "Altitude max"))
     if not rondes:
@@ -721,6 +743,24 @@ def carte_fiche(it: dict) -> str:
             f'L.circleMarker([{g["lat"]},{g["lon"]}],{{radius:9,color:"#1b4332",fillColor:"#52b788",fillOpacity:.95,weight:3}}).addTo(m);}})();</script></div>')
 
 
+def savoir_html(it: dict) -> str:
+    """« Ce qu'il faut savoir » : lignes tirées uniquement des chiffres mesurés de la fiche."""
+    lignes = []
+    if it.get("alt_min") is not None and it.get("alt_max") is not None:
+        lignes.append(("Dénivelé du village au sommet", f"{_fr(it['alt_max'] - it['alt_min'])} m (de {_fr(it['alt_min'])} m à {_fr(it['alt_max'])} m)"))
+    if it.get("lacs_15km") is not None:
+        lignes.append(("Lacs et étangs à moins de 15 km", f"{it['lacs_15km']} (source : OpenStreetMap)"))
+    if it.get("rando_km") is not None:
+        lignes.append(("Sentiers de randonnée", f"{_fr(it['rando_km'])} km"))
+    if it.get("hebergements") is not None:
+        lignes.append(("Hébergements recensés autour", f"{it['hebergements']} (hôtels, chalets, campings)"))
+    if not lignes:
+        return ""
+    trs = "".join(f"<tr><th>{esc(a)}</th><td>{esc(b)}</td></tr>" for a, b in lignes)
+    return (f'<div class="panel"><h2>Ce qu\'il faut savoir</h2><table class="facts">{trs}</table>'
+            f'<p><a href="/hebergement/">Voir les hébergements</a> · <a href="/meteo/">Voir la météo</a></p></div>')
+
+
 def build_item(it: dict) -> None:
     path = item_url(it)
     tiles = "".join(f'<div class="tile"><span>{esc(f["label"])}</span><b>{esc(fmt_field(f, it.get(f["key"])))}</b></div>'
@@ -786,6 +826,7 @@ def build_item(it: dict) -> None:
 {about}
 {galerie_html(it)}
 {apercu_html(it)}
+{savoir_html(it)}
 {activites_html(it)}
 {remontees_html(it)}
 <div class="panel"><h2>Infos pratiques</h2><div class="tiles">{tiles}</div></div>
@@ -2083,7 +2124,7 @@ def build_assets() -> None:
     write(DIST / "app.js", APP_JS.replace("__CITIES__", CITIES_JS))
     compact = []
     for it in ITEMS:
-        chips = [chip_texte(f, it.get(f["key"])) for f in FIELDS if f.get("card") and it.get(f["key"]) is not None]
+        chips = card_chips(it)
         compact.append({
             "s": it["slug"], "name": it["name"], "sub": sub_line(it), "g": it.get(GROUP_KEY, "") if GROUP_KEY else "", "pa": it.get("pays", ""), "la": GEO.get(it["name"], {}).get("lat"), "lo": GEO.get(it["name"], {}).get("lon"),
             "r": it.get(RATING["key"]) if RATING else None, "chips": chips, "p": item_photo(it) or secours_photo(it), "i": 0 if item_photo(it) else 1,
