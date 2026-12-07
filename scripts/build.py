@@ -313,6 +313,7 @@ footer a{color:var(--mut);margin-right:14px}
 
 
 def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", extra_head: str = "", noindex: bool = False) -> str:
+    navon = lambda k: ' class="on"' if path.startswith(k) else ""
     canon = f"{BASE}{path}"
     gid = SITE.get("analytics_id", "")
     ga = ""
@@ -352,9 +353,9 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 {ga}
 </head>
 <body>
-<header class="top"><div class="wrap">
+<header class="top"><div class="hdr-in">
 <a class="brand" href="/">{BRAND_HTML}</a>
-<nav class="mainnav"><a href="/recherche/">Recherche</a><a href="/articles/">Actus &amp; bons plans</a><a href="/hebergement/">Hébergement</a><a href="/meteo/">Météo</a></nav>
+<nav class="mainnav"><a href="/recherche/"{navon('/recherche')}><i>🔍</i>Recherche</a><a href="/articles/"{navon('/articles')}><i>📰</i>Actus &amp; bons plans</a><a href="/hebergement/"{navon('/hebergement')}><i>🛏️</i>Hébergement</a><a href="/meteo/"{navon('/meteo')}><i>☀️</i>Météo</a></nav>
 <div class="topicons"><a class="topic" href="/comparer/" aria-label="Comparer">⚖️</a><a class="topic" href="/favoris/" aria-label="Mes favoris">⭐ <span id="fav-cnt2"></span></a></div>
 </div></header>
 {body}
@@ -1481,8 +1482,26 @@ SF_HERO_CSS = """
 """
 
 
+HEADER_CSS = """
+header.top{background:#fff;border-bottom:1px solid #e3ece5;box-shadow:none;position:sticky;top:0;z-index:60}
+header.top .hdr-in{max-width:1400px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;gap:34px}
+header.top .brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+.brand-txt{display:flex;flex-direction:column;line-height:1}
+.brand-name{font-family:"DM Serif Display",Georgia,serif;font-size:1.45rem;color:#1b4332;letter-spacing:-.01em;white-space:nowrap}
+.brand-name .b2{color:#2d6a4f;font-style:italic}
+.brand-tag{font-size:.56rem;font-weight:700;letter-spacing:.14em;color:#6b8577;margin-top:4px;text-transform:uppercase;white-space:nowrap}
+header.top .mainnav{display:flex;align-items:center;gap:22px;height:100%}
+header.top .mainnav a{display:flex;align-items:center;gap:7px;font-size:.95rem;font-weight:500;color:#2f4a3c;text-decoration:none;height:64px;box-sizing:border-box;border-bottom:2px solid transparent}
+header.top .mainnav a i{font-style:normal;font-size:1rem}
+header.top .mainnav a.on,header.top .mainnav a:hover{color:#1b4332;border-bottom-color:#2d6a4f;font-weight:600}
+header.top .topicons{margin-left:auto;display:flex;gap:14px;align-items:center}
+header.top .topic{background:none;border:0;padding:0;font-size:1rem;color:#1b4332;font-weight:600;display:flex;align-items:center;gap:5px}
+@media (max-width:900px){header.top .hdr-in{padding:0 14px;height:56px;gap:12px}header.top .brand-tag{display:none}}
+"""
+
+
 def build_assets() -> None:
-    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS)
+    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS + HEADER_CSS)
     write(DIST / "fav.js", FAV_JS)
     write(DIST / "pays.js", PAYS_JS.replace("__FLAGS__", json.dumps({p: flag_svg(p) for p in PAYS_CODE}, ensure_ascii=False)))
     write(DIST / "app.js", APP_JS.replace("__CITIES__", CITIES_JS))
