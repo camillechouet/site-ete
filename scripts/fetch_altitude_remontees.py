@@ -77,7 +77,11 @@ def remontees_lot(lot):
 def remontees(stations):
     res = load(CACHE, {})  # reprise entre deux passages
     a_faire = [x for x in stations if x[0] not in res]
+    t0 = time.time()  # budget de temps : arrêt propre avant la limite du job, le cache est enregistré
     for i in range(0, len(a_faire), BATCH_OSM):
+        if time.time() - t0 > 130 * 60:
+            print("Temps écoulé : la suite sera traitée au prochain passage.", file=sys.stderr)
+            break
         lot = a_faire[i:i + BATCH_OSM]
         try:
             els = remontees_lot(lot)

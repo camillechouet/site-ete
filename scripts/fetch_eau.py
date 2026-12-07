@@ -75,7 +75,11 @@ def main() -> int:
     stations = [(n, (g["lat"], g["lon"])) for n, g in geo.items() if g.get("lat") is not None]
     res = load(CACHE, {})  # reprise : les stations déjà traitées (y compris lors d'un passage précédent) sont gardées
     a_faire = [x for x in stations if x[0] not in res]
+    t0 = time.time()  # budget de temps : on s'arrête proprement avant la limite du job, le cache est enregistré
     for i in range(0, len(a_faire), BATCH):
+        if time.time() - t0 > 90 * 60:
+            print("Temps écoulé : la suite sera traitée au prochain passage.", file=sys.stderr)
+            break
         lot = a_faire[i:i + BATCH]
         try:
             els = query(lot)
