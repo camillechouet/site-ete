@@ -120,6 +120,7 @@
     }
 
     function place(bar) {
+      if (!document.querySelector(".heb-list,.booking-cta,.sfo-stay,.fx-hero")) return false;   // seulement pages hébergement, fiches, articles et duels
       var anchor = document.querySelector(".heb-list")                // MountainSummer : page Hébergement
         || document.querySelector(".booking-cta")                       // SnowFinder : fiche station
         || document.querySelector(".sfo-stay");                         // SnowFinder : articles et duels

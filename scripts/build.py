@@ -1293,36 +1293,51 @@ def build_meteo() -> None:
     pays_btns = pays_tiles(pc, FLAGS)
     rows = []
     for it in sorted(ITEMS, key=lambda i: i["name"]):
-        m = st.get(it["slug"])
-        if not m:
-            continue
-        ic, lab = wmo(m.get("code"))
+        m = st.get(it["slug"]) or {}
+        ic, lab = wmo(m.get("code")) if m else ("", "")
         t = "" if m.get("t") is None else f"{round(m['t'])}°"
         days = "".join(
             f'<span class="dday"><b>{esc(d["d"][8:10])}/{esc(d["d"][5:7])}</b>{wmo(d.get("code"))[0]}'
             f'<em>{round(d["max"])}°</em> <small>{round(d["min"])}°</small></span>'
             for d in m.get("days", [])[:5] if d.get("max") is not None and d.get("min") is not None)
-        rows.append(f'<a class="mrow" data-slug="{esc(it["slug"])}" data-pays="{esc(it.get("pays", ""))}" data-name="{esc(it["name"].lower())}" href="{item_url(it)}">'
-                    f'<div class="mhead"><span class="mname">{esc(it["name"])}</span><span class="mnow" title="{esc(lab)}">{ic} <b>{t}</b></span></div>'
+        rows.append(f'<a class="mrow" data-slug="{esc(it["slug"])}" data-pays="{esc(it.get("pays", ""))}" data-name="{esc(_nrm(it["name"]))}" href="{item_url(it)}">'
+                    f'<div class="mhead"><span class="mname">{esc(it["name"])}</span><span class="mnow" title="{esc(lab)}">{ic} <b>{t or "—"}</b></span></div>'
+                    f'<div class="mregion">{esc(it.get("region") or it.get("pays") or "")}</div>'
                     f'<div class="mdays">{days}</div></a>')
     updated = esc(data.get("updated", ""))
-    if rows:
-        listing = "".join(rows)
+    if any(st.values()):
         notice = f'<p class="notice">Données Open-Meteo, mises à jour chaque jour. Dernière mise à jour : {updated}.</p>'
     else:
-        listing = ""
         notice = '<p class="notice">Les prévisions arrivent bientôt : la première mise à jour automatique est en cours.</p>'
+    chips = '<button type="button" class="hb-chip" id="mfav">♡ Mes favoris</button>'
     body = (f'<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.12),rgba(18,58,42,.42)),url(/img/hero-ete.jpg)"><div class="wrap">'
-            '<h1>Météo de mes favoris</h1><p>La température du jour et les 5 prochains jours.</p>'
+            '<h1>La météo des stations d\'été</h1><p>La température du jour et les 5 prochains jours, pour chaque station.</p>'
             '<div class="search"><input id="q" type="search" placeholder="Rechercher une station…" aria-label="Rechercher" autocomplete="off"></div>'
             '</div></section>'
             '<main><div class="wrap layout"><aside class="side">'
             f'<div class="side-box"><h3>Pays</h3><div class="pays-btns">{pays_btns}</div></div>'
+            '<div class="side-box"><h3>Filtres rapides</h3><div class="mchips">' + chips + '</div></div>'
             '<button class="reset" id="reset" type="button">Réinitialiser les filtres</button>'
             '</aside><section class="main"><h2 class="sect">Prévisions par station</h2>'
-            f'<p class="count" id="count"></p>{notice}<div class="panel" id="vide"><p>Aucune station en favori. Touchez ♡ sur une fiche pour la retrouver ici.</p><p><a class="btn alt" href="/tous/">Voir les stations</a></p></div><div class="mlist" id="mlist">{listing}</div></section></div></main>'
-            '<script>(function(){var q=document.getElementById("q"),list=document.getElementById("mlist"),rows=[].slice.call(document.querySelectorAll(".mrow")),btns=[].slice.call(document.querySelectorAll(".pbtn[data-pays]")),c=document.getElementById("count"),vide=document.getElementById("vide"),pays="";var favs=[];try{favs=JSON.parse(localStorage.getItem("ms-fav")||"[]")}catch(e){}function ps(){return btns.filter(function(x){return x.classList.contains("on")}).map(function(x){return x.getAttribute("data-pays")})}function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}favs.forEach(function(s){rows.forEach(function(r){if(r.getAttribute("data-slug")===s)list.appendChild(r)})});function go(){var t=norm(q.value),n=0;rows.forEach(function(r){var ok=favs.indexOf(r.getAttribute("data-slug"))>=0&&(!ps().length||ps().indexOf(r.getAttribute("data-pays"))>=0)&&(!t||norm(r.getAttribute("data-name")).indexOf(t)>=0);r.style.display=ok?"":"none";if(ok)n++});vide.style.display=favs.length?"none":"";c.textContent=favs.length?n+" station"+(n>1?"s":"")+" en favori":""}btns.forEach(function(b){b.addEventListener("click",function(){b.classList.toggle("on");go()})});document.getElementById("reset").addEventListener("click",function(){pays="";q.value="";btns.forEach(function(x){x.classList.remove("on")});go()});q.addEventListener("input",go);document.addEventListener("ms-pays",go);go()})();</script>')
-    write(DIST / "meteo" / "index.html", page(f"Météo des stations | {SITE['name']}", body, "/meteo/", "Météo et prévisions à 7 jours pour chaque station de montagne en été."))
+            f'<p class="count" id="count"></p>{notice}<div class="panel" id="vide" hidden><p>Aucune station en favori. Touchez ♡ sur une fiche pour la retrouver ici.</p><p><a class="btn alt" href="/tous/">Voir les stations</a></p></div><div class="mlist" id="mlist">{"".join(rows)}</div></section></div></main>'
+            '<script>(function(){var q=document.getElementById("q"),rows=[].slice.call(document.querySelectorAll(".mrow")),btns=[].slice.call(document.querySelectorAll(".pbtn[data-pays]")),c=document.getElementById("count"),vide=document.getElementById("vide"),fav=document.getElementById("mfav"),on=false;'
+            'var favs=[];try{favs=JSON.parse(localStorage.getItem("ms-fav")||"[]")}catch(e){}'
+            'function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}'
+            'function ps(){return btns.filter(function(x){return x.classList.contains("on")}).map(function(x){return x.getAttribute("data-pays")})}'
+            
+            'function go(){var s=norm(q.value),p=ps(),n=0;rows.forEach(function(r){var ok=true;'
+            'if(on)ok=ok&&favs.indexOf(r.getAttribute("data-slug"))>=0;'
+            'if(p.length)ok=ok&&p.indexOf(r.getAttribute("data-pays"))>=0;'
+            
+            'if(s)ok=ok&&r.getAttribute("data-name").indexOf(s)>=0;'
+            'r.style.display=ok?"":"none";if(ok)n++});'
+            'vide.hidden=!(on&&n===0);c.textContent=n?n+" station"+(n>1?"s":""):"Aucune station ne correspond";}'
+            'fav.addEventListener("click",function(){on=!on;fav.classList.toggle("on",on);go()});'
+            
+            'btns.forEach(function(b){b.addEventListener("click",function(){b.classList.toggle("on");go()})});'
+            'document.getElementById("reset").addEventListener("click",function(){q.value="";on=false;fav.classList.remove("on");btns.forEach(function(x){x.classList.remove("on")});go()});'
+            'q.addEventListener("input",go);document.addEventListener("ms-pays",go);go()})();</script>')
+    write(DIST / "meteo" / "index.html", page(f"Météo des stations | {SITE['name']}", body, "/meteo/", "Météo et prévisions à 5 jours pour chaque station de montagne en été."))
 
 
 def build_404() -> None:
@@ -1827,6 +1842,23 @@ HB_CSS = """
 @media (max-width:700px){.hb-labels,.hb-row{grid-template-columns:1fr}.hb-card{margin-top:-30px}}
 """
 
+METEO_CSS = """
+.mlist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:900px){.mlist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.mlist{grid-template-columns:1fr}}
+.mrow{display:block;background:#fff;border:1px solid #d7e9dd;border-radius:16px;padding:14px;color:inherit;text-decoration:none;box-shadow:0 4px 14px rgba(18,58,42,.07)}
+.mrow[style*="none"]{display:none}
+.mhead{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.mname{font-family:"DM Serif Display",Georgia,serif;font-size:1.08rem;color:#1b4332}
+.mnow b{font-size:1.1rem;color:#1b4332}
+.mregion{font-size:.74rem;color:#4a5a52;margin:2px 0 8px}
+.mdays{display:flex;gap:6px;flex-wrap:wrap}
+.dday{font-size:.72rem;display:flex;flex-direction:column;align-items:center;background:#f2f9f4;border-radius:10px;padding:5px 6px;min-width:44px}
+.dday em{font-style:normal;font-weight:700;color:#1b4332}
+.mchips{display:flex;gap:6px;flex-wrap:wrap}
+.mchips .hb-chip.on{background:#1b4332;color:#fff;border-color:#1b4332}
+"""
+
 HEADER_CSS = """
 header.top{background:#fff;border-bottom:1px solid #e3ece5;box-shadow:none;position:sticky;top:0;z-index:60}
 header.top .hdr-in{max-width:1400px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;gap:34px}
@@ -1850,7 +1882,7 @@ header.top .topic{background:none;border:0;padding:0;font-size:1rem;color:#1b433
 
 
 def build_assets() -> None:
-    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS + HEADER_CSS + ILLU_CSS + ART_CSS + FX_CSS + HB_CSS)
+    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS + HEADER_CSS + ILLU_CSS + ART_CSS + FX_CSS + HB_CSS + METEO_CSS)
     write(DIST / "fav.js", FAV_JS)
     write(DIST / "pays.js", PAYS_JS.replace("__FLAGS__", json.dumps({p: flag_svg(p) for p in PAYS_CODE}, ensure_ascii=False)))
     write(DIST / "app.js", APP_JS.replace("__CITIES__", CITIES_JS))
