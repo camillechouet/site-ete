@@ -1,12 +1,22 @@
-name: Photos de secours (illustration)
+name: Photos d'illustration (heroes)
 
-# Cherche ~45 paysages d'été génériques sur Wikimedia Commons, crédit gravé,
-# déposés dans photos-secours/ pour relecture. Lancer : Actions > Run workflow.
+# Cherche une soixantaine de belles photos d'été de montagne (verdure, alpages, lacs, randonnées,
+# sommets avec un peu de neige) sur Wikimedia Commons, crédit gravé si la licence l'exige,
+# et les publie directement dans assets/img/secours/ (fonds des en-têtes du site).
+# Lancer : Actions > Run workflow. Une photo ne plaît pas ? Dis-le-moi, je la retire.
+
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "15 4 1 */3 *"   # tous les 3 mois, pour renouveler la série
 
 permissions:
   contents: write
+  actions: write
+
+concurrency:
+  group: photos-secours
+  cancel-in-progress: false
 
 jobs:
   secours:
@@ -18,10 +28,20 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install pillow
-      - run: python3 scripts/find_secours.py 2>&1 | tail -n 80
-      - name: Déposer pour relecture
+      - name: Chercher et écrire les photos d'illustration
+        run: python3 scripts/find_secours.py 2>&1 | tail -n 80
+      - name: Publier (commit + republication du site)
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "photos-auto"
           git config user.email "noreply@users.noreply.github.com"
-          git add photos-secours
-          git diff --cached --quiet || (git commit -q -m "Photos de secours : lot à relire" && git pull --rebase -q -X theirs && git push -q)
+          git add assets/img/secours
+          if git diff --cached --quiet; then
+            echo "Aucun changement de photos."
+          else
+            git commit -q -m "Photos d'illustration : nouvelle série"
+            git pull --rebase -q -X theirs
+            git push -q
+            gh workflow run build.yml
+          fi

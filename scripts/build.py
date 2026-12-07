@@ -590,9 +590,8 @@ def build_item(it: dict) -> None:
     desc = it.get("description") or it.get("summary", "")
     title = f"{it['name']} : fiche, infos et avis | {SITE['name']}"
     meta = (it.get("summary") or desc)[:155]
-    photo = item_photo(it) or secours_photo(it)
-    illu = "" if item_photo(it) else '<span class="illu">Photo d\'illustration</span>'
-    bg = f"linear-gradient(180deg,rgba(18,58,42,.35),rgba(18,58,42,.9)),url({photo})" if photo else "linear-gradient(135deg,#2d6a4f,#1b4332)"
+    photo = secours_photo(it) or item_photo(it)      # fond de l'en-tête : belle photo d'été générique (mention « Photo d'illustration »)
+    bg =f"linear-gradient(180deg,rgba(18,58,42,.35),rgba(18,58,42,.9)),url({photo})" if photo else "linear-gradient(135deg,#2d6a4f,#1b4332)"
     body = f"""<section class="hero hero-img hero-fiche" style="background-image:{bg}"><div class="wrap">
 <p class="crumbs crumbs-h"><a href="/">Accueil</a> › <a href="/tous/">{esc(VOC['items'].capitalize())}</a> › {esc(it['name'])}</p>
 <h1>{esc(it['name'])}</h1>
@@ -600,7 +599,7 @@ def build_item(it: dict) -> None:
 </div></section>
 <main><div class="wrap layout fiche-layout">
 <section class="main">
-{('<img class="hero-photo" src="' + item_photo(it) + '" alt="' + esc(it['name']) + ' en été" width="1200" height="675">') if item_photo(it) else (('<div class="hero-wrap"><img class="hero-photo" src="' + secours_photo(it) + '" alt="Paysage de montagne en été (photo d&#39;illustration)" width="1200" height="675">' + illu + '</div>') if secours_photo(it) else '')}
+{('<img class="hero-photo" src="' + item_photo(it) + '" alt="' + esc(it['name']) + ' en été" width="1200" height="675">') if item_photo(it) else ''}
 <div class="tiles">{tiles}</div>
 {pts_html}
 {bp_html(it)}
@@ -1487,6 +1486,13 @@ SF_HERO_CSS = """
 """
 
 
+# Mention « Photo d'illustration » : tout petite, un peu transparente, en bas à droite de chaque en-tête.
+ILLU_CSS = """
+.hero-img::after,.sf-hero::after{content:"Photo d'illustration";position:absolute;right:10px;bottom:6px;font-size:10px;line-height:1;color:#fff;opacity:.55;pointer-events:none;z-index:1;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.hero-img,.sf-hero{position:relative}
+.hero-ete::after{content:"Photo d'illustration · Jacquesverlaeken CC BY-SA 3.0"}
+"""
+
 HEADER_CSS = """
 header.top{background:#fff;border-bottom:1px solid #e3ece5;box-shadow:none;position:sticky;top:0;z-index:60}
 header.top .hdr-in{max-width:1400px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;gap:34px}
@@ -1510,7 +1516,7 @@ header.top .topic{background:none;border:0;padding:0;font-size:1rem;color:#1b433
 
 
 def build_assets() -> None:
-    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS + HEADER_CSS)
+    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS + HEADER_CSS + ILLU_CSS)
     write(DIST / "fav.js", FAV_JS)
     write(DIST / "pays.js", PAYS_JS.replace("__FLAGS__", json.dumps({p: flag_svg(p) for p in PAYS_CODE}, ensure_ascii=False)))
     write(DIST / "app.js", APP_JS.replace("__CITIES__", CITIES_JS))
