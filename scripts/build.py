@@ -1198,23 +1198,75 @@ def hb_links(it: dict) -> str:
     return affiliate_buttons(it).replace('class="btn"', 'class="btn alt"')
 
 
+HB_TAGS = [("famille", "👨‍👩‍👧 En famille", lambda i: (i.get("activites") or 0) >= 1),
+           ("rando", "🥾 Randonnée", lambda i: (i.get("rando_km") or 0) >= 100),
+           ("vtt", "🚵 VTT", lambda i: (i.get("vtt_km") or 0) >= 20),
+           ("lacs", "🏊 Lacs et baignade", lambda i: (i.get("lacs_15km") or 0) >= 5),
+           ("haute", "⛰ Haute altitude", lambda i: (i.get("alt_max") or 0) >= 2000)]
+
+
+def _nrm(s: str) -> str:
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
+
+
 def build_hebergement() -> None:
-    rows = "".join(f'<li data-pays="{esc(it.get("pays") or "")}"><a href="{item_url(it)}">{esc(it["name"])}</a> · {hb_links(it)}</li>' for it in sorted(ITEMS, key=lambda i: i["name"]))
+    rows = "".join(
+        f'<li data-pays="{esc(it.get("pays") or "")}" data-tags="{" ".join(k for k, _, f in HB_TAGS if f(it))}" data-nom="{esc(_nrm(it["name"]))}">'
+        f'<a href="{item_url(it)}">{esc(it["name"])}</a> · {hb_links(it)}</li>'
+        for it in sorted(ITEMS, key=lambda i: i["name"]))
     flags = {"France": "🇫🇷", "Autriche": "🇦🇹", "Suisse": "🇨🇭", "Italie": "🇮🇹", "Allemagne": "🇩🇪", "Espagne": "🇪🇸", "Andorre": "🇦🇩", "Slovénie": "🇸🇮"}
     pc = {}
     for it in ITEMS:
         if it.get("pays"):
             pc[it["pays"]] = pc.get(it["pays"], 0) + 1
     pays_btns = pays_tiles(pc, flags)
-    filtre_js = ("<script>(function(){function f(){var s=[].slice.call(document.querySelectorAll('.pbtn[data-pays].on')).map(function(b){return b.getAttribute('data-pays')});"
-                 "var n=0;[].slice.call(document.querySelectorAll('.heb-list li')).forEach(function(li){var ok=!s.length||s.indexOf(li.getAttribute('data-pays'))>=0;li.hidden=!ok;if(ok)n++});"
-                 "var c=document.getElementById('count');if(c)c.textContent=n+' station'+(n>1?'s':'')}"
-                 "document.addEventListener('ms-pays',f);document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.pbtn[data-pays]'))setTimeout(f,0)});f()})();</script>")
-    body = (hero_block("Hébergement", "Trouvez où dormir dans chaque station de montagne en été.") + '<main><div class="wrap">'
+    chips = "".join(f'<button type="button" class="hb-chip" data-tag="{k}">{esc(lib)}</button>' for k, lib, _ in HB_TAGS)
+    datalist = "".join(f'<option value="{esc(it["name"])}">' for it in sorted(ITEMS, key=lambda i: i["name"]))
+    raccourcis = [("Début juillet", "2027-07-01", "2027-07-08"), ("Mi-juillet", "2027-07-10", "2027-07-17"),
+                  ("Fin juillet", "2027-07-24", "2027-07-31"), ("Août", "2027-08-07", "2027-08-14"), ("15 août", "2027-08-14", "2027-08-17")]
+    raccs = "".join(f'<button type="button" class="hb-chip hb-date" data-a="{a}" data-d="{d}">{esc(l)}</button>' for l, a, d in raccourcis)
+    top = sorted(ITEMS, key=lambda i: -(i.get("rando_km") or 0))[:8]
+    strip = "".join(
+        f'<a class="hb-st" href="{item_url(it)}"><span class="hb-st-img" style="{_fond(it["slug"])}"></span>'
+        f'<span class="hb-st-t"><b>{esc(it["name"])}</b><small>{str(it.get("rando_km") or 0).replace(".", ",")} km de sentiers</small></span></a>'
+        for it in top)
+    carte = f"""<div class="hb-card">
+<div class="hb-modes"><button type="button" class="hb-mode active" data-mode="seul">🛏 Logement seul</button><button type="button" class="hb-mode" data-mode="vol">✈️ Logement + vol</button></div>
+<div class="hb-labels"><span>📍 Destination / station</span><span>📅 Dates</span></div>
+<div class="hb-row"><input id="hbDest" class="hb-dest" list="hbStations" placeholder="Ex : Chamonix, Abondance…" autocomplete="off"><datalist id="hbStations">{datalist}</datalist>
+<button type="button" class="hb-chip hb-date" data-a="2027-07-10" data-d="2027-07-17" id="hbDefault">Une semaine à mi-juillet</button></div>
+<div class="hb-raccs"><span class="hb-small">Raccourcis dates :</span>{raccs}</div>
+<div class="hb-small hb-lab">Style de séjour</div>
+<div class="hb-chips">{chips}</div>
+<button type="button" class="hb-cta" id="hbGo">🔍 Voir les hébergements</button>
+<p class="hb-foot" id="hbFoot"></p>
+</div>"""
+    body = (_art_head("Trouvez votre hébergement pour l'été", "Une recherche d'hébergement pour chaque station de montagne, avec les dates de votre séjour.")
+            + f'<main><div class="wrap hb-wrap">{carte}'
             f'<div class="pays-btns">{pays_btns}</div><p class="count" id="count"></p>'
             '<p class="notice">Une recherche d\'hébergement pour chaque station. Certains liens sont des liens d\'affiliation : nous pouvons percevoir une commission, sans surcoût pour vous.</p>'
-            f'<ul class="heb-list">{rows}</ul></div></main>{filtre_js}')
-    write(DIST / "hebergement" / "index.html", page(f"Hébergement | {SITE['name']}", body, "/hebergement/", "Trouvez où dormir dans chaque station de montagne en été."))
+            f'<ul class="heb-list">{rows}</ul>'
+            f'<div class="sfo-stay"></div>'
+            f'<div class="hb-strip-t"><b>Les stations avec le plus de sentiers</b></div><div class="hb-strip">{strip}</div></div></main>')
+    js = ("<script>(function(){"
+          "var li=[].slice.call(document.querySelectorAll('.heb-list li'));var tags={},dest='',pays=[];"
+          "function f(){var n=0;li.forEach(function(x){var ok=true;"
+          "if(pays.length)ok=ok&&pays.indexOf(x.getAttribute('data-pays'))>=0;"
+          "var t=Object.keys(tags);if(t.length)ok=ok&&t.every(function(k){return (' '+x.getAttribute('data-tags')+' ').indexOf(' '+k+' ')>=0});"
+          "if(dest)ok=ok&&x.getAttribute('data-nom').indexOf(dest)>=0;"
+          "x.hidden=!ok;if(ok)n++});"
+          "var c=document.getElementById('count');if(c)c.textContent=n+' station'+(n>1?'s':'');"
+          "var ft=document.getElementById('hbFoot');if(ft)ft.textContent=n?'':'Aucune station ne correspond : retirez un critère.';}"
+          "document.querySelectorAll('.hb-chip[data-tag]').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-tag');if(tags[k]){delete tags[k];b.classList.remove('on')}else{tags[k]=1;b.classList.add('on')}f()})});"
+          "document.querySelectorAll('.hb-date').forEach(function(b){b.addEventListener('click',function(){var a=document.getElementById('sej-a'),d=document.getElementById('sej-d');if(a&&d){a.value=b.getAttribute('data-a');d.value=b.getAttribute('data-d');a.dispatchEvent(new Event('change'))}document.querySelectorAll('.hb-date').forEach(function(x){x.classList.remove('on')});b.classList.add('on')})});"
+          "var d=document.getElementById('hbDest');if(d)d.addEventListener('input',function(){dest=d.value.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();f()});"
+          "document.querySelectorAll('.hb-mode').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.hb-mode').forEach(function(x){x.classList.remove('active')});b.classList.add('active')})});"
+          "var g=document.getElementById('hbGo');if(g)g.addEventListener('click',function(){f();document.querySelector('.heb-list').scrollIntoView({behavior:'smooth'})});"
+          "document.addEventListener('ms-pays',function(){pays=[].slice.call(document.querySelectorAll('.pbtn[data-pays].on')).map(function(b){return b.getAttribute('data-pays')});f()});"
+          "document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.pbtn[data-pays]'))setTimeout(function(){pays=[].slice.call(document.querySelectorAll('.pbtn[data-pays].on')).map(function(b){return b.getAttribute('data-pays')});f()},0)});"
+          "f();})();</script>")
+    write(DIST / "hebergement" / "index.html", page(f"Hébergement | {SITE['name']}", body + js, "/hebergement/", "Trouvez où dormir dans chaque station de montagne en été."))
 
 
 WMO_ICON = [(0, "☀️", "Ciel dégagé"), (3, "⛅", "Peu nuageux"), (48, "🌫️", "Brouillard"), (67, "🌧️", "Pluie"),
@@ -1746,6 +1798,35 @@ FX_CSS = """
 @media (max-width:700px){.fx-hero{min-height:380px}.fx-content h1{font-size:2.1rem}.fx-strip-s{display:none}}
 """
 
+HB_CSS = """
+.hb-wrap{max-width:1000px;margin:0 auto}
+.hb-card{background:#fff;border-radius:18px;box-shadow:0 14px 36px rgba(18,58,42,.18);padding:18px;margin:-46px auto 22px;position:relative;z-index:2;max-width:900px}
+.hb-modes{display:flex;gap:8px;margin-bottom:12px}
+.hb-mode{flex:1;border:1.5px solid #cfe3d6;background:#fff;border-radius:999px;padding:10px;font:inherit;font-weight:700;color:#2d6a4f;cursor:pointer}
+.hb-mode.active{background:#1b4332;color:#fff;border-color:#1b4332}
+.hb-labels,.hb-row{display:grid;grid-template-columns:1.4fr 1fr;gap:8px}
+.hb-labels span{font-size:.7rem;font-weight:700;color:#2d6a4f;text-transform:uppercase;letter-spacing:.04em}
+.hb-dest{border:1px solid #cfe3d6;border-radius:12px;padding:11px 12px;font:inherit;background:#f6faf7;min-width:0}
+.hb-row .hb-chip{align-self:stretch}
+.hb-raccs{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:12px 0 6px}
+.hb-small{font-size:.74rem;color:#4a5a52;font-weight:600}
+.hb-lab{margin:10px 0 6px}
+.hb-chip{border:1px solid #cfe3d6;background:#fff;border-radius:999px;padding:7px 12px;font:inherit;font-size:.8rem;font-weight:600;color:#1b4332;cursor:pointer}
+.hb-chip.on,.hb-date.on{background:#1b4332;color:#fff;border-color:#1b4332}
+.hb-chips{display:flex;gap:6px;flex-wrap:wrap}
+.hb-cta{display:block;width:100%;margin-top:14px;border:0;border-radius:14px;padding:14px;font:inherit;font-weight:800;font-size:1rem;color:#1b4332;background:linear-gradient(135deg,#f0c24b,#c9982f);cursor:pointer}
+.hb-foot{font-size:.8rem;color:#8a5a00;margin:6px 0 0;min-height:1em}
+.heb-list li[hidden]{display:none}
+.hb-strip-t{margin:26px 0 10px;font-family:"DM Serif Display",Georgia,serif;font-size:1.3rem;color:#1b4332}
+.hb-strip{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px;scrollbar-width:thin}
+.hb-st{position:relative;flex:0 0 210px;height:170px;border-radius:16px;overflow:hidden;color:#fff;text-decoration:none;box-shadow:0 6px 18px rgba(18,58,42,.2)}
+.hb-st-img{position:absolute;inset:0;display:block}
+.hb-st-t{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 12px;background:linear-gradient(180deg,transparent,rgba(8,30,20,.9));display:flex;flex-direction:column;gap:2px}
+.hb-st-t b{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.1rem}
+.hb-st-t small{font-size:.76rem;opacity:.85}
+@media (max-width:700px){.hb-labels,.hb-row{grid-template-columns:1fr}.hb-card{margin-top:-30px}}
+"""
+
 HEADER_CSS = """
 header.top{background:#fff;border-bottom:1px solid #e3ece5;box-shadow:none;position:sticky;top:0;z-index:60}
 header.top .hdr-in{max-width:1400px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;gap:34px}
@@ -1769,7 +1850,7 @@ header.top .topic{background:none;border:0;padding:0;font-size:1rem;color:#1b433
 
 
 def build_assets() -> None:
-    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS + HEADER_CSS + ILLU_CSS + ART_CSS + FX_CSS)
+    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS + HEADER_CSS + ILLU_CSS + ART_CSS + FX_CSS + HB_CSS)
     write(DIST / "fav.js", FAV_JS)
     write(DIST / "pays.js", PAYS_JS.replace("__FLAGS__", json.dumps({p: flag_svg(p) for p in PAYS_CODE}, ensure_ascii=False)))
     write(DIST / "app.js", APP_JS.replace("__CITIES__", CITIES_JS))
