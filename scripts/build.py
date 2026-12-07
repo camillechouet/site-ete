@@ -1490,7 +1490,11 @@ header.top .brand{display:flex;align-items:center;gap:10px;text-decoration:none;
 .brand-name{font-family:"DM Serif Display",Georgia,serif;font-size:1.45rem;color:#1b4332;letter-spacing:-.01em;white-space:nowrap}
 .brand-name .b2{color:#2d6a4f;font-style:italic}
 .brand-tag{font-size:.56rem;font-weight:700;letter-spacing:.14em;color:#6b8577;margin-top:4px;text-transform:uppercase;white-space:nowrap}
-header.top .mainnav{display:flex;align-items:center;gap:22px;height:100%}
+header.top .hdr-in{flex-wrap:nowrap}
+header.top .mainnav{display:flex;flex-wrap:nowrap;align-items:center;gap:22px;height:100%;margin:0}
+header.top .mainnav a{margin:0;white-space:nowrap;line-height:1}
+header.top .brand{margin:0}
+@media (max-width:1180px){header.top .hdr-in{gap:20px}header.top .mainnav{gap:14px}header.top .brand-tag{display:none}}
 header.top .mainnav a{display:flex;align-items:center;gap:7px;font-size:.95rem;font-weight:500;color:#2f4a3c;text-decoration:none;height:64px;box-sizing:border-box;border-bottom:2px solid transparent}
 header.top .mainnav a i{font-style:normal;font-size:1rem}
 header.top .mainnav a.on,header.top .mainnav a:hover{color:#1b4332;border-bottom-color:#2d6a4f;font-weight:600}
