@@ -439,6 +439,12 @@ def item_photo(it: dict) -> str:
     return ""
 
 
+def item_photos(it: dict) -> list:
+    """Photos du carrousel de la fiche : les photos propres de la station, sinon une photo d'illustration."""
+    out = [f"/img/{it['slug']}{n}.jpg" for n in (1, 2, 3) if (ASSETS / "img" / f"{it['slug']}{n}.jpg").is_file()]
+    return out or ([secours_photo(it)] if secours_photo(it) else [])
+
+
 def secours_photo(it: dict) -> str:
     """Photo d'illustration (paysage d'été générique) pour une station sans photo propre ; choix stable par station."""
     d = ASSETS / "img" / "secours"
@@ -651,26 +657,51 @@ def build_item(it: dict) -> None:
     alt = (f'<span class="fx-alt">⛰ {esc(it["alt_max"])} m</span>' if it.get("alt_max") is not None else "")
     lieu = esc(it.get("region", "")) + (f', {esc(it["pays"])}' if it.get("pays") else "")
     rech = f'<a class="fx-rech" href="/tous/">Voir toutes les stations</a>'
-    body = f"""<section class="fx-hero" style="background-image:{fond}">
+    slides = item_photos(it)
+    if len(slides) > 1:
+        slides_html = "".join(f'<div class="fx-slide{" on" if i == 0 else ""}" style="background-image:linear-gradient(180deg,rgba(18,58,42,.35),rgba(18,58,42,.9)),url({p})"></div>' for i, p in enumerate(slides))
+        dots = '<div class="fx-dots">' + "".join(f'<button type="button" class="{"on" if i == 0 else ""}" aria-label="Photo {i + 1}"></button>' for i in range(len(slides))) + '</div>'
+        arrows = '<button type="button" class="fx-arr fx-prev" aria-label="Photo précédente">‹</button><button type="button" class="fx-arr fx-next" aria-label="Photo suivante">›</button>'
+        carrousel = f'<div class="fx-slides">{slides_html}</div>{arrows}{dots}'
+        hero_style = "background:#1b4332"
+        slider_js = ("<script>(function(){var h=document.querySelector('.fx-car');if(!h)return;var s=[].slice.call(h.querySelectorAll('.fx-slide')),d=[].slice.call(h.querySelectorAll('.fx-dots button')),i=0;"
+                     "function go(k){i=(k+s.length)%s.length;s.forEach(function(x,j){x.classList.toggle('on',j===i)});d.forEach(function(x,j){x.classList.toggle('on',j===i)})}"
+                     "h.querySelector('.fx-prev').addEventListener('click',function(){go(i-1)});h.querySelector('.fx-next').addEventListener('click',function(){go(i+1)});"
+                     "d.forEach(function(x,j){x.addEventListener('click',function(){go(j)})});setInterval(function(){go(i+1)},7000);})();</script>")
+    else:
+        carrousel = ""
+        hero_style = f"background-image:{fond}"
+        slider_js = ""
+    desc_txt = (it.get("description") or it.get("summary", "")).strip()
+    about = ""
+    if desc_txt:
+        long_ = len(desc_txt) > 320
+        about = (f'<div class="panel fx-about"><h2>À propos de {esc(it["name"])}</h2>'
+                 f'<div class="fx-about-t{" fx-clamp" if long_ else ""}" id="fxAbout"><p>{esc(desc_txt)}</p></div>'
+                 + ('<button type="button" class="fx-more" id="fxMore" aria-expanded="false">Lire plus ▾</button>' if long_ else "")
+                 + '</div>')
+        more_js = ("<script>(function(){var b=document.getElementById('fxMore');if(!b)return;var t=document.getElementById('fxAbout');b.addEventListener('click',function(){var o=t.classList.toggle('fx-clamp')===false;b.textContent=o?'Lire moins ▴':'Lire plus ▾';b.setAttribute('aria-expanded',o)})})();</script>")
+    else:
+        more_js = ""
+    body = f"""<section class="fx-hero{' fx-car' if carrousel else ''}" style="{hero_style}">{carrousel}
 <div class="fx-top"><div class="fx-btns"><a class="fx-round" href="#votre-selection" aria-label="Ajouter aux favoris" title="Ajouter aux favoris">☆</a><a class="fx-round" href="/comparer/?s={esc(it['slug'])}" aria-label="Comparer" title="Comparer">⚖</a></div>
 <div class="fx-topr">{note}<a class="fx-close" href="/tous/" aria-label="Retour" title="Retour">✕</a></div></div>
 <div class="fx-content">{pastille}{alt}
 <h1>{esc(it['name'])}</h1>
 <div class="fx-lieu">📍 {lieu}</div>
-<p class="fx-sum">{esc(it.get('summary', ''))}</p>
+{"" if (it.get("summary", "") or "").strip() == desc_txt else '<p class="fx-sum">' + esc(it.get("summary", "")) + "</p>"}
 </div></section>
 <div class="fx-strip"><div class="fx-strip-in"><span class="fx-strip-t">🔥 Bons plans été</span><span class="fx-strip-s">Hébergement et séjours pour {esc(it['name'])}</span><a class="fx-strip-btn" href="#ou-dormir">Voir les offres ▾</a></div></div>
 <nav class="fx-tabs" id="fxTabs"><button class="fx-tab active" type="button" data-tab="infos">📖 La station</button><button class="fx-tab" type="button" data-tab="pourqui">👥 Pour qui ?</button><button class="fx-tab" type="button" data-tab="meteo">🌤 Météo été</button></nav>
 <main><div class="wrap layout fiche-layout">
 <section class="main">
 <div class="fx-tab-c active" id="tab-infos">
-{('<img class="hero-photo" src="' + item_photo(it) + '" alt="' + esc(it['name']) + ' en été" width="1200" height="675">') if item_photo(it) else ''}
+{about}
 {apercu_html(it)}
 <div class="panel"><h2>Infos pratiques</h2><div class="tiles">{tiles}</div></div>
 {pts_html}
 {bp_html(it)}
 {eau_html(it)}
-{('<div class="panel"><h2>Présentation</h2><p>' + esc(desc) + '</p></div>') if desc else ''}
 </div>
 <div class="fx-tab-c" id="tab-pourqui"><div class="panel"><h2>Pour qui ?</h2>{pour_qui_html(it)}</div></div>
 <div class="fx-tab-c" id="tab-meteo"><div class="panel"><h2>Météo et saison</h2>
@@ -688,6 +719,7 @@ def build_item(it: dict) -> None:
 {ad_box(it["slug"], it["name"])}
 </aside>
 </div></main>
+{slider_js}{more_js}
 <script>(function(){{var t=document.querySelectorAll('.fx-tab'),c=document.querySelectorAll('.fx-tab-c');t.forEach(function(b){{b.addEventListener('click',function(){{t.forEach(function(x){{x.classList.remove('active')}});c.forEach(function(x){{x.classList.remove('active')}});b.classList.add('active');var el=document.getElementById('tab-'+b.getAttribute('data-tab'));if(el)el.classList.add('active');}});}});}})();</script>"""
     jl = ld({"@context": "https://schema.org", "@type": "Place", "name": it["name"], "description": meta,
              "url": f"{BASE}{path}"}) + breadcrumb_ld([("Accueil", "/"), (VOC["items"].capitalize(), "/tous/"), (it["name"], path)])
@@ -1859,6 +1891,26 @@ METEO_CSS = """
 .mchips .hb-chip.on{background:#1b4332;color:#fff;border-color:#1b4332}
 """
 
+FIX_CSS = """
+.fx-car{position:relative;overflow:hidden}
+.fx-slides{position:absolute;inset:0;z-index:0}
+.fx-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity .7s ease}
+.fx-slide.on{opacity:1}
+.fx-arr{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:#1b4332;font-size:1.6rem;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.fx-prev{left:14px}.fx-next{right:14px}
+.fx-dots{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:3;display:flex;gap:6px}
+.fx-dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.5);cursor:pointer}
+.fx-dots button.on{background:#fff}
+.fx-car .fx-top,.fx-car .fx-content{position:relative;z-index:2}
+.fx-about{margin-bottom:16px}
+.fx-about-t p{margin:0;line-height:1.65}
+.fx-clamp{max-height:7.2em;overflow:hidden;position:relative}
+.fx-clamp:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2.2em;background:linear-gradient(transparent,#fff)}
+@media (max-width:600px){.fx-tabs{overflow-x:auto;white-space:nowrap;justify-content:flex-start}}
+.fx-more{display:block;margin:8px auto 0;border:0;background:none;color:#2d6a4f;font:inherit;font-weight:700;cursor:pointer}
+@media (min-width:901px){.wrap.layout.fiche-layout{grid-template-columns:minmax(0,1fr) 300px;gap:22px}.fiche-layout .side{position:sticky;top:84px}}
+"""
+
 HEADER_CSS = """
 header.top{background:#fff;border-bottom:1px solid #e3ece5;box-shadow:none;position:sticky;top:0;z-index:60}
 header.top .hdr-in{max-width:1400px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;gap:34px}
@@ -1882,7 +1934,7 @@ header.top .topic{background:none;border:0;padding:0;font-size:1rem;color:#1b433
 
 
 def build_assets() -> None:
-    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS + HEADER_CSS + ILLU_CSS + ART_CSS + FX_CSS + HB_CSS + METEO_CSS)
+    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS + HEADER_CSS + ILLU_CSS + ART_CSS + FX_CSS + HB_CSS + METEO_CSS + FIX_CSS)
     write(DIST / "fav.js", FAV_JS)
     write(DIST / "pays.js", PAYS_JS.replace("__FLAGS__", json.dumps({p: flag_svg(p) for p in PAYS_CODE}, ensure_ascii=False)))
     write(DIST / "app.js", APP_JS.replace("__CITIES__", CITIES_JS))
