@@ -634,6 +634,33 @@ def pour_qui_html(it: dict) -> str:
     return "".join(f'<div class="fx-pour"><b>{esc(t)}</b><span>{esc(d)}</span></div>' for t, d in lignes)
 
 
+def meteo_station_html(it: dict) -> str:
+    """Onglet « Météo été » de la fiche : température du jour et prévisions à 5 jours de la station."""
+    global _METEO_CACHE
+    if _METEO_CACHE is None:
+        _METEO_CACHE = load_json(ROOT / "data" / "meteo.json", {"stations": {}}).get("stations", {})
+    m = _METEO_CACHE.get(it["slug"]) or {}
+    moy = (f'<p class="mstat">Température moyenne en juillet-août : <b>{esc(str(it["temp_ete"]))} °C</b>.</p>'
+           if it.get("temp_ete") is not None else "")
+    if not m or m.get("t") is None:
+        return (f'<div class="panel"><h2>Météo et saison</h2>{moy}'
+                '<p class="notice">Les prévisions de cette station arrivent à la prochaine mise à jour automatique.</p>'
+                '<p><a class="btn alt" href="/meteo/">Voir la météo de toutes les stations</a></p></div>')
+    ic, lab = wmo(m.get("code"))
+    days = "".join(
+        f'<div class="dday dday-l"><b>{esc(d["d"][8:10])}/{esc(d["d"][5:7])}</b><span class="dday-ic">{wmo(d.get("code"))[0]}</span>'
+        f'<em>{round(d["max"])}°</em> <small>{round(d["min"])}°</small></div>'
+        for d in m.get("days", [])[:5] if d.get("max") is not None and d.get("min") is not None)
+    return (f'<div class="panel"><h2>Météo à {esc(it["name"])}</h2>'
+            f'<div class="mnow-big" title="{esc(lab)}"><span>{ic}</span><b>{round(m["t"])}°</b><small>{esc(lab)}</small></div>'
+            f'<div class="mdays mdays-l">{days}</div>{moy}'
+            '<p class="notice">Données Open-Meteo, mises à jour chaque jour.</p>'
+            '<p><a class="btn alt" href="/meteo/">Voir la météo de toutes les stations</a></p></div>')
+
+
+_METEO_CACHE = None
+
+
 def build_item(it: dict) -> None:
     path = item_url(it)
     tiles = "".join(f'<div class="tile"><span>{esc(f["label"])}</span><b>{esc(fmt_field(f, it.get(f["key"])))}</b></div>'
@@ -704,9 +731,7 @@ def build_item(it: dict) -> None:
 {eau_html(it)}
 </div>
 <div class="fx-tab-c" id="tab-pourqui"><div class="panel"><h2>Pour qui ?</h2>{pour_qui_html(it)}</div></div>
-<div class="fx-tab-c" id="tab-meteo"><div class="panel"><h2>Météo et saison</h2>
-<p>{esc(it['name'])} : température moyenne en juillet-août{(' de ' + esc(str(it['temp_ete'])) + ' °C') if it.get('temp_ete') is not None else ' non renseignée'}.</p>
-<p><a class="btn alt" href="/meteo/">Voir la météo de toutes les stations</a></p></div></div>
+<div class="fx-tab-c" id="tab-meteo">{meteo_station_html(it)}</div>
 <h2 class="sect">{esc(VOC['items'].capitalize())} similaires</h2>
 <div class="grid">{sims}</div>
 </section>
@@ -1911,6 +1936,17 @@ FIX_CSS = """
 @media (min-width:901px){.wrap.layout.fiche-layout{grid-template-columns:minmax(0,1fr) 300px;gap:22px}.fiche-layout .side{position:sticky;top:84px}}
 """
 
+METEO_FX_CSS = """
+.mnow-big{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:4px 0 12px}
+.mnow-big span{font-size:2.2rem}.mnow-big b{font-size:2.4rem;color:#1b4332;font-family:"DM Serif Display",Georgia,serif}
+.mnow-big small{color:#4a5a52}
+.mdays-l{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.dday-l{align-items:center;text-align:center;padding:8px 4px}
+.dday-ic{font-size:1.2rem;margin:2px 0}
+.mstat{margin:12px 0 0;color:#2d3d36}
+@media (max-width:600px){.mdays-l{grid-template-columns:repeat(3,minmax(0,1fr))}}
+"""
+
 HEADER_CSS = """
 header.top{background:#fff;border-bottom:1px solid #e3ece5;box-shadow:none;position:sticky;top:0;z-index:60}
 header.top .hdr-in{max-width:1400px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;gap:34px}
@@ -1934,7 +1970,7 @@ header.top .topic{background:none;border:0;padding:0;font-size:1rem;color:#1b433
 
 
 def build_assets() -> None:
-    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS + HEADER_CSS + ILLU_CSS + ART_CSS + FX_CSS + HB_CSS + METEO_CSS + FIX_CSS)
+    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS + HEADER_CSS + ILLU_CSS + ART_CSS + FX_CSS + HB_CSS + METEO_CSS + FIX_CSS + METEO_FX_CSS)
     write(DIST / "fav.js", FAV_JS)
     write(DIST / "pays.js", PAYS_JS.replace("__FLAGS__", json.dumps({p: flag_svg(p) for p in PAYS_CODE}, ensure_ascii=False)))
     write(DIST / "app.js", APP_JS.replace("__CITIES__", CITIES_JS))
