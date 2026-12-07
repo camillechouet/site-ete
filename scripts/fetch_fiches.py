@@ -46,7 +46,8 @@ def wikipedia_resume(nom):
     titre = urllib.parse.quote(nom.replace(" ", "_"))
     try:
         d = get_json(f"https://fr.wikipedia.org/api/rest_v1/page/summary/{titre}")
-    except (urllib.error.URLError, urllib.error.HTTPError, ValueError):
+    except Exception as e:  # délai, réseau, réponse vide : on passe à la station suivante
+        print(f"Wikipédia {nom} : {e}", file=sys.stderr)
         return None
     if d.get("type") == "disambiguation" or not d.get("extract"):
         return None
@@ -160,23 +161,27 @@ def main():
     print(f"{len(stations)} stations à enrichir", file=sys.stderr)
     resultat = dict(ancien) if isinstance(ancien, dict) else {}
 
-    for nom, la, lo in stations:
+    for n, (nom, la, lo) in enumerate(stations):
         entree = resultat.get(nom, {})
         if "wiki" not in entree:
             entree["wiki"] = wikipedia_resume(nom)
             time.sleep(PAUSE)
         resultat[nom] = entree
+        if n % 100 == 99:
+            SORTIE.write_text(json.dumps(resultat, ensure_ascii=False, indent=1), encoding="utf-8")
 
     for i in range(0, len(stations), BATCH):
         lot = stations[i:i + BATCH]
         try:
             elements = overpass(requete_lot(lot))
-        except RuntimeError as e:
+        except Exception as e:
             print(f"lot ignoré : {e}", file=sys.stderr)
             continue
         for nom, la, lo in lot:
             resultat.setdefault(nom, {}).update(resumer(elements, la, lo))
         time.sleep(PAUSE)
+        if i % 60 == 0:
+            SORTIE.write_text(json.dumps(resultat, ensure_ascii=False, indent=1), encoding="utf-8")
 
     SORTIE.write_text(json.dumps(resultat, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"OK : {len(resultat)} stations dans {SORTIE.name}", file=sys.stderr)

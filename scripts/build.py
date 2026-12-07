@@ -691,7 +691,35 @@ _METEO_CACHE = None
 
 
 DT_DATA = load_json(ROOT / "data" / "datatourisme.json", {})
+FICHE_EXTRA = load_json(ROOT / "data" / "fiche_extra.json", {})
 REMONTEES = load_json(ROOT / "data" / "remontees_cache.json", {})
+
+
+def infos_osm_html(it: dict) -> str:
+    """Blocs « En savoir plus » : résumé Wikipédia, sommets, refuges et activités (sources citées)."""
+    e = FICHE_EXTRA.get(it["name"]) or {}
+    blocs = []
+    w = e.get("wiki")
+    if w and w.get("texte"):
+        blocs.append(f'<div class="panel"><h2>En savoir plus</h2><p>{esc(w["texte"])}</p>'
+                     f'<p class="notice">Source : <a href="{esc(w["source"])}" rel="nofollow noopener" target="_blank">Wikipédia</a> (CC BY-SA).</p></div>')
+    if e.get("sommets"):
+        lignes = "".join(f"<li><b>{esc(x['nom'])}</b> · {_fr(x['alt'])} m · à {str(x['km']).replace('.', ',')} km</li>" for x in e["sommets"])
+        blocs.append(f'<div class="panel"><h2>Sommets à proximité</h2><ul class="pts">{lignes}</ul>'
+                     '<p class="notice">Source : OpenStreetMap, sommets nommés à moins de 10 km.</p></div>')
+    if e.get("refuges") or e.get("sentiers"):
+        refs = "".join(f"<li>{esc(r)}</li>" for r in e.get("refuges", []))
+        intro = (f"{e.get('sentiers', 0)} sentier{'s' if e.get('sentiers', 0) > 1 else ''} de randonnée balisé{'s' if e.get('sentiers', 0) > 1 else ''} recensé{'s' if e.get('sentiers', 0) > 1 else ''} à moins de 15 km." if e.get("sentiers") else "")
+        blocs.append(f'<div class="panel"><h2>Refuges et sentiers</h2>' + (f"<p>{esc(intro)}</p>" if intro else "")
+                     + (f'<ul class="pts">{refs}</ul>' if refs else "")
+                     + '<p class="notice">Source : OpenStreetMap.</p></div>')
+    acts = e.get("activites") or {}
+    if acts:
+        libelles = {"tyrolienne": "Tyrolienne", "luge": "Luge d'été", "via ferrata": "Via ferrata", "parapente": "Parapente", "escalade": "Escalade", "golf": "Golf"}
+        tags = "".join(f'<span class="tag-ac">{esc(libelles.get(k, k))} · {v}</span>' for k, v in sorted(acts.items(), key=lambda kv: -kv[1]))
+        blocs.append(f'<div class="panel"><h2>Activités recensées</h2><div class="tags-ac">{tags}</div>'
+                     '<p class="notice">Source : OpenStreetMap, à moins de 15 km.</p></div>')
+    return "".join(blocs)
 
 
 def activites_html(it: dict) -> str:
@@ -834,6 +862,7 @@ def build_item(it: dict) -> None:
 {galerie_html(it)}
 {apercu_html(it)}
 {savoir_html(it)}
+{infos_osm_html(it)}
 {activites_html(it)}
 {remontees_html(it)}
 <div class="panel"><h2>Infos pratiques</h2><div class="tiles">{tiles}</div></div>
