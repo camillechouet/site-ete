@@ -1445,8 +1445,12 @@ def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
 
 
 def build_search() -> None:
-    catalog_page("Rechercher une " + VOC['items'], "/recherche/", f"Recherche | {SITE['name']}",
-                 f"Recherchez et filtrez les {len(ITEMS)} {VOC['items']}.", "Trouvez la station qui vous correspond : pays, altitude, randonnée, lacs.")
+    """La recherche est la page d'accueil : /recherche/ redirige vers /."""
+    write(DIST / "recherche" / "index.html",
+          '<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+          '<link rel="canonical" href="/"><meta http-equiv="refresh" content="0;url=/">'
+          '<script>location.replace("/")</script><title>MountainSummer</title></head>'
+          '<body><a href="/">Recherche</a></body></html>')
 
 
 
@@ -1555,7 +1559,7 @@ def build_pwa() -> None:
 
 
 def build_sitemap(duels: list[dict], arts: list[dict]) -> int:
-    urls = ["/", "/tous/", "/duels/", "/articles/", "/comparer/", "/favoris/", "/recherche/", "/hebergement/", "/meteo/", "/contact/"] + [item_url(i) for i in ITEMS] + [duel_url(d) for d in duels] + [f"/articles/{a['slug']}/" for a in arts]
+    urls = ["/", "/tous/", "/duels/", "/articles/", "/comparer/", "/favoris/", "/hebergement/", "/meteo/", "/contact/"] + [item_url(i) for i in ITEMS] + [duel_url(d) for d in duels] + [f"/articles/{a['slug']}/" for a in arts]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     xml += "".join(f"<url><loc>{esc(BASE + u)}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls)
     xml += "</urlset>\n"
