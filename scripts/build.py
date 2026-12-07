@@ -385,7 +385,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <div style="text-align:center"><div style="font-family:'DM Serif Display',serif;font-size:1.5rem;color:white">Chaque jour</div><div style="font-size:.66rem;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.05em">Météo</div></div>
 <div style="text-align:center"><div style="font-family:'DM Serif Display',serif;font-size:1.5rem;color:white">100%</div><div style="font-size:.66rem;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.05em">Gratuit</div></div></div>
 <div style="display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-bottom:16px;font-size:.82rem">
-<a href="/" style="color:rgba(255,255,255,.55);text-decoration:none">Accueil</a><a href="/tous/" style="color:rgba(255,255,255,.55);text-decoration:none">Toutes les {esc(VOC['items'])}</a><a href="/comparer/" style="color:rgba(255,255,255,.55);text-decoration:none">Comparateur</a><a href="/meteo/" style="color:rgba(255,255,255,.55);text-decoration:none">Météo</a><a href="/hebergement/" style="color:rgba(255,255,255,.55);text-decoration:none">Hébergements</a><a href="/articles/" style="color:rgba(255,255,255,.55);text-decoration:none">Actus &amp; bons plans</a><a href="/duels/" style="color:rgba(255,255,255,.55);text-decoration:none">Duels</a><a href="/favoris/" style="color:rgba(255,255,255,.55);text-decoration:none">Mes favoris</a><a href="/contact/" style="color:rgba(255,255,255,.55);text-decoration:none">Contact</a><a href="/mentions-legales/" style="color:rgba(255,255,255,.55);text-decoration:none">Mentions légales</a></div>
+<a href="/" style="color:rgba(255,255,255,.55);text-decoration:none">Accueil</a><a href="/tous/" style="color:rgba(255,255,255,.55);text-decoration:none">Toutes les {esc(VOC['items'])}</a><a href="/comparer/" style="color:rgba(255,255,255,.55);text-decoration:none">Comparateur</a><a href="/meteo/" style="color:rgba(255,255,255,.55);text-decoration:none">Météo</a><a href="/hebergement/" style="color:rgba(255,255,255,.55);text-decoration:none">Hébergements</a><a href="/articles/" style="color:rgba(255,255,255,.55);text-decoration:none">Actus &amp; bons plans</a><a href="/duels/" style="color:rgba(255,255,255,.55);text-decoration:none">Duels</a><a href="/favoris/" style="color:rgba(255,255,255,.55);text-decoration:none">Mes favoris</a><a href="/partenaires/" style="color:rgba(255,255,255,.55);text-decoration:none">Partenariats</a><a href="/contact/" style="color:rgba(255,255,255,.55);text-decoration:none">Contact</a><a href="/mentions-legales/" style="color:rgba(255,255,255,.55);text-decoration:none">Mentions légales</a></div>
 <p class="notice" style="color:rgba(255,255,255,.5);text-align:center">{esc(CFG.get('legal', {}).get('affiliate_notice', ''))}</p>
 <p class="notice" style="color:rgba(255,255,255,.5);text-align:center">{esc(CFG.get('legal', {}).get('data_notice', ''))}</p>
 </div></footer>
@@ -1397,6 +1397,37 @@ def build_meteo() -> None:
     write(DIST / "meteo" / "index.html", page(f"Météo des stations | {SITE['name']}", body, "/meteo/", "Météo et prévisions à 5 jours pour chaque station de montagne en été."))
 
 
+def build_partenaires() -> None:
+    body = (hero_block("Partenariats", "Faites connaître votre station aux personnes qui préparent leur été en montagne.")
+            + '<main><div class="wrap" style="max-width:760px;margin:0 auto">'
+            '<div class="panel"><h2>Devenir partenaire</h2>'
+            '<p>MountainSummer référence les stations de montagne pour l\'été : randonnée, lacs, activités et hébergements. '
+            'Une station partenaire voit sa fiche relue avec son office de tourisme : chiffres, activités, photos et liens d\'hébergement à jour.</p>'
+            '<ul class="pts"><li>Un badge « Partenaire » sur votre fiche et votre vignette</li>'
+            '<li>Une fiche relue avec vous avant publication</li>'
+            '<li>Votre station présentée sur cette page</li></ul>'
+            '<p><a class="btn" href="/contact/">Nous écrire</a></p></div>'
+            '<div class="panel"><h2>Nos stations partenaires</h2>'
+            '<p class="notice">Pas encore de station partenaire : la première fiche relue apparaîtra ici.</p></div>'
+            '</div></main>')
+    write(DIST / "partenaires" / "index.html", page(f"Partenariats | {SITE['name']}", body, "/partenaires/", "Devenir station partenaire de MountainSummer."))
+
+
+def build_station_du_moment() -> None:
+    """Page /station-du-moment/ : une station mise en avant chaque jour, redirigée vers sa fiche."""
+    if not ITEMS:
+        return
+    jour = int(TODAY.replace("-", "")) if TODAY else 0
+    it = sorted(ITEMS, key=lambda i: i["name"])[jour % len(ITEMS)]
+    url = item_url(it)
+    body = (f'<main><div class="wrap" style="max-width:640px;margin:40px auto;text-align:center">'
+            f'<h1>Station du moment : {esc(it["name"])}</h1>'
+            f'<p>Chaque jour, MountainSummer met en avant une station. Aujourd\'hui : {esc(it["name"])}.</p>'
+            f'<p><a class="btn" href="{url}">Voir la fiche de {esc(it["name"])}</a></p></div></main>')
+    head = f'<meta http-equiv="refresh" content="0; url={url}">'
+    write(DIST / "station-du-moment" / "index.html", page(f"Station du moment | {SITE['name']}", body, "/station-du-moment/", f"Station du moment : {it['name']}.", extra_head=head))
+
+
 def build_404() -> None:
     body = '<main><div class="wrap"><h1>Page introuvable</h1><p><a href="/">Retour à l\'accueil</a> ou <a href="/tous/">toutes les fiches</a>.</p></div></main>'
     write(DIST / "404.html", page(f"Page introuvable | {SITE['name']}", body, "/404.html", noindex=True))
@@ -2019,7 +2050,7 @@ def build_pwa() -> None:
 
 
 def build_sitemap(duels: list[dict], arts: list[dict]) -> int:
-    urls = ["/", "/tous/", "/duels/", "/articles/", "/articles/tous/", "/comparer/", "/favoris/", "/hebergement/", "/meteo/", "/contact/"] + [item_url(i) for i in ITEMS] + [duel_url(d) for d in duels] + [f"/articles/{a['slug']}/" for a in arts]
+    urls = ["/", "/tous/", "/duels/", "/articles/", "/articles/tous/", "/comparer/", "/favoris/", "/hebergement/", "/meteo/", "/contact/", "/partenaires/", "/station-du-moment/"] + [item_url(i) for i in ITEMS] + [duel_url(d) for d in duels] + [f"/articles/{a['slug']}/" for a in arts]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     xml += "".join(f"<url><loc>{esc(BASE + u)}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls)
     xml += "</urlset>\n"
@@ -2056,7 +2087,7 @@ def main() -> int:
     build_assets()
     for it in ITEMS:
         build_item(it)
-    build_home(); build_all_list(); build_duels(duels); build_articles(arts, duels); build_legal(); build_contact(); build_hebergement(); build_meteo(); build_404()
+    build_home(); build_all_list(); build_duels(duels); build_articles(arts, duels); build_legal(); build_contact(); build_hebergement(); build_meteo(); build_partenaires(); build_station_du_moment(); build_404()
     build_compare(); build_favs(); build_search()
     n = build_sitemap(duels, arts)
     import build_en
