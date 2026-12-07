@@ -473,11 +473,14 @@ def _ad_cards(slug: str = "home", name: str = "") -> list[str]:
     expedia = "https://www.expedia.fr/go/hotel/search/Destination/?CityName=" + (q or "France")
     b = cj_url("https://www.tkqlhce.com/click-101709262-15734710?sid=ms-{slug}&url={target}", booking, slug)
     e = cj_url("https://www.jdoqocy.com/click-101709262-13904689?sid=ms-{slug}&url={target}", expedia, slug)
-    air = "https://www.airbnb.fr/s/" + (q or "Alpes") + "/homes"
+    famille = cj_url("https://www.tkqlhce.com/click-101709262-15734710?sid=ms-{slug}&url={target}",
+                     "https://www.booking.com/searchresults.fr.html?ss=" + quote((name + " famille") if name else "famille"), slug)
+    vols = cj_url("https://www.jdoqocy.com/click-101709262-13904689?sid=ms-{slug}&url={target}",
+                  "https://www.expedia.fr/Vols-Hotel", slug)
     offres = [(b, "secours-01.jpg", "Booking.com", "Hôtels et appartements au meilleur prix"),
               (e, "secours-04.jpg", "Expedia", "Séjours et hôtels à prix réduit"),
-              (air, "secours-07.jpg", "Airbnb", "Chalets et logements entre particuliers"),
-              ("https://www.clubmed.fr/", "secours-09.jpg", "Club Med", "Séjours tout compris en montagne")]
+              (famille, "secours-02.jpg", "Booking.com", "Séjours en famille, avec piscine ou terrasse"),
+              (vols, "secours-05.jpg", "Expedia", "Vol + hôtel réservés en un seul paiement")]
     return [f'<a class="ad-card" href="{esc(u)}" rel="sponsored nofollow noopener" target="_blank" style="background-image:url(/img/secours/{img})">'
             f'<span class="ad-tag">BON PLAN</span><span class="ad-txt"><b>{esc(n)}</b><small>{esc(d)}</small>'
             f'<span class="ad-btn">Voir l\'offre →</span></span></a>' for u, img, n, d in offres]
