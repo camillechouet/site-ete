@@ -594,6 +594,40 @@ def eau_html(it: dict) -> str:
             f'<p class="notice">Source : OpenStreetMap (© contributeurs, ODbL). Lacs, rivières et zones de baignade signalés à moins de 15 km.</p></div>')
 
 
+def apercu_html(it: dict) -> str:
+    """« Aperçu » de la station, façon SnowFinder : pastilles colorées avec le chiffre clé de chaque activité."""
+    rondes = []
+    if it.get("rando_km") is not None:
+        rondes.append(("#2d6a4f", f"{str(it['rando_km']).replace('.', ',')} km", "Randonnée"))
+    if it.get("vtt_km") is not None:
+        rondes.append(("#2a6f97", f"{str(it['vtt_km']).replace('.', ',')} km", "VTT"))
+    if it.get("lacs_15km") is not None:
+        rondes.append(("#1d6fa3", str(it["lacs_15km"]), "Lacs < 15 km"))
+    if it.get("alt_max") is not None:
+        rondes.append(("#b7791f", f"{it['alt_max']} m", "Altitude max"))
+    if not rondes:
+        return ""
+    cercles = "".join(f'<div class="fx-rond"><span style="background:{c}"><b>{esc(v)}</b></span><small>{esc(l)}</small></div>'
+                      for c, v, l in rondes)
+    return f'<div class="panel fx-apercu"><h2>Aperçu des activités d\'été</h2><div class="fx-ronds">{cercles}</div></div>'
+
+
+def pour_qui_html(it: dict) -> str:
+    """« Pour qui ? » : profils déduits des chiffres réels de la station (pas d'avis inventé)."""
+    lignes = []
+    if (it.get("rando_km") or 0) >= 100:
+        lignes.append(("Randonneurs", f"{str(it['rando_km']).replace('.', ',')} km de sentiers à proximité : un bon point de départ pour les marcheurs."))
+    if (it.get("vtt_km") or 0) >= 20:
+        lignes.append(("Vététistes", f"{str(it['vtt_km']).replace('.', ',')} km d'itinéraires VTT recensés."))
+    if (it.get("lacs_15km") or 0) >= 5:
+        lignes.append(("Amateurs de lacs et de baignade", f"{it['lacs_15km']} lacs recensés à moins de 15 km."))
+    if (it.get("activites") or 0) >= 1 or (it.get("hebergements") or 0) >= 1:
+        lignes.append(("Familles", "Activités d'été et hébergements à proximité pour des séjours en famille."))
+    if not lignes:
+        lignes.append(("Tous publics", "Une station à découvrir pour une balade ou un séjour calme."))
+    return "".join(f'<div class="fx-pour"><b>{esc(t)}</b><span>{esc(d)}</span></div>' for t, d in lignes)
+
+
 def build_item(it: dict) -> None:
     path = item_url(it)
     tiles = "".join(f'<div class="tile"><span>{esc(f["label"])}</span><b>{esc(fmt_field(f, it.get(f["key"])))}</b></div>'
@@ -609,33 +643,52 @@ def build_item(it: dict) -> None:
     desc = it.get("description") or it.get("summary", "")
     title = f"{it['name']} : fiche, infos et avis | {SITE['name']}"
     meta = (it.get("summary") or desc)[:155]
-    photo = secours_photo(it) or item_photo(it)      # fond de l'en-tête : belle photo d'été générique (mention « Photo d'illustration »)
-    bg =f"linear-gradient(180deg,rgba(18,58,42,.35),rgba(18,58,42,.9)),url({photo})" if photo else "linear-gradient(135deg,#2d6a4f,#1b4332)"
-    body = f"""<section class="hero hero-img hero-fiche" style="background-image:{bg}"><div class="wrap">
-<p class="crumbs crumbs-h"><a href="/">Accueil</a> › <a href="/tous/">{esc(VOC['items'].capitalize())}</a> › {esc(it['name'])}</p>
+    photo = secours_photo(it) or item_photo(it)
+    fond = f"linear-gradient(180deg,rgba(18,58,42,.35),rgba(18,58,42,.9)),url({photo})" if photo else "linear-gradient(135deg,#2d6a4f,#1b4332)"
+    massif = (it.get("region") or "").split(",")[0].strip()
+    pastille = f'<span class="fx-badge">🏔 {esc(massif)}</span>' if massif else ""
+    note = (f'<span class="fx-score">{esc(it[RATING["key"]])} ⭐</span>' if RATING and it.get(RATING["key"]) is not None else "")
+    alt = (f'<span class="fx-alt">⛰ {esc(it["alt_max"])} m</span>' if it.get("alt_max") is not None else "")
+    lieu = esc(it.get("region", "")) + (f', {esc(it["pays"])}' if it.get("pays") else "")
+    rech = f'<a class="fx-rech" href="/tous/">Voir toutes les stations</a>'
+    body = f"""<section class="fx-hero" style="background-image:{fond}">
+<div class="fx-top"><div class="fx-btns"><a class="fx-round" href="#votre-selection" aria-label="Ajouter aux favoris" title="Ajouter aux favoris">☆</a><a class="fx-round" href="/comparer/?s={esc(it['slug'])}" aria-label="Comparer" title="Comparer">⚖</a></div>
+<div class="fx-topr">{note}<a class="fx-close" href="/tous/" aria-label="Retour" title="Retour">✕</a></div></div>
+<div class="fx-content">{pastille}{alt}
 <h1>{esc(it['name'])}</h1>
-<p>{esc(it.get('summary', ''))}</p>
+<div class="fx-lieu">📍 {lieu}</div>
+<p class="fx-sum">{esc(it.get('summary', ''))}</p>
 </div></section>
+<div class="fx-strip"><div class="fx-strip-in"><span class="fx-strip-t">🔥 Bons plans été</span><span class="fx-strip-s">Hébergement et séjours pour {esc(it['name'])}</span><a class="fx-strip-btn" href="#ou-dormir">Voir les offres ▾</a></div></div>
+<nav class="fx-tabs" id="fxTabs"><button class="fx-tab active" type="button" data-tab="infos">📖 La station</button><button class="fx-tab" type="button" data-tab="pourqui">👥 Pour qui ?</button><button class="fx-tab" type="button" data-tab="meteo">🌤 Météo été</button></nav>
 <main><div class="wrap layout fiche-layout">
 <section class="main">
+<div class="fx-tab-c active" id="tab-infos">
 {('<img class="hero-photo" src="' + item_photo(it) + '" alt="' + esc(it['name']) + ' en été" width="1200" height="675">') if item_photo(it) else ''}
-<div class="tiles">{tiles}</div>
+{apercu_html(it)}
+<div class="panel"><h2>Infos pratiques</h2><div class="tiles">{tiles}</div></div>
 {pts_html}
 {bp_html(it)}
 {eau_html(it)}
 {('<div class="panel"><h2>Présentation</h2><p>' + esc(desc) + '</p></div>') if desc else ''}
+</div>
+<div class="fx-tab-c" id="tab-pourqui"><div class="panel"><h2>Pour qui ?</h2>{pour_qui_html(it)}</div></div>
+<div class="fx-tab-c" id="tab-meteo"><div class="panel"><h2>Météo et saison</h2>
+<p>{esc(it['name'])} : température moyenne en juillet-août{(' de ' + esc(str(it['temp_ete'])) + ' °C') if it.get('temp_ete') is not None else ' non renseignée'}.</p>
+<p><a class="btn alt" href="/meteo/">Voir la météo de toutes les stations</a></p></div></div>
 <h2 class="sect">{esc(VOC['items'].capitalize())} similaires</h2>
 <div class="grid">{sims}</div>
 </section>
 <aside class="side">
-<div class="side-box"><h3>Votre sélection</h3>
+<div class="side-box" id="votre-selection"><h3>Votre sélection</h3>
 <button class="btn alt full" type="button" data-fav="{esc(it['slug'])}">♡ Ajouter aux favoris</button>
 <a class="btn alt full" href="/comparer/?s={esc(it['slug'])}">⚖ Comparer cette station</a>
 <a class="btn alt full" href="/meteo/">☀️ Voir la météo</a></div>
-<div class="side-box"><h3>Où dormir</h3>{affiliate_buttons(it)}</div>
+<div class="side-box" id="ou-dormir"><h3>Où dormir</h3>{affiliate_buttons(it)}</div>
 {ad_box(it["slug"], it["name"])}
 </aside>
-</div></main>"""
+</div></main>
+<script>(function(){{var t=document.querySelectorAll('.fx-tab'),c=document.querySelectorAll('.fx-tab-c');t.forEach(function(b){{b.addEventListener('click',function(){{t.forEach(function(x){{x.classList.remove('active')}});c.forEach(function(x){{x.classList.remove('active')}});b.classList.add('active');var el=document.getElementById('tab-'+b.getAttribute('data-tab'));if(el)el.classList.add('active');}});}});}})();</script>"""
     jl = ld({"@context": "https://schema.org", "@type": "Place", "name": it["name"], "description": meta,
              "url": f"{BASE}{path}"}) + breadcrumb_ld([("Accueil", "/"), (VOC["items"].capitalize(), "/tous/"), (it["name"], path)])
     write(DIST / it["slug"] / "index.html", page(title, body, path, meta, jl))
@@ -1658,6 +1711,41 @@ ART_CSS = """
 @media (max-width:700px){.art-head{padding:48px 16px 44px}.art-hero-t{font-size:1.25rem}}
 """
 
+FX_CSS = """
+.fx-hero{position:relative;min-height:440px;display:flex;flex-direction:column;justify-content:space-between;padding:18px 20px 30px;color:#fff;background-size:cover;background-position:center}
+.fx-hero::after{content:"Photo d'illustration";position:absolute;right:10px;bottom:6px;font-size:10px;line-height:1;color:#fff;opacity:.55;pointer-events:none;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.fx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.fx-btns,.fx-topr{display:flex;gap:8px;align-items:center}
+.fx-round{width:44px;height:44px;border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.25);color:#fff;font-size:1.1rem;display:flex;align-items:center;justify-content:center;cursor:pointer;text-decoration:none;font-family:inherit}
+.fx-round.on{background:#f0c24b;color:#1b4332;border-color:#f0c24b}
+.fx-score{background:#c9982f;color:#fff;border-radius:20px;padding:7px 14px;font-weight:700;font-size:.9rem}
+.fx-close{width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:1rem}
+.fx-content{max-width:760px;margin-top:auto}
+.fx-badge,.fx-alt{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:4px 12px;font-size:.78rem;font-weight:600;margin:0 6px 10px 0}
+.fx-content h1{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(2.2rem,6vw,3.4rem);line-height:1.05;margin:4px 0 8px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.fx-lieu{font-size:.98rem;opacity:.95}
+.fx-sum{margin:12px 0 0;font-size:.95rem;line-height:1.5;opacity:.92;max-width:640px}
+.fx-strip{background:linear-gradient(90deg,#c9982f,#f0c24b);color:#1b4332}
+.fx-strip-in{max-width:1240px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.fx-strip-t{font-weight:800;font-size:1rem}
+.fx-strip-s{flex:1;font-size:.88rem;opacity:.9}
+.fx-strip-btn{background:#fff;color:#1b4332;border-radius:20px;padding:8px 16px;font-weight:700;font-size:.85rem;text-decoration:none}
+.fx-tabs{display:flex;gap:4px;max-width:1240px;margin:0 auto;padding:0 14px;overflow-x:auto;border-bottom:2px solid #d9eadf;background:#fff;position:sticky;top:64px;z-index:20;scrollbar-width:none}
+.fx-tab{flex:0 0 auto;border:0;background:transparent;padding:14px 16px 12px;font:inherit;font-weight:600;color:#4a5a52;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap}
+.fx-tab.active{color:#1b4332;border-bottom-color:#2d6a4f}
+.fx-tab-c{display:none}
+.fx-tab-c.active{display:block}
+.fx-apercu .fx-ronds{display:flex;justify-content:space-around;flex-wrap:wrap;gap:14px;margin-top:8px}
+.fx-rond{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:90px}
+.fx-rond span{width:78px;height:78px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.fx-rond b{font-size:.85rem;text-align:center;line-height:1.1;padding:4px}
+.fx-rond small{font-size:.78rem;color:#6b7f74;text-align:center}
+.fx-pour{display:flex;flex-direction:column;gap:2px;padding:10px 0;border-bottom:1px solid #e8f1eb}
+.fx-pour:last-child{border-bottom:0}
+.fx-pour span{color:#4a5a52;font-size:.92rem}
+@media (max-width:700px){.fx-hero{min-height:380px}.fx-content h1{font-size:2.1rem}.fx-strip-s{display:none}}
+"""
+
 HEADER_CSS = """
 header.top{background:#fff;border-bottom:1px solid #e3ece5;box-shadow:none;position:sticky;top:0;z-index:60}
 header.top .hdr-in{max-width:1400px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;gap:34px}
@@ -1681,7 +1769,7 @@ header.top .topic{background:none;border:0;padding:0;font-size:1rem;color:#1b433
 
 
 def build_assets() -> None:
-    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS + HEADER_CSS + ILLU_CSS + ART_CSS)
+    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS + HEADER_CSS + ILLU_CSS + ART_CSS + FX_CSS)
     write(DIST / "fav.js", FAV_JS)
     write(DIST / "pays.js", PAYS_JS.replace("__FLAGS__", json.dumps({p: flag_svg(p) for p in PAYS_CODE}, ensure_ascii=False)))
     write(DIST / "app.js", APP_JS.replace("__CITIES__", CITIES_JS))
