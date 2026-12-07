@@ -354,7 +354,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="/">{BRAND_HTML}</a>
-<nav class="mainnav"><a href="/recherche/">Recherche</a><a href="/articles/">Actus &amp; bons plans</a><a href="/hebergement/">Hébergement</a><a href="/meteo/">Météo</a><a href="/favoris/">Favoris <span class="cnt" id="fav-cnt"></span></a><a href="/comparer/">Comparer</a></nav>
+<nav class="mainnav"><a href="/recherche/">Recherche</a><a href="/articles/">Actus &amp; bons plans</a><a href="/hebergement/">Hébergement</a><a href="/meteo/">Météo</a></nav>
 <div class="topicons"><a class="topic" href="/comparer/" aria-label="Comparer">⚖️</a><a class="topic" href="/favoris/" aria-label="Mes favoris">⭐ <span id="fav-cnt2"></span></a></div>
 </div></header>
 {body}
