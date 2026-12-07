@@ -1209,7 +1209,7 @@ body{padding-bottom:70px}
 .card .cov h3{font-size:.92rem}
 .card{border-radius:16px}
 }
-html,body{max-width:100%;overflow-x:hidden}
+html,body{max-width:100%;overflow-x:clip}header.top{position:sticky;top:0;z-index:60}
 img{max-width:100%;height:auto}
 @media (max-width:600px){
 header .wrap,.nav-wrap{flex-wrap:wrap;gap:8px}
