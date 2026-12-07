@@ -783,14 +783,15 @@ def build_home() -> None:
         if p:
             pc[p] = pc.get(p, 0) + 1
     pays_btns = pays_tiles(pc, FLAGS)
-    body = f"""<section class="hero hero-img hero-ete" style="background-image:linear-gradient(180deg,rgba(18,58,42,.12),rgba(18,58,42,.42)),url(/img/hero-ete.jpg)"><div class="wrap">
+    body = f"""<section class="sf-hero" style="background-image:url(/img/hero-ete.jpg)"><div class="sf-hero-in">
 <h1>{esc(home.get('title', SITE['name']))}</h1>
-<p>{esc(home.get('subtitle', SITE.get('tagline', '')))}</p>
-<p class="hero-stats">{len(ITEMS)} stations à comparer · des itinéraires, des lacs, des sommets</p>
-<div class="search">
+<div class="sf-hero-bar">
 <input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off">
+<button class="sf-hero-btn" type="button" onclick="document.getElementById('grid').scrollIntoView({{behavior:'smooth'}})">Rechercher →</button>
 </div>
-<div class="qchips"><button class="qchip" type="button" data-sort="rating"><span class="em">⭐ </span>Notées</button><button class="qchip" type="button" data-sort="rando_km"><span class="em">🥾 </span>Rando</button><button class="qchip" type="button" data-sort="eau_baig"><span class="em">🌊 </span>Lacs</button><button class="qchip" type="button" data-sort="bp_km"><span class="em">🚵 </span>Bike park</button><button class="qchip" type="button" data-sort="alt_max"><span class="em">🏔️ </span>Altitude</button></div>
+<div class="sf-hq" aria-label="Trouver rapidement"><button class="qchip" type="button" data-sort="rating"><span class="em">⭐ </span>Notées</button><button class="qchip" type="button" data-sort="rando_km"><span class="em">🥾 </span>Rando</button><button class="qchip" type="button" data-sort="eau_baig"><span class="em">🌊 </span>Lacs</button><button class="qchip" type="button" data-sort="bp_km"><span class="em">🚵 </span>Bike park</button><button class="qchip" type="button" data-sort="alt_max"><span class="em">🏔️ </span>Altitude</button></div>
+</div>
+<p class="sf-hero-note">{len(ITEMS)} stations à comparer · randonnée, lacs, VTT et activités en famille</p>
 </div></section>
 <main><div class="wrap layout">
 {filtre_sheet(pays_btns, sort_opts, crit_boxes(num_filters), ad_box("home"))}
@@ -1420,8 +1421,24 @@ def build_search() -> None:
 
 
 
+SF_HERO_CSS = """
+.sf-hero{position:relative;padding:72px 16px 64px;text-align:center;background-size:cover;background-position:center 40%;color:#fff}
+.sf-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,58,42,.35),rgba(18,58,42,.62))}
+.sf-hero-in{position:relative;max-width:700px;margin:0 auto}
+.sf-hero h1{color:#fff;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(1.8rem,4.2vw,2.8rem);margin:0 0 22px;text-shadow:0 2px 12px rgba(0,0,0,.45)}
+.sf-hero-bar{display:flex;gap:10px;background:#fff;border-radius:999px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.sf-hero-bar input{flex:1;min-width:0;border:0;outline:0;font:inherit;font-size:1rem;padding:12px 18px;border-radius:999px;background:transparent;color:#1b4332}
+.sf-hero-btn{border:0;border-radius:999px;background:#2d6a4f;color:#fff;font-weight:700;padding:12px 22px;cursor:pointer;white-space:nowrap}
+.sf-hq{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.sf-hq a,.sf-hq .qchip{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:8px 14px;font:inherit;font-size:.88rem;cursor:pointer;backdrop-filter:blur(4px)}
+.sf-hq .qchip:hover{background:rgba(255,255,255,.3)}
+.sf-hero-note{margin:18px 0 0;font-size:.9rem;color:rgba(255,255,255,.9);text-shadow:0 1px 6px rgba(0,0,0,.4)}
+@media (max-width:900px){.sf-hero{padding:44px 14px 40px}.sf-hero-bar{flex-direction:column;border-radius:18px;padding:8px}.sf-hero-btn{width:100%}.sf-hq .qchip{font-size:.8rem;padding:7px 11px}.sf-hero-note{display:none}}
+"""
+
+
 def build_assets() -> None:
-    write(DIST / "style.css", CSS + EXTRA_CSS)
+    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS)
     write(DIST / "fav.js", FAV_JS)
     write(DIST / "pays.js", PAYS_JS)
     write(DIST / "app.js", APP_JS.replace("__CITIES__", CITIES_JS))
