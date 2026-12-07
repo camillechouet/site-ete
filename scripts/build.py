@@ -403,7 +403,7 @@ def item_url(it: dict) -> str:
 def rating_badge(it: dict) -> str:
     if not RATING or it.get(RATING["key"]) is None:
         return ""
-    return f'<span class="badge" title="{esc(RATING["label"])}">{esc(it[RATING["key"]])}</span>'
+    return f'<span class="badge" title="Note MountainSummer">⭐ {esc(it[RATING["key"]])}/5</span>'
 
 
 def sub_line(it: dict) -> str:
@@ -826,8 +826,8 @@ def build_home() -> None:
 <section class="main">
 <h2 class="sect">Les stations à découvrir cet été</h2>
 <p class="count" id="count"></p>
-<p class="notice info-long">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
 <div class="grid" id="grid">{''.join(card(it) for it in top)}</div>
+<p class="notice info-long">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
 <script>document.querySelectorAll('.qchip').forEach(function(b){{b.addEventListener('click',function(){{var s=document.getElementById('sort');if(s){{s.value=b.getAttribute('data-sort');s.dispatchEvent(new Event('change'))}}document.getElementById('grid').scrollIntoView({{behavior:'smooth'}})}})}});</script>
 {carte_stations()}
 <noscript><p><a href="/tous/">Voir toutes les {esc(VOC['items'])}</a></p></noscript>
@@ -1148,7 +1148,7 @@ function render(){
   return true});
  list.sort(function(a,b){if(s==='route'){var ma=minutes(a),mb=minutes(b);return (ma==null?1e9:ma)-(mb==null?1e9:mb)}if(s==='photo')return ((a.p&&!a.i)?0:1)-((b.p&&!b.i)?0:1)||a.name.localeCompare(b.name,'fr');if(s==='name')return a.name.localeCompare(b.name,'fr');if(s==='rating')return (b.r||0)-(a.r||0)||a.name.localeCompare(b.name,'fr');return (b.n[s]||0)-(a.n[s]||0)});
  count.textContent=list.length+' résultat'+(list.length>1?'s':'');
- grid.innerHTML=list.slice(0,60).map(function(i){return '<div class="cw"><a class="card" href="/'+i.s+'/"><div class="cph">'+(i.p?'<img class="thumb" src="'+i.p+'" alt="'+esc(i.name)+' en été" width="800" height="450" loading="lazy">'+(i.i?'<span class="illu">Photo d\'illustration</span>':''):'')+(i.r!=null?'<span class="badge">'+esc(i.r)+'</span>':'')+'<div class="cov"><h3>'+esc(i.name)+'</h3><div class="sub">'+esc(i.sub)+'</div></div></div><div class="chips">'+i.chips.map(function(c){return '<span class="chip">'+esc(c)+'</span>'}).join('')+'</div></a><button class="fav-btn" type="button" data-fav="'+i.s+'" aria-label="Ajouter aux favoris">♡</button><a class="cmp-btn" href="/comparer/?s='+i.s+'" aria-label="Comparer">⚖</a></div>'}).join('')+(list.length>60?'<p class="count">… et '+(list.length-60)+' autres : affinez la recherche.</p>':'')
+ grid.innerHTML=list.slice(0,60).map(function(i){return '<div class="cw"><a class="card" href="/'+i.s+'/"><div class="cph">'+(i.p?'<img class="thumb" src="'+i.p+'" alt="'+esc(i.name)+' en été" width="800" height="450" loading="lazy">'+(i.i?'<span class="illu">Photo d\'illustration</span>':''):'')+(i.r!=null?'<span class="badge" title="Note MountainSummer">⭐ '+esc(i.r)+'/5</span>':'')+'<div class="cov"><h3>'+esc(i.name)+'</h3><div class="sub">'+esc(i.sub)+'</div></div></div><div class="chips">'+i.chips.map(function(c){return '<span class="chip">'+esc(c)+'</span>'}).join('')+'</div></a><button class="fav-btn" type="button" data-fav="'+i.s+'" aria-label="Ajouter aux favoris">♡</button><a class="cmp-btn" href="/comparer/?s='+i.s+'" aria-label="Comparer">⚖</a></div>'}).join('')+(list.length>60?'<p class="count">… et '+(list.length-60)+' autres : affinez la recherche.</p>':'')
 }
 function go(){load(function(){nums.forEach(function(n){var k=n.getAttribute('data-num');if(!cuts[k])cuts[k]=tercile(k)});render()})}
 document.addEventListener('ms-pays',function(){go()});
@@ -1434,8 +1434,8 @@ def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
 {filtre_sheet(pays_btns, sort_opts, crit_boxes([f for f in FIELDS if f.get("filter") and any(it.get(f["key"]) is not None for it in ITEMS)]), ad_box(ad_slug))}
 <section class="main">
 <p class="count" id="count"></p>
-<p class="notice info-long">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
 <div class="grid" id="grid" data-all="1"></div>
+<p class="notice info-long">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
 </section>
 </div></main>
 <script src="/app.js" defer></script>"""
@@ -1450,6 +1450,7 @@ def build_search() -> None:
 
 
 SF_HERO_CSS = """
+.cph .badge{background:#e8b64f;color:#3a2a00;font-weight:800;border-radius:999px;padding:4px 10px;font-size:.78rem;box-shadow:0 2px 8px rgba(0,0,0,.25)}
 .side .side-box,.side details.fbox{background:#fff;border:1px solid #d9eadf;border-radius:16px;margin:0 0 12px;box-shadow:0 1px 3px rgba(20,60,40,.06);overflow:hidden;padding:0}
 .side .side-box h3{margin:0;padding:14px 16px;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1rem;line-height:1.2}
 .side details.fbox>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;background:#eef7f1;list-style:none;cursor:pointer;border:0}
