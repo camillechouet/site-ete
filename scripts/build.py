@@ -318,8 +318,8 @@ def _with_side_ads(path: str, body: str) -> str:
         return body
     slug = path.strip("/").replace("/", "-") or "home"
     cards = _ad_cards(slug)
-    gauche = f'<aside class="ad-col-l" aria-label="Bons plans">{"".join(cards[:2])}</aside>'
-    droite = f'<aside class="ad-col-r" aria-label="Bons plans">{"".join(cards[2:])}</aside>'
+    gauche = f'<aside class="ad-col-l" aria-label="Bons plans">{"".join(cards[:1])}</aside>'
+    droite = f'<aside class="ad-col-r" aria-label="Bons plans">{"".join(cards[1:2])}<script>(function(){{function u(){{var f=document.querySelector("footer");if(!f)return;var hide=f.getBoundingClientRect().top<window.innerHeight-130;[].slice.call(document.querySelectorAll(".ad-col-l,.ad-col-r")).forEach(function(x){{x.style.visibility=hide?"hidden":""}})}}window.addEventListener("scroll",u,{{passive:true}});window.addEventListener("resize",u);u();}})();</script></aside>'
     body = body.replace("<main>", f'<main class="ads-page">{gauche}<div class="ads-page-main">', 1)
     i = body.rfind("</main>")
     return body[:i] + f"</div>{droite}" + body[i:]
@@ -1804,10 +1804,12 @@ ILLU_CSS = """
 .ad-col-l,.ad-col-r{display:none}
 @media (min-width:1280px){
 .side .ad-box{display:none}
-.ads-page{display:grid;grid-template-columns:190px minmax(0,1fr) 190px;gap:18px;max-width:1480px;margin:0 auto;align-items:start}
-.ads-page-main{min-width:0}
-.ad-col-l,.ad-col-r{display:flex;flex-direction:column;gap:14px;position:sticky;top:84px;padding-top:22px}
-.ad-col-l .ad-card,.ad-col-r .ad-card{min-height:230px}
+.ads-page{display:grid;grid-template-columns:165px minmax(0,1fr) 165px;gap:18px;max-width:1480px;margin:0 auto;align-items:stretch}
+.ads-page-main{min-width:0;grid-column:2}
+.ad-col-l,.ad-col-r{display:flex;flex-direction:column;gap:14px;position:fixed;top:80px;width:165px;height:calc(100vh - 215px);max-height:880px;min-height:460px;z-index:20}
+.ad-col-l{left:14px}.ad-col-r{right:14px}
+.ad-col-l .ad-card,.ad-col-r .ad-card{flex:1;min-height:0;height:auto}
+.ad-col-l .ad-txt b,.ad-col-r .ad-txt b{font-size:1.3rem;line-height:1.15}
 .ads-page .wrap.layout{padding-top:0}
 }
 .hero-img::after,.sf-hero::after{content:"Photo d'illustration";position:absolute;right:10px;bottom:6px;font-size:10px;line-height:1;color:#fff;opacity:.55;pointer-events:none;z-index:1;text-shadow:0 1px 3px rgba(0,0,0,.6)}
@@ -1963,6 +1965,7 @@ FIX_CSS = """
 .fx-clamp{max-height:7.2em;overflow:hidden;position:relative}
 .fx-clamp:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2.2em;background:linear-gradient(transparent,#fff)}
 @media (max-width:600px){.fx-tabs{overflow-x:auto;white-space:nowrap;justify-content:flex-start}}
+@media (min-width:1280px){.fx-top,.fx-content,.fx-strip-in{padding-left:200px!important;padding-right:200px!important}.fx-tabs{max-width:calc(100% - 400px);margin-left:auto;margin-right:auto}}
 .fx-more{display:block;margin:8px auto 0;border:0;background:none;color:#2d6a4f;font:inherit;font-weight:700;cursor:pointer}
 @media (min-width:901px){.wrap.layout.fiche-layout{grid-template-columns:minmax(0,1fr) 300px;gap:22px}.fiche-layout .side{position:sticky;top:84px}}
 """
