@@ -314,6 +314,7 @@ footer a{color:var(--mut);margin-right:14px}
 
 def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", extra_head: str = "", noindex: bool = False) -> str:
     navon = lambda k: ' class="on"' if path.startswith(k) else ""
+    navrech = ' class="on"' if path in ("/", "/recherche/", "/tous/") or path.startswith("/recherche") else ""
     canon = f"{BASE}{path}"
     gid = SITE.get("analytics_id", "")
     ga = ""
@@ -355,7 +356,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <body>
 <header class="top"><div class="hdr-in">
 <a class="brand" href="/">{BRAND_HTML}</a>
-<nav class="mainnav"><a href="/recherche/"{navon('/recherche')}><i>🔍</i>Recherche</a><a href="/articles/"{navon('/articles')}><i>📰</i>Actus &amp; bons plans</a><a href="/hebergement/"{navon('/hebergement')}><i>🛏️</i>Hébergement</a><a href="/meteo/"{navon('/meteo')}><i>☀️</i>Météo</a></nav>
+<nav class="mainnav"><a href="/recherche/"{navrech}><i>🔍</i>Recherche</a><a href="/articles/"{navon('/articles')}><i>📰</i>Actus &amp; bons plans</a><a href="/hebergement/"{navon('/hebergement')}><i>🛏️</i>Hébergement</a><a href="/meteo/"{navon('/meteo')}><i>☀️</i>Météo</a></nav>
 <div class="topicons"><a class="topic" href="/comparer/" aria-label="Comparer">⚖️</a><a class="topic" href="/favoris/" aria-label="Mes favoris">⭐ <span id="fav-cnt2"></span></a></div>
 </div></header>
 {body}
