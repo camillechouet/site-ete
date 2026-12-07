@@ -482,8 +482,8 @@ def cj_url(template: str, target: str, slug: str) -> str:
     return template.replace("{target}", quote(target, safe="")).replace("{slug}", slug)
 
 
-def _ad_cards(slug: str = "home", name: str = "") -> list[str]:
-    """Cartes « Bon plan » façon SnowFinder : photo, badge, bouton doré. Booking et Expedia sont des liens CJ d'affiliation."""
+def _offres(slug: str = "home", name: str = "") -> list[tuple]:
+    """Offres bons plans : (lien, image, partenaire, accroche). Partagées par les encarts et la page Actus."""
     q = quote(name) if name else ""
     booking = "https://www.booking.com/searchresults.fr.html?ss=" + (q or "France")
     expedia = "https://www.expedia.fr/go/hotel/search/Destination/?CityName=" + (q or "France")
@@ -493,10 +493,15 @@ def _ad_cards(slug: str = "home", name: str = "") -> list[str]:
                      "https://www.booking.com/searchresults.fr.html?ss=" + quote((name + " famille") if name else "famille"), slug)
     vols = cj_url("https://www.jdoqocy.com/click-101709262-13904689?sid=ms-{slug}&url={target}",
                   "https://www.expedia.fr/Vols-Hotel", slug)
-    offres = [(b, "secours-01.jpg", "Booking.com", "Hôtels et appartements au meilleur prix"),
-              (e, "secours-04.jpg", "Expedia", "Séjours et hôtels à prix réduit"),
-              (famille, "secours-02.jpg", "Booking.com", "Séjours en famille, avec piscine ou terrasse"),
-              (vols, "secours-05.jpg", "Expedia", "Vol + hôtel réservés en un seul paiement")]
+    return [(b, "secours-01.jpg", "Booking.com", "Hôtels et appartements au meilleur prix"),
+            (e, "secours-04.jpg", "Expedia", "Séjours et hôtels à prix réduit"),
+            (famille, "secours-02.jpg", "Booking.com", "Séjours en famille, avec piscine ou terrasse"),
+            (vols, "secours-05.jpg", "Expedia", "Vol + hôtel réservés en un seul paiement")]
+
+
+def _ad_cards(slug: str = "home", name: str = "") -> list[str]:
+    """Cartes « Bon plan » façon SnowFinder : photo, badge, bouton doré. Booking et Expedia sont des liens CJ d'affiliation."""
+    offres = _offres(slug, name)
     return [f'<a class="ad-card" href="{esc(u)}" rel="sponsored nofollow noopener" target="_blank" style="background-image:url(/img/secours/{img})">'
             f'<span class="ad-tag">BON PLAN</span><span class="ad-txt"><b>{esc(n)}</b><small>{esc(d)}</small>'
             f'<span class="ad-btn">Voir l\'offre →</span></span></a>' for u, img, n, d in offres]
@@ -982,7 +987,71 @@ def article_html(a: dict, tr: dict | None = None) -> str:
     return page(f"{title} | {SITE['name']}", body, path, (t.get("excerpt") or a.get("excerpt", ""))[:155], jl)
 
 
-def build_articles(arts: list[dict]) -> None:
+MOIS_FR = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
+
+
+def fr_date(iso: str, court: bool = False) -> str:
+    """2026-11-30 -> « 30 novembre 2026 » (ou « 30 nov. » en version courte)."""
+    try:
+        y, m, d = (int(x) for x in (iso or "").split("-"))
+    except ValueError:
+        return iso or ""
+    return f"{d} {MOIS_FR[m - 1][:3]}." if court else f"{d} {MOIS_FR[m - 1]} {y}"
+
+
+def minutes_lecture(a: dict) -> int:
+    mots = sum(len(p.split()) for p in (a.get("paragraphs") or []))
+    return max(2, round(mots / 200))
+
+
+def _fond(slug: str) -> str:
+    """Photo d'illustration d'été (même source que les en-têtes) ; dégradé si aucune."""
+    p = secours_photo({"slug": slug})
+    return f"background:url({p}) center/cover no-repeat" if p else "background:linear-gradient(135deg,#2d6a4f,#1b4332)"
+
+
+def _art_hero(a: dict) -> str:
+    return (f'<a class="art-hero" href="/articles/{a["slug"]}/"><span class="art-bg" style="{_fond(a["slug"])}"></span>'
+            f'<span class="art-shade"></span><span class="art-tag">{esc(a.get("categorie") or "Guide")}</span>'
+            f'<span class="art-hero-txt"><span class="art-hero-t">{esc(a["title"])}</span>'
+            f'<span class="art-meta">{esc(fr_date(a.get("date", "")))} · {minutes_lecture(a)} min de lecture</span></span></a>')
+
+
+def _art_strip(a: dict) -> str:
+    return (f'<a class="art-strip" href="/articles/{a["slug"]}/"><span class="art-bg" style="{_fond(a["slug"])}"></span>'
+            f'<span class="art-strip-shade"></span><span class="art-strip-in"><span class="art-strip-t">{esc(a["title"])}</span>'
+            f'<span class="art-strip-d">{esc(fr_date(a.get("date", ""), court=True))}</span></span>'
+            f'<span class="art-strip-go">Lire →</span></a>')
+
+
+def _duel_hero(d: dict) -> str:
+    return (f'<a class="art-hero" href="{duel_url(d)}"><span class="art-bg" style="{_fond(d["slug"])}"></span>'
+            f'<span class="art-shade"></span><span class="art-tag art-tag-duel">Duel</span>'
+            f'<span class="art-hero-txt"><span class="art-hero-t">{esc(d["title"])}</span>'
+            f'<span class="art-meta">Notre comparatif détaillé</span></span></a>')
+
+
+def _duel_strip(d: dict) -> str:
+    return (f'<a class="art-strip" href="{duel_url(d)}"><span class="art-bg" style="{_fond(d["slug"])}"></span>'
+            f'<span class="art-strip-shade"></span><span class="art-strip-in"><span class="art-strip-t">{esc(d["title"])}</span></span>'
+            f'<span class="art-strip-go">Voir →</span></a>')
+
+
+def _bons_plans_cards() -> str:
+    """Trois offres « Bons plans du moment », façon SnowFinder (texte sur photo, bouton doré)."""
+    return "".join(
+        f'<a class="sfbp-card" href="{esc(u)}" rel="sponsored nofollow noopener" target="_blank">'
+        f'<span class="sfbp-img" style="background:url(/img/secours/{img}) center/cover no-repeat"></span>'
+        f'<span class="sfbp-shade"></span><span class="sfbp-body"><span class="sfbp-by">Proposé par {esc(n)}</span>'
+        f'<span class="sfbp-h">{esc(d)}</span><span class="sfbp-cta">Voir l\'offre →</span></span></a>'
+        for u, img, n, d in _offres("actus")[:3])
+
+
+def _art_head(titre: str, texte: str, extra: str = "") -> str:
+    return (f'<section class="art-head"><div class="art-head-in"><h1>{esc(titre)}</h1><p>{esc(texte)}</p>{extra}</div></section>')
+
+
+def build_articles(arts: list[dict], duels: list[dict]) -> None:
     import build_en
     for a in arts:
         path = f"/articles/{a['slug']}/"
@@ -991,15 +1060,37 @@ def build_articles(arts: list[dict]) -> None:
         if tr:
             write(DIST / "en" / path.strip("/") / "index.html", build_en.french_to_english_page(article_html(a, tr), path))
 
-
-    cards = "".join(f'<a class="card art-card" href="/articles/{a["slug"]}/"><h3>{esc(a["title"])}</h3>'
-                    f'<div class="sub">{esc(a.get("date", ""))}</div><p class="art-ex">{esc((a.get("excerpt") or "")[:160])}</p></a>' for a in arts)
-    empty = "" if arts else "<p>Les premiers articles arrivent bientôt.</p>"
-    body = (hero_block("Actus & bons plans", "Guides, actualités et bons plans pour préparer votre été en montagne.")
-            + f'<main><div class="wrap"><p class="crumbs"><a href="/">Accueil</a> › Actus &amp; bons plans</p>{empty}<div class="grid">{cards}</div></div></main>')
+    # Page Actus : en-tête avec bons plans, à la une (dernier article en grand, 2 anciens en bandeau), duels
+    bp = f'<h2 class="sfbp-hero-t">🔥 Bons plans du moment</h2><div class="sfbp-grid">{_bons_plans_cards()}</div>'
+    entete = _art_head("Actus & bons plans", "Les bons plans hébergement, les duels et nos derniers articles.", bp)
+    une = '<div class="art-divider"><span></span><b>À la une</b><span></span></div>'
+    if arts:
+        derniers = (f'<div class="art-sec-head"><h2>Nos derniers articles</h2><a href="/articles/tous/">Voir tous les articles →</a></div>'
+                    + _art_hero(arts[0]) + (f'<div class="art-strips">{"".join(_art_strip(a) for a in arts[1:3])}</div>' if len(arts) > 1 else ""))
+    else:
+        derniers = '<div class="art-sec-head"><h2>Nos derniers articles</h2></div><p>Les premiers articles arrivent bientôt.</p>'
+    if duels:
+        duel_bloc = (f'<div class="art-sec-head"><h2>Duel de stations</h2><a href="/duels/">Voir tous les duels →</a></div>'
+                     + _duel_hero(duels[0]) + f'<div class="art-strips">{"".join(_duel_strip(d) for d in duels[1:3])}</div>')
+    else:
+        duel_bloc = ""
+    body = (entete + f'<main><div class="wrap art-wrap">{une}{derniers}{duel_bloc}<div class="sfo-stay"></div></div></main>')
     h = page(f"Actus & bons plans | {SITE['name']}", body, "/articles/", f"Guides et actualités sur les {VOC['items']}.", noindex=not arts)
     write(DIST / "articles" / "index.html", h)
     write(DIST / "en" / "articles" / "index.html", build_en.french_to_english_page(h, "/articles/"))
+
+    # Page « Tous les articles » : même en-tête, liste complète (mise à jour automatiquement)
+    cartes = "".join(
+        f'<a class="art-card2" href="/articles/{a["slug"]}/"><span class="art-card2-img" style="{_fond(a["slug"])}"></span>'
+        f'<span class="art-card2-body"><span class="art-card2-d">{esc(fr_date(a.get("date", "")))}</span>'
+        f'<span class="art-card2-t">{esc(a["title"])}</span><span class="art-card2-x">{esc((a.get("excerpt") or "")[:160])}</span></span></a>'
+        for a in arts)
+    body2 = (_art_head("Tous les articles", "Tous nos guides et bons plans, du plus récent au plus ancien.")
+             + f'<main><div class="wrap art-wrap"><p class="crumbs"><a href="/">Accueil</a> › <a href="/articles/">Actus &amp; bons plans</a> › Tous les articles</p>'
+             + (f'<div class="art-grid">{cartes}</div>' if arts else "<p>Les premiers articles arrivent bientôt.</p>") + "</div></main>")
+    h2 = page(f"Tous les articles | {SITE['name']}", body2, "/articles/tous/", f"Tous les guides et actualités sur les {VOC['items']}.", noindex=not arts)
+    write(DIST / "articles" / "tous" / "index.html", h2)
+    write(DIST / "en" / "articles" / "tous" / "index.html", build_en.french_to_english_page(h2, "/articles/tous/"))
 
 
 def build_legal() -> None:
@@ -1516,6 +1607,57 @@ ILLU_CSS = """
 .hero-ete::after{content:"Photo d'illustration · Jacquesverlaeken CC BY-SA 3.0"}
 """
 
+ART_CSS = """
+.art-head{position:relative;overflow:hidden;text-align:center;padding:64px 24px 56px;color:#fff;background:linear-gradient(165deg,rgba(18,58,42,.93) 0%,rgba(45,106,79,.86) 55%,rgba(82,183,136,.88) 100%),url('/img/hero-ete.jpg') center/cover no-repeat}
+.art-head::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");opacity:.5;pointer-events:none}
+.art-head-in{position:relative;max-width:900px;margin:0 auto}
+.art-head h1,.art-head .art-head-in>p{color:#fff}
+.art-head h1{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(2rem,4.8vw,3.1rem);line-height:1.15;margin:0 0 12px;text-shadow:0 3px 18px rgba(0,0,0,.5)}
+.art-head h1::after{content:"";display:block;width:70px;height:3px;border-radius:3px;margin:16px auto 0;background:linear-gradient(90deg,#F0D78C,#C9982F)}
+.art-head>.art-head-in>p{margin:16px 0 0;font-size:1.02rem;color:rgba(255,255,255,.94);text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.sfbp-hero-t{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.3rem;color:#fff;margin:30px 0 14px;text-align:left;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.sfbp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.sfbp-card{position:relative;display:block;min-height:230px;border-radius:18px;overflow:hidden;text-decoration:none;background:linear-gradient(160deg,#1b4332,#2d6a4f);box-shadow:0 8px 24px rgba(18,58,42,.18);text-align:left;color:#fff}
+.sfbp-img{position:absolute;inset:0;transition:transform .6s}
+.sfbp-card:hover .sfbp-img{transform:scale(1.05)}
+.sfbp-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,58,42,.05) 0%,rgba(18,58,42,.2) 28%,rgba(10,36,26,.9) 62%,rgba(10,36,26,.97) 100%)}
+.sfbp-body{position:absolute;left:0;right:0;bottom:0;padding:0 18px 18px}
+.sfbp-by{display:block;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#F0D78C;margin-bottom:5px;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.sfbp-h{display:block;font-family:"DM Serif Display",Georgia,serif;font-size:1.3rem;line-height:1.15;color:#fff;margin-bottom:12px;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.sfbp-cta{display:inline-block;background:linear-gradient(135deg,#F0D78C,#C9982F);color:#1b4332;font-weight:800;font-size:.8rem;padding:8px 16px;border-radius:20px}
+.art-wrap{padding-top:4px}
+.art-divider{display:flex;align-items:center;gap:12px;margin:28px 0 16px}
+.art-divider span{flex:1;height:1.5px;background:#d9eadf}
+.art-divider b{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1rem;color:#6b7f74;white-space:nowrap;letter-spacing:.02em}
+.art-sec-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:30px 0 20px}
+.art-sec-head h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.8rem;margin:0;color:#1b4332}
+.art-sec-head a{font-size:.85rem;color:#2d6a4f;font-weight:600;text-decoration:none}
+.art-sec-head a:hover{text-decoration:underline}
+.art-hero{position:relative;display:block;height:260px;border-radius:16px;overflow:hidden;box-shadow:0 6px 24px rgba(18,58,42,.18);margin-bottom:8px;text-decoration:none;color:#fff}
+.art-bg{position:absolute;inset:0;display:block}
+.art-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,30,20,.05) 0%,rgba(8,30,20,.25) 45%,rgba(8,30,20,.88) 100%)}
+.art-tag{position:absolute;top:14px;left:14px;z-index:1;background:rgba(45,106,79,.85);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:5px 12px;font-size:.68rem;font-weight:700;color:#fff;text-transform:uppercase;letter-spacing:.06em}
+.art-tag-duel{background:rgba(168,120,64,.85)}
+.art-hero-txt{position:absolute;bottom:0;left:0;right:0;padding:18px 20px 20px;z-index:1}
+.art-hero-t{display:block;font-family:"DM Serif Display",Georgia,serif;font-style:italic;font-size:1.5rem;line-height:1.15;margin-bottom:6px}
+.art-meta{display:block;font-size:.78rem;color:rgba(255,255,255,.7)}
+.art-strips{display:flex;flex-direction:column;gap:8px}
+.art-strip{position:relative;display:flex;align-items:center;gap:10px;height:64px;border-radius:12px;overflow:hidden;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.22);padding:0 14px;color:#fff}
+.art-strip-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,30,20,.88) 0%,rgba(8,30,20,.62) 55%,rgba(8,30,20,.3) 100%)}
+.art-strip-in{position:relative;z-index:1;display:flex;align-items:baseline;gap:8px;min-width:0;flex:1}
+.art-strip-t{font-family:"DM Serif Display",Georgia,serif;font-style:italic;font-size:1.05rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.art-strip-d{font-size:.68rem;color:rgba(255,255,255,.65);white-space:nowrap}
+.art-strip-go{position:relative;z-index:1;font-size:.7rem;color:#ffd97a;font-weight:700;white-space:nowrap}
+.art-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:10px}
+.art-card2{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 18px rgba(18,58,42,.10);text-decoration:none;color:#1b4332;display:flex;flex-direction:column}
+.art-card2-img{position:relative;display:block;height:150px}
+.art-card2-body{padding:14px;display:flex;flex-direction:column;gap:6px}
+.art-card2-d{font-size:.72rem;color:#6b7f74}
+.art-card2-t{font-family:"DM Serif Display",Georgia,serif;font-size:1.05rem;line-height:1.3}
+.art-card2-x{font-size:.82rem;color:#4a5a52;line-height:1.5}
+@media (max-width:700px){.art-head{padding:48px 16px 44px}.art-hero-t{font-size:1.25rem}}
+"""
+
 HEADER_CSS = """
 header.top{background:#fff;border-bottom:1px solid #e3ece5;box-shadow:none;position:sticky;top:0;z-index:60}
 header.top .hdr-in{max-width:1400px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;gap:34px}
@@ -1539,7 +1681,7 @@ header.top .topic{background:none;border:0;padding:0;font-size:1rem;color:#1b433
 
 
 def build_assets() -> None:
-    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS + HEADER_CSS + ILLU_CSS)
+    write(DIST / "style.css", CSS + EXTRA_CSS + SF_HERO_CSS + HEADER_CSS + ILLU_CSS + ART_CSS)
     write(DIST / "fav.js", FAV_JS)
     write(DIST / "pays.js", PAYS_JS.replace("__FLAGS__", json.dumps({p: flag_svg(p) for p in PAYS_CODE}, ensure_ascii=False)))
     write(DIST / "app.js", APP_JS.replace("__CITIES__", CITIES_JS))
@@ -1588,7 +1730,7 @@ def build_pwa() -> None:
 
 
 def build_sitemap(duels: list[dict], arts: list[dict]) -> int:
-    urls = ["/", "/tous/", "/duels/", "/articles/", "/comparer/", "/favoris/", "/hebergement/", "/meteo/", "/contact/"] + [item_url(i) for i in ITEMS] + [duel_url(d) for d in duels] + [f"/articles/{a['slug']}/" for a in arts]
+    urls = ["/", "/tous/", "/duels/", "/articles/", "/articles/tous/", "/comparer/", "/favoris/", "/hebergement/", "/meteo/", "/contact/"] + [item_url(i) for i in ITEMS] + [duel_url(d) for d in duels] + [f"/articles/{a['slug']}/" for a in arts]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     xml += "".join(f"<url><loc>{esc(BASE + u)}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls)
     xml += "</urlset>\n"
@@ -1625,7 +1767,7 @@ def main() -> int:
     build_assets()
     for it in ITEMS:
         build_item(it)
-    build_home(); build_all_list(); build_duels(duels); build_articles(arts); build_legal(); build_contact(); build_hebergement(); build_meteo(); build_404()
+    build_home(); build_all_list(); build_duels(duels); build_articles(arts, duels); build_legal(); build_contact(); build_hebergement(); build_meteo(); build_404()
     build_compare(); build_favs(); build_search()
     n = build_sitemap(duels, arts)
     import build_en

@@ -127,6 +127,7 @@
         var btn = document.querySelector("a.btn[href*='tkqlhce.com']");
         anchor = btn && (btn.closest("div,section,aside") || null);
       }
+      if (!anchor) anchor = document.querySelector(".ads-page-main > *");   // pages avec bons plans sur les côtés : en tête du contenu
       if (!anchor) anchor = document.querySelector(".ad-box");          // sinon : encarts bons plans
       if (!anchor) {
         var first = document.querySelector("a[href*='tkqlhce.com']");
