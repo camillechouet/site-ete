@@ -120,7 +120,8 @@
     }
 
     function place(bar) {
-      var anchor = document.querySelector(".booking-cta")             // SnowFinder : fiche station
+      var anchor = document.querySelector(".heb-list")                // MountainSummer : page Hébergement
+        || document.querySelector(".booking-cta")                       // SnowFinder : fiche station
         || document.querySelector(".sfo-stay");                         // SnowFinder : articles et duels
       if (!anchor) {                                                    // MountainSummer : bloc « Où dormir » (bouton hébergements)
         var btn = document.querySelector("a.btn[href*='tkqlhce.com']");
