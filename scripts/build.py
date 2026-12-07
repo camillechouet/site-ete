@@ -376,6 +376,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 {bottom_nav}
 <script src="/fav.js" defer></script>
 <script src="/pays.js" defer></script>
+<script src="/sejour.js?v=1" defer data-season="summer" data-accent="#2d6a4f"></script>
 <script>document.addEventListener("DOMContentLoaded",function(){{try{{var n=JSON.parse(localStorage.getItem("ms-fav")||"[]").length;var e=document.getElementById("fav-cnt");if(e&&n)e.textContent="("+n+")";var e2=document.getElementById("fav-cnt2");if(e2&&n)e2.textContent=n}}catch(x){{}}}});</script>
 <script>if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js")</script>
 </body></html>
