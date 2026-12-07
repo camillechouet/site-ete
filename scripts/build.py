@@ -312,7 +312,21 @@ footer a{color:var(--mut);margin-right:14px}
         "fselbd": TH["fsel_bd"], "rule": TH["rule"], "line": TH["line"]}
 
 
+def _with_side_ads(path: str, body: str) -> str:
+    """Bons plans à gauche et à droite du contenu, sur toutes les pages (écran large), comme SnowFinder."""
+    if "<main" not in body or "sideads" in body or "ads-page" in body:
+        return body
+    slug = path.strip("/").replace("/", "-") or "home"
+    cards = _ad_cards(slug)
+    gauche = f'<aside class="ad-col-l" aria-label="Bons plans">{"".join(cards[:2])}</aside>'
+    droite = f'<aside class="ad-col-r" aria-label="Bons plans">{"".join(cards[2:])}</aside>'
+    body = body.replace("<main>", f'<main class="ads-page">{gauche}<div class="ads-page-main">', 1)
+    i = body.rfind("</main>")
+    return body[:i] + f"</div>{droite}" + body[i:]
+
+
 def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", extra_head: str = "", noindex: bool = False) -> str:
+    body = _with_side_ads(path, body)
     navon = lambda k: ' class="on"' if path.startswith(k) else ""
     navrech = ' class="on"' if path in ("/", "/recherche/", "/tous/") or path.startswith("/recherche") else ""
     canon = f"{BASE}{path}"
@@ -492,11 +506,6 @@ def ad_box(slug: str = "home", name: str = "") -> str:
     """Encarts bons plans dans la colonne de filtres."""
     return (f'<div class="ad-box"><h3 class="ad-h">Où dormir</h3>{"".join(_ad_cards(slug, name))}'
             f'<p class="notice">Liens d\'affiliation : nous pouvons percevoir une commission, sans surcoût pour vous.</p></div>')
-
-
-def ad_col(slug: str = "home", name: str = "") -> str:
-    """Colonne « Bons plans » à droite des résultats (écran large), comme SnowFinder."""
-    return f'<aside class="ad-col-r" aria-label="Bons plans">{"".join(_ad_cards(slug, name))}</aside>'
 
 
 def ad_sides(slug: str, content: str) -> str:
@@ -827,7 +836,7 @@ def build_home() -> None:
 </div>
 <p class="sf-hero-note">{len(ITEMS)} stations à comparer · randonnée, lacs, VTT et activités en famille</p>
 </div></section>
-<main><div class="wrap layout layout-ads">
+<main><div class="wrap layout">
 {filtre_sheet(pays_btns, sort_opts, crit_boxes(num_filters), ad_box("home"))}
 <section class="main">
 <h2 class="sect">Les stations à découvrir cet été</h2>
@@ -839,7 +848,6 @@ def build_home() -> None:
 <noscript><p><a href="/tous/">Voir toutes les {esc(VOC['items'])}</a></p></noscript>
 <p><a class="btn alt" href="/tous/">Toutes les {esc(VOC['items'])}</a> <a class="btn alt" href="/duels/">Voir les duels</a></p>
 </section>
-{ad_col("home")}
 </div></main>
 <script src="/app.js" defer></script>"""
     jl = ld({"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": BASE + "/",
@@ -1437,14 +1445,13 @@ def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
 <h1>{esc(h1)}</h1><p>{esc(hero)}</p>
 <div class="search"><input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off"></div>
 </div></section>
-<main><div class="wrap layout layout-ads">
+<main><div class="wrap layout">
 {filtre_sheet(pays_btns, sort_opts, crit_boxes([f for f in FIELDS if f.get("filter") and any(it.get(f["key"]) is not None for it in ITEMS)]), ad_box(ad_slug))}
 <section class="main">
 <p class="count" id="count"></p>
 <div class="grid" id="grid" data-all="1"></div>
 <p class="notice info-long">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
 </section>
-{ad_col(ad_slug)}
 </div></main>
 <script src="/app.js" defer></script>"""
     write(DIST / path.strip("/") / "index.html", page(title, body, path, desc))
@@ -1495,12 +1502,14 @@ SF_HERO_CSS = """
 
 # Mention « Photo d'illustration » : tout petite, un peu transparente, en bas à droite de chaque en-tête.
 ILLU_CSS = """
-.ad-col-r{display:none}
+.ad-col-l,.ad-col-r{display:none}
 @media (min-width:1280px){
-.layout.layout-ads{grid-template-columns:270px minmax(0,1fr) 200px}
-.ad-col-r{display:flex;flex-direction:column;gap:14px;position:sticky;top:84px;align-self:start}
-.ad-col-r .ad-card{min-height:200px}
 .side .ad-box{display:none}
+.ads-page{display:grid;grid-template-columns:190px minmax(0,1fr) 190px;gap:18px;max-width:1480px;margin:0 auto;align-items:start}
+.ads-page-main{min-width:0}
+.ad-col-l,.ad-col-r{display:flex;flex-direction:column;gap:14px;position:sticky;top:84px;padding-top:22px}
+.ad-col-l .ad-card,.ad-col-r .ad-card{min-height:230px}
+.ads-page .wrap.layout{padding-top:0}
 }
 .hero-img::after,.sf-hero::after{content:"Photo d'illustration";position:absolute;right:10px;bottom:6px;font-size:10px;line-height:1;color:#fff;opacity:.55;pointer-events:none;z-index:1;text-shadow:0 1px 3px rgba(0,0,0,.6)}
 .hero-img,.sf-hero{position:relative}
