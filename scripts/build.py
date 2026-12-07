@@ -1205,7 +1205,7 @@ body{padding-bottom:70px}
 .fbox summary{background:#eef7f1;border-bottom:1px solid #d9eadf}
 .fbox summary h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:.98rem}
 @media (max-width:600px){
-.grid{grid-template-columns:1fr;gap:14px}@media (min-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+.grid{grid-template-columns:1fr;gap:14px}}@media (min-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.wrap.layout{max-width:1240px}}@media (max-width:600px){
 .card .cov h3{font-size:.92rem}
 .card{border-radius:16px}
 }
