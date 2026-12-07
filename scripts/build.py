@@ -1450,6 +1450,18 @@ def build_search() -> None:
 
 
 SF_HERO_CSS = """
+.side .side-box,.side details.fbox{background:#fff;border:1px solid #d9eadf;border-radius:16px;margin:0 0 12px;box-shadow:0 1px 3px rgba(20,60,40,.06);overflow:hidden;padding:0}
+.side .side-box h3{margin:0;padding:14px 16px;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1rem;line-height:1.2}
+.side details.fbox>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;background:#eef7f1;list-style:none;cursor:pointer;border:0}
+.side details.fbox>summary::-webkit-details-marker{display:none}
+.side details.fbox>summary h3{margin:0;padding:0;flex:1;min-width:0;font-size:1rem;line-height:1.25}
+.side details.fbox>summary::after{content:"▸";color:#2d6a4f;font-size:.85rem;flex-shrink:0}
+.side details.fbox[open]>summary::after{content:"▾"}
+.side details.fbox>summary .fcount{flex-shrink:0;white-space:nowrap;background:#d8efe0;color:#1b4332;border-radius:999px;padding:3px 10px;font-size:.72rem;font-weight:700}
+.side details.fbox>select{display:block;box-sizing:border-box;width:calc(100% - 32px);margin:12px 16px 14px;padding:10px 12px;border:1px solid #cfe3d6;border-radius:12px;background:#fff;font:inherit;font-size:.92rem;color:#1b4332}
+.side details.fbox>select:focus{outline:2px solid #2d6a4f;outline-offset:1px}
+.side details.fbox[open]>select:first-of-type{margin-top:14px}
+.side details.fbox>.side-box-body{padding:12px 16px}
 .pbtn b svg{width:30px;height:20px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12);display:block;margin:0 auto 2px}
 #ms-pays-ic svg{width:20px;height:14px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12);vertical-align:middle;margin-right:2px}
 #ms-pays-ic{display:inline-flex;align-items:center}
