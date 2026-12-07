@@ -470,27 +470,34 @@ def chip_texte(f: dict, v) -> str:
     return fmt_field(f, v)
 
 
-CARD_CHIPS = [
-    ("rando_km", lambda v: f"🥾 {_fr(v)} km de sentiers"),
-    ("alt_max", lambda v: f"⛰ {_fr(v)} m d'altitude"),
-    ("eau_baig", lambda v: "🏊 Baignade"),
-    ("act_tyro", lambda v: "🎢 Tyrolienne"),
-    ("act_luge", lambda v: "🛷 Luge d'été"),
-    ("remontees", lambda v: "🚠 Remontées"),
-]
+BIKEPARK_DATA = load_json(ROOT / "data" / "bikepark.json", {})
 
 
-def card_chips(it: dict, n: int = 3) -> list[str]:
-    """Au plus n puces lisibles sur la vignette, dans un ordre fixe, seulement si la valeur est présente."""
+def activites_flags(it: dict) -> dict:
+    """Activités présentes à partir des données (DATAtourisme et bikepark.json) : seulement si recensées."""
+    termes = (DT_DATA.get(it["name"]) or {}).get("termes") or {}
+    return {
+        "bike": bool(BIKEPARK_DATA.get(it["name"])) or termes.get("bike park", 0) > 0,
+        "tyro": termes.get("tyrolienne", 0) > 0,
+        "luge": termes.get("luge", 0) > 0,
+    }
+
+
+def card_chips(it: dict, n: int = 5) -> list[str]:
+    """Puces de la vignette : km et altitude, puis bike park, tyrolienne, luge d'été, si recensés."""
     out = []
-    for k, fn in CARD_CHIPS:
-        v = it.get(k)
-        if v is None or (isinstance(v, (int, float)) and v <= 0):
-            continue
-        out.append(fn(v))
-        if len(out) == n:
-            break
-    return out
+    if it.get("rando_km"):
+        out.append(f"🥾 {_fr(it['rando_km'])} km")
+    if it.get("alt_max"):
+        out.append(f"⛰ {_fr(it['alt_max'])} m")
+    f = activites_flags(it)
+    if f["bike"]:
+        out.append("🚵 Bike park")
+    if f["tyro"]:
+        out.append("🎢 Tyrolienne")
+    if f["luge"]:
+        out.append("🛷 Luge d'été")
+    return out[:n]
 
 
 def card(it: dict) -> str:
@@ -1644,13 +1651,13 @@ nav a{font-size:.85rem}
 .hero-img p{font-size:.98rem}
 .hero-stats{font-size:.9rem}
 .card{padding:12px}
-.card .thumb,.cph .thumb{aspect-ratio:4/3}
+.card .thumb,.cph .thumb{aspect-ratio:16/10}.card .chips{gap:5px}.card .chip{font-size:.7rem;padding:2px 7px;white-space:nowrap}
 .cov{padding:36px 12px 10px}
 .cov h3{font-size:1rem}
 .cov .sub{font-size:.82rem}
 .chips{gap:6px}
 .chip{font-size:.75rem}
-.card .badge,.cph .badge{top:8px;left:8px;right:auto;bottom:auto}
+.card .badge,.cph .badge{top:8px;left:8px;right:auto;bottom:auto;z-index:4;background:#fff;color:#1b4332;font-weight:700;padding:3px 9px;border-radius:99px;box-shadow:0 2px 8px rgba(0,0,0,.18)}
 .illu{top:40px;left:8px}
 .fav-btn,.cmp-btn{top:8px;width:30px;height:30px;font-size:14px}
 .fav-btn{right:8px}.cmp-btn{right:44px}
@@ -2092,6 +2099,7 @@ METEO_FX_CSS = """
 .dday-l{align-items:center;text-align:center;padding:8px 4px}
 .dday-ic{font-size:1.2rem;margin:2px 0}
 .mstat{margin:12px 0 0;color:#2d3d36}
+.cph .badge,.card .badge{position:absolute;top:14px;left:14px;right:auto;bottom:auto;float:none;z-index:5;background:#fff;color:#1b4332;font-weight:700;font-size:.78rem;padding:3px 9px;border-radius:99px;box-shadow:0 2px 8px rgba(0,0,0,.2)}
 @media (max-width:600px){.mdays-l{grid-template-columns:repeat(3,minmax(0,1fr))}}
 """
 
