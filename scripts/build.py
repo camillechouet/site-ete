@@ -385,7 +385,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <div style="text-align:center"><div style="font-family:'DM Serif Display',serif;font-size:1.5rem;color:white">Chaque jour</div><div style="font-size:.66rem;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.05em">Météo</div></div>
 <div style="text-align:center"><div style="font-family:'DM Serif Display',serif;font-size:1.5rem;color:white">100%</div><div style="font-size:.66rem;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.05em">Gratuit</div></div></div>
 <div style="display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-bottom:16px;font-size:.82rem">
-<a href="/" style="color:rgba(255,255,255,.55);text-decoration:none">Accueil</a><a href="/tous/" style="color:rgba(255,255,255,.55);text-decoration:none">Toutes les {esc(VOC['items'])}</a><a href="/comparer/" style="color:rgba(255,255,255,.55);text-decoration:none">Comparateur</a><a href="/meteo/" style="color:rgba(255,255,255,.55);text-decoration:none">Météo</a><a href="/hebergement/" style="color:rgba(255,255,255,.55);text-decoration:none">Hébergements</a><a href="/articles/" style="color:rgba(255,255,255,.55);text-decoration:none">Actus &amp; bons plans</a><a href="/duels/" style="color:rgba(255,255,255,.55);text-decoration:none">Duels</a><a href="/favoris/" style="color:rgba(255,255,255,.55);text-decoration:none">Mes favoris</a><a href="/partenaires/" style="color:rgba(255,255,255,.55);text-decoration:none">Partenariats</a><a href="/contact/" style="color:rgba(255,255,255,.55);text-decoration:none">Contact</a><a href="/mentions-legales/" style="color:rgba(255,255,255,.55);text-decoration:none">Mentions légales</a></div>
+<a href="/" style="color:rgba(255,255,255,.55);text-decoration:none">Accueil</a><a href="/tous/" style="color:rgba(255,255,255,.55);text-decoration:none">Toutes les {esc(VOC['items'])}</a><a href="/comparer/" style="color:rgba(255,255,255,.55);text-decoration:none">Comparateur</a><a href="/meteo/" style="color:rgba(255,255,255,.55);text-decoration:none">Météo</a><a href="/hebergement/" style="color:rgba(255,255,255,.55);text-decoration:none">Hébergements</a><a href="/articles/" style="color:rgba(255,255,255,.55);text-decoration:none">Actus &amp; bons plans</a><a href="/favoris/" style="color:rgba(255,255,255,.55);text-decoration:none">Mes favoris</a><a href="/partenaires/" style="color:rgba(255,255,255,.55);text-decoration:none">Partenariats</a><a href="/contact/" style="color:rgba(255,255,255,.55);text-decoration:none">Contact</a><a href="/mentions-legales/" style="color:rgba(255,255,255,.55);text-decoration:none">Mentions légales</a></div>
 <p class="notice" style="color:rgba(255,255,255,.5);text-align:center">{esc(CFG.get('legal', {}).get('affiliate_notice', ''))}</p>
 <p class="notice" style="color:rgba(255,255,255,.5);text-align:center">{esc(CFG.get('legal', {}).get('data_notice', ''))}</p>
 </div></footer>
@@ -661,6 +661,66 @@ def meteo_station_html(it: dict) -> str:
 _METEO_CACHE = None
 
 
+DT_DATA = load_json(ROOT / "data" / "datatourisme.json", {})
+REMONTEES = load_json(ROOT / "data" / "remontees_cache.json", {})
+
+
+def activites_html(it: dict) -> str:
+    """« Activités d'été » : exemples recensés par DATAtourisme et types d'activités comptés."""
+    d = DT_DATA.get(it["name"]) or {}
+    ex = [e for e in (d.get("exemples") or []) if e][:8]
+    termes = sorted(((k, v) for k, v in (d.get("termes") or {}).items() if v), key=lambda kv: -kv[1])[:6]
+    if not ex and not termes:
+        return ""
+    tags = "".join(f'<span class="tag-ac">{esc(k)} · {v}</span>' for k, v in termes)
+    liste = "".join(f"<li>{esc(e)}</li>" for e in ex)
+    total = d.get("activites")
+    intro = (f"{total} activités de plein air référencées sur la station (DATAtourisme)." if total else "Activités de plein air référencées (DATAtourisme).")
+    return (f'<div class="panel"><h2>Activités d\'été</h2><p>{esc(intro)}</p>'
+            + (f'<div class="tags-ac">{tags}</div>' if tags else "")
+            + (f'<ul class="pts">{liste}</ul>' if liste else "") + "</div>")
+
+
+def remontees_html(it: dict) -> str:
+    """« Remontées mécaniques » : nombre et noms, tels que recensés (data/remontees_cache.json)."""
+    r = REMONTEES.get(it["name"]) or {}
+    if not r.get("n"):
+        return ""
+    noms = [n for n in (r.get("noms") or []) if n][:10]
+    liste = "".join(f"<li>{esc(n)}</li>" for n in noms)
+    return (f'<div class="panel"><h2>Remontées mécaniques</h2><p>{esc(str(r["n"]))} remontée{"s" if r["n"] > 1 else ""} '
+            "recensée" + ("s" if r["n"] > 1 else "") + " sur le domaine.</p>"
+            + (f'<ul class="pts">{liste}</ul>' if liste else "") + "</div>")
+
+
+def galerie_html(it: dict) -> str:
+    """Galerie des photos propres à la station ; un clic agrandit l'image."""
+    photos = [f"/img/{it['slug']}{n}.jpg" for n in (1, 2, 3) if (ASSETS / "img" / f"{it['slug']}{n}.jpg").is_file()]
+    if len(photos) < 2:
+        return ""
+    vignettes = "".join(f'<button type="button" class="gal-b" data-src="{p}" aria-label="Agrandir la photo {i + 1}"><img src="{p}" alt="{esc(it["name"])} en été, photo {i + 1}" loading="lazy" width="400" height="260"></button>'
+                        for i, p in enumerate(photos))
+    return (f'<div class="panel"><h2>En images</h2><div class="gal">{vignettes}</div></div>'
+            '<div class="gal-box" id="galBox" hidden><button type="button" class="gal-x" aria-label="Fermer">✕</button><img id="galImg" alt=""></div>'
+            "<script>(function(){var b=document.getElementById('galBox'),i=document.getElementById('galImg');if(!b)return;"
+            "document.querySelectorAll('.gal-b').forEach(function(x){x.addEventListener('click',function(){i.src=x.getAttribute('data-src');b.hidden=false})});"
+            "function f(){b.hidden=true}b.addEventListener('click',f);document.addEventListener('keydown',function(e){if(e.key==='Escape')f()});})();</script>")
+
+
+def carte_fiche(it: dict) -> str:
+    """Petite carte OpenStreetMap avec un repère sur la station (coordonnées de data/geo.json)."""
+    g = GEO.get(it["name"]) or {}
+    if g.get("lat") is None:
+        return ""
+    return ('<div class="panel carte-fiche"><h2>Où se trouve la station</h2>'
+            '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">'
+            '<div id="fiche-map" style="height:240px;border-radius:14px;overflow:hidden"></div>'
+            '<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>'
+            f'<script>(function(){{var m=L.map("fiche-map",{{scrollWheelZoom:false}}).setView([{g["lat"]},{g["lon"]}],11);'
+            'L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:17,attribution:"© OpenStreetMap"}).addTo(m);'
+            f'L.circleMarker([{g["lat"]},{g["lon"]}],{{radius:9,color:"#1b4332",fillColor:"#52b788",fillOpacity:.95,weight:3}}).addTo(m);}})();</script></div>')
+
+
 def build_item(it: dict) -> None:
     path = item_url(it)
     tiles = "".join(f'<div class="tile"><span>{esc(f["label"])}</span><b>{esc(fmt_field(f, it.get(f["key"])))}</b></div>'
@@ -724,11 +784,15 @@ def build_item(it: dict) -> None:
 <section class="main">
 <div class="fx-tab-c active" id="tab-infos">
 {about}
+{galerie_html(it)}
 {apercu_html(it)}
+{activites_html(it)}
+{remontees_html(it)}
 <div class="panel"><h2>Infos pratiques</h2><div class="tiles">{tiles}</div></div>
 {pts_html}
 {bp_html(it)}
 {eau_html(it)}
+{carte_fiche(it)}
 </div>
 <div class="fx-tab-c" id="tab-pourqui"><div class="panel"><h2>Pour qui ?</h2>{pour_qui_html(it)}</div></div>
 <div class="fx-tab-c" id="tab-meteo">{meteo_station_html(it)}</div>
@@ -961,7 +1025,7 @@ def build_home() -> None:
 <script>document.querySelectorAll('.qchip').forEach(function(b){{b.addEventListener('click',function(){{var s=document.getElementById('sort');if(s){{s.value=b.getAttribute('data-sort');s.dispatchEvent(new Event('change'))}}document.getElementById('grid').scrollIntoView({{behavior:'smooth'}})}})}});</script>
 {carte_stations()}
 <noscript><p><a href="/tous/">Voir toutes les {esc(VOC['items'])}</a></p></noscript>
-<p><a class="btn alt" href="/tous/">Toutes les {esc(VOC['items'])}</a> <a class="btn alt" href="/duels/">Voir les duels</a></p>
+<p><a class="btn alt" href="/tous/">Toutes les {esc(VOC['items'])}</a></p>
 </section>
 </div></main>
 <script src="/app.js" defer></script>"""
@@ -979,7 +1043,12 @@ def duel_url(d: dict) -> str:
     return f"/duels/{d['slug']}/"
 
 
+DUELS_ON = False  # MountainSummer : pas de duels sur ce site (remettre True pour les réactiver)
+
+
 def load_duels() -> list[dict]:
+    if not DUELS_ON:
+        return []
     duels = load_json(ROOT / "data" / "duels.json", [])
     out = []
     for d in duels:
@@ -1172,7 +1241,7 @@ def build_articles(arts: list[dict], duels: list[dict]) -> None:
 
     # Page Actus : en-tête avec bons plans, à la une (dernier article en grand, 2 anciens en bandeau), duels
     bp = f'<h2 class="sfbp-hero-t">🔥 Bons plans du moment</h2><div class="sfbp-grid">{_bons_plans_cards()}</div>'
-    entete = _art_head("Actus & bons plans", "Les bons plans hébergement, les duels et nos derniers articles.", bp)
+    entete = _art_head("Actus & bons plans", "Les bons plans hébergement et nos derniers articles.", bp)
     une = '<div class="art-divider"><span></span><b>À la une</b><span></span></div>'
     if arts:
         derniers = (f'<div class="art-sec-head"><h2>Nos derniers articles</h2><a href="/articles/tous/">Voir tous les articles →</a></div>'
@@ -1967,6 +2036,9 @@ FIX_CSS = """
 .fx-clamp:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2.2em;background:linear-gradient(transparent,#fff)}
 @media (max-width:600px){.fx-tabs{overflow-x:auto;white-space:nowrap;justify-content:flex-start}}
 @media (min-width:1280px){.fx-top,.fx-content,.fx-strip-in{padding-left:200px!important;padding-right:200px!important}.fx-tabs{max-width:calc(100% - 400px);margin-left:auto;margin-right:auto}}
+.tags-ac{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}.tag-ac{background:#eef7f1;border:1px solid #cfe5d6;border-radius:999px;padding:4px 10px;font-size:.8rem;color:#1b4332;font-weight:600}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.gal-b{border:0;padding:0;border-radius:12px;overflow:hidden;cursor:zoom-in;background:#eef7f1}.gal-b img{display:block;width:100%;height:120px;object-fit:cover}
+.gal-box{position:fixed;inset:0;background:rgba(10,25,18,.92);z-index:100;display:flex;align-items:center;justify-content:center;padding:20px}.gal-box[hidden]{display:none}.gal-box img{max-width:100%;max-height:100%;border-radius:12px}.gal-x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;font-size:1.1rem;cursor:pointer}
 .fx-more{display:block;margin:8px auto 0;border:0;background:none;color:#2d6a4f;font:inherit;font-weight:700;cursor:pointer}
 @media (min-width:901px){.wrap.layout.fiche-layout{grid-template-columns:minmax(0,1fr) 300px;gap:22px}.fiche-layout .side{position:sticky;top:84px}}
 """
@@ -2091,7 +2163,7 @@ def main() -> int:
     build_assets()
     for it in ITEMS:
         build_item(it)
-    build_home(); build_all_list(); build_duels(duels); build_articles(arts, duels); build_legal(); build_contact(); build_hebergement(); build_meteo(); build_partenaires(); build_station_du_moment(); build_404()
+    build_home(); build_all_list(); (build_duels(duels) if DUELS_ON else None); build_articles(arts, duels); build_legal(); build_contact(); build_hebergement(); build_meteo(); build_partenaires(); build_station_du_moment(); build_404()
     build_compare(); build_favs(); build_search()
     n = build_sitemap(duels, arts)
     import build_en
