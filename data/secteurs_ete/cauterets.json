@@ -1,0 +1,42 @@
+{
+"Cauterets": {
+"titre": "Cauterets en été",
+"intro": "Au cœur des Hautes-Pyrénées, Cauterets ouvre sur le Pont d'Espagne, porte du Parc national des Pyrénées, et sur le lac de Gaube au pied du Vignemale (3 298 m).",
+"villages": [
+{
+"nom": "Cauterets",
+"texte": "Village des Hautes-Pyrénées, à 7 km du Pont d'Espagne.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées en direction du Pont d'Espagne par le chemin des cascades ; cascade du Cériset par le GR10 ; lac d'Ilhéou (environ 700 m de dénivelé) ; Bains du Rocher à Cauterets pour se détendre.",
+"acces": "Le Pont d'Espagne est accessible en voiture ou en navette depuis le village."
+},
+{
+"nom": "Pont d'Espagne",
+"texte": "Grand Site du Parc national des Pyrénées, à environ 7 km du village, célèbre pour ses nombreuses cascades.",
+"pour": "Familles",
+"activites": "Lac de Gaube, accessible par un joli sentier court et confortable ou en télésiège ; plateau du Clot ; vallée du Marcadau et refuge Wallon ; plateau du Cayan ; refuge des Oulettes de Gaube à 1 865 m.",
+"lacs": "Lac de Gaube, aux eaux turquoise, au pied du Vignemale.",
+"vue": "Le Vignemale (3 298 m) domine le lac de Gaube ; panoramas sur le cirque de Lys.",
+"commerces": "L'Hôtellerie, restaurant à côté du lac de Gaube."
+}
+],
+"balades": {
+"resume": "Cascades, lacs et hauts sommets du parc national.",
+"paysage": "Gave du Marcadau, cascades, forêt et face du Vignemale.",
+"liste": [
+{
+"nom": "Chemin des cascades",
+"texte": "Sentier en forêt le long du gave du Marcadau jusqu'au Pont d'Espagne, agréable l'été."
+},
+{
+"nom": "Lac de Gaube",
+"texte": "L'une des plus belles randonnées du Parc national des Pyrénées, l'un des parcours les plus faciles de Cauterets."
+},
+{
+"nom": "Lacs du Marcadau",
+"texte": "Grande boucle de 22 km depuis le Pont d'Espagne, pour randonneurs expérimentés."
+}
+]
+}
+}
+}

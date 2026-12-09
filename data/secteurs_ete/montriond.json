@@ -1,0 +1,54 @@
+{
+"Montriond": {
+"titre": "Montriond en été",
+"intro": "Niché entre Morzine et Avoriaz, le lac de Montriond, à 1 072 m d'altitude, est le 3e plus grand lac de Haute-Savoie ; ses eaux émeraude lui ont valu le surnom de Lac Vert.",
+"villages": [
+{
+"nom": "Lac de Montriond",
+"alt": 1072,
+"texte": "Lac de la commune de Montriond, entre Morzine et Avoriaz, au cœur de la vallée d'Aulps.",
+"pour": "Familles et marcheurs",
+"activites": "Tour du lac, sentier boisé et ombragé avec de petites chutes d'eau entre les blocs de pierre ; extension jusqu'à la cascade d'Ardent.",
+"lacs": "Lac de Montriond, ou Lac Vert.",
+"acces": "En été, la commune recommande de privilégier les navettes, qui desservent le lac, la cascade et la télécabine d'Ardent."
+},
+{
+"nom": "Cascade d'Ardent",
+"texte": "Site classé, à quelques pas du lac, point de départ d'un sentier forestier depuis le pont qui enjambe la cascade.",
+"pour": "Familles",
+"activites": "Balade du lac à la cascade ; vestiges de galeries d'anciennes ardoisières au-dessus de la cascade.",
+"vue": "Cascade spectaculaire au-dessus du lac de Montriond."
+},
+{
+"nom": "Ardent",
+"alt": 1205,
+"texte": "Village typique desservi par la télécabine d'Ardent depuis Avoriaz via le télésiège des Lindarets.",
+"pour": "Randonneurs",
+"activites": "Lac de Montriond depuis Ardent (7,6 km, facile) ; cascade des Brochaux depuis les Lindarets (4,2 km, 2 h, facile)."
+},
+{
+"nom": "Les Lindarets",
+"texte": "Joli village connu pour ses chèvres.",
+"activites": "Retour des balades d'Ardent par les Lindarets."
+}
+],
+"balades": {
+"resume": "Un lac émeraude, une cascade classée et des villages d'alpage.",
+"paysage": "Forêts de sapins, eaux émeraude et vues sur les montagnes de Haute-Savoie.",
+"liste": [
+{
+"nom": "Tour du lac de Montriond",
+"texte": "Sentier boisé et ombragé, niveau modéré, accessible aux enfants habitués à marcher."
+},
+{
+"nom": "Cascade d'Ardent",
+"texte": "Balade rafraîchissante au départ du lac, pour petits et grands, jusqu'au site classé."
+},
+{
+"nom": "Cascade d'Ardent et Les Lindarets",
+"texte": "Boucle jusqu'au village des Lindarets, avec ses chèvres."
+}
+]
+}
+}
+}

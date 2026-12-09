@@ -1,0 +1,55 @@
+{
+"Megève": {
+"titre": "Megève en été",
+"intro": "Village d'environ 1 100 m, Megève offre en été des balades sur les massifs du Mont d'Arbois et de Rochebrune, avec des points de vue sur le Val d'Arly et le Mont-Blanc.",
+"villages": [
+{
+"nom": "Megève",
+"alt": 1100,
+"texte": "Station-village de Haute-Savoie, avec son centre et son Calvaire.",
+"pour": "Familles, marcheurs et amateurs de patrimoine",
+"activites": "Randonnée, VTT, golf ; remontées de Rochebrune, Petite Fontaine et Mont d'Arbois pour accéder aux départs de randonnée.",
+"vue": "Point de vue exceptionnel sur le Val d'Arly et le village de Megève depuis le massif du Mont d'Arbois."
+},
+{
+"nom": "Mont d'Arbois",
+"alt": 1833,
+"texte": "Massif au-dessus du village, accessible par la télécabine.",
+"pour": "Randonneurs",
+"activites": "Boucle du Mont d'Arbois et du Mont Joux ; Les Pettoreaux par le Stepan.",
+"vue": "Mont Joux (1 958 m), point culminant de la randonnée, avec une table d'orientation face au Mont-Blanc."
+},
+{
+"nom": "Rochebrune",
+"alt": 1754,
+"texte": "Massif accessible par le téléphérique, avec une crête qui mène vers l'Alpette et le Pré Rosset.",
+"pour": "Randonneurs et familles",
+"activites": "Crête de Rochebrune par l'Alpette (1 871 m), le chalet Lupo et le Pré Rosset (1 886 m) ; descente par les Lanchettes vers le lac de Javen.",
+"lacs": "Lac de Javen, entouré de sapins, retenue collinaire accessible à pied (environ 1 h aller-retour), avec restaurant et jeux pour enfants."
+},
+{
+"nom": "Demi-Quartier",
+"texte": "Secteur qui donne accès au Jaillet et à la Croix des Salles.",
+"activites": "Randonnées vers le Jaillet et la Croix des Salles."
+}
+],
+"balades": {
+"resume": "Deux massifs et un lac, avec vue sur le Mont-Blanc.",
+"paysage": "Alpages, forêts de sapins et vue panoramique sur le golf et le Val d'Arly.",
+"liste": [
+{
+"nom": "Mont d'Arbois – Mont Joux",
+"texte": "L'incontournable des sentiers de Megève, avec une table d'orientation face au Mont-Blanc."
+},
+{
+"nom": "Rochebrune – lac de Javen",
+"texte": "Crête jusqu'au sommet du télésiège de Petite Fontaine, descente au lac, retour par le village du Maz."
+},
+{
+"nom": "Cascade de la Belle au Bois",
+"texte": "Un des sites naturels remarquables de la commune."
+}
+]
+}
+}
+}

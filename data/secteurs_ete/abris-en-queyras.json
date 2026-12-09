@@ -1,0 +1,41 @@
+{
+"Abriès-en-Queyras": {
+"titre": "Abriès-Ristolas en été",
+"intro": "Au cœur du Parc naturel régional du Queyras, qui dégage une agréable fraîcheur entre torrents et bois de mélèzes, Abriès-Ristolas ouvre sur le Mont Viso et sa réserve naturelle.",
+"villages": [
+{
+"nom": "Abriès",
+"texte": "Village du Queyras, point de départ de nombreuses randonnées vers les crêtes et les cols.",
+"pour": "Randonneurs",
+"activites": "Randonnées vers les crêtes de Gilly ; Valpréveyre ; liaison avec le refuge Agnel par le col Vieux.",
+"cadre": "Torrents et bois de mélèzes du Queyras."
+},
+{
+"nom": "Ristolas",
+"texte": "Village au pied du massif du Mont Viso, avec l'Arche des Cimes, centre d'interprétation de la nature du Queyras.",
+"pour": "Familles et amateurs de nature",
+"activites": "Lac Lestio par les belvédères, avec le Mont Viso de loin et de près ; refuge du Viso ; col Lacroix, boucle facile vers la première porte du Queyras et les ruines du refuge Napoléon.",
+"lacs": "Lac Lestio, source du Guil.",
+"vue": "Le Grand Belvédère et le belvédère du Viso offrent des vues sur le Mont Viso (3 841 m)."
+}
+],
+"balades": {
+"resume": "Le Mont Viso, sa réserve naturelle et les lacs du Queyras.",
+"paysage": "Vallon du Guil, mélèzes, cols et face du Mont Viso.",
+"liste": [
+{
+"nom": "Réserve naturelle nationale Ristolas Mont Viso",
+"texte": "2 295 hectares entre 1 700 m et 3 287 m d'altitude, haut lieu de biodiversité, en accès libre et sur sentiers balisés, sans chien."
+},
+{
+"nom": "Lac Lestio par les belvédères",
+"texte": "Depuis la Roche Écroulée, traversée du Guil puis montée au Grand Belvédère ; retour possible par le refuge du Viso."
+},
+{
+"nom": "Col Lacroix",
+"texte": "Boucle facile aux Maisons Neuves, vers la première porte du Queyras."
+}
+]
+}
+}
+}

@@ -1,0 +1,55 @@
+{
+"Saint-Martin-de-Belleville": {
+"titre": "Saint-Martin-de-Belleville en été",
+"intro": "Village au charme savoyard authentique, cœur historique de la vallée des Belleville, Saint-Martin offre environ 50 randonnées au départ du village, entre alpages et sommets.",
+"villages": [
+{
+"nom": "Saint-Martin-de-Belleville",
+"alt": 1450,
+"texte": "Cœur historique de la vallée, avec ses ruelles étroites et ses bâtisses anciennes qui témoignent d'un riche patrimoine montagnard.",
+"pour": "Randonneurs, familles et couples",
+"activites": "Environ 50 randonnées au départ du village ; Pas de Cherferie, col entre deux grandes vallées qui permet de passer de Saint-Martin à Méribel ; col de la Fenêtre ; circuit du Planlebon.",
+"cadre": "Village savoyard authentique, patrimoine montagnard et alpages."
+},
+{
+"nom": "Béranger",
+"texte": "Petit hameau proche de Saint-Martin, départ du circuit du Roc de la Lune.",
+"pour": "Randonneurs",
+"activites": "Roc de la Lune (environ 4 h aller-retour, 650 m de dénivelé) ; liaison Villarabout – Béranger."
+},
+{
+"nom": "Notre-Dame-de-la-Vie",
+"texte": "Sanctuaire accessible par le sentier du Pèlerin.",
+"pour": "Balades tranquilles",
+"activites": "Sentier du Pèlerin, environ 1 h 30 aller-retour pour 40 m de dénivelé."
+},
+{
+"nom": "Saint-Marcel",
+"texte": "Village de la vallée, point de départ du Pas de Cherferie en boucle.",
+"activites": "Boucle du Pas de Cherferie depuis Saint-Marcel."
+}
+],
+"balades": {
+"resume": "Lacs, balcons et alpages de la vallée des Belleville.",
+"paysage": "Alpages, vallon du Lou préservé et crêtes entre Belleville et Méribel.",
+"liste": [
+{
+"nom": "Lac du Lou",
+"texte": "Balade recommandée dans le vallon du Lou, site encore préservé de la vallée des Belleville malgré quelques remontées mécaniques."
+},
+{
+"nom": "Sentier des Balcons des Belleville",
+"texte": "Une des randonnées recommandées au départ de Saint-Martin."
+},
+{
+"nom": "Circuit du Planlebon",
+"texte": "Environ 3 h aller-retour pour 550 m de dénivelé, par la vallée des Encombres."
+},
+{
+"nom": "Pointe de la Fenêtre",
+"texte": "Boucle par Lachat et le col de la Fenêtre, avec de curieuses dolines creusées dans le gypse."
+}
+]
+}
+}
+}

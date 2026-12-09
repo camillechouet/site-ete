@@ -1,0 +1,47 @@
+{
+"Sauze-Super-Sauze": {
+"titre": "Sauze et Super-Sauze en été",
+"intro": "Au cœur de la vallée de l'Ubaye, à 4 km de Barcelonnette, Le Sauze est l'une des stations historiques des Alpes du Sud, point de départ de belvédères sur la vallée.",
+"villages": [
+{
+"nom": "Le Sauze",
+"alt": 1400,
+"texte": "Village-station au cœur de la vallée de l'Ubaye, à 4 km de Barcelonnette.",
+"pour": "Familles et randonneurs",
+"activites": "Balade de Barcelonnette au Super-Sauze par une piste forestière dans le bois de Gaudissart ; randonnées d'Ubaye au départ de la station.",
+"vue": "Vue splendide sur la vallée de l'Ubaye depuis le bois de Gaudissart.",
+"acces": "À 4 km de Barcelonnette."
+},
+{
+"nom": "Super-Sauze",
+"alt": 1700,
+"texte": "Le haut de la station, départ des itinéraires vers les crêtes.",
+"pour": "Randonneurs",
+"activites": "Boucle du Chapeau de Gendarme (2 682 m, environ 1 000 m de dénivelé, de mai à octobre) ; col des Alaris et maison forestière.",
+"vue": "Le Chapeau de Gendarme est l'un des plus beaux belvédères de la vallée de l'Ubaye ; du col des Alaris, la vue sur les Séolanes est particulièrement saisissante."
+}
+],
+"balades": {
+"resume": "Belvédères sur l'Ubaye et lacs du Mercantour.",
+"paysage": "Vallée de l'Ubaye, Séolanes et lacs d'altitude de la haute vallée.",
+"liste": [
+{
+"nom": "Chapeau de Gendarme",
+"texte": "Boucle montant par le sentier Ouest et descendant par le sentier Est, sur l'un des plus beaux belvédères de l'Ubaye."
+},
+{
+"nom": "Col des Alaris",
+"texte": "Vue saisissante sur les Séolanes."
+},
+{
+"nom": "Lac du Lauzanier",
+"texte": "Petit trésor bleu niché dans un écrin de prairies, dans le parc national du Mercantour, destination plutôt accessible."
+},
+{
+"nom": "Lac de Roburent",
+"texte": "L'un des plus beaux lacs de Haute-Ubaye, randonnée facile avec un départ un peu raide."
+}
+]
+}
+}
+}

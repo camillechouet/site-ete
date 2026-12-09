@@ -1,0 +1,36 @@
+{
+"Pralognan-la-Vanoise": {
+"titre": "Pralognan-la-Vanoise en été",
+"intro": "Nichée à 1 420 m au fond de la vallée du Doron de Pralognan, Pralognan est la porte d'entrée principale du Parc national de la Vanoise, premier parc national créé en France, en 1963.",
+"villages": [
+{
+"nom": "Pralognan-la-Vanoise",
+"alt": 1420,
+"texte": "Village authentique aux portes du Parc national de la Vanoise, dont 70 % du territoire communal se trouve dans le cœur du parc (535 km² au total pour la commune).",
+"pour": "Randonneurs, familles et amateurs de faune",
+"activites": "Lac des Vaches et col de la Vanoise, randonnée emblématique de Pralognan (environ 4 à 5 h aller-retour) ; lac Blanc dans le massif de Peclet-Polset ; Petit Mont Blanc ; itinéraire de la Conduite forcée, chargé d'histoire et d'hydro-électricité.",
+"lacs": "Lac des Vaches ; lac Blanc.",
+"vue": "Panorama sur la Grande Casse, le glacier de la Vanoise et les sommets du parc depuis le col de la Vanoise.",
+"cadre": "Forêt d'épicéas et de mélèzes, très agréable les jours chauds ; la Maison du Parc national est à Pralognan. Les chiens sont interdits dans le cœur du parc."
+}
+],
+"balades": {
+"resume": "Les grands classiques de la Vanoise.",
+"paysage": "Forêts de mélèzes, lacs d'altitude et glaciers de la Grande Casse.",
+"liste": [
+{
+"nom": "Lac des Vaches et col de la Vanoise",
+"texte": "Une randonnée accessible qui résume l'essence du parc national, jusqu'au refuge du Col de la Vanoise."
+},
+{
+"nom": "Lac Blanc",
+"texte": "Montée depuis Pralognan dans le massif de Peclet-Polset."
+},
+{
+"nom": "Petit Mont Blanc",
+"texte": "Un des classiques au départ de Pralognan."
+}
+]
+}
+}
+}
