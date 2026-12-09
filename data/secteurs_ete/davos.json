@@ -1,0 +1,45 @@
+{
+"Davos": {
+"titre": "Davos en été : lacs, Montagne magique et lune des Parsenn",
+"intro": "Davos offre environ 700 km de sentiers l'été, des lacs pour se baigner ou naviguer et des sommets accessibles en remontées : Jakobshorn, Rinerhorn, Schatzalp, Madrisa et Parsenn.",
+"villages": [
+{
+"nom": "Davos",
+"texte": "Ville et station des Grisons, étagée du Davoser See aux sommets du Jakobshorn et de la Parsenn.",
+"pour": "Randonneurs, familles, amateurs de culture et de bien-être.",
+"activites": "Randonnée, voile, planche, paddle et wakeboard sur le Davoser See, luge d'été et jardin alpin à la Schatzalp.",
+"commerces": "Shopping, bien-être, gastronomie ; bain de bien-être eau-là-là.",
+"lacs": "Davoser See, dans la ville à environ 1 559 m, avec chemin de ronde ; Schwarzsee à Laret.",
+"vue": "Sommets accessibles en remontées : Rinerhorn 2 528 m, Jakobshorn 2 590 m, Madrisa 2 770 m, Weissfluhgipfel 2 844 m.",
+"cadre": "Schatzalp, le lieu qui a inspiré « La Montagne magique » de Thomas Mann, avec restaurant panoramique.",
+"acces": "Funiculaire de la Schatzalp, remontées vers le Jakobshorn, la Parsenn et le Rinerhorn."
+}
+],
+"balades": {
+"resume": "Des tours de lac aux paysages lunaires de la Parsenn, en passant par les lacs de montagne du col de la Flüela.",
+"paysage": "Lacs, sommets, walsers, paysage lunaire de la Parsenn.",
+"liste": [
+{
+"nom": "Tour du Davoser See",
+"texte": "Boucle autour du lac, avec vue sur les véliplanchistes et les paddleurs en été."
+},
+{
+"nom": "Parsenn : sentier des rochers",
+"texte": "Au départ du Weissfluhjoch, itinéraire dans un paysage lunaire de roches, jusqu'à Strelapass."
+},
+{
+"nom": "Schatzalp – Strelapass – Langwies",
+"texte": "Itinéraire par le col de Strela, avec l'auberge Heimeli."
+},
+{
+"nom": "Jöriseen au Flüelapass",
+"texte": "Randonnée réputée l'une des plus belles de Suisse, vers les lacs Jöri, un motif photo très prisé."
+},
+{
+"nom": "Jakobshorn – Stadlersee",
+"texte": "Courte balade d'environ 1 h depuis le Jakobshorn."
+}
+]
+}
+}
+}

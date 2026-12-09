@@ -1,0 +1,54 @@
+{
+"Aletsch Arena": {
+"titre": "Aletsch Arena en été : terrasse sans voiture face au plus grand glacier des Alpes",
+"intro": "Riederalp, Bettmeralp et Fiescheralp forment un plateau ensoleillé et sans voiture, face au Grand glacier d'Aletsch, inscrit au patrimoine mondial de l'UNESCO. Environ 300 km de sentiers y mènent aux belvédères, au vieux bois d'aroles et aux lacs de montagne.",
+"villages": [
+{
+"nom": "Riederalp",
+"texte": "Station sans voiture sur le plateau d'Aletsch ; la Villa Cassel y abrite le centre Pro Natura.",
+"pour": "Contemplatifs, familles, randonneurs en quête de glacier et de forêt.",
+"activites": "Randonnée, pont suspendu, golf de 9 trous réputé le plus haut d'Europe, parapente.",
+"vue": "Point de vue de la Moosfluh à 2 333 m sur le Grand glacier d'Aletsch.",
+"cadre": "Forêt d'Aletsch protégée, aroles très anciens."
+},
+{
+"nom": "Bettmeralp",
+"texte": "Station sans voiture sur le plateau, point de départ vers le Bettmerhorn, le Märjelensee et le lac de Bettmersee.",
+"pour": "Randonneurs, familles.",
+"activites": "Randonnée, parc d'accrobranche.",
+"lacs": "Bettmersee, à environ 2 000 m, sur une surface de 6 hectares.",
+"vue": "Panorama du Bettmerhorn sur le glacier et les quatre-mille du Valais."
+},
+{
+"nom": "Fiescheralp",
+"texte": "Station sans voiture sur le plateau, point de départ vers l'Eggishorn et le Märjelensee.",
+"pour": "Randonneurs, familles, amateurs de grands panoramas.",
+"activites": "Randonnée, sentier circulaire de l'Eggishorn.",
+"vue": "Eggishorn (2 926 m) sur le Grand glacier d'Aletsch et les quatre-mille valaisans."
+}
+],
+"apropos": "Le Grand glacier d'Aletsch mesure 20 km de long, c'est le plus grand fleuve de glace des Alpes ; l'Aletsch Arena s'étend sur les communes de Mörel-Filet, Riederalp, Bettmeralp, Fiesch, Fieschertal et Lax.",
+"balades": {
+"resume": "Du tour du Bettmerhorn au Märjelensee à la traversée du plateau par la forêt d'Aletsch, des sentiers faciles ou plus engagés sont balisés tout au long du plateau.",
+"paysage": "Glacier, forêt d'aroles, lacs de montagne et quatre-mille du Valais.",
+"liste": [
+{
+"nom": "Boucle Bettmerhorn – Märjelensee – Bettmeralp",
+"texte": "Rando de référence autour du glacier, avec des vues continues sur la langue d'Aletsch."
+},
+{
+"nom": "Eggishorn – Märjelensee – Fiescheralp",
+"texte": "Itinéraire de 11,5 km depuis la station supérieure de l'Eggishorn, avec halte possible au Grünsee."
+},
+{
+"nom": "Fiescheralp – Aletschwald – Riederalp",
+"texte": "Traversée de 10,5 km (environ 4 h) du plateau, point haut à 2 242 m, avec vues sur le glacier, la forêt protégée et la Villa Cassel."
+},
+{
+"nom": "Sentier circulaire de l'Eggishorn",
+"texte": "Parcours aménagé, confortable, avec de beaux points de vue sur le glacier."
+}
+]
+}
+}
+}

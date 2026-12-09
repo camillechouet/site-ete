@@ -1,0 +1,40 @@
+{
+"Arosa": {
+"titre": "Arosa en été : dix lacs, sommets et sentiers vers les Walser",
+"intro": "Entre sommets aériens, lacs cristallins et vieux villages walser, Arosa dévoile l'été un visage de nature. Un réseau de sentiers part du village jusqu'au Weisshorn, avec dix lacs à découvrir.",
+"villages": [
+{
+"nom": "Arosa",
+"texte": "Village de montagne des Grisons, au bord de l'Obersee et de l'Untersee, d'où le regard embrasse des sommets comme le Schafrügg ou l'Erzhorn.",
+"pour": "Familles, randonneurs, amateurs de lacs de montagne.",
+"activites": "Randonnée, bateaux sur l'Obersee, accrobranche, Arosa Bärenland, sentier des écureuils (Eichhörnliweg).",
+"lacs": "Obersee à 1 739 m, avec de nombreux oiseaux d'eau ; Untersee à 1 691 m, lac de baignade naturel de 17 m de profondeur, avec plage ; dix lacs au total à parcourir.",
+"vue": "Depuis le Weisshorn (2 648 m), belle vue plongeante sur Arosa.",
+"cadre": "Lacs, forêts de mélèzes et hameaux walser.",
+"acces": "Télécabine Arosa–Weisshorn, bus local jusqu'à Prätschli."
+}
+],
+"balades": {
+"resume": "Le circuit des « 10 Lake Fun » relie les lacs d'Arosa, tandis que le Weisshorn offre des itinéraires d'altitude et un grand panorama.",
+"paysage": "Lacs, cascades, forêts d'altitude, crêtes des Plessur.",
+"liste": [
+{
+"nom": "Randonnée des 4 lacs : Obersee, Prätschseen, Scheideggseeli",
+"texte": "Boucle de 10,5 km (environ 3 h 10, 360 m de dénivelé) depuis l'Obersee par Maran, le Prätschsee inférieur, le Scheideggseeli et le Prätschsee supérieur."
+},
+{
+"nom": "Randonnée Untersee – Stausee – Grüenseeli – Alteinsee",
+"texte": "Boucle depuis l'Untersee passant par les chutes d'Alteinwasserfällen ; le Stausee offre une vue sur de nombreuses montagnes."
+},
+{
+"nom": "Weisshorn – Sattel – Scheidegg – Prätschli",
+"texte": "Itinéraire de 6,5 km (environ 2 h), de 2 648 m à Prätschli, par le Prätschsee supérieur."
+},
+{
+"nom": "Prätschli – station intermédiaire – Innerarosa",
+"texte": "Promenade facile de 5,8 km (1 h 35) à travers la forêt d'épicéas, adaptée aux familles."
+}
+]
+}
+}
+}

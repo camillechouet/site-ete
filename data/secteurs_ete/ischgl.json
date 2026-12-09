@@ -1,0 +1,40 @@
+{
+"Ischgl": {
+"titre": "Ischgl en été : Silvretta, sentiers de contrebandiers et balcons sur les glaciers",
+"intro": "Ancien village d'agriculture de montagne du Paznaun, Ischgl s'ouvre l'été sur un vaste domaine de randonnée entre les massifs de la Silvretta, du Verwall et du Samnaun. Des remontées mènent vite en altitude, d'où les dreitausender de la Silvretta se dessinent au fond de la vallée.",
+"villages": [
+{
+"nom": "Ischgl",
+"texte": "Village du Paznaun entouré par les massifs de la Silvretta, du Verwall et du Samnaun. Les sentiers partent du village ou de l'Idalp, accessible par la télécabine Fimba / Silvretta.",
+"pour": "Randonneurs qui aiment alterner marche et remontées, familles, amateurs de panoramas glaciaires.",
+"activites": "Randonnée, bike & hike (25 itinéraires balisés dans la région), parcours d'aventure entre l'Idalp et le village.",
+"lacs": "Deux lacs reliés par un chemin de ronde adapté aux poussettes, avec points barbecue et aires de repos, au départ de la station intermédiaire Fimba.",
+"vue": "Depuis la vallée, vue sur les dreitausender enneigés de la Silvretta et leurs glaciers ; l'Idalp se trouve à 2 327 m.",
+"cadre": "Haute montagne alpine du Paznaun, entre la Silvretta et le Verwall.",
+"acces": "Télécabine Fimba / Silvretta depuis le village jusqu'à l'Idalp."
+}
+],
+"balades": {
+"resume": "Du simple tour d'orientation à l'Idalp à la traversée frontalière vers Samnaun, Ischgl propose des sorties à tous les niveaux, souvent combinées avec les remontées.",
+"paysage": "Haute montagne de la Silvretta, alpages, glaciers au loin, gorge du Kitzloch.",
+"liste": [
+{
+"nom": "Boucle de l'Idalp à la Vider Alp",
+"texte": "Balade facile de 1,8 km (environ 18 min) au départ de la station supérieure de la Silvrettabahn, vers la Vider Alp à près de 2 300 m."
+},
+{
+"nom": "Chemin d'aventure Idalp – Ischgl",
+"texte": "Descente balisée de 7,9 km (environ 2 h 30) depuis l'Idalp, par le Vider Truja Park puis la station intermédiaire Fimba."
+},
+{
+"nom": "Passerelle de la gorge du Kitzloch",
+"texte": "Sentier d'environ 3 km (1 h) depuis la station intermédiaire Fimba, à travers la forêt et au-dessus de la gorge par un pont suspendu."
+},
+{
+"nom": "Route des contrebandiers vers Samnaun",
+"texte": "Itinéraire transfrontalier d'été sur les anciens sentiers de contrebandiers, à travers le paysage de haute montagne de la Silvretta."
+}
+]
+}
+}
+}

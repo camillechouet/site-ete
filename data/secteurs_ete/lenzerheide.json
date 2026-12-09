@@ -1,0 +1,39 @@
+{
+"Lenzerheide": {
+"titre": "Lenzerheide en été : lac de baignade, panoramas et liaison à pied vers Arosa",
+"intro": "Autour du Heidsee et du Parpaner Rothorn, Lenzerheide associe lac de baignade, promenades faciles et itinéraires d'altitude. Un sentier mène même jusqu'à Arosa.",
+"villages": [
+{
+"nom": "Lenzerheide",
+"texte": "Station des Grisons autour du Heidsee, avec le Rothorn en toile de fond ; les sentiers partent du village ou du lac.",
+"pour": "Familles, baigneurs, randonneurs aimant les itinéraires variés.",
+"activites": "Randonnée, sports nautiques sur le Heidsee (location de bateaux sans moteur), trail running.",
+"lacs": "Heidsee à 1 500 m, dont l'eau atteint une vingtaine de degrés en été ; chemin de ronde plat d'environ 5,2 km.",
+"vue": "Point de vue de Crap la Tretscha ; vue sur le lac et le Rothorn depuis le chemin du Heidsee.",
+"acces": "Télécabine du Rothorn depuis Lenzerheide ; liaison par remontées avec Arosa."
+}
+],
+"balades": {
+"resume": "Des tours faciles autour du lac aux itinéraires d'altitude vers Arosa, avec cartes panoramiques et sentiers thématiques.",
+"paysage": "Lac de montagne, Rothorn, alpages et forêts.",
+"liste": [
+{
+"nom": "Tour du Heidsee",
+"texte": "Boucle plate d'environ 5,2 km autour du lac, accessible aux familles, avec des vues continues sur les montagnes."
+},
+{
+"nom": "Panoramaweg depuis Lenzerheide",
+"texte": "Itinéraire de 9,3 km (environ 2 h 15), point haut 1 706 m, environ 280 m de montée."
+},
+{
+"nom": "Lenzerheide – Älplisee – Arosa",
+"texte": "Traversée panoramique avec la remontée Weisshornspeed pour gagner l'altitude, puis passage par l'Älplisee et le Schwellisee jusqu'à Arosa."
+},
+{
+"nom": "Heidi & Gigi Weg",
+"texte": "Itinéraire de montagne exigeant reliant Lenzerheide à Arosa."
+}
+]
+}
+}
+}

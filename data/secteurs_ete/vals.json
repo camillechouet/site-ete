@@ -1,0 +1,36 @@
+{
+"Vals": {
+"titre": "Vals en été : village walser, thermes de quartzite et lac de Zervreila",
+"intro": "Dans les Grisons, Vals associe village de pierre, thermes dessinés par Peter Zumthor et nature intacte : l'été, le Valsertal est un paradis de randonnée, jusqu'au lac de Zervreila.",
+"villages": [
+{
+"nom": "Vals",
+"alt": 1252,
+"texte": "Village walser du Valsertal, étape de la Grande Walserweg qui relie Zermatt au Kleinwalsertal.",
+"pour": "Randonneurs, amateurs d'architecture, voyageurs en quête de calme.",
+"activites": "Randonnée, bains thermaux, balades vers le lac de Zervreila.",
+"cadre": "Village de pierre, thermes en quartzite de Vals (60 000 dalles) signés Peter Zumthor, sources thermales.",
+"vue": "Belles vues sur les Alpes grisonnes depuis le sentier panoramique.",
+"acces": "Bus de randonnée vers les départs en montagne ; télécabine de Gadastatt."
+}
+],
+"balades": {
+"resume": "Du lac de Zervreila aux cols vers les vallées voisines, le Valsertal offre des itinéraires faciles et d'autres plus engagés.",
+"paysage": "Vallée sauvage, barrage de Zervreila, sommets de l'Adula.",
+"liste": [
+{
+"nom": "Gadastatt – Zervreila",
+"texte": "Randonnée facile d'environ 2 h 30 avec peu de dénivelé depuis la station supérieure ; retour par l'ancien chemin muletier de Zervreila (5,7 km, environ 2 h 30)."
+},
+{
+"nom": "Vals – lac de Zervreila",
+"texte": "Boucle de 16,7 km (5 h 45), point haut 1 995 m, avec le lac vert émeraude et le barrage de 150 m de haut."
+},
+{
+"nom": "Zervreilasee – Guraletschsee",
+"texte": "Montée peu exigeante depuis le lac de Zervreila jusqu'au Guraletschsee."
+}
+]
+}
+}
+}

@@ -1,0 +1,37 @@
+{
+"Samnaun": {
+"titre": "Samnaun en été : marmottes, panoramas frontaliers et sentiers de contrebandiers",
+"intro": "Dernier village suisse de la vallée de Samnaun, au pied de la frontière autrichienne. L'été, la télécabine double étage de Ravaisch hisse en six minutes à l'Alp Trider Sattel, point de départ de balades panoramiques vers l'Alp Trida et la frontière.",
+"villages": [
+{
+"nom": "Samnaun Ravaisch",
+"alt": 1778,
+"texte": "Station basse de la télécabine double étage vers l'Alp Trider Sattel (2 500 m), au cœur du domaine de randonnée de Samnaun.",
+"pour": "Randonneurs, familles, amateurs de montagne frontalière.",
+"activites": "Randonnée, parcours disc-golf de 18 trous dans la forêt entre Samnaun Dorf et Ravaisch, disc-golf de 9 trous sur les collines douces de l'Alp Trider Sattel, centre aquatique Alpenquell.",
+"commerces": "Fromagerie Samnauner Sennerei avec fromagerie de démonstration.",
+"vue": "Depuis l'Alp Trider Sattel, vue sur la vallée de Samnaun, le Piz Mundin, le Muttler et le Fluchthorn, et vers la zone frontalière autrichienne.",
+"cadre": "Alpages et haute vallée, marmottes fréquentes au bord du chemin de l'Alp Trida.",
+"acces": "Télécabine double étage de Ravaisch à l'Alp Trider Sattel, bus postal depuis Scuol."
+}
+],
+"balades": {
+"resume": "Des promenades faciles au col aux grandes traversées de crête vers l'Autriche, avec la télécabine pour gagner de l'altitude.",
+"paysage": "Alpages, crêtes frontalières, grands blocs erratiques.",
+"liste": [
+{
+"nom": "Alp Trider Sattel – Alp Trida – Laret",
+"texte": "Itinéraire facile de 5,5 km (environ 1 h 40) sur le chemin d'alpage, avec vues sur la vallée de Samnaun ; on passe près de l'Alpstein, l'un des plus grands blocs erratiques de Suisse."
+},
+{
+"nom": "Samnaun Dorf – Salaaser Kopf – Alp Trider Sattel",
+"texte": "Itinéraire de crête dont le point culminant atteint 2 855 m ; on peut redescendre à l'Alp Trider Sattel en environ 45 minutes par le chemin qui longe le lac de retenue."
+},
+{
+"nom": "Schmugglertour",
+"texte": "Boucle transfrontalière sur les traces des contrebandiers entre l'Alp Trider Sattel et l'Idalp, avec retour possible par les remontées."
+}
+]
+}
+}
+}

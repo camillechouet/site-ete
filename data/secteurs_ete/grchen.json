@@ -1,0 +1,40 @@
+{
+"Grächen": {
+"titre": "Grächen en été : balcon sur le Mattertal, suones et pont suspendu",
+"intro": "Station familiale du Valais, Grächen offre l'été de nombreux sentiers autour de l'Hannigalp, le long des anciens canaux d'irrigation, et le départ de l'Europaweg, célèbre pour son pont suspendu.",
+"villages": [
+{
+"nom": "Grächen",
+"texte": "Station du Mattertal régulièrement distinguée pour son offre famille ; la télécabine de l'Hannigalp mène aux sentiers du plateau.",
+"pour": "Familles, randonneurs, amateurs de grands itinéraires.",
+"activites": "Randonnée, sentiers le long des suones, sentiers autour de l'Hannigalp, parcours Vita.",
+"lacs": "Bergsee de Grächen, but de balade idyllique.",
+"vue": "Vues sur la montagne valaisanne depuis l'Hannigalp ; sentier photo balisé.",
+"cadre": "Forêts, suones historiques qui amènent encore l'eau du glacier jusqu'aux prés.",
+"acces": "Télécabine Grächen – Hannigalp."
+}
+],
+"balades": {
+"resume": "Entre balades en famille autour de l'Hannigalp, sentiers de suones et grande randonnée de l'Europaweg avec vue sur le Cervin.",
+"paysage": "Forêts, suones, crêtes valaisannes et pont suspendu.",
+"liste": [
+{
+"nom": "Europaweg : Grächen – Europahütte",
+"texte": "Première étape de 15,8 km (environ 7 h), très prisée des randonneurs pour la vue sur le Cervin ; le pont suspendu Charles Kuonen (494 m, jusqu'à 85 m au-dessus du vide) est le plus long pont piéton des Alpes."
+},
+{
+"nom": "Hannigalp – Stafel – Seetal",
+"texte": "Itinéraire d'environ 2 h 45 depuis l'Hannigalp."
+},
+{
+"nom": "Hannigalp – Furgge – Wannihorn",
+"texte": "Itinéraire d'environ 1 h 30 au départ de l'Hannigalp."
+},
+{
+"nom": "Chemin des hauteurs Grächen – Hannigalp – Saas-Fee",
+"texte": "Traversée d'environ 6 h 30 entre les deux stations."
+}
+]
+}
+}
+}
