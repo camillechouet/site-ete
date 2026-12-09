@@ -1,0 +1,35 @@
+{
+"Espace Alpin Bellefontaine": {
+"titre": "Bellefontaine, lacs glaciaires et belvédères du Haut-Jura",
+"intro": "À environ 1 000 m dans le Parc naturel régional du Haut-Jura, Bellefontaine offre forêts, lacs hérités des glaciers et belvédères sur le Risoux.",
+"villages": [
+{
+"nom": "Bellefontaine",
+"alt": 1000,
+"texte": "Village du Haut-Jura entouré de forêts, de lacs et de tourbières, sur l'itinéraire de l'Échappée Jurassienne.",
+"activites": "Tour des lacs de Bellefontaine, bois de la Chaux Mourant, via ferrata de la Roche au Dade à proximité, VTT.",
+"lacs": "Les lacs de Bellefontaine et des Mortes témoignent du glacier qui couvrait le Jura il y a vingt mille ans.",
+"vue": "Belvédères de la Roche Bernard et de la Roche Champion : panorama sur les lacs et la forêt du Risoux.",
+"cadre": "Nature préservée, forêt du Risoux et tourbière."
+}
+],
+"balades": {
+"resume": "Balades faciles autour des lacs et belvédères plus engagés vers le Risoux.",
+"paysage": "Lacs, tourbières, forêts et panoramas sur la Suisse et les Alpes.",
+"liste": [
+{
+"nom": "Tour des lacs de Bellefontaine",
+"texte": "Balade balisée, accessible même aux débutants, autour des lacs hérités des glaciers."
+},
+{
+"nom": "Bois de la Chaux Mourant",
+"texte": "Itinéraire au départ du village avec le belvédère du Castel des Buses, panorama de 180° sur la combe des Marais de Morbier."
+},
+{
+"nom": "Roche Bernard et Roche Champion",
+"texte": "Belvédères avec panorama sur les lacs, la forêt du Risoux et la vallée de la Bienne."
+}
+]
+}
+}
+}

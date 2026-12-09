@@ -1,0 +1,34 @@
+{
+"Prabouré": {
+"titre": "Prabouré, la porte des hautes chaumes du Forez",
+"intro": "Au-dessus de Saint-Anthème, Prabouré ouvre sur les hautes chaumes des Monts du Forez, dans le Parc naturel régional Livradois-Forez : landes, pâturages d'altitude et grands panoramas.",
+"villages": [
+{
+"nom": "Prabouré",
+"texte": "La station été-hiver sert de départ aux randonnées sur les hautes chaumes, à environ 8 km de Saint-Anthème.",
+"activites": "Rando Ferrata de Prabouré, parc d'activités de montagne, mountain kart, filets enchantés, grotte de Prabourix ; VTT sur les crêtes du Forez.",
+"vue": "Depuis les hautes chaumes, panorama sur le Sancy et le Puy-de-Dôme d'un côté, les Monts du Lyonnais et les Alpes de l'autre.",
+"commerces": "Jasserie du Coq Noir, restaurant d'estive avec marché de produits locaux.",
+"cadre": "Landes, forêts et pâturages d'altitude."
+}
+],
+"balades": {
+"resume": "Des boucles sur les hautes chaumes au départ de la station, entre landes et forêts.",
+"paysage": "Hautes chaumes sauvages du Forez, landes de bruyère et horizons lointains.",
+"liste": [
+{
+"nom": "Les Hautes Chaumes depuis Prabouré",
+"texte": "Belle balade qui monte sur les chaumes avec un large panorama, d'environ 12,8 km pour 283 m de dénivelé."
+},
+{
+"nom": "Tour de la montagne des Allebasses",
+"texte": "Boucle de 4 h environ sur les hauts plateaux du Forez, à travers landes, forêt et pâturages d'altitude."
+},
+{
+"nom": "Sommet du Monthiallier",
+"texte": "Sommet conseillé pour sa vue, sur une randonnée à la journée avec peu de dénivelé."
+}
+]
+}
+}
+}

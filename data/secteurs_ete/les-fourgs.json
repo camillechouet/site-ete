@@ -1,0 +1,40 @@
+{
+"Les Fourgs": {
+"titre": "Les Fourgs, le toit du Doubs",
+"intro": "Les Fourgs est la commune la plus haute du Doubs : pâturages, forêts et belvédères face à la Suisse, au Mont d'Or et aux Alpes.",
+"villages": [
+{
+"nom": "Les Fourgs",
+"alt": 1000,
+"texte": "Village du Haut-Doubs à environ 1 000 m, surnommé le toit du Doubs, entouré de pâturages et de forêts.",
+"activites": "Circuit de 8,3 km en 1 h 30 autour de la commune, Mont de l'Herba en boucle, Roche Sarrazine, crêtes du Mont d'Or et fermes d'alpage.",
+"vue": "Depuis le Mont de l'Herba, panorama à 360° avec vue sur la Suisse, les Aiguilles de Baulmes et le Chasseron.",
+"cadre": "Paysages typiques du Haut-Doubs, entre prairies et sous-bois."
+},
+{
+"nom": "Crêtes du Mont d'Or",
+"alt": 1463,
+"texte": "Le Mont d'Or, toit du Doubs à 1 463 m, se rejoint depuis Les Fourgs par la GTJ.",
+"vue": "Des falaises du Mont d'Or, vues sur le lac Léman, les Alpes et le Mont-Blanc."
+}
+],
+"balades": {
+"resume": "Des balades tranquilles autour du village et de grandes boucles vers les crêtes.",
+"paysage": "Alpages, forêts et belvédères face à la Suisse et aux Alpes.",
+"liste": [
+{
+"nom": "Autour des Fourgs",
+"texte": "Circuit de 8,3 km en 1 h 30 entre pâturages, forêt et belvédère avec vue jusqu'au château de Joux."
+},
+{
+"nom": "Mont de l'Herba",
+"texte": "Randonnée agréable en forêt et en prairie, avec un panorama à 360° au sommet (1 303 m) et la chapelle du Tourillot."
+},
+{
+"nom": "Crêtes du Mont d'Or et fermes d'alpage",
+"texte": "Boucle sans difficulté importante le long des falaises, puis par les fermes d'alpage typiques."
+}
+]
+}
+}
+}

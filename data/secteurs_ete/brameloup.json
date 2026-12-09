@@ -1,0 +1,34 @@
+{
+"Brameloup": {
+"titre": "Brameloup, burons et panoramas sur le plateau de l'Aubrac",
+"intro": "Aux portes de Saint-Chély-d'Aubrac, Brameloup donne accès au plateau volcanique de l'Aubrac, à ses burons de pierre, ses forêts et ses sommets panoramiques.",
+"villages": [
+{
+"nom": "La station de Brameloup",
+"alt": 1260,
+"texte": "Station au cœur du Parc naturel régional de l'Aubrac, créé en 2018, à côté de Saint-Chély-d'Aubrac.",
+"activites": "Sentier thématique de Brameloup (environ 7,8 km), Roc de Campiels, Voie Romaine de Saint-Chély, cascade du Devèz.",
+"vue": "Du Puech d'Alte Teste (environ 1 450 m), on aperçoit le Plomb du Cantal et un panorama à 360° sur le plateau de l'Aubrac.",
+"cadre": "Forêts, estives, burons et murets de pierre : le plateau s'élève à près de 1 470 m."
+}
+],
+"balades": {
+"resume": "Des balades de toutes durées, de la boucle facile aux grands itinéraires de l'Aubrac.",
+"paysage": "Plateau volcanique, estives, burons et forêt.",
+"liste": [
+{
+"nom": "Roc de Campiels",
+"texte": "Petite grimpette depuis la station jusqu'au Roc de Campiels (1 354 m)."
+},
+{
+"nom": "La Voie Romaine de Saint-Chély-d'Aubrac",
+"texte": "Boucle de niveau très facile, avec un très beau panorama vers le milieu du parcours."
+},
+{
+"nom": "Cascade du Devèz",
+"texte": "Randonnée en sous-bois idéale l'été, avec une ancienne fosse à loup et une très belle cascade."
+}
+]
+}
+}
+}

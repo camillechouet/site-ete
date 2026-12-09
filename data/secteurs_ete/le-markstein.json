@@ -1,0 +1,34 @@
+{
+"Le Markstein": {
+"titre": "Le Markstein, sur la route des crêtes vosgienne",
+"intro": "Le Markstein est un point de départ idéal vers le Grand Ballon, point culminant des Vosges, par des sentiers de crête, des fermes-auberges et de beaux panoramas.",
+"villages": [
+{
+"nom": "Le Markstein",
+"texte": "Station sur la route des crêtes, au cœur des chaumes vosgiennes, avec une auberge au départ des sentiers.",
+"activites": "Circuit en 8 (belles vues, quatre points de restauration sur le chemin), luge sur rail, randonnées vers le Grand Ballon.",
+"vue": "Les clairières du sentier permettent de découvrir un large panorama sur l'Alsace et les montagnes vosgiennes.",
+"commerces": "Auberge du Markstein et fermes-auberges sur les itinéraires.",
+"cadre": "Crêtes ouvertes, forêts et pâturages d'altitude."
+}
+],
+"balades": {
+"resume": "Des boucles accessibles et la grande montée vers le Grand Ballon.",
+"paysage": "Chaumes, route des crêtes et grands panoramas sur l'Alsace.",
+"liste": [
+{
+"nom": "Le Grand Ballon depuis le Markstein",
+"texte": "Randonnée par le sentier des crêtes jusqu'au Grand Ballon, point culminant des Vosges (1 424 m), avec un panorama à 360° de la Forêt-Noire aux Alpes."
+},
+{
+"nom": "Circuit du lac par le Markstein",
+"texte": "Itinéraire qui relie les fermes-auberges, le lac du Ballon et les crêtes."
+},
+{
+"nom": "Circuit en 8 au Markstein",
+"texte": "Circuit sans difficulté sur les Hautes Vosges, avec de belles vues sur les vallées environnantes."
+}
+]
+}
+}
+}

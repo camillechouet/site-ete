@@ -1,0 +1,38 @@
+{
+"Les Plans d'Hotonnes": {
+"titre": "Les Plans d'Hotonnes, balcon du Mont-Blanc sur le Retord",
+"intro": "Sur le Plateau de Retord, dans le Haut-Valromey, Les Plans d'Hotonnes offrent combes, forêts, fermes isolées et crêtes face au Mont-Blanc.",
+"villages": [
+{
+"nom": "Les Plans d'Hotonnes",
+"texte": "Station-village du Plateau de Retord, point de départ de nombreux circuits de randonnée et de VTT.",
+"activites": "Tour de Retord (17 km), Ronde des Plans, sentier du maquis de Retord, 8 circuits VTT balisés entre Hauteville et Les Plans.",
+"vue": "Par temps clair, les crêtes face au Mont-Blanc offrent un panorama sur toute la chaîne des Alpes.",
+"commerces": "Boutique de produits locaux, hôtel-restaurant, location de VTT sur place.",
+"cadre": "Combes et forêts, fermes typiques isolées, vastes espaces."
+}
+],
+"balades": {
+"resume": "Du circuit facile au grand tour du plateau, avec le Crêt du Nu et le Crêt de Beauregard pour belvédères.",
+"paysage": "Combes, forêts et crêtes face au Mont-Blanc.",
+"liste": [
+{
+"nom": "Crêt du Nu et Plateau du Retord",
+"texte": "Boucle sans difficulté qui passe par le Gouffre de la Bauche et le panorama du Crêt du Nu, point culminant du plateau (1 351 m)."
+},
+{
+"nom": "Crêt de Beauregard",
+"texte": "Super randonnée très bien balisée, avec un panorama sur le Mont-Blanc."
+},
+{
+"nom": "Tour de Retord",
+"texte": "Grand circuit de 17 km autour du plateau, difficile, qui passe par le sommet du Crêt du Nu."
+},
+{
+"nom": "Sentier du maquis de Retord",
+"texte": "Itinéraire historique par cinq fermes du maquis de 1943-1944, avec cinq panneaux explicatifs."
+}
+]
+}
+}
+}

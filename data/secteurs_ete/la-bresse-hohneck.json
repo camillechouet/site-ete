@@ -1,0 +1,46 @@
+{
+"La Bresse-Hohneck": {
+"titre": "La Bresse-Hohneck, lacs glaciaires et chaumes vosgiennes",
+"intro": "Au pied du Hohneck, La Bresse offre des lacs glaciaires, des crêtes fleuries et de grands belvédères sur la vallée de la Moselotte et le massif vosgien.",
+"villages": [
+{
+"nom": "Lac de Lispach",
+"alt": 909,
+"texte": "Petit lac niché dans un bassin glaciaire, au pied des pistes de La Bresse-Hohneck, très apprécié pour sa tranquillité et ses couleurs changeantes.",
+"lacs": "Tour du lac et circuits au-dessus, avec vue sur le massif de la Bresse et du Hohneck.",
+"activites": "Tour du lac de Lispach, circuit par l'abri des Champis.",
+"vue": "Depuis le Rocher des Vieux Chevaux, panorama sur le lac de Longemer qui s'étend à vos pieds."
+},
+{
+"nom": "Kastelberg et chaumes du Hohneck",
+"alt": 1350,
+"texte": "Boucle sur les crêtes vosgiennes autour du Kastelberg, avec flore subalpine.",
+"lacs": "Lacs d'Altenweiher, de Blanchemer et de la Lande selon les circuits.",
+"activites": "Boucle autour du Kastelberg, sentier des Névés, randonnée Hohneck – Schiessrothried – Fischboedle.",
+"cadre": "Les chaumes accueillent une flore subalpine : grande gentiane jaune, renouée bistorte, arnica."
+}
+],
+"balades": {
+"resume": "De la promenade familiale autour du lac aux crêtes du Hohneck.",
+"paysage": "Lacs glaciaires, chaumes fleuries, forêts et vues sur les vallées.",
+"liste": [
+{
+"nom": "Tour du lac de Lispach",
+"texte": "Promenade facile en forêt autour du lac, dans une ancienne vallée glaciaire."
+},
+{
+"nom": "Circuit par l'abri des Champis",
+"texte": "Sentiers bien balisés avec un beau point de vue sur la vallée de la Moselotte ; l'été, prairie fleurie sur la crête."
+},
+{
+"nom": "Autour du Kastelberg",
+"texte": "Boucle sur les crêtes qui passe côté alsacien et côté vosgien et relie plusieurs lacs."
+},
+{
+"nom": "Hohneck, Schiessrothried et Fischboedle",
+"texte": "Randonnée qui fait découvrir deux lacs, dans l'une des plus belles régions des Vosges."
+}
+]
+}
+}
+}
