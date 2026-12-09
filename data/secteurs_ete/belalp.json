@@ -1,0 +1,43 @@
+{
+"Belalp": {
+"titre": "Belalp l'été : passerelle suspendue sur la Massa et face au glacier d'Aletsch",
+"intro": "Belalp est l'un des plus beaux balcons sur le grand glacier d'Aletsch, classé au patrimoine mondial de l'UNESCO. La randonnée vers Riederalp passe par une passerelle suspendue de 124 m au-dessus de la gorge de la Massa, avec le glacier en toile de fond.",
+"villages": [
+{
+"nom": "Belalp",
+"texte": "Alpage au-dessus de Blatten bei Naters, avec le Hotel Belalp, ouvert en 1858 et considéré comme l'un des hôtels de montagne historiques de la Belle Époque. L'Irlandais John Tyndall, scientifique et alpiniste, y a passé de nombreux étés.",
+"pour": "Les randonneurs, les amateurs de glaciers et de patrimoine.",
+"activites": "Randonnée vers Riederalp par la passerelle, balade au Edelweiss Bänkli, ascension du Sparrhorn.",
+"vue": "Le Edelweiss Bänkli, à environ 25 minutes de la gare supérieure, offre une vue sur le grand glacier d'Aletsch et, au-delà de la vallée du Rhône, jusqu'au Cervin.",
+"cadre": "Site UNESCO Jungfrau-Aletsch, face au plus long glacier des Alpes (23 km)."
+},
+{
+"nom": "Riederfurka et Riederalp",
+"texte": "Arrivée de la grande randonnée, dans l'Aletsch Arena aux villages sans voitures. À la Riederfurka, la Villa Cassel abrite le centre Pro Natura Aletsch.",
+"activites": "Pause au Berghotel Riederfurka, balade dans la forêt d'Aletsch."
+}
+],
+"balades": {
+"resume": "Une randonnée de renom entre alpages, forêt d'aroles et passerelle suspendue au-dessus de la gorge de la Massa.",
+"paysage": "Glacier d'Aletsch, gorge de la Massa, forêt d'aroles et alpages.",
+"liste": [
+{
+"nom": "Belalp – passerelle – Riederalp",
+"texte": "Parcours panoramique d'environ 14 km et 4 h 30, par le Steigle, l'Aletschji et le Leng Acker jusqu'à la passerelle, puis descente vers Riederalp."
+},
+{
+"nom": "La passerelle suspendue de la Massa",
+"texte": "Construite en 2008, elle mesure 124 m de long et surplombe la gorge d'environ 80 m, devant la porte du glacier d'Aletsch ; elle rétablit l'ancienne liaison entre Belalp et Riederalp, autrefois franchie sur le glacier."
+},
+{
+"nom": "Edelweiss Bänkli",
+"texte": "Banc panoramique à environ 25 minutes de la gare supérieure, avec vue sur le glacier d'Aletsch."
+},
+{
+"nom": "Sparrhorn",
+"texte": "Ascension pour les randonneurs qui visent des altitudes plus élevées."
+}
+]
+}
+}
+}

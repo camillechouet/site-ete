@@ -1,0 +1,39 @@
+{
+"Glacier du Stubai": {
+"titre": "Le glacier du Stubai l'été : Top of Tyrol à 3 210 m et vue sur 109 trois-mille",
+"intro": "Le glacier du Stubai, au fond du Stubaital, est un site d'altitude ouvert l'été avec des remontées modernes, une plateforme panoramique à 3 210 m et des sentiers d'altitude. Il est aussi le point de départ du Stubaier Höhenweg et du WildeWasserWeg.",
+"villages": [
+{
+"nom": "Le glacier du Stubai et Top of Tyrol",
+"alt": 3210,
+"texte": "Haut lieu estival du Stubaital, accessible par la Eisgratbahn 3S puis la Schaufeljochbahn depuis la route du glacier. À quelques minutes de marche de la gare supérieure, la plateforme Top of Tyrol offre l'un des points de vue les plus spectaculaires des Alpes.",
+"pour": "Les amateurs de panoramas en haute montagne et les familles, grâce aux remontées confortables.",
+"activites": "Randonnées d'altitude, plateforme d'observation, aire de jeux avec mammouth de six mètres à la gare Eisgrat, parc d'escalade à Fernau, Gletscherweg de Fernau à Eisgrat.",
+"vue": "La plateforme Top of Tyrol offre un tour d'horizon sur 109 sommets de plus de 3 000 m, des glaciers du Stubai jusqu'aux Dolomites et aux Alpes de l'Ötztal.",
+"cadre": "Haute montagne glaciaire des Alpes du Stubai."
+}
+],
+"balades": {
+"resume": "Des sentiers d'altitude à partir du glacier, entre plateforme panoramique, refuge Dresdner Hütte et lacs de glace.",
+"paysage": "Glaciers, éboulis, lacs d'altitude et grands panoramas.",
+"liste": [
+{
+"nom": "Top of Tyrol",
+"texte": "Montée depuis le glacier jusqu'à la plateforme à 3 210 m : parcours de 6,2 km et environ 2 h, de niveau moyen. L'important est de monter lentement."
+},
+{
+"nom": "Dresdner Hütte et Top of Tyrol",
+"texte": "Boucle de 6,2 km vers le refuge Dresdner Hütte et la plateforme, avec un panorama sur des centaines de sommets."
+},
+{
+"nom": "Mutterbergalm – Dresdner Hütte – Eissee – Eisgrat",
+"texte": "Itinéraire exigeant de 8,3 km et environ 5 h 40, qui rejoint la gare Eisgrat et la Jochdohle, face au Top of Tyrol."
+},
+{
+"nom": "Gletscherweg de Fernau à Eisgrat",
+"texte": "Sentier de la station intermédiaire de Fernau à la station supérieure d'Eisgrat."
+}
+]
+}
+}
+}

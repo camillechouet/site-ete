@@ -1,0 +1,39 @@
+{
+"Lauchernalp": {
+"titre": "Lauchernalp l'été : terrasse du Lötschental et Lötschentaler Höhenweg",
+"intro": "Lauchernalp est un belvédère à environ 1 970 m sur le Lötschental, une vallée presque intacte, entre Alpes valaisannes et bernoises. C'est le point de départ du Lötschentaler Höhenweg, l'un des grands chemins d'altitude du Valais.",
+"villages": [
+{
+"nom": "Lauchernalp",
+"alt": 1969,
+"texte": "Point de vue et paradis de randonnée, avec vue sur tout le Lötschental, sur la Lötschenlücke et sur l'imposant Bietschhorn. Le téléphérique Wiler–Lauchernalp y mène.",
+"pour": "Les familles et les marcheurs qui aiment les chemins d'altitude et les paysages préservés.",
+"activites": "Lötschentaler Höhenweg, sentier d'aventure d'alpage, chemin de billes Loichi, aires de pique-nique avec grill, terrains de jeux.",
+"vue": "Panorama sur tout le Lötschental depuis la terrasse de la Lauchernalp.",
+"cadre": "Vallée presque non bâtie, avec des villages valaisans traditionnels."
+}
+],
+"balades": {
+"resume": "Des sentiers faciles autour de la Lauchernalp et un grand classique : le Lötschentaler Höhenweg, entre alpages, lacs et forêts de mélèzes.",
+"paysage": "Alpages, forêts de montagne, lacs et vue sur le Bietschhorn.",
+"liste": [
+{
+"nom": "Lötschentaler Höhenweg : Lauchernalp – Fafleralp",
+"texte": "Panoramique et facile, ce chemin d'altitude passe par la Weritzalp, la Tellialp, le Schwarzsee et le Faflersee jusqu'à la Fafleralp, à environ 9 km et 2 h 45. Il suit à environ 1 800 à 2 100 m et porte aussi le nom de Lötschentaler Sagenweg."
+},
+{
+"nom": "Variante ouest vers Jeizinen",
+"texte": "Tronçon moins connu mais tout aussi beau, par la Hockenalp, la Kummenalp, la Restialp, la Faldumalp et la Meiggenalp, jusqu'à Jeizinen, haut au-dessus de la vallée du Rhône."
+},
+{
+"nom": "Alp-Erlebnisweg",
+"texte": "Sentier d'aventure d'alpage d'environ 2,1 km et 1 h 30, adapté aux familles."
+},
+{
+"nom": "Loichi Kugelweg",
+"texte": "Chemin de billes de 4,3 km et environ 1 h 15, pour les enfants."
+}
+]
+}
+}
+}

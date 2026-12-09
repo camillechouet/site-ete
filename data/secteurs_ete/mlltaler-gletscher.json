@@ -1,0 +1,35 @@
+{
+"Mölltaler Gletscher": {
+"titre": "Le glacier de Mölltal l'été : le seul glacier de Carinthie et ses lacs d'altitude",
+"intro": "Le Mölltaler Gletscher, au-dessus de Flattach, est le seul glacier de Carinthie. L'été, on y accède par un funiculaire et des télésièges pour randonner entre lacs d'altitude et grands panoramas, à plus de 3 000 m.",
+"villages": [
+{
+"nom": "Flattach et le glacier de Mölltal",
+"texte": "Flattach, village au pied du glacier, est le point de départ du Gletscher Express, un funiculaire qui ouvre l'accès au domaine d'altitude. Le glacier est le plus au sud et le plus enneigé d'Autriche.",
+"pour": "Les randonneurs, les familles et ceux qui cherchent la fraîcheur d'altitude en été.",
+"activites": "Randonnées d'altitude, visites des lacs de retenue, ski d'été selon l'enneigement, restaurant panoramique au sommet.",
+"lacs": "Huit lacs, grands et petits, ponctuent le parcours du Wanderparadies Mölltaler Gletscher ; des lacs de retenue permettent d'en savoir plus sur la production d'électricité.",
+"vue": "Depuis le restaurant de sommet, panorama sur les trois-mille voisins.",
+"cadre": "Parc national Hohe Tauern, en Carinthie."
+}
+],
+"balades": {
+"resume": "Un parcours d'altitude depuis le funiculaire, avec lacs, panoramas et gorges dans la vallée.",
+"paysage": "Glacier, lacs d'altitude, alpages et gorges de la Möll.",
+"liste": [
+{
+"nom": "Wanderparadies Mölltaler Gletscher",
+"texte": "Parcours qui commence par le funiculaire Gletscher Express, avec lacs d'altitude et vue sur les sommets de plus de 3 000 m."
+},
+{
+"nom": "Raggaschlucht",
+"texte": "Gorge près de Flattach, signalée parmi les curiosités naturelles de la commune."
+},
+{
+"nom": "Wildwasserarena Mölltal",
+"texte": "Site d'eaux vives de la vallée de la Möll, près de Flattach."
+}
+]
+}
+}
+}

@@ -1,0 +1,42 @@
+{
+"Saas-Grund": {
+"titre": "Saas-Grund l'été : Kreuzboden, Weissmieshütte et 18 quatre-mille",
+"intro": "Saas-Grund est la porte d'accès des remontées de Kreuzboden et de Hohsaas, d'où l'on voit jusqu'à 18 sommets de plus de 4 000 m. L'été, on y marche vers un lac de montagne, un refuge et un belvédère face aux géants du Valais.",
+"villages": [
+{
+"nom": "Saas-Grund",
+"texte": "Village de la vallée de Saas, au départ de la télécabine qui monte à Kreuzboden puis à Hohsaas. De Saas-Grund, la montée en télécabine est rapide et mène à de grands panoramas.",
+"pour": "Les familles, les randonneurs et les passionnés de haute montagne.",
+"activites": "Randonnées depuis Kreuzboden, mini-zoo, parc de skills VTT, via ferrata du Jägihorn, ascensions du Weissmies et du Lagginhorn au départ de Hohsaas.",
+"lacs": "Le Kreuzbodensee, lac de montagne à truites près de la gare supérieure, apprécié des photographes.",
+"vue": "Depuis Hohsaas, panorama sur 18 sommets de plus de 4 000 m ; vues rapprochées sur le Weissmies et le Lagginhorn, face au Mischabel avec le Dom.",
+"cadre": "Vallée de Saas, entre alpages, lacs d'altitude et glaciers."
+},
+{
+"nom": "Kreuzboden",
+"alt": 2397,
+"texte": "Station intermédiaire de la télécabine, surnommée la montagne des familles. On y trouve le Hohsi-Land pour les enfants, un mini-zoo et un parc de skills VTT, ouvert depuis 2021.",
+"activites": "Promenade vers la Weissmieshütte, sentiers à thème, jeux pour enfants.",
+"lacs": "Kreuzbodensee, tout près de la gare supérieure."
+}
+],
+"balades": {
+"resume": "Des promenades faciles depuis Kreuzboden vers un refuge panoramique, avec les grands quatre-mille du Valais en face.",
+"paysage": "Quatre-mille valaisans, glaciers et lacs d'altitude.",
+"liste": [
+{
+"nom": "Kreuzboden – Weissmieshütte",
+"texte": "Courte randonnée vers le refuge à 2 726 m, avec le panorama des quatre-mille entre le Dürrenhorn et l'Allalinhorn et la vue sur la chute du glacier de Trift sous le Weissmies. La terrasse offre 18 quatre-mille."
+},
+{
+"nom": "Hohsaas",
+"texte": "Un belvédère accessible en télécabine, point de départ d'ascensions, de via ferrata et de descentes VTT."
+},
+{
+"nom": "Autour du Kreuzbodensee",
+"texte": "Promenade au bord du lac de montagne, idéale pour une pause photo avec les glaciers de la vallée de Saas en toile de fond."
+}
+]
+}
+}
+}

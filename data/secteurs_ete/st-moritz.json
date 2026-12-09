@@ -1,0 +1,49 @@
+{
+"St. Moritz": {
+"titre": "St. Moritz l'été : Piz Nair, Muottas Muragl et lacs de Haute-Engadine",
+"intro": "St. Moritz, en Haute-Engadine, offre l'été de grands panoramas sur les lacs et les sommets du Bernina. Piz Nair, Muottas Muragl et le plateau des lacs entre Maloja et Saint-Moritz proposent des promenades pour tous les niveaux.",
+"villages": [
+{
+"nom": "St. Moritz",
+"texte": "Station de renommée mondiale, qui devient en été un paradis pour les randonneurs, entre sentiers panoramiques, lacs et forêts de mélèzes.",
+"pour": "Les amateurs de panoramas, de lacs et de randonnées sans grande difficulté.",
+"activites": "Randonnées sur Corviglia et Muottas Muragl, promenades vers les lacs, remontées vers Piz Nair.",
+"lacs": "Le Stazersee, lac de haut-marais au cœur du Stazerwald, à 1 809 m, accessible à pied en environ 45 minutes depuis St. Moritz ; le Lej Nair, lac caché à courte distance à pied ; le plateau des lacs entre Maloja et St. Moritz.",
+"vue": "Depuis Piz Nair, vue sur Muottas Muragl, le Piz Palü, le Bernina, le Corvatsch et, au loin, le Monte Disgrazia.",
+"cadre": "Haute-Engadine, entre lacs et montagnes."
+},
+{
+"nom": "Muottas Muragl",
+"texte": "Montagne de randonnée desservie par un funiculaire de plus de 100 ans, le deuxième plus ancien des Grisons. Sa terrasse panoramique, à environ 2 450 m, offre l'un des plus beaux points de vue sur la Haute-Engadine et ses lacs.",
+"activites": "Philosophenweg, Klimaweg, Panoramaweg vers l'Alp Languard, boucle du Lej Muragl.",
+"vue": "Panorama sur toute la Haute-Engadine, qui a inspiré poètes et peintres pendant des siècles."
+}
+],
+"balades": {
+"resume": "Des balades panoramiques de la mi-journée à la journée, de la terrasse de Muottas Muragl aux lacs de la vallée.",
+"paysage": "Lacs de Haute-Engadine, glaciers du Bernina et forêts de mélèzes.",
+"liste": [
+{
+"nom": "Panoramaweg Muottas Muragl – Alp Languard",
+"texte": "Chemin panoramique d'environ 1 h 30 depuis la terrasse de Muottas Muragl, en passant par le Unterer Schafberg."
+},
+{
+"nom": "Lej Muragl",
+"texte": "Boucle Muottas Muragl – Lej Muragl – Val Muragl, avec un panorama spectaculaire dès la terrasse."
+},
+{
+"nom": "Philosophenweg",
+"texte": "Sentier orné de citations d'intellectuels célèbres, pour une promenade de réflexion dans la nature."
+},
+{
+"nom": "Piz Nair",
+"texte": "Deuxième plus haut sommet de la Haute-Engadine accessible en téléphérique ; le bouquetin en bronze Guardiaun Grischun, vieux de 60 ans, en est le symbole."
+},
+{
+"nom": "Stazersee",
+"texte": "Promenade d'environ 45 minutes dans le Stazerwald jusqu'à un lac de haut-marais où les voitures sont interdites."
+}
+]
+}
+}
+}

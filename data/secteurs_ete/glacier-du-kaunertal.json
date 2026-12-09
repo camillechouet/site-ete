@@ -1,0 +1,42 @@
+{
+"Glacier du Kaunertal": {
+"titre": "Le glacier du Kaunertal l'été : route panoramique, lac de Gepatsch et plus de 70 trois-mille",
+"intro": "Le Kaunertal, dans le parc naturel Kaunergrat, compte plus de 70 sommets de plus de 3 000 m. L'été, la route panoramique du glacier, de 26 à 27 km, monte jusqu'à un site d'altitude, le long du lac de retenue de Gepatsch et de sentiers de montagne.",
+"villages": [
+{
+"nom": "Le glacier du Kaunertal et la route panoramique",
+"alt": 2750,
+"texte": "La route du glacier se déroule sur environ 26 à 27 km et 29 virages, de Feichten à la zone du glacier à 2 750 m, où se trouve l'arrêt de bus le plus haut d'Autriche.",
+"pour": "Les amateurs de paysages de haute montagne, de randonnée et de sites naturels.",
+"activites": "Randonnées le long de la route, visite du lac de Gepatsch et de l'exposition sur l'hydroélectricité, sentiers vers le refuge Gepatschhaus.",
+"lacs": "Le lac de retenue de Gepatsch, à environ 1 765 m, construit entre 1961 et 1964 ; le Weißsee, avec un sentier circulaire.",
+"vue": "Depuis le chemin panoramique, belle vue sur la vallée et, au sud, sur le glacier et le lac de Gepatsch.",
+"cadre": "Parc naturel Kaunergrat, entre prairies d'alpage, pierres et glace bleue."
+},
+{
+"nom": "Gepatschhaus",
+"alt": 1928,
+"texte": "Refuge du DAV à 1 928 m, directement sur la route du glacier, qui n'impose aucune montée ; l'arrêt de bus est à deux minutes.",
+"activites": "Départ d'itinéraires, dont la Weißseespitze (3 518 m, environ 3 h 30, difficile)."
+}
+],
+"balades": {
+"resume": "Des balades au bord du lac de Gepatsch, des sentiers de moyenne montagne et des courses pour alpinistes.",
+"paysage": "Lac de retenue, forêt d'aroles, glaciers et sommets de plus de 3 000 m.",
+"liste": [
+{
+"nom": "Lac de Gepatsch – Gepatschhaus",
+"texte": "Parcours d'environ 6 h avec descente dans la forêt d'aroles jusqu'au Gepatschhaus, retour possible en bus depuis l'arrêt voisin."
+},
+{
+"nom": "Promenade accessible le long du lac",
+"texte": "Chemin asphalté d'environ 8 km du café Seepanorama au Gepatschhaus, accessible aux fauteuils, avec une vue impressionnante sur le glacier de Gepatsch."
+},
+{
+"nom": "Café Seepanorama",
+"texte": "Terrasse au bord du lac de Gepatsch, à environ 1 750 m, pour une pause face aux montagnes."
+}
+]
+}
+}
+}
