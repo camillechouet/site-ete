@@ -1,0 +1,33 @@
+{
+"Val d'Ese": {
+"titre": "Val d'Ese en été : pozzines et belvédères corses",
+"intro": "Sur un plateau du Parc naturel régional de Corse, Val d'Ese se découvre en randonnée, entre pozzines, forêts de hêtres et crêtes avec vue sur le golfe d'Ajaccio.",
+"villages": [
+{
+"nom": "Plateau d'Ese",
+"texte": "Site accessible toute l'année ; en été, de juin à octobre, la randonnée est l'activité phare.",
+"activites": "Sentier des pozzi depuis le parking de la station, crêtes, forêts et bergeries, Monte Renosu.",
+"vue": "Vue panoramique sur le golfe d'Ajaccio depuis la crête de Scaldasole ; panorama sur l'ancien lac glaciaire des pozzi.",
+"cadre": "Forêt de hêtres, bergeries de montagne et pozzines, ces pelouses aux mille trous d'eau typiques du relief corse."
+}
+],
+"balades": {
+"resume": "Paysages verdoyants de pozzines, crêtes et forêts de hêtres.",
+"paysage": "Pozzines, hêtraies et crêtes ouvertes sur le golfe d'Ajaccio.",
+"liste": [
+{
+"nom": "Les Pozzi",
+"texte": "Incontournable au départ du parking de la station : panorama unique sur cet ancien lac glaciaire comblé, mosaïque de pelouses et de puits d'eau."
+},
+{
+"nom": "Pozzines et crête de Scaldasole",
+"texte": "Randonnée avec vue sur le golfe d'Ajaccio et forêt de hêtres."
+},
+{
+"nom": "Monte Renosu",
+"texte": "Aller-retour depuis Val d'Ese, dans le Parc naturel régional de Corse."
+}
+]
+}
+}
+}

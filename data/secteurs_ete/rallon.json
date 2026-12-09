@@ -1,0 +1,34 @@
+{
+"Réallon": {
+"titre": "Réallon en été : balcon sur le lac de Serre-Ponçon",
+"intro": "Petit village en balcon au-dessus du lac de Serre-Ponçon, Réallon offre des panoramas exceptionnels, des sentiers faciles et les aiguilles de Chabrières.",
+"villages": [
+{
+"nom": "Station de Réallon",
+"texte": "Petit village situé en balcon au-dessus du célèbre lac de Serre-Ponçon, aux portes du parc national des Écrins.",
+"activites": "Télésièges panoramiques d'été, sentier des crêtes, ruines du Fort de Réallon, piste de Joubelle.",
+"lacs": "Lac de Saint-Apollinaire, lac glaciaire en belvédère face au pic du Morgon ; le lac de Serre-Ponçon s'étend en contrebas.",
+"vue": "Vues sur le lac de Serre-Ponçon et les aiguilles de Chabrières.",
+"acces": "Télésièges du Clos des Aurans puis de Chabrières pour atteindre les crêtes sans effort."
+}
+],
+"balades": {
+"resume": "Belvédères sur le lac de Serre-Ponçon, lacs d'altitude et crêtes calcaires.",
+"paysage": "Mélèzes, alpages et aiguilles calcaires, avec le lac de Serre-Ponçon en contrebas.",
+"liste": [
+{
+"nom": "Lac de Saint-Apollinaire",
+"texte": "Belle boucle en belvédère depuis la station, avec un panorama frontal sur le pic du Morgon."
+},
+{
+"nom": "Sentier des crêtes",
+"texte": "Panorama sans effort grâce aux deux télésièges, en famille, face aux aiguilles de Chabrières."
+},
+{
+"nom": "Piste de Joubelle",
+"texte": "Balade facile de 7 km en forêt aux influences méditerranéennes, avec de nombreux panoramas sur Serre-Ponçon."
+}
+]
+}
+}
+}

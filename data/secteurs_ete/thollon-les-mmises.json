@@ -1,0 +1,40 @@
+{
+"Thollon-les-Mémises": {
+"titre": "Thollon-les-Mémises en été : le plus bel observatoire sur le Léman",
+"intro": "Station Verte perchée au-dessus du lac Léman, Thollon-les-Mémises est réputée pour son panorama, que le Guide Michelin décrit comme « le plus bel observatoire sur le Léman ».",
+"villages": [
+{
+"nom": "Thollon-les-Mémises",
+"alt": 1000,
+"texte": "Authentique village savoyard du Haut-Chablais, composé de huit hameaux, labellisé Station Verte.",
+"activites": "Sentier découverte (2h30), belvédère du Hucel, tour du Mont César, église Saint-Michel de style sarde.",
+"lacs": "Le lac Léman s'étend en contrebas ; Évian-les-Bains est à 12 km.",
+"vue": "Panorama sur le Léman, les Alpes suisses, le Jura et le Mont-Blanc.",
+"acces": "Télécabine des Mémises ouverte tous les jours en juillet-août."
+},
+{
+"nom": "Pic des Mémises",
+"texte": "Sommet à 1674 m accessible depuis la gare supérieure de la télécabine.",
+"vue": "Panorama très étendu sur le lac Léman, vue classée deux étoiles au Guide Michelin."
+}
+],
+"balades": {
+"resume": "Belvédères sur le Léman, crêtes et alpages, accessibles à tous grâce à la télécabine.",
+"paysage": "Forêts, crêtes et alpages dominant le lac Léman.",
+"liste": [
+{
+"nom": "Crête des Mémises",
+"texte": "Circuit de 90 minutes depuis la gare supérieure de la télécabine, avec vue sur le Léman d'un bout à l'autre."
+},
+{
+"nom": "Belvédère du Hucel",
+"texte": "Courte promenade avec peu de dénivelé et panorama sur le Léman."
+},
+{
+"nom": "Sentier découverte",
+"texte": "Promenade de 2h30 : grotte Notre-Dame, hameaux authentiques et deux points de vue sur le Léman."
+}
+]
+}
+}
+}

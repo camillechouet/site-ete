@@ -1,0 +1,29 @@
+{
+"Lans-en-Vercors": {
+"titre": "Lans-en-Vercors en été : belvédères et forêts du plateau",
+"intro": "Au cœur du plateau du Vercors, Lans offre des forêts, des prairies et des belvédères avec vue à 360° pouvant s'étendre jusqu'au Mont-Blanc.",
+"villages": [
+{
+"nom": "Lans-en-Vercors",
+"texte": "Village du plateau du Vercors, point de départ de nombreuses randonnées.",
+"activites": "Belvédère du Vertige des Cimes, plateau des Ramées, Pic Saint-Michel, cascades du Bruyant.",
+"vue": "Passerelle suspendue et panorama sur Belledonne, avec vue à 360° pouvant s'étendre jusqu'au Mont-Blanc depuis le belvédère du Vertige des Cimes.",
+"cadre": "Forêts et prairies du Vercors, vues sur les grands monts."
+}
+],
+"balades": {
+"resume": "Forêts, prairies et belvédères, entre Vercors et Belledonne.",
+"paysage": "Forêts, prairies et falaises du plateau du Vercors.",
+"liste": [
+{
+"nom": "Belvédère du Vertige des Cimes",
+"texte": "Passerelle suspendue et panorama à 360° sur le massif de Belledonne."
+},
+{
+"nom": "Pic Saint-Michel",
+"texte": "Ascension avec superbe panorama sur le Vercors."
+}
+]
+}
+}
+}

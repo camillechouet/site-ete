@@ -1,0 +1,35 @@
+{
+"La Chapelle d'Abondance": {
+"titre": "La Chapelle d'Abondance en été : lac d'Arvouin et Cornettes de Bise",
+"intro": "Village typique du val d'Abondance au pied des Cornettes de Bise, La Chapelle propose des balades en balcon et un lac de montagne accessible à toute la famille.",
+"villages": [
+{
+"nom": "La Chapelle d'Abondance",
+"alt": 1021,
+"texte": "Village typique haut-savoyard au sein du site Natura 2000 des Cornettes de Bise.",
+"activites": "Boucle du lac d'Arvouin, balade en balcon de la haute vallée d'Abondance, télécabine de la Panthiaz.",
+"lacs": "Lac d'Arvouin, accessible à pied depuis les hauteurs de la station.",
+"vue": "Points de vue sur les Cornettes de Bise, la vallée d'Abondance et les Dents du Midi.",
+"acces": "Télécabine de la Panthiaz ou départ à pied depuis le centre du village."
+}
+],
+"balades": {
+"resume": "Lac de montagne et balcons sur la vallée d'Abondance et les sommets suisses.",
+"paysage": "Alpages, forêts et falaises du Chablais, vue sur les Dents du Midi.",
+"liste": [
+{
+"nom": "Lac d'Arvouin depuis Sevan",
+"texte": "Beau lac de montagne, convenant parfaitement aux familles ; vue sur la face sud des Cornettes de Bise."
+},
+{
+"nom": "Boucle du lac d'Arvouin",
+"texte": "Boucle de 10,5 km depuis le village, passant par la Tête de l'Avalanche (1854 m) avec vue sur le lac et les Dents du Midi."
+},
+{
+"nom": "En balcon de la haute vallée d'Abondance",
+"texte": "Balade facile en famille depuis Sevan, avec vue sur toute la vallée et les sommets suisses."
+}
+]
+}
+}
+}

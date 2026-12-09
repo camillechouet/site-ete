@@ -1,0 +1,30 @@
+{
+"Les Monts d'Olmes": {
+"titre": "Les Monts d'Olmes en été : étang d'Appy et panoramas sur l'Ariège",
+"intro": "Au cœur du massif de Tabe, les Monts d'Olmes sont un terrain de jeu pour randonneurs en quête de panoramas à 360°, avec un télésiège qui épargne le début de la montée.",
+"villages": [
+{
+"nom": "Station des Monts d'Olmes",
+"texte": "Station du massif de Tabe où, même l'été, l'atmosphère familiale côtoie l'esprit sportif.",
+"activites": "Randonnée à l'étang d'Appy via le col de Cadène, étang de Fage, pic de Saint-Barthélemy.",
+"lacs": "Étang d'Appy, dominé par le pic de Saint-Barthélemy ; étang de Fage.",
+"vue": "Magnifique panorama sur les montagnes ariégeoises depuis le col de Cadène (1955 m).",
+"acces": "Le télésiège des Sources permet d'atteindre 1800 m d'altitude en 10 minutes."
+}
+],
+"balades": {
+"resume": "Randonnées panoramiques vers étangs et sommets du massif de Tabe.",
+"paysage": "Crêtes et estives ariégeoises ouvertes sur les montagnes alentour.",
+"liste": [
+{
+"nom": "Étang d'Appy",
+"texte": "Randonnée panoramique, étang dominé par le pic de Saint-Barthélemy."
+},
+{
+"nom": "Pic de Saint-Barthélemy",
+"texte": "Sommet célèbre du massif, panorama à 360° accessible depuis la station."
+}
+]
+}
+}
+}

@@ -1,0 +1,39 @@
+{
+"Hauteluce": {
+"titre": "Hauteluce en été : village de carte postale et lacs du Beaufortain",
+"intro": "Au cœur du Beaufortain, Hauteluce offre un village savoyard préservé, une vue sur le Mont-Blanc et de beaux lacs d'altitude comme le lac Noir et le lac de la Girotte.",
+"villages": [
+{
+"nom": "Hauteluce village",
+"texte": "Village savoyard préservé aux chalets en bois et au clocher à bulbe, avec vue sur le Mont-Blanc.",
+"activites": "Randonnées vers le lac Noir, le lac de la Girotte, le col du Joly, l'aiguille Croche et le lac de Saint-Guérin.",
+"lacs": "Lac Noir, lac de la Girotte, lac du Bout de Crêt.",
+"vue": "Le Mont-Blanc en arrière-plan sur la boucle des lacs Noir et de la Girotte, par beau temps.",
+"acces": "Départ des randonnées à proximité du village ; la télécabine de la Ruelle dessert le domaine."
+},
+{
+"nom": "Col du Joly",
+"texte": "Point de vue accessible en voiture depuis Belleville, à environ 2000 m, avec restaurant d'altitude.",
+"vue": "Joli panorama à 2000 m."
+}
+],
+"balades": {
+"resume": "Lacs d'altitude et crêtes avec vue sur le Mont-Blanc, au cœur du Beaufortain.",
+"paysage": "Forêts, alpages ouverts, lacs et barrages du Beaufortain.",
+"liste": [
+{
+"nom": "Boucle des lacs Noir et de la Girotte",
+"texte": "Belle randonnée de près de 16 km avec de superbes points de vue sur les deux lacs et le Mont-Blanc."
+},
+{
+"nom": "Lac Noir et col du Sallestet",
+"texte": "Lac niché dans son écrin de verdure au pied des Rochers des Enclaves, avec le lac du Bout de Crêt tout proche."
+},
+{
+"nom": "Barrage du lac de la Girotte",
+"texte": "Boucle depuis la télécabine de la Ruelle, avec points de vue sur le Mont-Blanc."
+}
+]
+}
+}
+}
