@@ -1,0 +1,28 @@
+{
+"Fiss": {
+"titre": "Fiss en été : sentiers faciles et vues sur la haute vallée de l'Inn",
+"intro": "Fiss fait partie du domaine Serfaus-Fiss-Ladis, dans la haute vallée de l'Inn ; un bus de randonnée circule entre Serfaus, Fiss et Ladis pour relier les départs de sentiers.",
+"villages": [
+{
+"nom": "Fiss",
+"texte": "Village du domaine Serfaus-Fiss-Ladis, bien relié aux deux autres villages par le bus de randonnée (ligne 221).",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, sentier thématique de la faune."
+}
+],
+"balades": {
+"resume": "Des sentiers courts et accessibles pour les familles, et une montée plus soutenue vers le sommet de l'Oberer Sattelkopf.",
+"paysage": "Haute vallée de l'Inn.",
+"liste": [
+{
+"nom": "Wildtierweg Fiss",
+"texte": "Sentier facile de 1,5 km (environ 31 min) consacré à la faune sauvage."
+},
+{
+"nom": "Fiss vers l'Oberer Sattelkopf",
+"texte": "Randonnée de difficulté moyenne vers le sommet de l'Oberer Sattelkopf."
+}
+]
+}
+}
+}

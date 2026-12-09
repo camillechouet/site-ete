@@ -1,0 +1,24 @@
+{
+"Ladis": {
+"titre": "Ladis en été : sentier des chercheurs et refuge Kölner Haus",
+"intro": "Ladis est l'un des trois villages du domaine Serfaus-Fiss-Ladis ; le bus de randonnée le relie à Serfaus et Fiss.",
+"villages": [
+{
+"nom": "Ladis",
+"texte": "Village du domaine Serfaus-Fiss-Ladis, point de départ de sentiers faciles.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, sentier thématique pour les enfants."
+}
+],
+"balades": {
+"resume": "Un sentier thématique facile pour les familles.",
+"paysage": "Haute vallée de l'Inn.",
+"liste": [
+{
+"nom": "Forscherpfad Ladis",
+"texte": "Sentier facile de 3,4 km (environ 1 h 30, 219 m de montée), le sentier des chercheurs, pensé pour les familles."
+}
+]
+}
+}
+}

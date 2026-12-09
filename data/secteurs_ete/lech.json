@@ -1,0 +1,40 @@
+{
+"Lech": {
+"titre": "Lech en été : Formarinsee, Rüfikopf et source du Lech",
+"intro": "Lech est un point de départ pour les lacs du Lechquellengebirge, les panoramas du Rüfikopf et le Lechweg. De nombreux sentiers y partent, et des remontées desservent les sommets.",
+"villages": [
+{
+"nom": "Lech",
+"texte": "Village de l'Arlberg, point de départ de toutes les randonnées de Lech Zürs ; la Rüfikopfbahn y démarre, à environ 200 m du village.",
+"pour": "Randonneurs, amateurs de fleurs alpines et de lacs de montagne.",
+"activites": "Randonnée, sentiers thématiques (Geoweg Rüfikopf, BlütenReich Rüfikopf), Lechweg, pêche dans les lacs.",
+"lacs": "Formarinsee (1 793 m), d'où le Lech prend sa source ; Spullersee, lac émeraude prisé des pêcheurs ; Monzabonsee et Zürsersee sur le Grüner Ring.",
+"vue": "Rüfikopf (2 350 m) et son restaurant panoramique ; vue sur la Mohnenfluh, le Omeshorn et la Formaletsch.",
+"cadre": "Steinernes Meer, plateau karstique derrière le Formarinsee ; réserve naturelle des Gipslöcher.",
+"acces": "Rüfikopfbahn ; bus jusqu'au Formarinsee."
+}
+],
+"balades": {
+"resume": "Des promenades en bordure du Lech aux grandes randonnées vers les lacs, avec des étapes aux refuges.",
+"paysage": "Lacs, plateau karstique, fleurs alpines, sommets du Lechquellengebirge.",
+"liste": [
+{
+"nom": "Formarinsee et première étape du Lechweg",
+"texte": "Le Formarinsee est le point de départ du Lechweg ; une halte pour se rafraîchir les pieds offre un grand panorama."
+},
+{
+"nom": "Tour du Spullersee",
+"texte": "Boucle autour du lac émeraude, qui peut se combiner avec le Formarinsee et la Freiburger Hütte."
+},
+{
+"nom": "Rüfikopf – Monzabonsee – Zürs",
+"texte": "Descente d'environ 2 h 30 depuis la station supérieure de la Rüfikopfbahn, première étape du Grüner Ring."
+},
+{
+"nom": "BlütenReich Rüfikopf",
+"texte": "Sentier thématique où les fleurs alpines varient d'un passage à l'autre selon la saison."
+}
+]
+}
+}
+}

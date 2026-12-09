@@ -1,0 +1,35 @@
+{
+"St. Christoph": {
+"titre": "St. Christoph en été : hospice historique, Maiensee et Adlerweg",
+"intro": "À 1 800 m, St. Christoph est un petit village d'altitude connu pour son hospice du XIVe siècle, qui accueillait les pèlerins et voyageurs traversant l'Arlberg.",
+"villages": [
+{
+"nom": "St. Christoph am Arlberg",
+"alt": 1800,
+"texte": "Petite localité du col de l'Arlberg, célèbre pour son hospice bâti au XIVe siècle.",
+"pour": "Randonneurs, marcheurs au long cours.",
+"activites": "Randonnée, Senn's WunderWanderWeg depuis le Maiensee, Maienweg vers St. Anton.",
+"lacs": "Maiensee, point de départ du sentier thématique pour enfants.",
+"cadre": "Arlberg Hospiz et Hospiz Alm, avec un cadre de haute montagne."
+}
+],
+"balades": {
+"resume": "Une dernière étape de l'Adlerweg, des sentiers vers St. Anton et des itinéraires de crête vers la Kaltenberghütte.",
+"paysage": "Mer de fleurs alpines, prairies, pentes de la Valluga.",
+"liste": [
+{
+"nom": "Adlerweg, étape 24 : Kaiserjochhaus – St. Christoph",
+"texte": "Dernière étape de l'Adlerweg, de 17,4 km (environ 7 h), à travers prairies et fleurs alpines, par la Valluga et l'Ulmer Hütte, jusqu'à l'Arlberg Hospiz."
+},
+{
+"nom": "Maienweg",
+"texte": "Sentier n° 20 reliant St. Anton à St. Christoph ; retour possible en bus postal."
+},
+{
+"nom": "Berggeistweg",
+"texte": "Depuis l'église de St. Christoph, par l'Albonagrat jusqu'à la Kaltenberghütte, retour par le Paul-Bantlin-Weg."
+}
+]
+}
+}
+}

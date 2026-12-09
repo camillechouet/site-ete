@@ -1,0 +1,37 @@
+{
+"Cortina d'Ampezzo": {
+"titre": "Cortina d'Ampezzo en été : lacs turquoise, Cinque Torri et couronne de sommets",
+"intro": "Cortina, que l'on surnomme la Reine des Dolomites, est entourée des cimes du Pomagagnon, du Cristallo ou du Faloria. L'été, elle sert de base pour rejoindre des lacs turquoise, les Cinque Torri et deux parcs naturels : les Dolomiti d'Ampezzo et Fanes–Sennes–Braies.",
+"villages": [
+{
+"nom": "Cortina d'Ampezzo",
+"texte": "Station de la Vénétie, appelée Ampezzo jusqu'en 1923, dans la conque d'Ampezzo ; point de départ de nombreuses randonnées sur sentiers panoramiques.",
+"pour": "Randonneurs, amateurs de lacs de montagne et de grands panoramas dolomitiques.",
+"activites": "Randonnée, tours d'altitude, remontées estivales vers les Cinque Torri et le Faloria.",
+"lacs": "Lac de Sorapis (1 923 m), d'un turquoise dû à la poudre de roche en suspension ; lac de Misurina (1 756 m).",
+"commerces": "La Cooperativa, présentée comme le plus grand centre commercial des Dolomites, utile les jours de mauvais temps.",
+"vue": "Depuis les Cinque Torri, l'une des plus belles vues sur Cortina ; panoramas sur les Dolomites à chaque sentier.",
+"cadre": "Cinq tours de pierre dressées face à la vallée, dans un paysage inscrit au patrimoine mondial de l'UNESCO.",
+"acces": "Télésiège des Cinque Torri depuis le lac des Bains de Dones, téléphérique du Faloria."
+}
+],
+"balades": {
+"resume": "Des promenades panoramiques aux grandes randonnées vers les lacs, avec plusieurs remontées pour gagner de l'altitude.",
+"paysage": "Dolomites, lacs turquoise, forêts de mélèzes, vestiges historiques.",
+"liste": [
+{
+"nom": "Lac de Sorapis depuis le Passo Tre Croci",
+"texte": "Itinéraire engagé depuis le col (1 809 m) vers le lac niché à 1 923 m, à une douzaine de kilomètres de Cortina ; on n'y accède qu'à pied et des névés peuvent subsister en début d'été."
+},
+{
+"nom": "Tour des Cinque Torri",
+"texte": "Boucle autour des cinq tours, avec des panoramas spectaculaires et un riche héritage historique ; le télésiège dépose sur le plateau."
+},
+{
+"nom": "Cinque Torri et Nuvolau",
+"texte": "Classique de Cortina, souvent associé au refuge Averau."
+}
+]
+}
+}
+}

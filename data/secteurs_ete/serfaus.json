@@ -1,0 +1,40 @@
+{
+"Serfaus": {
+"titre": "Serfaus en été : marmottes, sentier des sens et refuge Kölner Haus",
+"intro": "Serfaus est le village des balades en famille, au sein du domaine Serfaus-Fiss-Ladis : sentiers thématiques, chemins adaptés aux poussettes et télécabine vers le Komperdell.",
+"villages": [
+{
+"nom": "Serfaus",
+"texte": "Village de la haute vallée de l'Inn ; la télécabine du Komperdell mène à la station supérieure, point de départ de plusieurs sentiers.",
+"pour": "Familles, randonneurs, amateurs de marmottes.",
+"activites": "Randonnée, sentiers thématiques, boucle jusqu'au Furglersee.",
+"lacs": "Furglersee, décrit comme romantique, sur le Murmeltiersteig.",
+"vue": "Large vue sur Serfaus et les montagnes alentour depuis le Six Senses.",
+"cadre": "Forêts ombragées autour du Komperdell.",
+"acces": "Télécabine du Komperdell ; bus de randonnée vers Fiss et Ladis."
+}
+],
+"balades": {
+"resume": "Des promenades de 20 minutes pour les petits aux sorties d'altitude jusqu'au Furglersee.",
+"paysage": "Forêts, alpages, vue sur Serfaus et la haute vallée de l'Inn.",
+"liste": [
+{
+"nom": "Murmliweg",
+"texte": "Promenade facile de 573 m (environ 20 min) dans une forêt ombragée, qui fait découvrir les marmottes aux familles ; adaptée aux poussettes."
+},
+{
+"nom": "Six Senses, sentier des sens",
+"texte": "Descente de 6,5 km (environ 3 h) de la station supérieure du Komperdell à Serfaus, sur piste large et sentier étroit avec vue sur le village ; adaptée aux poussettes ; point haut à environ 1 980 m."
+},
+{
+"nom": "Murmeltiersteig",
+"texte": "Boucle de difficulté moyenne de la station du Lazid par le Kitzköpfl jusqu'au Furglersee puis au Komperdell ; point haut 2 481 m, avec la télécabine pour redescendre."
+},
+{
+"nom": "Wiesenweg vers le Komperdell",
+"texte": "Sentier facile de 4,7 km (environ 2 h) sur gravier, adapté aux poussettes."
+}
+]
+}
+}
+}

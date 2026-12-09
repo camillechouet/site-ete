@@ -1,0 +1,39 @@
+{
+"Stuben": {
+"titre": "Stuben en été : Albona, Stubner See et Arlberg Trail",
+"intro": "Stuben, au pied de l'Albona, est le point de départ de nombreuses randonnées autour de lacs de montagne et de chemins d'altitude. Il est étape de l'Arlberg Trail.",
+"villages": [
+{
+"nom": "Stuben am Arlberg",
+"texte": "Village de l'Arlberg, à la porte du col ; l'Albona, sa montagne, est l'une des plus belles faces nord des Alpes.",
+"pour": "Randonneurs, pêcheurs, amateurs de lacs et de sentiers d'altitude.",
+"activites": "Randonnée, vélo, pêche, balades vers les lacs.",
+"lacs": "Stubner See, biotope naturel dans la forêt de pins mugo à environ 1 650 m, avec une belle vue sur l'Erzberg ; lac de Maroi sur l'Arlberg Trail.",
+"cadre": "Aire de repos et de Kneipp à l'entrée du village.",
+"acces": "Départ des sentiers à la remontée Albonabahn I."
+}
+],
+"balades": {
+"resume": "Des boucles autour de l'Albona aux grandes étapes de l'Arlberg Trail.",
+"paysage": "Lacs, forêts de pins mugo, face nord de l'Albona, vue sur Stuben.",
+"liste": [
+{
+"nom": "Stuben – Stubner See – Kaltenberghütte – Stuben",
+"texte": "Boucle de 9,9 km de difficulté moyenne autour de l'Albona, par le Stubner See puis la Kaltenberghütte."
+},
+{
+"nom": "Stuben – Ulmer Hütte",
+"texte": "Montée par le Rauztobel jusqu'à la Ulmer Hütte, calme en été, sous la Valluga."
+},
+{
+"nom": "Erzbergsattel – Stubner Kreuz",
+"texte": "Randonnée exigeante de 11,5 km (environ 5 h 30), 878 m de dénivelé, avec la plus belle vue sur Stuben ; on passe par la Flexenpass et la ligne de partage des eaux européenne."
+},
+{
+"nom": "Arlberg Trail : St. Anton – Stuben",
+"texte": "Étape de 15,7 km par le lac de Maroi et le Stubner See, point culminant à 2 367 m."
+}
+]
+}
+}
+}

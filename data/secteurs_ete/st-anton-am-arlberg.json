@@ -1,0 +1,41 @@
+{
+"St. Anton am Arlberg": {
+"titre": "St. Anton en été : Valluga, alpenroses et lac de Verwall",
+"intro": "St. Anton dispose de 400 km de sentiers balisés. Les remontées mènent au Rendl, au Gampen, au Kapall, au Galzig et à la Valluga (2 811 m), dont la plateforme offre un panorama à 360°.",
+"villages": [
+{
+"nom": "St. Anton am Arlberg",
+"alt": 1304,
+"texte": "Village tyrolien au pied du col de l'Arlberg ; point de départ de l'Arlberg Trail.",
+"pour": "Randonneurs, familles, amateurs de grands panoramas.",
+"activites": "Randonnée, via ferrata, bike & hike, sentier Mutspuren au Galzig, Senn's WunderWanderWeg pour les enfants, centre de bien-être Arlberg WellCom avec piscines intérieure et extérieure chauffée.",
+"lacs": "Verwallsee, très agréable pour se rafraîchir en été.",
+"vue": "Plateforme panoramique de la Valluga à 2 811 m, avec vue à 360° ; panorama sur les Alpes du Verwall et du Lechtal.",
+"cadre": "Alpenrosenweg du Rendl, où la montagne se couvre de fleurs rouges en juillet.",
+"acces": "Remontées du Rendl, du Gampen, du Kapall, du Galzig et de la Valluga."
+}
+],
+"balades": {
+"resume": "Des balades faciles au Galzig aux grandes randonnées de l'Arlberg Trail, avec des remontées pour s'élever.",
+"paysage": "Alpenroses, lacs du Verwall, crêtes de l'Arlberg.",
+"liste": [
+{
+"nom": "Alpenrosenweg",
+"texte": "Sentier d'altitude de 5 km (environ 1 h 45) depuis la station supérieure du Rendl, point haut 2 115 m, vers la Rendlalm ; les alpenroses fleurissent à la mi-juillet."
+},
+{
+"nom": "Tour du Verwallsee",
+"texte": "Boucle facile de 10 km (environ 3 h), environ 100 m de dénivelé, autour du lac."
+},
+{
+"nom": "Mutspuren au Galzig",
+"texte": "Sentier panoramique d'environ 2 000 m, accessible par remontée, qui raconte l'histoire de l'Arlberg."
+},
+{
+"nom": "Arlberg Trail : St. Anton – Stuben",
+"texte": "Étape de 15 km (environ 6 h 30) depuis le Galzig, par le lac de Maroi puis le Stubner See."
+}
+]
+}
+}
+}
