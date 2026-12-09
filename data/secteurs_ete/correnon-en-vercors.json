@@ -1,0 +1,33 @@
+{
+"Corrençon-en-Vercors": {
+"titre": "Corrençon-en-Vercors en été : hauts plateaux et balcons du Vercors",
+"intro": "Sur les hauts plateaux du Vercors, Corrençon ouvre sur les forêts, les balcons et le Grand Veymont, point culminant du massif.",
+"villages": [
+{
+"nom": "Corrençon-en-Vercors",
+"texte": "Village des hauts plateaux, voisin de Villard-de-Lans.",
+"activites": "Plateau d'Arbounouze, belvédère de la Coinchette, forêt de la Loubière, golf.",
+"vue": "Au Pas de la Sambue, vue à 360° : le Vercors du Moucherotte au Grand Veymont et, par temps clair, les monts d'Ardèche.",
+"acces": "Télécabine Côte 2000 depuis Villard-Corrençon, vers les crêtes."
+}
+],
+"balades": {
+"resume": "Randonnées sans trop de dénivelé sur le plateau, et crêtes plus engagées.",
+"paysage": "Plateau forestier, balcons et crêtes du Vercors.",
+"liste": [
+{
+"nom": "Pas de la Sambue",
+"texte": "Point de vue à 360° près du golf de Corrençon."
+},
+{
+"nom": "Lac de la Moucherolle",
+"texte": "Depuis l'arrivée de la télécabine Côte 2000."
+},
+{
+"nom": "Grand Veymont (2341 m)",
+"texte": "Point culminant du massif, pour randonneurs chevronnés."
+}
+]
+}
+}
+}

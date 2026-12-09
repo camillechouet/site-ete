@@ -1,0 +1,43 @@
+{
+"Valberg": {
+"titre": "Valberg en été : entre Mercantour et gorges de Daluis",
+"intro": "Station des Alpes-Maritimes, Valberg ouvre sur le Mercantour, la doline du lac de Beuil et les gorges colorées de Daluis.",
+"villages": [
+{
+"nom": "Valberg",
+"texte": "Station de départ de nombreuses randonnées de la haute vallée du Var et du Cians.",
+"activites": "Sentier planétaire, Tête du Garnier, Baisse du Barrot.",
+"lacs": "Lac de Beuil, un lac-doline formé par un effondrement du terrain, à environ 1h30 aller-retour depuis le col de l'Espaul.",
+"vue": "Points de vue sur la station depuis le sentier du lac de Beuil."
+},
+{
+"nom": "Beuil",
+"texte": "Village voisin, relié à Valberg par plusieurs sentiers.",
+"activites": "Randonnée des couleurs, boucle du Cians et de Daluis."
+},
+{
+"nom": "Guillaumes",
+"texte": "Village au pied des gorges de Daluis, d'où part un circuit vers Valberg.",
+"vue": "Gorges de Daluis, aux coloris rouge lie-de-vin, dans la réserve naturelle régionale."
+}
+],
+"balades": {
+"resume": "Doline, forêts de montagne et gorges rouges à découvrir en famille ou en sportif.",
+"paysage": "Forêt montagnarde, panoramas sur le Mercantour et gorges rouges de Daluis.",
+"liste": [
+{
+"nom": "Lac de Beuil",
+"texte": "Balade facile de 2,4 km aller-retour au départ du col de l'Espaul."
+},
+{
+"nom": "Tête du Garnier",
+"texte": "Belle vue sur le lac de Beuil dans sa doline et panoramas sur les sommets."
+},
+{
+"nom": "Randonnée des couleurs",
+"texte": "Boucle du Cians et de Daluis au départ de Valberg, plutôt difficile, en grande partie dans la réserve des gorges de Daluis."
+}
+]
+}
+}
+}

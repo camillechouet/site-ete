@@ -1,0 +1,34 @@
+{
+"Flumet": {
+"titre": "Flumet en été : village médiéval du Val d'Arly",
+"intro": "Flumet domine les gorges de l'Arly et ouvre sur les Aravis, le col des Saisies et le Beaufortain, avec un plan d'eau pour la baignade et le pique-nique.",
+"villages": [
+{
+"nom": "Flumet",
+"texte": "Village au passé médiéval : marché et halle dès 1202, franchises municipales dès 1228.",
+"activites": "Trois sommets autour du village : le Gâteau, la Char et la Crête du Sciozier.",
+"lacs": "Lac de Flumet avec plage, jet d'eau et aire de pique-nique.",
+"vue": "Les gorges de l'Arly se découvrent depuis la place du Château, le pont des Abymes et les lacets des Avenières.",
+"commerces": "Ferme et coopérative du Val d'Arly : reblochon de ferme, charcuteries artisanales."
+}
+],
+"balades": {
+"resume": "Boucles panoramiques et chemins en balcon, du lac aux sommets du village.",
+"paysage": "Gorges de l'Arly, forêts, alpages et chaînes du Mont-Blanc et des Aravis.",
+"liste": [
+{
+"nom": "La Char et la Crête du Sciozier",
+"texte": "Randonnée variée qui fait découvrir les trois sommets de Flumet."
+},
+{
+"nom": "Lac des Évettes",
+"texte": "Sortie vers le refuge du Petit Tétras."
+},
+{
+"nom": "Le Treu",
+"texte": "Sommet au magnifique panorama sur les parois des Aravis, la vallée de l'Arly et le Mont-Blanc."
+}
+]
+}
+}
+}

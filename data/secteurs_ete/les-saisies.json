@@ -1,0 +1,41 @@
+{
+"Les Saisies": {
+"titre": "Les Saisies en été : balcon sur le Mont-Blanc",
+"intro": "Entre Beaufortain et Val d'Arly, Les Saisies offrent un plateau d'alpages avec le Mont-Blanc en toile de fond et des lacs à portée de marche.",
+"villages": [
+{
+"nom": "Les Saisies centre station",
+"texte": "Un des trois ensembles de la station, avec Hauteluce et Bisanne 1500.",
+"activites": "Tour du Chard du Beurre, tour de la tourbière, sentier des Arpelières.",
+"vue": "Le balcon sur le Mont-Blanc, espace aménagé pour admirer l'une des plus belles vues sur les Alpes."
+},
+{
+"nom": "Hauteluce",
+"texte": "Village aux chalets de pierre et fontaines, à environ 7 km de la station.",
+"activites": "Départ du col de la Fenêtre et du lac de la Girotte."
+},
+{
+"nom": "Bisanne 1500",
+"texte": "Hameau avec un panorama direct sur le massif du Mont-Blanc."
+}
+],
+"balades": {
+"resume": "Alpages fleuris, crêtes accessibles et lacs d'altitude du Beaufortain.",
+"paysage": "Alpages, vue sur le Mont-Blanc, le Beaufortain et les Aravis.",
+"liste": [
+{
+"nom": "Tour du Chard du Beurre",
+"texte": "Montée progressive dans les alpages, avec un panorama remarquable sur le Mont-Blanc."
+},
+{
+"nom": "Signal de Bisanne",
+"texte": "Montée sans passage exposé, panorama sur le Val d'Arly, le Beaufortain et le Mont-Blanc."
+},
+{
+"nom": "Lac de la Girotte",
+"texte": "Vue sur le lac, son barrage, le col du Joly et le Mont-Blanc."
+}
+]
+}
+}
+}

@@ -1,0 +1,34 @@
+{
+"Praz-sur-Arly": {
+"titre": "Praz-sur-Arly en été : alpages et lacs face au Mont-Blanc",
+"intro": "Station-village entre Flumet et Megève, Praz-sur-Arly propose un réseau dense de sentiers balisés face au massif du Mont-Blanc.",
+"villages": [
+{
+"nom": "Praz-sur-Arly",
+"texte": "Station-village posée dans le Val d'Arly, à 5 km de Megève, à l'architecture traditionnelle.",
+"activites": "Environ 300 km de sentiers balisés dans le pays du Mont-Blanc, marché des producteurs, parapente.",
+"lacs": "Plan d'eau de Flumet, tout proche.",
+"vue": "Paysages ouverts sur le massif du Mont-Blanc.",
+"acces": "Navette gratuite en été."
+}
+],
+"balades": {
+"resume": "Entre pâturages, crêtes et petits lacs, une montagne authentique sans la foule.",
+"paysage": "Alpages et panoramas face au Mont-Blanc et aux Aravis.",
+"liste": [
+{
+"nom": "Crêt du Midi",
+"texte": "Sentier au départ de Praz-sur-Arly, avec télésiège pour raccourcir la montée."
+},
+{
+"nom": "Tête du Torraz",
+"texte": "Boucle depuis le Sciozier avec panorama à 360° sur le Val d'Arly et la chaîne des Aravis."
+},
+{
+"nom": "Lac des Évettes",
+"texte": "Randonnée jusqu'au refuge du Petit Tétras."
+}
+]
+}
+}
+}

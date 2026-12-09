@@ -1,0 +1,39 @@
+{
+"Crest-Voland": {
+"titre": "Crest-Voland en été : balcon ensoleillé face au Mont Charvin",
+"intro": "Village-station posé sur un balcon panoramique face au Mont Charvin, Crest-Voland est un camp de base pour les alpages du Beaufortain et les forêts du Val d'Arly.",
+"villages": [
+{
+"nom": "Crest-Voland",
+"alt": 1230,
+"texte": "Station-village de charme, associée à Cohennoz, face au Mont Charvin.",
+"activites": "Tour de Crest-Voland, sentier des Arpelières avec les enfants, balade en poussette depuis Bel'Avoine.",
+"vue": "Points de vue sur les Aravis et le Mont Charvin pendant la traversée en balcon au-dessus du village, et belvédère perché dans les sapins avec vue sur le Mont-Blanc.",
+"acces": "Location de vélos électriques de randonnée."
+},
+{
+"nom": "Cohennoz",
+"texte": "Second village de la station, sur le même balcon panoramique.",
+"lacs": "Lac du Lachat, à 1880 m, au sommet du tour du Mont Lachat."
+}
+],
+"balades": {
+"resume": "Boucles courtes en balcon et sorties vers les alpages.",
+"paysage": "Hameaux, prairies fleuries et belvédères sur le Mont-Blanc.",
+"liste": [
+{
+"nom": "Tour du Mont Lachat",
+"texte": "Courte randonnée sans difficulté, belles vues sur les Aravis et le Mont-Blanc ; lac du Mont Lachat au sommet, avec tables de pique-nique."
+},
+{
+"nom": "Tour de Crest-Voland",
+"texte": "Petite boucle en balcon avec vues sur les Aravis et le Mont Charvin."
+},
+{
+"nom": "Sentier des Arpelières",
+"texte": "Balade à faire en famille."
+}
+]
+}
+}
+}

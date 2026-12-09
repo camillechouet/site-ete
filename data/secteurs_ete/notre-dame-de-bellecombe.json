@@ -1,0 +1,34 @@
+{
+"Notre-Dame-de-Bellecombe": {
+"titre": "Notre-Dame-de-Bellecombe en été : le village au clocher à bulbe, face aux Aravis",
+"intro": "Village du Val d'Arly, Notre-Dame-de-Bellecombe se découvre avec son clocher à bulbe, ses anciennes fermes et de larges vues sur les Aravis et le Mont-Blanc.",
+"villages": [
+{
+"nom": "Notre-Dame-de-Bellecombe",
+"texte": "Village dont l'emblème est l'église et son clocher à bulbe, entouré d'anciennes fermes.",
+"activites": "Sentier du Réguet, tourbière des Saisies, forêt du Fay.",
+"lacs": "Lac des Évettes et lac du Gui, lac du Plan Désert.",
+"vue": "Magnifique vue sur les chaînes du Mont-Blanc, des Fiz et des Aravis depuis Ban Rouge.",
+"cadre": "Village de la vallée de l'Arly, à mi-chemin entre Aravis et Beaufortain."
+}
+],
+"balades": {
+"resume": "Belvédères à 360°, petits lacs et balades en forêt.",
+"paysage": "Forêts, alpages et panoramas sur les Aravis et le Mont-Blanc.",
+"liste": [
+{
+"nom": "Le Treu",
+"texte": "Classique du secteur avec son panorama à 360° entre Aravis et Saisies."
+},
+{
+"nom": "Lac des Évettes et refuge du Petit Tétras",
+"texte": "Sortie au départ du parking de Lachat, avec vues vers le Mont-Blanc."
+},
+{
+"nom": "Lac du Gui et Mont Rond",
+"texte": "Depuis le lac du Plan Désert, accès facile au petit lac du Gui puis au Mont Rond."
+}
+]
+}
+}
+}
