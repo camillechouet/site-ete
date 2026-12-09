@@ -1,0 +1,36 @@
+{
+"Ordino Arcalís": {
+"titre": "Ordino Arcalís en été : lacs de Tristaina, mirador solaire et vallée de Sorteny",
+"intro": "Ordino Arcalís, en Andorre, ouvre l'été sur l'une des excursions de haute montagne les plus célèbres du pays : les lacs de Tristaina. La vallée d'Ordino est réserve de biosphère de l'UNESCO, et le parc naturel de la vallée de Sorteny se trouve juste avant la station.",
+"villages": [
+{
+"nom": "La Coma d'Arcalís",
+"texte": "Secteur de départ des sentiers d'été de la station d'Ordino Arcalís, où se trouve le parking du restaurant La Coma.",
+"pour": "Familles, randonneurs, amateurs de lacs de haute montagne.",
+"activites": "Randonnée vers les lacs de Tristaina, excursions guidées, mirador solaire de Tristaina, découverte de la vallée de Sorteny.",
+"lacs": "Trois lacs sur l'itinéraire de Tristaina : l'Estany Primer, le plus petit et le plus bleu, l'Estany del Mig et l'Estany de Més Amunt, le plus grand, de forme circulaire, dans un cadre glaciaire au pied du pic de Tristaina ; la baignade y est autorisée en été.",
+"commerces": "Restaurant La Coma au départ du sentier ; hôtel et restaurant gastronomique de la station sur le chemin des lacs.",
+"vue": "Le mirador solaire de Tristaina, structure circulaire à environ 2 700 m, offre une vue sur les lacs de Tristaina.",
+"cadre": "Au départ du sentier, la sculpture Arcalís 91 de l'artiste Mauro Staccioli."
+}
+],
+"balades": {
+"resume": "Un itinéraire familial de trois lacs et un belvédère à 2 700 m ; l'itinéraire se fait de préférence de fin juin à fin septembre.",
+"paysage": "Lacs glaciaires, cirque de Tristaina, haute montagne andorrane.",
+"liste": [
+{
+"nom": "Estanys de Tristaina",
+"texte": "L'une des excursions de haute montagne les plus spectaculaires d'Andorre à faire avec des enfants ; elle part du parking du restaurant La Coma et atteint 2 330 m au dernier lac, l'Estany de Més Amunt."
+},
+{
+"nom": "Mirador solaire de Tristaina",
+"texte": "Belvédère à environ 2 700 m, avec vue sur les lacs de Tristaina."
+},
+{
+"nom": "Vallée de Sorteny",
+"texte": "Parc naturel situé avant d'arriver à la station, l'une des zones les plus riches du point de vue biologique en Andorre."
+}
+]
+}
+}
+}

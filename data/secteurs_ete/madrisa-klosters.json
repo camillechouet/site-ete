@@ -1,0 +1,43 @@
+{
+"Madrisa (Klosters)": {
+"titre": "Madrisa (Klosters) en été : Madrisaland, sentier des contrebandiers et Schlappiner Joch",
+"intro": "La Madrisa est la montagne des familles au-dessus de Klosters. L'été, la télécabine à quatre places depuis Klosters Dorf donne accès à des boucles de randonnée, à Madrisaland et à des itinéraires vers St. Antönien et même l'Autriche.",
+"villages": [
+{
+"nom": "Klosters Dorf",
+"texte": "Village de départ de la télécabine de la Madrisa, avec parking gratuit à la station de vallée.",
+"pour": "Familles, randonneurs.",
+"activites": "Télécabine de la Madrisa, départ des randonnées vers la Madrisa et le Schlappiner Joch.",
+"acces": "Télécabine à quatre places depuis Klosters Dorf."
+},
+{
+"nom": "Madrisa",
+"alt": 1887,
+"texte": "Station de montagne de la télécabine, point de départ de nombreuses randonnées en boucle.",
+"pour": "Familles avec enfants.",
+"activites": "Madrisaland (jeux d'eau, bateau), sentier des contrebandiers, parcours de tir à l'arc 3D, trottinettes tout-terrain.",
+"lacs": "Madrisaland, avec un plan d'eau où les enfants jouent et naviguent.",
+"commerces": "Restaurant Madrisa-Hof.",
+"cadre": "Montagne familiale, été comme hiver."
+}
+],
+"balades": {
+"resume": "Des promenades familiales à la Madrisa, un grand classique vers le Schlappiner Joch et un tour de deux jours par l'Autriche.",
+"paysage": "Alpages, cols frontaliers, Prättigau.",
+"liste": [
+{
+"nom": "Schlappiner Joch et Schlappin",
+"texte": "Itinéraire recommandé qui monte jusqu'à la frontière entre la Suisse et l'Autriche, au Schlappiner Joch, puis revient par Schlappin à Klosters Dorf ; l'ancien chemin des muletiers."
+},
+{
+"nom": "Sentier des contrebandiers",
+"texte": "Randonnée sur les traces des contrebandiers, proposée sur la Madrisa."
+},
+{
+"nom": "Madrisa Rundtour",
+"texte": "Tour en deux jours depuis Klosters (1 124 m) : station de la Madrisa (1 887 m), Rätschenjoch (2 602 m), Gafierjoch (2 415 m), Schafberg, puis Gargellen (1 423 m), en Autriche, où l'on passe la nuit."
+}
+]
+}
+}
+}

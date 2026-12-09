@@ -1,0 +1,42 @@
+{
+"Baqueira Beret": {
+"titre": "Baqueira Beret en été : lacs du Clòt der Os, Pla de Beret et sources de la Garonne",
+"intro": "L'été, Baqueira Beret et le Val d'Aran proposent un réseau de sentiers balisés pour la randonnée et le VTT, aménagé par le Conselh Generau d'Aran et la commune de Naut Aran, avec l'appui des remontées de la station.",
+"villages": [
+{
+"nom": "Baqueira",
+"texte": "Station du Val d'Aran, point de départ de sentiers balisés vers les lacs du Clòt der Os et vers Orri.",
+"pour": "Familles, randonneurs, vététistes.",
+"activites": "Randonnée balisée, VTT, randonnées guidées (Refugis d'Aran, Aran-Cominges, Tour de l'Aneto, Ruta deth Taro).",
+"lacs": "Lacs du Clòt der Os.",
+"cadre": "Sentiers conçus pour être accessibles à toute la famille et de faible difficulté, en plus des neuf déjà existants dans le Val d'Aran."
+},
+{
+"nom": "Beret",
+"texte": "Secteur du Pla de Beret, où se trouvent le cirque de Baciver et la source de la Garonne, à la limite entre le Val d'Aran et le Pallars Sobirà.",
+"pour": "Familles, marcheurs.",
+"activites": "Promenades à cheval, promenade jusqu'à Montgarri, un classique de l'été, randonnée vers les lacs de Baciver.",
+"lacs": "Lacs de Baciver, dans le cirque du même nom.",
+"cadre": "Sanctuaire de Montgarri, proche du Pla de Beret : église et refuge, à la limite du Val d'Aran et du Pallars Sobirà."
+}
+],
+"balades": {
+"resume": "Des sentiers faciles autour des lacs, de Beret à Montgarri, avec le Val d'Aran pour décor.",
+"paysage": "Cirque de Baciver, lacs de montagne, source de la Garonne.",
+"liste": [
+{
+"nom": "Lac de Baciver depuis le Pla de Beret",
+"texte": "Itinéraire de difficulté moyenne (environ 5 km, 2 h 05), adapté aux familles, dans le cirque de Baciver où naît la Garonne, cours d'eau principal du Val d'Aran."
+},
+{
+"nom": "Montgarri",
+"texte": "Promenade classique de l'été à partir du Pla de Beret, jusqu'au sanctuaire de Montgarri."
+},
+{
+"nom": "Cercle de Colomèrs",
+"texte": "Dans le Val d'Aran, l'itinéraire des sept lacs de Colomèrs est cité parmi les plus belles randonnées de la vallée."
+}
+]
+}
+}
+}

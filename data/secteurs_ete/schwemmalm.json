@@ -1,0 +1,37 @@
+{
+"Schwemmalm": {
+"titre": "Schwemmalm en été : alpages rustiques et refuges traditionnels du Val d'Ultimo",
+"intro": "La Schwemmalm, au cœur du Val d'Ultimo (Ultental), est l'un des alpages les plus rustiques du Haut-Adige et est réputée pour ses refuges traditionnels. La télécabine depuis Pracupola (Kuppelwies) emmène les randonneurs jusqu'à 2 100 m environ.",
+"villages": [
+{
+"nom": "Schwemmalm",
+"alt": 2100,
+"texte": "Domaine de randonnée familial, au-dessus du village de Pracupola (Kuppelwies), avec des sentiers à travers des alpages et des auberges de montagne traditionnelles.",
+"pour": "Familles, randonneurs, amateurs d'alpages et de cuisine de refuge.",
+"activites": "Randonnée familiale, circuit « In der Grube », parapente et VTT depuis la station de la télécabine.",
+"lacs": "Lac d'aventure de la Schwemmalm (Erlebnisteich) sur le circuit « In der Grube ».",
+"commerces": "Auberges d'alpage : Äußere Schwemmalm et Innere Schwemmalm.",
+"cadre": "Alpage connu pour ses refuges traditionnels, dans le calme du Val d'Ultimo.",
+"acces": "Télécabine depuis la station de vallée de Pracupola (Kuppelwies), au bord du lac de retenue."
+}
+],
+"balades": {
+"resume": "Des circuits faciles entre alpages et refuges, et des itinéraires plus longs jusqu'au Höchster Hütte.",
+"paysage": "Alpages, refuges traditionnels, Val d'Ultimo.",
+"liste": [
+{
+"nom": "Circuit « In der Grube »",
+"texte": "Randonnée familiale en boucle au départ de la station haute de la télécabine, avec un petit lac (Erlebnisteich) en chemin et des étapes possibles aux auberges de l'Äußere et de l'Innere Schwemmalm."
+},
+{
+"nom": "Höchster Hütte (rifugio Canziani)",
+"texte": "Itinéraire qui part de la station haute, par l'Innerschwemm, jusqu'au refuge."
+},
+{
+"nom": "Val d'Ultimo",
+"texte": "À proximité : lac de Felix (Felixer Weiher), Weißbrunnsee et chemin des fermes d'Ulten (Ultner Höfeweg)."
+}
+]
+}
+}
+}

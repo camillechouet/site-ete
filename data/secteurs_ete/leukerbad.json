@@ -1,0 +1,41 @@
+{
+"Leukerbad": {
+"titre": "Leukerbad en été : col de la Gemmi, Daubensee et bains thermaux",
+"intro": "Leukerbad, en Valais, est reliée à Kandersteg, dans l'Oberland bernois, par le col historique de la Gemmi, que les Romains empruntaient déjà. Après la marche, ses eaux thermales chaudes offrent la détente.",
+"villages": [
+{
+"nom": "Leukerbad",
+"texte": "Station thermale du Valais, point de départ de randonnées vers la Gemmi, le Torrenthorn et la Majingalp.",
+"pour": "Randonneurs, familles, amateurs de bains thermaux.",
+"activites": "Randonnée au col de la Gemmi, ascension du Torrenthorn, passerelle des sources thermales, sentier glaciaire et cabane de Lämmeren.",
+"lacs": "Daubensee, sur le col de la Gemmi ; Majingsee, sur l'un des itinéraires de la passerelle des sources thermales.",
+"commerces": "Bains thermaux de Leukerbad (Leukerbad Therme, Alpentherme) ; restaurants Weidstübli et Buljes à l'arrivée de la passerelle.",
+"vue": "Panorama unique le long du col de la Gemmi.",
+"cadre": "Passerelle des sources thermales : une vraie fraîcheur en été, avec trois options à l'arrivée : point de vue de la cascade, Majingsee, restaurants.",
+"acces": "Téléphérique Gemmibahn de Leukerbad jusqu'au col de la Gemmi (environ 2 340 m)."
+}
+],
+"balades": {
+"resume": "Des classiques du col de la Gemmi aux pâturages du Torrenthorn, avec les bains thermaux pour terminer.",
+"paysage": "Falaises de la Gemmi, Daubensee, alpages de Torrent.",
+"liste": [
+{
+"nom": "Col de la Gemmi vers Kandersteg",
+"texte": "Passage historique entre le Valais et l'Oberland bernois : après la montée depuis Leukerbad entre les imposantes tours rocheuses de la Gemmi, un sentier plutôt descendant et agréable mène à Kandersteg."
+},
+{
+"nom": "Sunnbüel – Gemmipass",
+"texte": "Itinéraire de 9 km (environ 3 h, 412 m de montée, difficulté moyenne) avec vue sur le Daubensee, qui peut se faire dans les deux sens."
+},
+{
+"nom": "Ascension du Torrenthorn",
+"texte": "Départ de la Rinderhütte, station de montagne à 2 312 m, à travers les pâturages alpins de Torrent où vaches, moutons et chèvres paissent en été."
+},
+{
+"nom": "Sentier glaciaire et cabane de Lämmeren",
+"texte": "Itinéraire au départ du Gemmipass, qui revient au col par le côté gauche de la vallée de Lämmeren."
+}
+]
+}
+}
+}

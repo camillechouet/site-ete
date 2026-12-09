@@ -1,0 +1,41 @@
+{
+"Andermatt": {
+"titre": "Andermatt en été : cols alpins, chemin des Quatre Sources et lacs d'altitude",
+"intro": "Andermatt, au carrefour du Matterhorn Gotthard Railway, séduit par sa diversité : en été, ses huit cols alpins, les gorges de la Schöllenen et le chemin des Quatre Sources attirent les randonneurs.",
+"villages": [
+{
+"nom": "Andermatt",
+"texte": "Village de la haute vallée d'Urseren, très bien desservi par le train, avec le quartier de la Reuss.",
+"pour": "Randonneurs, amateurs de cols, familles.",
+"activites": "Randonnée entre Andermatt et l'Oberalppass, boucles du Gütsch, Pazolastock, Gemsstock, Gigenstafel.",
+"lacs": "Oberalpsee, sur la montée vers l'Oberalppass ; Lutersee, sur l'itinéraire d'altitude Gütsch – Schneehüenerstock ; Sellasee, près du col du Gothard.",
+"commerces": "Piazza Gottardo dans le quartier de la Reuss, avec sa boutique Victorinox et ses restaurants.",
+"vue": "Bancs et belle vue sur la vallée au Gigenstafel, au-dessus d'Andermatt.",
+"cadre": "Les gorges de la Schöllenen et huit cols alpins dans la région.",
+"acces": "Gare d'Andermatt, point de correspondance du Matterhorn Gotthard Railway."
+}
+],
+"balades": {
+"resume": "Des boucles familiales au départ du Gütsch aux grandes randonnées vers les cols et les sommets.",
+"paysage": "Pâturages, lacs d'altitude, cols alpins.",
+"liste": [
+{
+"nom": "Andermatt – Oberalppass",
+"texte": "Itinéraire de 8,1 km (environ 2 h 50, 607 m de montée, difficulté moyenne) par Nätschen et le lac d'Oberalp ; retour possible en train depuis le col."
+},
+{
+"nom": "Pazolastock",
+"texte": "Boucle de 11,8 km (environ 4 h 30, 700 m de montée) de l'Oberalppass au Pazolastock, avec descente sur Andermatt."
+},
+{
+"nom": "Gütsch – Schneehüenerstock",
+"texte": "Randonnée d'altitude panoramique le long du Lutersee et à travers le paysage alpin au-dessus de l'Oberalp ; accessible aux randonneurs amateurs et aux familles."
+},
+{
+"nom": "Gigenstafel et forêt Sainte-Anne",
+"texte": "Chemin avec belles vues, qui va du Gigenstafel à la forêt protégée de Sainte-Anne et rejoint Hospental."
+}
+]
+}
+}
+}

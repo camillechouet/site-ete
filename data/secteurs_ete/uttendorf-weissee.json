@@ -1,0 +1,49 @@
+{
+"Uttendorf – Weissee": {
+"titre": "Uttendorf – Weissee en été : Weißsee Gletscherwelt, Stubachtal et parc national des Hohe Tauern",
+"intro": "Uttendorf, commune du parc national des Hohe Tauern, est le point de départ du Stubachtal, l'une des plus belles vallées du parc, jusqu'à l'Enzingerboden (1 480 m) où la télécabine monte à la Weißsee Gletscherwelt, un paradis alpin de lacs, de glaciers et de sommets de trois mille mètres.",
+"villages": [
+{
+"nom": "Uttendorf",
+"alt": 804,
+"texte": "Village du Pinzgau, à l'entrée du Stubachtal, avec un lac de baignade d'aventure, un sentier des papillons, un sentier santé et un village celte reconstitué.",
+"pour": "Familles, randonneurs, amateurs de nature.",
+"activites": "Randonnée dans le Stubachtal, sentiers thématiques, village celte reconstitué.",
+"cadre": "Stubachtal : vallée de 17 km, avec 18 lacs, 25 glaciers et 25 alpages."
+},
+{
+"nom": "Weißsee Gletscherwelt",
+"texte": "Secteur de haute montagne, que l'on rejoint de l'Enzingerboden (1 480 m) en télécabine, au cœur du parc national des Hohe Tauern.",
+"pour": "Randonneurs, familles, amateurs de lacs et de glaciers.",
+"activites": "Randonnée de lac en lac, sentiers glaciaires, Glocknerrunde.",
+"lacs": "Weißsee, sur les rives duquel se trouve le Berghotel Rudolfshütte.",
+"commerces": "Berghotel Rudolfshütte au bord du Weißsee.",
+"vue": "Vue sur les glaciers et sur des sommets de plus de 3 000 m.",
+"cadre": "En été, on y fuit la chaleur de la vallée.",
+"acces": "Route panoramique du Stubachtal (17 km), sans péage, d'Uttendorf à l'Enzingerboden, avec parking gratuit à la station de vallée de la télécabine."
+}
+],
+"balades": {
+"resume": "Des sentiers glaciaires autour de la Rudolfshütte et une forêt d'aroles remarquable dans le fond du Stubachtal.",
+"paysage": "Lacs d'altitude, glaciers, sommets des Hohe Tauern.",
+"liste": [
+{
+"nom": "Sentier glaciaire du Sonnblickkees",
+"texte": "Sentier de 4 km (environ 1 h 30, 250 m de dénivelé), au départ et à l'arrivée de la Rudolfshütte, à 2 311 m."
+},
+{
+"nom": "Sentier glaciaire de l'Ödenwinkelkees",
+"texte": "Boucle de 6 km (environ 3 h) au départ de la Rudolfshütte."
+},
+{
+"nom": "Wiegenwald der Zirben",
+"texte": "Randonnée « à la portée de tous », selon un ranger du parc, dans le Stubachtal, à travers une forêt de très vieux aroles."
+},
+{
+"nom": "Glocknerrunde, étape 2",
+"texte": "De la Rudolfshütte à la Sudetendeutsche Hütte, au départ du Weißsee."
+}
+]
+}
+}
+}

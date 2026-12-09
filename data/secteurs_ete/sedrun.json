@@ -1,0 +1,36 @@
+{
+"Sedrun": {
+"titre": "Sedrun en été : Tomasee, source du Rhin et col de l'Oberalp",
+"intro": "Sedrun donne accès, par le col de l'Oberalp, au Tomasee, source du Rhin antérieur, niché dans une cuvette au pied du Piz Badus.",
+"villages": [
+{
+"nom": "Sedrun",
+"texte": "Village de la Surselva, d'où l'on gagne le col de l'Oberalp en voiture, point de départ des sentiers vers le Tomasee.",
+"pour": "Randonneurs, amateurs de sources et de lacs d'altitude.",
+"activites": "Randonnée vers le Tomasee et la source du Rhin, courte promenade du col de l'Oberalp à Tschamut, chemin des Quatre Sources.",
+"lacs": "Tomasee (Lai da Tuma), lac à 2 344 m situé dans une réserve naturelle ; le Rhin commence ici son parcours de 1 230 km jusqu'à la mer du Nord.",
+"vue": "Depuis le lac, vue sur le décor de montagne du Piz Badus.",
+"cadre": "Les rhododendrons et la tulipe turque fleurissent au bord du chemin en juillet.",
+"acces": "Voiture depuis Sedrun ou Andermatt jusqu'au col de l'Oberalp, parking gratuit au col ; train jusqu'au col depuis Andermatt ou Disentis."
+}
+],
+"balades": {
+"resume": "Du Tomasee au col de l'Oberalp, des sentiers vers la source du Rhin, avec une flore alpine variée.",
+"paysage": "Maighelstal, alpages fleuris, cuvette glaciaire du Tomasee.",
+"liste": [
+{
+"nom": "Tomasee depuis le col de l'Oberalp",
+"texte": "Environ 2 h depuis le col (aller simple), sans possibilité de restauration au lac ; non adapté aux poussettes ni aux vélos. Le chemin balisé blanc-rouge est de niveau T2."
+},
+{
+"nom": "Boucle du Tomasee par la Maighelshütte",
+"texte": "Itinéraire qui passe par Tschamut, les alpages du Maighelstal avec leur flore alpine, la Maighelshütte, puis un sentier de montagne étroit jusqu'à la source du Rhin."
+},
+{
+"nom": "Col de l'Oberalp – Tschamut",
+"texte": "Courte randonnée facile de 3,6 km (environ 1 h 30) qui part du phare de l'ancien feu inférieur de Hoek van Holland, à l'embouchure du Rhin."
+}
+]
+}
+}
+}
