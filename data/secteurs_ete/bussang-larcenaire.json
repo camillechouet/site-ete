@@ -1,0 +1,46 @@
+{
+"Bussang-Larcenaire": {
+"titre": "Bussang l'été : source de la Moselle, rando ferrata et sommet du Drumont",
+"intro": "Bussang, aux portes de la Haute-Moselle, est le point de départ de randonnées vers la source de la Moselle, le Drumont et le Rouge Gazon. Le col de Bussang marque la limite entre les Vosges et le Haut-Rhin, au pied d'un massif de forêts et de chaumes.",
+"villages": [
+{
+"nom": "Bussang et la source de la Moselle",
+"texte": "Village de montagne au pied de la route des Sources, qui mène à la source de la Moselle, d'où partent de nombreux sentiers. Le Théâtre du Peuple et les premières hauteurs au-dessus du village offrent des balades de mise en jambe.",
+"pour": "Randonneurs, amateurs de via ferrata et familles.",
+"activites": "Rando ferrata de la source de la Moselle, randonnées vers le Drumont, le Rouge Gazon et la Tête du Lait, parapente depuis le Drumont.",
+"cadre": "Vallée de la Moselle, forêts vosgiennes et anciennes frontières entre France et Allemagne."
+},
+{
+"nom": "Le Drumont",
+"texte": "Sommet de la Haute-Moselle accessible depuis la source de la Moselle ou depuis Bussang, avec un site de décollage de parapente et une ferme-auberge qui permet de se restaurer et possède quelques chambres.",
+"vue": "Superbe point de vue au sommet, avec la vallée de la Moselle à vos pieds ; depuis la crête, vues sur les hauteurs vosgiennes."
+}
+],
+"balades": {
+"resume": "Des boucles autour du Drumont et de la source de la Moselle, avec des passages en sous-bois agréables en été et des vues dégagées aux sommets.",
+"paysage": "Forêts, clairières de crête, chaumes et vallée de la Moselle.",
+"liste": [
+{
+"nom": "Rando ferrata de la source de la Moselle",
+"texte": "Parcours qui mêle randonnée et escalade le long d'un câble fixe, facilité par des barres et des passerelles."
+},
+{
+"nom": "Le Drumont depuis la source de la Moselle",
+"texte": "Montée par le sentier des Russiers, passage par le chalet du Plain du Repos, retour par la ferme-auberge du Gustiberg."
+},
+{
+"nom": "Sommet et site de décollage de parapente du Drumont",
+"texte": "Petite randonnée sans prétention au départ de la route du Drumont, pour profiter d'un superbe point de vue et du site de décollage des parapentes."
+},
+{
+"nom": "Le Rouge Gazon par le Sapin Saint-Antoine",
+"texte": "Randonnée à parcours escarpé, principalement en sous-bois, agréable même en été, qui débouche sur la vaste clairière de la Tête de Rouge Gazon."
+},
+{
+"nom": "La Tête du Lait et la Roche du Frey",
+"texte": "Randonnée assez facile en forêt, avec une pause à la Roche du Frey d'où l'on admire les chaumes de Saint-Maurice."
+}
+]
+}
+}
+}

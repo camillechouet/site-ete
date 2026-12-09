@@ -1,0 +1,51 @@
+{
+"Breuil-Cervinia": {
+"titre": "Breuil-Cervinia l'été : le Cervin en face, lacs d'altitude et glacier du Plateau Rosa",
+"intro": "Breuil-Cervinia est une station moderne au pied du Cervin (Monte Cervino), fréquentée l'été comme l'hiver. Ses remontées mécaniques ouvertes aux randonneurs mènent aux lacs d'altitude et jusqu'au glacier du Plateau Rosa, avec des panoramas sur le Cervin et les Grandes Murailles.",
+"villages": [
+{
+"nom": "Breuil-Cervinia",
+"alt": 2014,
+"texte": "Hameau de Valtournenche installé dans la cuvette du Breuil, immense pâturage au pied du Cervin. En dialecte valdôtain, « breuil » signifie « terre de beaucoup d'eaux », en référence aux lacs et torrents de la zone.",
+"pour": "Les amateurs de Cervin, de lacs d'altitude et de grands panoramas.",
+"activites": "Randonnées vers les lacs, ascension en téléphérique jusqu'au Plateau Rosa, VTT de descente, location d'e-bikes et sorties avec guides de haute montagne.",
+"lacs": "Lago Blu, d'origine glaciaire, où se reflète le Cervin ; lac du Goillet, retenue artificielle avec vue sur le Cervin et les Grandes Murailles ; lacs Cime Bianche.",
+"commerces": "Le centre est idéal pour flâner, faire du shopping et partir en randonnée.",
+"vue": "La chapelle du BTG Monte Cervino, à 35 minutes de marche, offre un panorama sur Breuil-Cervinia et toute la vallée ; le Plateau Rosa, atteint en téléphérique, donne sur le Cervin depuis le glacier.",
+"cadre": "Station au pied du Cervin, la « pyramide parfaite », avec pâturages, lacs et glaciers."
+},
+{
+"nom": "Plan Maison et Cime Bianche Laghi",
+"texte": "Deux étapes de la remontée mécanique d'été : Breuil-Cervinia–Plan Maison, puis Plan Maison–Cime Bianche Laghi, avant le téléphérique du Plateau Rosa. À chaque gare, on peut s'arrêter pour une pause.",
+"activites": "Sentier panoramique balisé de Plan Maison aux lacs Cime Bianche (environ 6 km, 2 h 30) ; sentiers vers le refuge Teodulo ; VTT depuis Plan Maison et Cime Bianche.",
+"vue": "Sentier très panoramique qui rejoint les lacs Cime Bianche, au départ du téléphérique du Plateau Rosa."
+}
+],
+"balades": {
+"resume": "Des promenades faciles autour de la station, des sentiers vers les lacs d'altitude et une montée en téléphérique jusqu'au glacier du Plateau Rosa.",
+"paysage": "Cervin, Grandes Murailles, lacs d'altitude, pâturages et glaciers.",
+"liste": [
+{
+"nom": "Lac du Goillet",
+"texte": "Retenue artificielle d'environ 12 millions de m³, dominée par une digue de 48,60 m de haut et 368 m de long, avec le Cervin d'un côté et les Grandes Murailles de l'autre ; on y croise marmottes et bouquetins. Sentier court depuis Plan Maison, classé E (randonnée)."
+},
+{
+"nom": "Lago Blu",
+"texte": "Lac d'origine glaciaire dans lequel se reflète le Cervin, accessible à pied par des sentiers bien balisés depuis Breuil-Cervinia."
+},
+{
+"nom": "Plan Maison – Cime Bianche Laghi",
+"texte": "Sentier balisé, très panoramique (environ 6 km, 351 m de dénivelé), qui rejoint les lacs Cime Bianche."
+},
+{
+"nom": "Le Plateau Rosa",
+"texte": "Glacier permanent où l'on peut skier même l'été ; les grandes baies du téléphérique offrent un panorama spectaculaire, et un musée y raconte la construction des remontées."
+},
+{
+"nom": "Plan Maison – refuge Teodulo",
+"texte": "Itinéraire plus exigeant (770 m de dénivelé, classé EE) vers le refuge Teodulo."
+}
+]
+}
+}
+}

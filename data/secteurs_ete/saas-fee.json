@@ -1,0 +1,45 @@
+{
+"Saas-Fee": {
+"titre": "Saas-Fee l'été : village sans voitures, couronne de 4 000 m et sentiers du Hannig",
+"intro": "Saas-Fee est un village sans voitures entouré de 4 000 m, dans la vallée de Saas. L'été, prairies, mélèzes et marmottes accompagnent des sentiers panoramiques accessibles par les remontées mécaniques, du Hannig au Mittelallalin.",
+"villages": [
+{
+"nom": "Saas-Fee",
+"texte": "Village de montagne piéton, point de départ de nombreux itinéraires vers les alpages, les lacs et les belvédères. Les remontées mécaniques facilitent l'accès à la haute montagne.",
+"pour": "Les randonneurs, les familles et les amateurs de panoramas sur les 4 000 m.",
+"activites": "Randonnées au Hannig, parcours panoramiques, VTT à Hannig et Kreuzboden, mountain carts à Hannig, via ferrata, trail running.",
+"lacs": "Lacs de montagne près des sentiers ; près de Saas-Almagell, un lac de montagne avec places de grillades et coins de repos.",
+"vue": "Depuis Hannig, vues sur Saas-Fee et sur les sommets de plus de 4 000 m ; le café Alpenblick ouvre sur l'Allalinhorn, l'Almagellerhorn, le Plattenhorn, le Weissmies et le Lagginhorn.",
+"cadre": "Village sans voitures, prairies et forêts de mélèzes sous un panorama de glaciers.",
+"acces": "Le Panorama Bridge et le Suonenweg ramènent au village par une boucle accessible."
+},
+{
+"nom": "Hannig",
+"texte": "Alpage ensoleillé au-dessus de Saas-Fee, accessible par téléphérique ou à pied (environ une heure de plus avec 500 m de montée), avec restaurant d'altitude et mountain carts qui redescendent sur 5 km par un large chemin.",
+"vue": "Vue sur la chaîne du Mischabel et la balançoire du glacier, un point de vue au-dessus de la station."
+}
+],
+"balades": {
+"resume": "De la promenade panoramique à la randonnée sportive, avec des itinéraires pour tous les niveaux, la plupart reliés par les remontées mécaniques.",
+"paysage": "Alpages, forêts de mélèzes, moraine du glacier de Fee et couronne de 4 000 m.",
+"liste": [
+{
+"nom": "Le Gemsweg (sentier des chamois)",
+"texte": "Depuis Hannig, environ 2 h 30 sur les pentes au-dessus de l'ancienne moraine du glacier de Fee, vers le restaurant Gletschergrotte."
+},
+{
+"nom": "Le sentier des bouquetins (Steinwildpfad)",
+"texte": "Parcours circulaire qui peut démarrer avec la télécabine du Hannig, ou à pied depuis le village (plus d'une heure et 500 m de montée en plus)."
+},
+{
+"nom": "Hannig – Sengflue",
+"texte": "Boucle exigeante avec un panorama exceptionnel, très appréciée des randonneurs."
+},
+{
+"nom": "Mittelallalin",
+"texte": "Excursion haute-alpine considérée comme l'une des expériences les plus impressionnantes de la vallée de Saas."
+}
+]
+}
+}
+}

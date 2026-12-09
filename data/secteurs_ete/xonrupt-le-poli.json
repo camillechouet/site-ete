@@ -1,0 +1,43 @@
+{
+"Xonrupt-Le Poli": {
+"titre": "Xonrupt-Longemer et Le Poli l'été : lacs, cascades et belvédères de la vallée des lacs",
+"intro": "Xonrupt-Longemer est au cœur de la vallée des lacs, entre Gérardmer et le Hohneck. Les lacs de Longemer et de Retournemer, les cascades de la Vologne et les rochers panoramiques y offrent des balades courtes comme des boucles plus longues.",
+"villages": [
+{
+"nom": "Xonrupt-Longemer et le lac de Longemer",
+"texte": "Village au bord du lac de Longemer, lac d'origine glaciaire de la vallée de la Vologne, point de départ de nombreuses randonnées vers les lacs, les cascades et les crêtes.",
+"pour": "Les promeneurs, les familles et les randonneurs qui aiment l'eau et la forêt.",
+"activites": "Tour et balades autour du lac de Longemer, randonnées vers le lac de Retournemer, les cascades et le lac de Lispach.",
+"lacs": "Le lac de Longemer, le lac de Retournemer (petit lac sauvage préservé au creux de la vallée de la Vologne) et, un peu plus loin, le lac de Lispach.",
+"vue": "La Roche des Vieux Chevaux, belvédère naturel, domine le lac de Xonrupt-Longemer ; la Roche Boulard ouvre une vue sur la vallée de Longemer, et Belle Roche offre un panorama sur le lac de Retournemer.",
+"cadre": "Vallée glaciaire, forêts et lacs au pied du Hohneck, entre Xonrupt-Longemer et Gérardmer."
+},
+{
+"nom": "Le Poli",
+"texte": "Lieu-dit des hauteurs de Gérardmer, étape du GR533 qui fait le tour de la ville à partir du Saut des Cuves, par la Tête de Grouvelin et la Roche des Bioquets."
+}
+],
+"balades": {
+"resume": "Des promenades ombragées autour des lacs et des cascades, et des boucles plus longues vers les rochers panoramiques et les crêtes.",
+"paysage": "Lacs glaciaires, torrent de la Vologne, forêts et belvédères rocheux.",
+"liste": [
+{
+"nom": "Cascades et lac de Retournemer",
+"texte": "Balade facile depuis le lac de Longemer vers la cascade de Retournemer, jolie chute d'une dizaine de mètres sur la Vologne en aval du lac, puis la cascade Charlemagne. Seul le tour du lac est autorisé, le site étant en propriété privée."
+},
+{
+"nom": "Le tour du lac de Retournemer",
+"texte": "Un sentier ombragé d'environ 2 km ceinture le plan d'eau, avec la possibilité de rejoindre la cascade Charlemagne ou le lac de Longemer."
+},
+{
+"nom": "Roche des Vieux Chevaux",
+"texte": "Montée vers un belvédère naturel qui domine le lac de Xonrupt-Longemer, avec un dénivelé qui demande un peu d'entraînement."
+},
+{
+"nom": "Du lac de Longemer au lac de Lispach",
+"texte": "Petite randonnée en forêt qui relie les deux lacs."
+}
+]
+}
+}
+}

@@ -1,0 +1,47 @@
+{
+"Glacier du Pitztal": {
+"titre": "Le glacier du Pitztal l'été : le plus haut belvédère d'Autriche et le Rifflsee",
+"intro": "Le glacier du Pitztal, surnommé le toit du Tyrol, abrite à 3 440 m le Café 3440, le plus haut point de vue d'Autriche, face à la Wildspitze. Au Rifflsee, à 2 232 m, un tour de lac et des panoramas complètent l'été en montagne.",
+"villages": [
+{
+"nom": "Le glacier du Pitztal et le Café 3440",
+"alt": 3440,
+"texte": "Haut lieu d'été accessible par la remontée mécanique, avec le Café 3440, plus haut café et pâtisserie d'Autriche, une plateforme panoramique tournée vers la Wildspitze, la chapelle de la Lumière blanche et un « cinéma du glacier ».",
+"pour": "Les amateurs de haute montagne et de panoramas, avec des sorties adaptées aux familles.",
+"activites": "Montée en téléphérique, plateforme d'observation, randonnée glaciaire vers la Braunschweiger Hütte (environ 5 h), ascensions guidées de la Wildspitze.",
+"vue": "Par temps clair, on distingue les sommets de quatre pays : Allemagne, Italie, Autriche et Suisse ; le Café 3440 offre la meilleure vue sur la Wildspitze.",
+"cadre": "Paysage façonné par les glaciers, au cœur de la région Dach Tirol."
+},
+{
+"nom": "Le Rifflsee",
+"alt": 2232,
+"texte": "Lac de montagne à 2 232 m, présenté comme un lieu de ressourcement, avec un tour de lac d'environ 3 km, la plus haute balade en radeau d'Europe et le restaurant Sunna Alm, avec vue.",
+"lacs": "Le Rifflsee, à 2 232 m, avec tour de lac balisé et panoramas sur la crête voisine, dont le Seekogel.",
+"vue": "Le tour du Rifflsee offre de superbes vues sur le panorama, avec notamment le Seekogel.",
+"commerces": "Restaurant Sunna Alm, avec vue, à environ 2 300 m."
+}
+],
+"balades": {
+"resume": "Un tour de lac accessible au Rifflsee, des belvédères au glacier et des classiques de haute montagne pour les alpinistes.",
+"paysage": "Glaciers, lac d'altitude, crêtes et sommets de plus de 3 000 m.",
+"liste": [
+{
+"nom": "Le tour du Rifflsee",
+"texte": "Sentier d'environ 3 km autour du lac, avec de belles vues sur le panorama alentour."
+},
+{
+"nom": "Gletschersteig 3440",
+"texte": "Sentier d'observation sur le glacier, relié à la plateforme panoramique du Café 3440."
+},
+{
+"nom": "Randonnée glaciaire vers la Braunschweiger Hütte",
+"texte": "Sortie d'environ 5 h à travers la glace éternelle, conseillée avec des informations de l'office de tourisme."
+},
+{
+"nom": "Les classiques du Pitztal",
+"texte": "Wildspitze (environ 3 770 m), Petersenspitze (3 484 m) et Linker Fernerkogl (3 277 m) pour les alpinistes expérimentés."
+}
+]
+}
+}
+}

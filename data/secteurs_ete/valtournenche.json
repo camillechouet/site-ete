@@ -1,0 +1,44 @@
+{
+"Valtournenche": {
+"titre": "Valtournenche l'été : la vallée du Cervin, ses lacs et ses villages d'alpage",
+"intro": "Valtournenche est l'une des plus belles vallées latérales du Val d'Aoste, ponctuée de lacs et de torrents et dominée par le Cervin. Randonnées pour tous les niveaux, villages sans voitures et lacs d'altitude s'y découvrent à pied.",
+"villages": [
+{
+"nom": "Valtournenche, le chef-lieu",
+"alt": 1524,
+"texte": "Le chef-lieu, à 1 524 m, offre un lac de Maën en contrebas de la place, lieu de détente en été comme en hiver, un centre sportif polyvalent et des aires de pique-nique avec jeux, à Champlève et à Maën.",
+"pour": "Les familles et les randonneurs qui préfèrent un village à taille humaine.",
+"activites": "Randonnées vers Cheneil, les lacs de Cignana et de Lod, les alpages ; télécabine ouverte l'été pour les randonneurs.",
+"lacs": "Lac de Maën, lac de Cignana, lac du Piano Superiore, lac de Lod.",
+"cadre": "Vallée du Cervin, boisée de mélèzes, avec rhododendrons et alpages."
+},
+{
+"nom": "Cheneil",
+"texte": "Charmant village d'alpage sans voitures, atteint en environ deux heures de montée à pied depuis la place de Valtournenche, au milieu de forêts épaisses, de rhododendrons et de pâturages.",
+"vue": "Vue splendide sur le Cervin depuis le village."
+}
+],
+"balades": {
+"resume": "Des randonnées vers les lacs et les alpages, avec le Cervin en toile de fond et de nombreux sentiers balisés.",
+"paysage": "Cervin, lacs d'altitude, forêts de mélèzes, rhododendrons et pâturages.",
+"liste": [
+{
+"nom": "Cheneil depuis Valtournenche",
+"texte": "Montée d'environ deux heures dans les bois et les rhododendrons jusqu'au village sans voitures, avec une vue superbe sur le Cervin."
+},
+{
+"nom": "Lac de Cignana et lac du Piano Superiore",
+"texte": "Randonnée dans la Valtournenche plus discrète, au départ de Valmartin : le Cervin accompagne souvent le sentier qui monte vers lacs et alpages ; le Gran Tournalin et les Cime Bianche dominent le paysage."
+},
+{
+"nom": "Lac de Lod et Cheneil",
+"texte": "Excursion à la journée par la Grande Balconata del Cervino jusqu'au village de Cheneil, d'où l'on redescend vers Valtournenche."
+},
+{
+"nom": "Lac du Goillet",
+"texte": "Lac artificiel au-dessus de Breuil-Cervinia, avec une vue sur le Cervin et les Grandes Murailles, accessible par un court sentier depuis Plan Maison."
+}
+]
+}
+}
+}

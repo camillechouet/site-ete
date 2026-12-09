@@ -1,0 +1,44 @@
+{
+"Zermatt": {
+"titre": "Zermatt l'été : le Cervin, les lacs et les belvédères du Gornergrat",
+"intro": "Zermatt est un village sans voitures dominé par le Cervin. L'été, ses remontées mécaniques donnent accès à des sentiers aux lacs miroirs, aux belvédères du Gornergrat et à l'un des plus beaux réseaux de randonnée des Alpes.",
+"villages": [
+{
+"nom": "Zermatt",
+"texte": "Village de montagne sans voitures, où les transports publics sont efficaces et mènent aux départs de sentiers. Les mois de juin à septembre sont idéaux pour la randonnée et les lacs d'altitude.",
+"pour": "Randonneurs de tous niveaux, familles, photographes du Cervin.",
+"activites": "Randonnées vers les lacs, balades au Gornergrat, VTT, découverte des glaciers.",
+"lacs": "Stellisee, Grindjisee, Grünsee, Moosjisee et Leisee sur le sentier des cinq lacs ; Riffelsee et Schwarzsee ; le Cervin se reflète dans plusieurs d'entre eux.",
+"vue": "Les belvédères du Gornergrat et du Klein Matterhorn sont accessibles toute l'année ; sur le chemin du Gornergrat à Riffelberg, le Cervin est en face à chaque pas.",
+"cadre": "Village au pied du Cervin, entouré de glaciers, de mélèzes et de lacs d'altitude."
+},
+{
+"nom": "Sunnegga, Blauherd et Riffelalp",
+"texte": "Trois étapes de montagne reliées par remontées mécaniques : Sunnegga et Blauherd pour le départ du sentier des cinq lacs, Riffelalp pour des balades vers le Riffelsee et le Gornergrat.",
+"activites": "Sentier des cinq lacs depuis Blauherd, randonnée des quatre lacs de Sunnegga à Riffelalp."
+}
+],
+"balades": {
+"resume": "Une des destinations de randonnée les plus célèbres des Alpes, avec des itinéraires accessibles qui gardent presque toujours le Cervin en vue.",
+"paysage": "Cervin, glaciers, lacs miroirs et alpages.",
+"liste": [
+{
+"nom": "Le sentier des cinq lacs (5-Seenweg)",
+"texte": "Itinéraire d'environ 10 km qui passe par cinq lacs, dont trois reflètent le Cervin. Départ de Blauherd, accessible par funiculaire jusqu'à Sunnegga puis télécabine ; saison de juin à septembre."
+},
+{
+"nom": "Du Gornergrat au Riffelsee",
+"texte": "Descente facile d'environ 2 km vers le Riffelsee où se reflète le Cervin, puis possibilité de poursuivre vers Riffelberg et Riffelalp."
+},
+{
+"nom": "Les quatre lacs de Sunnegga à Riffelalp",
+"texte": "Randonnée de difficulté moyenne d'environ 10 km et 3 h 30, entre lacs de montagne et pinèdes."
+},
+{
+"nom": "Le Gornergrat",
+"texte": "Belvédère accessible par le chemin de fer du Gornergrat, avec vue sur le Cervin, le glacier du Gorner et les 4 000 m alentour."
+}
+]
+}
+}
+}
