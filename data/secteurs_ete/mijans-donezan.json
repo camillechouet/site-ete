@@ -1,0 +1,34 @@
+{
+"Mijanès-Donezan": {
+"titre": "Mijanès-Donezan en été : étangs et forêts du petit Québec ariégeois",
+"intro": "Au cœur du Donezan, Mijanès est une enclave sauvage souvent comparée à un petit Canada pyrénéen, avec ses étangs et ses grandes forêts.",
+"villages": [
+{
+"nom": "Mijanès",
+"texte": "Village du Donezan ariégeois, qui doit son surnom de « petit Québec de l'Ariège » à ses forêts et étangs.",
+"activites": "Randonnées vers les étangs de Balbonne, de Rabassoles et du Laurenti, col de l'Egue.",
+"lacs": "Étang de Balbonne, étangs de Rabassoles au pied du pic du Tarbésou, étang du Laurenti.",
+"vue": "Le col de Pailhères offre une vue sur le Donezan et la chaîne des Pyrénées.",
+"cadre": "Site Natura 2000 Quérigut-Orlu : grandes forêts domaniales et chevaux en liberté."
+}
+],
+"balades": {
+"resume": "Des étangs sauvages et peu fréquentés, dans de grands espaces de forêts.",
+"paysage": "Forêts domaniales du Donezan, étangs, marmottes et isards.",
+"liste": [
+{
+"nom": "Étang de Balbonne",
+"texte": "Randonnée peu fréquentée, au milieu des pins et des chevaux en liberté."
+},
+{
+"nom": "Étangs de Rabassoles",
+"texte": "Haut lieu de randonnée au pied du pic du Tarbésou."
+},
+{
+"nom": "Étang du Laurenti",
+"texte": "L'un des plus beaux lacs de l'Ariège selon Visorando, représentatif du Donezan."
+}
+]
+}
+}
+}

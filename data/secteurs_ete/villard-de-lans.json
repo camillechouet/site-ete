@@ -1,0 +1,38 @@
+{
+"Villard-de-Lans": {
+"titre": "Villard-de-Lans en été : balcons du Vercors et grands espaces",
+"intro": "Station-village du Vercors, Villard-de-Lans propose balcons panoramiques, gorges et plateaux, avec une télécabine d'été pour prendre rapidement de la hauteur.",
+"villages": [
+{
+"nom": "Villard-de-Lans village",
+"texte": "Station-village hiver et été, la plus proche de Lyon d'après l'office de tourisme.",
+"activites": "Sentier du vertige et balcon sur la Bourne, boucle de Roybon et de la cascade de la Fauge, petit tour des Geymonds.",
+"vue": "Panoramas sur la chaîne est du Vercors nord depuis les balcons."
+},
+{
+"nom": "Côte 2000",
+"texte": "Secteur d'altitude accessible par la télécabine d'été, en juin et septembre le week-end, tous les jours en plein été.",
+"activites": "Lac de la Moucherolle, Pas de l'Œille, col des Deux Sœurs.",
+"lacs": "Lac de la Moucherolle, au départ de la télécabine."
+}
+],
+"balades": {
+"resume": "Balcons, gorges, cascades et plateaux à parcourir sans grand dénivelé ou en crête.",
+"paysage": "Falaises, plateaux et crêtes du Vercors, face à la chaîne est.",
+"liste": [
+{
+"nom": "Balcons est du Vercors",
+"texte": "Boucle sur deux jours autour de Villard-de-Lans, avec panoramas sur la chaîne est."
+},
+{
+"nom": "Cascade de la Fauge",
+"texte": "Boucle de Roybon et de la cascade de la Fauge depuis Villard-de-Lans."
+},
+{
+"nom": "Sentier du vertige et balcon sur la Bourne",
+"texte": "Itinéraire en balcon au-dessus des gorges de la Bourne."
+}
+]
+}
+}
+}

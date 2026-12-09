@@ -1,0 +1,34 @@
+{
+"Chabanon": {
+"titre": "Chabanon en été : forêt de sapins et crêtes face aux Écrins",
+"intro": "Station-village au-dessus de Selonnet, Chabanon propose une immense forêt de sapins, des crêtes panoramiques et un cadre naturel varié, labellisé Station Verte.",
+"villages": [
+{
+"nom": "Chabanon",
+"alt": 1612,
+"texte": "Station-village de la vallée de la Blanche, au-dessus du village de Selonnet.",
+"activites": "Forêt de Valentin, sentier artistique « L'Art en Pistes », montée à pied depuis Selonnet, parapente.",
+"vue": "Panorama au sommet de Tête Grosse, point haut de la commune.",
+"cadre": "Immense forêt de sapins, réseau Stations Vertes."
+}
+],
+"balades": {
+"resume": "Balades en forêt et crêtes avec de larges panoramas.",
+"paysage": "Forêt de sapins, mélèzes et crêtes ouvertes sur les Alpes du Sud.",
+"liste": [
+{
+"nom": "Crête des mélèzes",
+"texte": "Panorama à 180° sur les Écrins, le Dévoluy et la Provence ; départ possible de la station."
+},
+{
+"nom": "Forêt de Valentin",
+"texte": "Randonnée familiale sur chemins forestiers, balisée en jaune."
+},
+{
+"nom": "Tête Grosse",
+"texte": "Sommet au panorama époustouflant, point culminant du secteur."
+}
+]
+}
+}
+}

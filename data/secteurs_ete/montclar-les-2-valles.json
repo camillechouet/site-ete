@@ -1,0 +1,39 @@
+{
+"Montclar-les-2-Vallées": {
+"titre": "Montclar en été : entre vallée de la Blanche, Ubaye et lac de Serre-Ponçon",
+"intro": "Station-village partagée entre la vallée de la Blanche et celle de l'Ubaye, Montclar offre des panoramas sur le lac de Serre-Ponçon et des lacs de montagne accessibles en télésiège.",
+"villages": [
+{
+"nom": "Montclar",
+"texte": "Station-village familiale au cœur du massif de la Blanche.",
+"activites": "Télésièges du Belvédère et de la Brèche accessibles aux piétons, sentier thématique du plateau de la Chau.",
+"lacs": "Lacs du Col Bas, lac de Saint-Léger ; le lac de Serre-Ponçon est tout proche.",
+"vue": "Panoramas sur le lac de Serre-Ponçon d'un côté et la vallée de l'Ubaye de l'autre.",
+"acces": "Télésiège jusqu'au plateau de la Chau."
+},
+{
+"nom": "Seyne-les-Alpes",
+"texte": "Village adossé à la colline de la Robine, couronné par son fort Vauban et sa Grande tour.",
+"activites": "Liaison balisée Seyne-Montclar, produits locaux (miel, bière, fromage de la coopérative)."
+}
+],
+"balades": {
+"resume": "Plateaux d'altitude, lacs et sommets au panorama sur Serre-Ponçon.",
+"paysage": "Alpages et crêtes des Alpes du Sud, vues sur le lac de Serre-Ponçon.",
+"liste": [
+{
+"nom": "Plateau de la Chau",
+"texte": "Petite boucle en sentier thématique : marmottes, oiseaux de montagne, pâturages, vue sur le lac de Serre-Ponçon."
+},
+{
+"nom": "Sommet de Dormillouse et lacs du Col Bas",
+"texte": "Randonnée aux confins des vallées de l'Ubaye et de la Blanche, panorama sur Serre-Ponçon."
+},
+{
+"nom": "Lac de Saint-Léger",
+"texte": "Sentier en forêt de hêtres au départ de Montclar."
+}
+]
+}
+}
+}

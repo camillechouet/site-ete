@@ -1,0 +1,29 @@
+{
+"Ascou-Pailhères": {
+"titre": "Ascou-Pailhères en été : le pic du Tarbésou et ses étangs",
+"intro": "Station authentique de Haute-Ariège, Ascou-Pailhères est entourée de cimes sauvages et donne accès au col de Pailhères, point de départ des plus beaux belvédères de la région.",
+"villages": [
+{
+"nom": "Ascou-Pailhères",
+"texte": "Station de montagne de la haute vallée de l'Ariège, à une vingtaine de minutes d'Ax-les-Thermes.",
+"activites": "Pic du Tarbésou depuis le col de Pailhères, étangs de Rabassoles.",
+"lacs": "Étang de Goulours, en montant vers la station.",
+"vue": "Le col de Pailhères offre, à plus de 2000 m, une vue sur le Donezan et la chaîne des Pyrénées."
+}
+],
+"balades": {
+"resume": "Belvédère à 360° sur les Pyrénées et circuits d'étangs.",
+"paysage": "Crêtes ariégeoises, étangs, isards et marmottes.",
+"liste": [
+{
+"nom": "Pic du Tarbésou (2364 m)",
+"texte": "L'un des plus beaux circuits panoramiques d'Ariège, serti de cinq étangs."
+},
+{
+"nom": "Étangs de Rabassoles",
+"texte": "Au départ du col de Pailhères, vue à 360° sur les Pyrénées jusqu'aux plaines carcassonnaises et toulousaines."
+}
+]
+}
+}
+}

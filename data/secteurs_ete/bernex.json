@@ -1,0 +1,33 @@
+{
+"Bernex": {
+"titre": "Bernex en été : Dent d'Oche et panoramas sur le Léman",
+"intro": "Au pied de la Dent d'Oche, Bernex offre des panoramas sur le lac Léman et les sommets du Chablais, à deux pas de la frontière suisse.",
+"villages": [
+{
+"nom": "Bernex",
+"texte": "Village du Chablais, à deux pas de la frontière suisse, au pied de la Dent d'Oche.",
+"activites": "Dent d'Oche, Château d'Oche, Mont Baron, lac de Darbon.",
+"lacs": "Lac de Darbon et lac de Fontaine, sur les itinéraires d'altitude.",
+"vue": "Panoramas sur le lac Léman, les chaînons du Jura, la Dent d'Oche, les Aiguilles de Darbon et les Cornettes de Bise."
+}
+],
+"balades": {
+"resume": "Sommets spectaculaires et lacs d'altitude du Chablais.",
+"paysage": "Chablais, lac Léman en toile de fond, chalets d'alpage.",
+"liste": [
+{
+"nom": "Dent d'Oche (2221 m)",
+"texte": "L'ascension classique, avec une vue vertigineuse sur le Léman."
+},
+{
+"nom": "Château d'Oche",
+"texte": "Alternative plus facile à la Dent d'Oche, très fréquentée en haute saison."
+},
+{
+"nom": "Lac de Darbon",
+"texte": "Deux itinéraires depuis Bernex ou depuis Bise."
+}
+]
+}
+}
+}

@@ -1,0 +1,41 @@
+{
+"Les Gets": {
+"titre": "Les Gets en été : lac des Écoles et crêtes du Mont-Chéry",
+"intro": "Station-village des Portes du Soleil, Les Gets se découvre à pied autour du lac des Écoles puis sur les crêtes du Mont-Chéry, avec des panoramas à 360°.",
+"villages": [
+{
+"nom": "Les Gets village",
+"alt": 1172,
+"texte": "Station-village familiale au col éponyme, au cœur des Portes du Soleil.",
+"activites": "Musée de la Musique Mécanique, plateforme panoramique du Ranfoilly, luge 4 saisons.",
+"lacs": "Le lac des Écoles, à 1,5 km du village, baignade surveillée en saison.",
+"commerces": "Commerces au cœur du village."
+},
+{
+"nom": "Mont-Chéry",
+"texte": "Sommet accessible par la télécabine du Mont-Chéry, départ de plusieurs balades.",
+"activites": "Balcons du Mont-Chéry, crêtes du Mont-Chéry, circuit des chèvres.",
+"vue": "Panoramas à 360° sur le Mont-Blanc.",
+"acces": "Télécabine du Mont-Chéry (arrivée à 1525 m)."
+}
+],
+"balades": {
+"resume": "Du tour de lac en poussette aux grandes crêtes, entre alpages et lacs.",
+"paysage": "Alpages, lacs et panoramas sur le Mont-Blanc.",
+"liste": [
+{
+"nom": "Balcons du Mont-Chéry",
+"texte": "Boucle de 4,8 km avec retour au village par les Cornus."
+},
+{
+"nom": "Tour du lac des Écoles",
+"texte": "Promenade facile, praticable en poussette par temps sec."
+},
+{
+"nom": "Grand tour du Mont-Chéry",
+"texte": "Boucle de 12,8 km depuis l'arrivée de la télécabine."
+}
+]
+}
+}
+}
