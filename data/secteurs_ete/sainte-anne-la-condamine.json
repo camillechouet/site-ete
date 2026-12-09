@@ -1,0 +1,30 @@
+{
+"Sainte-Anne-la-Condamine": {
+"titre": "Sainte-Anne-la-Condamine en été : belvédère sur la haute Ubaye",
+"intro": "Perchée au-dessus de La Condamine-Châtelard, Sainte-Anne est un terrain de jeu idéal pour la randonnée en haute Ubaye, dans un cadre naturel préservé.",
+"villages": [
+{
+"nom": "Sainte-Anne",
+"alt": 1830,
+"texte": "Station perchée dans la vallée de l'Ubaye, au cadre naturel préservé et à l'ambiance conviviale.",
+"activites": "Randonnée en haute Ubaye, GRP de la Frontière Fortifiée, balades vers la chapelle Sainte-Anne.",
+"vue": "Vues sur la vallée de l'Ubaye et le Fort de Tournoux depuis le GRP.",
+"cadre": "Haute Ubaye."
+}
+],
+"balades": {
+"resume": "Balcons sur l'Ubaye et sommets fortifiés au panorama sur l'Italie.",
+"paysage": "Haute vallée de l'Ubaye, sommets du Mercantour et fortifications militaires.",
+"liste": [
+{
+"nom": "Saint-Ours – Sainte-Anne par le GRP de la Frontière Fortifiée",
+"texte": "Itinéraire en balcon avec de splendides vues sur la vallée de l'Ubaye et le Fort de Tournoux."
+},
+{
+"nom": "Tête de Viraysse (2772 m)",
+"texte": "Hautes fortifications militaires et magnifique panorama sur l'Italie, le Mercantour et l'Ubaye."
+}
+]
+}
+}
+}

@@ -1,0 +1,34 @@
+{
+"Saint-Léger-les-Mélèzes": {
+"titre": "Saint-Léger-les-Mélèzes en été : station-village entre mélèzes et Champsaur",
+"intro": "Station familiale du Champsaur, Saint-Léger-les-Mélèzes propose des balades ombragées sous les mélèzes et des belvédères sur le Champsaur et le Dévoluy.",
+"villages": [
+{
+"nom": "Saint-Léger-les-Mélèzes",
+"alt": 1252,
+"texte": "Station-village nichée dans la vallée du Champsaur, réputée pour ses mélèzes.",
+"activites": "Les Chargeaoüs (balade familiale ombragée), château, écomusée « Le Refuge des Animaux », four à pain, sentier « L'agriculture du Champsaur ».",
+"vue": "Le panorama du « Casso » donne sur la plaine de La Chaup, ancien lac glaciaire où se trouve Ancelle.",
+"cadre": "Forêts de mélèzes."
+}
+],
+"balades": {
+"resume": "Balades ombragées en famille et belvédères sur le Champsaur et le Dévoluy.",
+"paysage": "Mélèzes, prairies fleuries, bocage du Champsaur.",
+"liste": [
+{
+"nom": "Les Chargeaoüs",
+"texte": "Courte balade familiale et ombragée, d'environ 1 h aller-retour."
+},
+{
+"nom": "Le grand tour de Saint-Léger",
+"texte": "Passage aux « 3 Serres », point haut du tour, avec un beau panorama sur la plaine d'Ancelle et les sommets du Champsaur."
+},
+{
+"nom": "Le canal de Malcros et le balcon du Queyrel",
+"texte": "Vue de l'entrée du Champsaur aux crêtes du Dévoluy, entre forêts et prairies fleuries."
+}
+]
+}
+}
+}

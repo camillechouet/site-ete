@@ -1,0 +1,34 @@
+{
+"Les Houches": {
+"titre": "Les Houches en été : l'Aiguillette et la vue sur le Mont-Blanc",
+"intro": "Les Houches offrent un panorama à couper le souffle sur le massif du Mont-Blanc, dès le village, et l'Aiguillette des Houches, belvédère à 360°.",
+"villages": [
+{
+"nom": "Les Houches",
+"texte": "Village de la vallée de Chamonix dont le panorama est décrit par l'office de tourisme comme à couper le souffle, depuis le centre jusqu'à Coupeau.",
+"activites": "Aiguillette des Houches, refuge de Bellachat, parc animalier de Merlet (bouquetins), chalets de Chailloux, Prarion.",
+"lacs": "Lacs des Chéserys et lac Blanc, à proximité en vallée de Chamonix.",
+"vue": "Vue imprenable sur les Aiguilles de Chamonix et le massif du Mont-Blanc depuis Coupeau.",
+"cadre": "Réserve naturelle de Carlaveyron."
+}
+],
+"balades": {
+"resume": "Belvédères sur le Mont-Blanc, refuges et alpages, au cœur de la vallée de Chamonix.",
+"paysage": "Massif du Mont-Blanc d'un côté, Aiguilles Rouges et chaîne des Fiz de l'autre.",
+"liste": [
+{
+"nom": "Aiguillette des Houches",
+"texte": "Panorama à 360° : les falaises de la chaîne des Fiz et des Aiguilles Rouges d'un côté, le massif du Mont-Blanc de l'autre."
+},
+{
+"nom": "Chalets de Chailloux",
+"texte": "Randonnée avec une vue très appréciée sur le Mont-Blanc."
+},
+{
+"nom": "Belvédère du Prarion",
+"texte": "Montée vers un belvédère sur le massif du Mont-Blanc."
+}
+]
+}
+}
+}

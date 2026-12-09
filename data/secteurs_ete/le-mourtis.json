@@ -1,0 +1,29 @@
+{
+"Le Mourtis": {
+"titre": "Le Mourtis en été : panorama sur les Pyrénées de la Haute-Garonne",
+"intro": "Le cadre naturel du Mourtis est une base idéale pour explorer les Pyrénées de la Haute-Garonne, entre forêts de hêtres et estives avec large panorama.",
+"villages": [
+{
+"nom": "Station du Mourtis",
+"texte": "Station ouverte à de nombreuses activités de plein air, du printemps à l'automne.",
+"activites": "Randonnée et cani-rando pour tous niveaux, itinéraire jusqu'au sommet du domaine skiable, estive de l'Escalette.",
+"vue": "Superbe vue panoramique sur les Pyrénées depuis le sommet du domaine ; large panorama sur la vallée de Saint-Béat-Lez depuis l'estive de l'Escalette.",
+"cadre": "Forêts de hêtres, aux couleurs flamboyantes à l'automne."
+}
+],
+"balades": {
+"resume": "Estives, forêts de hêtres et sommet avec vue sur les Pyrénées.",
+"paysage": "Hêtraies et estives de la Haute-Garonne.",
+"liste": [
+{
+"nom": "Estive de l'Escalette",
+"texte": "Randonnée incontournable au pied de la station, avec un large panorama sur la vallée de Saint-Béat-Lez."
+},
+{
+"nom": "Sommet du domaine du Mourtis",
+"texte": "Montée régulière en forêt vers un superbe panorama sur les Pyrénées."
+}
+]
+}
+}
+}

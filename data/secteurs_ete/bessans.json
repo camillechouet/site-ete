@@ -1,0 +1,34 @@
+{
+"Bessans": {
+"titre": "Bessans en été : vallon du Ribon, lacs et balcons sur la Haute-Maurienne",
+"intro": "Village de la Haute-Maurienne tourné vers le sud, Bessans ouvre sur le vallon du Ribon, un havre de calme jusqu'au glacier de Rochemelon, et sur un lac de baignade surveillé en été.",
+"villages": [
+{
+"nom": "Bessans",
+"alt": 1700,
+"texte": "Joli village exposé plein sud, au cœur de la Haute-Maurienne.",
+"activites": "Vallon du Ribon, vallon de Bessans (cirque glaciaire), chemin du Petit Bonheur, plaine de Bessans à pied le long de l'Arc.",
+"lacs": "Espace Ludi'lacs : lac de baignade surveillé tous les jours en juillet et août, avec structures gonflables, beach-volley et pétanque.",
+"vue": "Panorama sur les sommets de Maurienne et des Écrins depuis le vallon du Ribon."
+}
+],
+"balades": {
+"resume": "Grands vallons ouverts, balades au fil de l'Arc et lacs de Haute-Maurienne.",
+"paysage": "Vallons glaciaires, flore de Vanoise et sommets de Maurienne.",
+"liste": [
+{
+"nom": "Vallée du Ribon",
+"texte": "Immense vallon qui monte en pente douce jusqu'au glacier de Rochemelon ; randonnée d'une demi-journée pour marcheurs de niveau moyen."
+},
+{
+"nom": "Vallon de Bessans",
+"texte": "Randonnée facile ouverte à tous jusqu'au cirque glaciaire, entre nature, faune et pastoralisme (9,1 km, 4 h, d'après le Parc national de la Vanoise)."
+},
+{
+"nom": "Chemin du Petit Bonheur",
+"texte": "Balade au fond de la vallée de l'Arc, à travers les villages et hameaux de Haute-Maurienne."
+}
+]
+}
+}
+}

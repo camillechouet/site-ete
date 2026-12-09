@@ -1,0 +1,35 @@
+{
+"Mont Serein": {
+"titre": "Mont Serein en été : forêts et sentiers sur le versant nord du Ventoux",
+"intro": "Sur le versant nord du Mont Ventoux, la station du Mont Serein offre un panorama sur la Provence, des sentiers de découverte en forêt et un départ pour le sommet du Géant de Provence.",
+"villages": [
+{
+"nom": "Mont Serein",
+"alt": 1400,
+"texte": "Station située entre 1400 et 1800 m sur le versant nord du Mont Ventoux, au panorama exceptionnel sur la Provence.",
+"activites": "Sentiers de découverte Jean-Henri Fabre (trois circuits thématiques), sentier mémoriel et photographique de 5,5 km, GR 4 et GR 9.",
+"vue": "Vue sur le Ventoux, les Dentelles et la vallée du Bout du Monde depuis les sentiers alentour.",
+"cadre": "Forêt de hêtres et de pins, à 5 km du sommet du Mont Ventoux.",
+"acces": "Départ de la montée au sommet du Ventoux depuis le parking du camping."
+}
+],
+"balades": {
+"resume": "Sentiers en forêt à la découverte de la nature du Ventoux et ascension du sommet.",
+"paysage": "Forêts de hêtres et de pins puis crêtes minérales du Ventoux.",
+"liste": [
+{
+"nom": "Sentiers Jean-Henri Fabre",
+"texte": "Trois circuits thématiques en forêt, une vingtaine de plaques de lave émaillée sur l'histoire, la géographie et la botanique."
+},
+{
+"nom": "Sentier mémoriel et photographique",
+"texte": "Parcours de 5,5 km, balade accessible et contemplative (environ 2h30)."
+},
+{
+"nom": "Mont Ventoux depuis le Mont Serein",
+"texte": "Boucle de 13,5 km jusqu'au sommet (1909 m) avec retour par les crêtes."
+}
+]
+}
+}
+}

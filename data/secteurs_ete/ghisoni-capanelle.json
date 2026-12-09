@@ -1,0 +1,29 @@
+{
+"Ghisoni - Capanelle": {
+"titre": "Ghisoni-Capanelle en été : lac de Bastani et Monte Renoso",
+"intro": "Au pied du Monte Renoso, Ghisoni-Capanelle ouvre sur l'un des plus hauts lacs de Corse et sur un panorama où, par temps clair, on voit la mer des deux côtés de l'île.",
+"villages": [
+{
+"nom": "Capanelle",
+"texte": "Station de ski de Ghisoni, point de départ des randonnées vers le Monte Renoso et ses lacs ; refuge de Capanelle sur le GR 20.",
+"activites": "Randonnée au lac de Bastani (4,6 km aller-retour d'après Decathlon Outdoor), ascension du Monte Renoso.",
+"lacs": "Lac de Bastani (2092 m), l'un des plus hauts lacs de Corse, baignade possible ; lac de Nielluccio à proximité.",
+"vue": "Depuis la crête sommitale, panorama où l'on voit la mer des deux côtés de la Corse par temps clair."
+}
+],
+"balades": {
+"resume": "Lacs d'altitude et sommet panoramique au cœur du massif du Monte Renoso.",
+"paysage": "Lacs glaciaires, pelouses et crêtes, face au Monte Renoso.",
+"liste": [
+{
+"nom": "Lac de Bastani",
+"texte": "Lac en forme de cœur situé au pied de la Punta Bacinello, face au Monte Renoso."
+},
+{
+"nom": "Monte Renoso (2352 m)",
+"texte": "Possibilité de poursuivre depuis le lac jusqu'au sommet, pour un magnifique panorama sur la crête sommitale."
+}
+]
+}
+}
+}
