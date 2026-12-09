@@ -1,0 +1,31 @@
+{
+"Goulier": {
+"titre": "Goulier, belvédère sur la Haute-Ariège",
+"intro": "Goulier, commune de Val-de-Sos dans la vallée de Vicdessos, donne accès à la Pique d'Endron, l'un des grands belvédères de la Haute-Ariège.",
+"villages": [
+{
+"nom": "Goulier",
+"alt": 1490,
+"texte": "Le village de Goulier et son stade de neige, avec un parking à environ 1 490 m, sont le point de départ des randonnées.",
+"activites": "Pique d'Endron, Pic du Sarrasi, boucle des crêtes de Bège depuis Vicdessos.",
+"vue": "Depuis la Pique d'Endron : panorama à 360° sur les grands sommets alentour et, en contrebas, les étangs d'Izourt et de Gnioure.",
+"cadre": "Ambiance familiale et simple, à environ 15 km de Tarascon-sur-Ariège.",
+"acces": "Depuis Vicdessos, route D208 jusqu'à Goulier puis vers le stade de neige."
+}
+],
+"balades": {
+"resume": "La Pique d'Endron est la grande classique, par le Pic du Sarrasi.",
+"paysage": "Crêtes, grands horizons pyrénéens et étangs en contrebas.",
+"liste": [
+{
+"nom": "Pique d'Endron",
+"texte": "Belvédère central de la Haute-Ariège : vue d'ensemble sur les sommets et les étangs, à parcourir par temps clair et sans neige."
+},
+{
+"nom": "Pic du Sarrasi et du Garbié",
+"texte": "Randonnée à découvert, de belles vues tout au long ; partir tôt en période chaude."
+}
+]
+}
+}
+}

@@ -1,0 +1,30 @@
+{
+"L'Audibergue": {
+"titre": "L'Audibergue, un balcon entre mer et Mercantour",
+"intro": "À quelques kilomètres de la Côte d'Azur, L'Audibergue offre un sommet accessible en petite boucle et un panorama qui réunit la Méditerranée et les crêtes du Mercantour.",
+"villages": [
+{
+"nom": "La station de L'Audibergue",
+"alt": 1341,
+"texte": "La station, sur la commune de Caille, se situe dans le Parc naturel régional des Préalpes d'Azur ; le parking de la station sert de départ aux balades.",
+"activites": "Petite boucle au sommet de la station, balade de la Moulière au départ de Caille.",
+"vue": "Depuis le sommet : Mercantour, sommets du pays grassois, mer Méditerranée (îles de Lérins, golfe de la Napoule) et Estérel.",
+"cadre": "Entre mer et montagne, le parc offre une transition saisissante entre les deux."
+}
+],
+"balades": {
+"resume": "Une boucle courte permet de gagner le sommet de la station et son panorama.",
+"paysage": "Dolines, crêtes calcaires et grands horizons sur la mer et le Mercantour.",
+"liste": [
+{
+"nom": "Sommet de L'Audibergue",
+"texte": "Boucle d'environ 4,4 km depuis le parking de la station, par les dolines, jusqu'au sommet vers 1 640 m."
+},
+{
+"nom": "Balade de la Moulière",
+"texte": "Itinéraire depuis Caille, au calme, avec de belles vues sur la station et la mer."
+}
+]
+}
+}
+}

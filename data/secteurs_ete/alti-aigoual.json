@@ -1,0 +1,41 @@
+{
+"Alti Aigoual": {
+"titre": "Alti Aigoual, au pied de l'observatoire du Mont Aigoual",
+"intro": "Au col de Prat-Peyrot, Alti Aigoual est le point de départ idéal vers le Mont Aigoual et son observatoire, au cœur du parc national des Cévennes.",
+"villages": [
+{
+"nom": "Col de Prat-Peyrot",
+"alt": 1350,
+"texte": "La station familiale se trouve à 1 350 m, au col de Prat-Peyrot ; les parkings servent de départ aux randonnées vers l'observatoire.",
+"activites": "Boucle de l'observatoire de l'Aigoual (environ 9,4 km, 356 m de dénivelé, 3h30), sentier du col de la Caumette, sentier des 4 000 marches.",
+"vue": "Panorama sur la vallée du Bonheur depuis le sentier de la Caumette.",
+"cadre": "Hêtraie et faune locale : cerfs, chevreuils, mouflons."
+},
+{
+"nom": "Le sommet du Mont Aigoual",
+"alt": 1567,
+"texte": "Au sommet, le Climatographe – observatoire du Mont Aigoual, dernière station météo de montagne habitée en France, a rouvert entièrement réaménagé en 2023.",
+"vue": "Panorama à 360° : par ciel dégagé, des Alpes aux Pyrénées et de la Méditerranée au Sancy.",
+"activites": "Visite de l'observatoire, un météorologue accueille le public."
+}
+],
+"balades": {
+"resume": "Plusieurs sentiers mènent au sommet, du plus court au tour complet du massif.",
+"paysage": "Pelouses d'altitude, forêts et vues lointaines sur les Cévennes.",
+"liste": [
+{
+"nom": "Sentier des 4 000 marches",
+"texte": "Itinéraire emblématique vers l'observatoire du Mont Aigoual."
+},
+{
+"nom": "Tour du Mont Aigoual par l'Hort de Dieu",
+"texte": "Randonnée complète, en forêt et en milieu ouvert, passant par l'arboretum de l'Hort de Dieu."
+},
+{
+"nom": "Sentier du col de la Caumette",
+"texte": "Randonnée facile à l'abri des hêtres, avec un joli panorama sur la vallée du Bonheur."
+}
+]
+}
+}
+}

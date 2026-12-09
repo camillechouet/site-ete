@@ -1,0 +1,52 @@
+{
+"Chalmazel": {
+"titre": "Chalmazel, la porte des Hautes Chaumes du Forez",
+"intro": "Chalmazel s'ouvre sur les Monts du Forez : forêts fraîches, rochers panoramiques et hautes chaumes qui mènent à Pierre-sur-Haute, le point culminant de la Loire.",
+"villages": [
+{
+"nom": "Chalmazel et la vallée du Lignon",
+"texte": "Le village est entouré de sentiers qui dominent la vallée du Lignon et le bassin de Chalmazel.",
+"activites": "Circuits balisés au départ du village : Roc de l'Olme, Grand Moulin, Col de la Loge, circuit de la cascade.",
+"vue": "Du calvaire du Grand Moulin, panorama sur la vallée du Lignon, le village et les Monts du Forez.",
+"cadre": "Forêts, myrtilles et crêtes : un décor de moyenne montagne préservé."
+},
+{
+"nom": "Le Roc de l'Olme",
+"alt": 1219,
+"texte": "Rocher de granite d'une quarantaine de mètres qui domine tout le bassin de Chalmazel, accessible en demi-journée depuis le village.",
+"activites": "Boucle facile d'environ 2h30 pour 370 m de dénivelé.",
+"vue": "Belle vue sur Pierre-sur-Haute depuis le sommet du rocher."
+},
+{
+"nom": "Pierre-sur-Haute et les hautes chaumes",
+"alt": 1634,
+"texte": "Point culminant des monts du Forez, Pierre-sur-Haute se rejoint par de beaux sentiers à travers les hautes chaumes, au départ de la station ou du Col du Béal.",
+"activites": "Possibilité d'emprunter le télésiège des Jasseries pour réduire le dénivelé, d'après la fédération de randonnée de la Loire.",
+"vue": "Panorama étendu depuis la crête, sur la ligne de partage entre Loire et Puy-de-Dôme.",
+"commerces": "Auberge au Col du Béal pour la pause déjeuner."
+}
+],
+"balades": {
+"resume": "Du rocher panoramique à la crête des hautes chaumes, des itinéraires pour tous les niveaux partent de la station.",
+"paysage": "Landes d'altitude, forêts de conifères et de hêtres, vallée du Haut Lignon en contrebas.",
+"liste": [
+{
+"nom": "Roc de l'Olme",
+"texte": "Boucle facile d'environ 2h30 vers un rocher d'escalade au panorama remarquable sur le bassin de Chalmazel."
+},
+{
+"nom": "Pierre-sur-Haute depuis Chalmazel",
+"texte": "Montée par les hautes chaumes jusqu'au point culminant du Forez ; retour possible par la station."
+},
+{
+"nom": "Col de la Loge en boucle",
+"texte": "Circuit en grande partie en forêt, idéal le matin pour la fraîcheur des sous-bois, avec des vues sur la vallée et Pierre-sur-Haute."
+},
+{
+"nom": "Col du Béal",
+"texte": "Départ vers Pierre-sur-Haute par le GR 3 ou une variante, avec auberge au col."
+}
+]
+}
+}
+}

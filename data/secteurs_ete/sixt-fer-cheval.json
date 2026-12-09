@@ -1,0 +1,41 @@
+{
+"Sixt-Fer-à-Cheval": {
+"titre": "Sixt-Fer-à-Cheval, cirque et cascades du Haut-Giffre",
+"intro": "Sixt-Fer-à-Cheval ouvre sur l'un des plus beaux sites naturels de Haute-Savoie : un cirque glaciaire, ses cascades et la réserve naturelle de Sixt-Passy.",
+"villages": [
+{
+"nom": "Le Cirque du Fer-à-Cheval",
+"texte": "Cirque glaciaire de plus de deux kilomètres de diamètre, au cœur de la réserve naturelle de Sixt-Passy, classé Grand Site naturel de France.",
+"activites": "Fond de la Combe (balade familiale), Bout du Monde, chalets du Boret ; plus de 30 cascades à admirer.",
+"lacs": "Randonnées vers les lacs d'altitude, dont le lac d'Anterne et le lac de Gers.",
+"commerces": "Buvette du Prazon avec petite restauration sur place.",
+"vue": "Falaises monumentales et cascades visibles depuis le fond du cirque.",
+"cadre": "Prairies alpines, falaises et nature préservée.",
+"acces": "Parking à environ 2 km du site du Cirque ; accès selon conditions météo, à vérifier auprès de l'office de tourisme."
+},
+{
+"nom": "Le village de Sixt",
+"texte": "Village de la vallée du Haut-Giffre, point de départ vers le cirque.",
+"activites": "Au fil du Giffre, cascade de la Pèle, randonnées vers le Bout du Monde."
+}
+],
+"balades": {
+"resume": "Le sentier le long du Giffre est la balade phare, avec des variantes pour randonneurs plus aguerris.",
+"paysage": "Cirque glaciaire, cascades, falaises calcaires et alpages verdoyants.",
+"liste": [
+{
+"nom": "Cirque du Fer-à-Cheval et Bout du Monde",
+"texte": "Un incontournable : on suit le Giffre entre les falaises et on admire les cascades des torrents."
+},
+{
+"nom": "Fond de la Combe",
+"texte": "Balade familiale jusqu'au fond du cirque, particulièrement belle au printemps pour ses cascades."
+},
+{
+"nom": "Chalets du Boret et Bout du Monde",
+"texte": "Randonnée plus engagée, praticable du 1er mai au 1er novembre sous réserve de conditions, d'après l'office de tourisme."
+}
+]
+}
+}
+}

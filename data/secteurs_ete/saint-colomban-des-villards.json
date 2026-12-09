@@ -1,0 +1,41 @@
+{
+"Saint-Colomban-des-Villards": {
+"titre": "Saint-Colomban-des-Villards, village de la vallée des Villards",
+"intro": "Dans la vallée des Villards, au cœur de Belledonne, Saint-Colomban propose petites balades de village, alpages et lacs d'altitude.",
+"villages": [
+{
+"nom": "Saint-Colomban-des-Villards",
+"alt": 1100,
+"texte": "Le chef-lieu, ses hameaux (La Chal, Valmaure, Les Roches) et son tilleul remarquable près de la mairie.",
+"activites": "Balade facile d'environ 40 min entre le chef-lieu et le hameau des Roches ; via ferrata école et via ferrata avec passerelle et pont.",
+"vue": "Belles vues sur la vallée depuis la via ferrata, et sur les pistes de la commune depuis le sentier.",
+"cadre": "Village de montagne authentique en Belledonne."
+},
+{
+"nom": "Les Balmettes",
+"alt": 1741,
+"texte": "Du Prés du Rivage, un sentier mène aux alpages et au col des Balmettes.",
+"lacs": "Le lac des Balmettes, niché sous les montagnes, mérite l'arrêt.",
+"activites": "Randonnée du col de Montfosset par les Balmettes."
+}
+],
+"balades": {
+"resume": "De la balade familiale autour du village aux lacs d'altitude, le choix est large.",
+"paysage": "Alpages, lacs de Belledonne et vues sur la vallée.",
+"liste": [
+{
+"nom": "Autour de Saint-Colomban par Les Roches",
+"texte": "Petite balade facile d'environ 40 min, 1,9 km, depuis le parking de la mairie."
+},
+{
+"nom": "Col de Montfosset par les Balmettes",
+"texte": "Belle balade dans les alpages depuis Prés du Rivage, jusqu'au lac des Balmettes."
+},
+{
+"nom": "Lac de l'Âne",
+"texte": "Randonnée d'environ 6,5 km avec une vue sur le lac de Grand'Maison."
+}
+]
+}
+}
+}

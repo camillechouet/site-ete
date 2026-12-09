@@ -1,0 +1,36 @@
+{
+"Le Revard": {
+"titre": "Le Revard, un balcon sur le lac du Bourget et le Mont-Blanc",
+"intro": "Perché au-dessus d'Aix-les-Bains, le Revard offre l'un des belvédères les plus spectaculaires de Savoie, avec passerelles, table d'orientation en verre et vue sur le Mont-Blanc.",
+"villages": [
+{
+"nom": "Le belvédère du Revard",
+"texte": "Inauguré en 2013, le belvédère comprend trois pontons qui s'élancent sur la vallée, dont une plateforme vitrée donnant l'impression de marcher dans le vide ; la passerelle vitrée est fermée l'hiver.",
+"vue": "Vue à 360° sur Aix-les-Bains, le lac du Bourget, la Dent du Chat et, par temps clair, le Mont-Blanc.",
+"activites": "Boucle Belvédères et crêtes du Revard, avec la table d'orientation et l'ancienne gare du téléphérique.",
+"lacs": "Le lac du Bourget s'étend au pied du plateau.",
+"cadre": "Le coucher de soleil est très apprécié, avec des températures plus clémentes en altitude.",
+"acces": "Accessible en voiture jusqu'au site ; le parking est réduit et souvent plein les belles journées d'été."
+},
+{
+"nom": "Le plateau du Revard",
+"texte": "Plateau offrant des vues magnifiques sur les Alpes du Nord autour du Mont-Blanc et sur le lac du Bourget.",
+"activites": "Montée par le Pas de Rebollion et le Col du Pertuiset, sentier classique et agréable, relativement fréquenté."
+}
+],
+"balades": {
+"resume": "Des boucles courtes aux belvédères et des montées depuis la vallée.",
+"paysage": "Plateau, crêtes et vues sur le lac du Bourget et le Mont-Blanc.",
+"liste": [
+{
+"nom": "Belvédères et crêtes du Revard",
+"texte": "Circuit agréable avec panorama sur Aix-les-Bains et le lac, passant par les pontons et la table d'orientation."
+},
+{
+"nom": "Le Revard par le Pas de Rebollion et le Col du Pertuiset",
+"texte": "Montée classique vers le plateau, avec des vues à 360° vers le Mont-Blanc et le lac du Bourget."
+}
+]
+}
+}
+}
