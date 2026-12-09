@@ -1,0 +1,39 @@
+{
+"Orelle": {
+"titre": "Francoz et les hameaux d'Orelle : un camp de base en Maurienne",
+"intro": "Orelle compte dix hameaux authentiques qui s'étagent de la vallée jusqu'à environ 1 200 m. L'été, c'est un camp de base paisible pour randonneurs et cyclistes.",
+"villages": [
+{
+"nom": "Francoz",
+"alt": "environ 890 m",
+"texte": "Le cœur de la vie touristique d'Orelle, point de départ de la télécabine et siège de l'office de tourisme.",
+"pour": "Qui veut un village pratique, au pied des sentiers",
+"activites": "Randonnée et vélo de route depuis le village.",
+"commerces": "Services touristiques à Francoz ; marchés voisins à Saint-Michel-de-Maurienne et Valloire (vendredi), Modane (jeudi), Aussois (mardi)."
+},
+{
+"nom": "Les hameaux d'Orelle",
+"alt": "jusqu'à environ 1 200 m",
+"texte": "Dix hameaux authentiques, autour de la mairie et de l'église baroque Saint-Maurice.",
+"pour": "Qui cherche le calme et l'authenticité",
+"activites": "Visite du télégraphe Chappe du Plan de l'Ours.",
+"cadre": "Village de caractère, riche d'un passé rural."
+}
+],
+"apropos": "Orelle sert aussi de village-porte vers Val Thorens et les 3 Vallées en hiver ; l'été, il offre calme et nature.",
+"balades": {
+"resume": "Un point de départ tranquille pour explorer la Maurienne à pied ou à vélo.",
+"paysage": "Vallée de la Maurienne, versant adret très ensoleillé, hameaux et chapelles.",
+"liste": [
+{
+"nom": "Tour des hameaux",
+"texte": "Promenade de hameau en hameau, jusqu'au télégraphe Chappe du Plan de l'Ours."
+},
+{
+"nom": "Sentiers vers Valloire et le Thabor",
+"texte": "Randonnées d'altitude vers le lac de Curtales et le GR du mont Thabor, pour randonneurs confirmés."
+}
+]
+}
+}
+}

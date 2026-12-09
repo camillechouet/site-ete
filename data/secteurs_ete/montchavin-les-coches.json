@@ -1,0 +1,43 @@
+{
+"Montchavin-Les Coches": {
+"titre": "Montchavin ou Les Coches : le village vert de La Plagne",
+"intro": "Montchavin (1 250 m) et Les Coches (1 450 m) s'étagent dans la forêt, face à la Vanoise, avec des lacs accessibles à pied.",
+"villages": [
+{
+"nom": "Montchavin",
+"alt": "1 250 m",
+"texte": "Le village du bas, parmi les forêts et les chalets, avec un camping et des balades avec alpagas.",
+"pour": "Qui veut verdure, village et familles",
+"activites": "Lac des Pierres Blanches par l'Esselet (1 h 30 à 2 h 30, 450 m de dénivelé, dès 8 ans) ; balades avec alpagas dès le plus jeune âge.",
+"lacs": "Lac des Pierres Blanches, au panorama exceptionnel ; télécabine Lac Noir."
+},
+{
+"nom": "Les Coches",
+"alt": "1 450 m",
+"texte": "Le village du haut, au départ du Vanoise Express vers Peisey-Nancroix et Les Arcs.",
+"pour": "Qui veut passer facilement d'un massif à l'autre",
+"activites": "Lac du Carroley (1 h 30 à 2 h 30, 416 m, belle boucle dans une petite vallée secrète) ; lac du Friolin.",
+"acces": "Vanoise Express vers Peisey-Nancroix et Les Arcs ; navettes gratuites inter-stations tout l'été."
+}
+],
+"apropos": "Un sentier relie Montchavin et Les Coches en traversant les clairières et hameaux des « montagnettes » (3 à 4 h).",
+"balades": {
+"resume": "Un village vert, idéal pour les familles, avec plusieurs lacs d'altitude à portée de marche.",
+"paysage": "Forêts, alpages, lacs d'altitude et vue sur la Vanoise.",
+"liste": [
+{
+"nom": "Lac des Pierres Blanches",
+"texte": "Randonnée en forêt par l'Esselet ou le sentier des myrtilles depuis Plan Bois, avec un panorama exceptionnel au lac."
+},
+{
+"nom": "Lac du Carroley",
+"texte": "Boucle dans une petite vallée secrète, 1 h 30 à 2 h 30."
+},
+{
+"nom": "Sentier des Montagnettes",
+"texte": "Traversée des clairières et hameaux entre Montchavin et Les Coches (3 à 4 h)."
+}
+]
+}
+}
+}

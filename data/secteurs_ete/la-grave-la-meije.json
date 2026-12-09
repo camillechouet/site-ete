@@ -1,0 +1,44 @@
+{
+"La Grave - La Meije": {
+"titre": "Le village de La Grave ou les hameaux face à la Meije ?",
+"intro": "La Grave (1 500 m) et ses hameaux s'égrènent sur les pentes face à la Meije, au bord du parc national des Écrins. En été, on vient pour la contemplation, la randonnée et les glaciers.",
+"villages": [
+{
+"nom": "Le village de La Grave",
+"alt": "1 500 m",
+"texte": "Classé parmi les plus beaux villages de France, avec ses ruelles étroites, ses maisons traditionnelles et son église romane du XIe siècle ; en bas du village, le téléphérique des glaciers de la Meije.",
+"pour": "Qui veut un vrai village de montagne avec les départs de rando à pied",
+"activites": "Tour des hameaux (6 km, environ 3 h) ; téléphérique de la Meije jusqu'au col des Ruillans (3 200 m) et au glacier de la Girose ; grotte de glace.",
+"vue": "Panorama sur la Meije (3 983 m) et ses glaciers.",
+"acces": "Bus express régional ligne 35 entre Grenoble, La Grave et Briançon."
+},
+{
+"nom": "Les hameaux (Le Chazelet, Les Terrasses, Ventelon, Les Hières…)",
+"alt": "au-dessus du village",
+"texte": "Des hameaux authentiques, baignés de soleil, accessibles par la « route du coin » et tous tournés vers la Meije avec une vue panoramique sur la vallée.",
+"pour": "Qui veut le calme, le soleil et la Meije en face de sa fenêtre",
+"activites": "Les Plagnes par les Clots et l'Ardoisière (boucle facile de 6,5 km, greniers typiques, fleurs) ; Le Chazelet, point de départ privilégié de nombreuses balades.",
+"vue": "Oratoire Sainte-Anne et table d'orientation du Chazelet avec vue sur la face nord de la Meije et les villages de la vallée."
+}
+],
+"apropos": "Les hameaux et le village sont reliés par des sentiers, notamment le GR 54.",
+"balades": {
+"resume": "Un balcon sur la Meije, avec des balades faciles de hameau en hameau et des sorties en altitude pour les randonneurs.",
+"paysage": "La Meije, ses glaciers, les terrasses agricoles et les greniers des hameaux.",
+"liste": [
+{
+"nom": "Tour des hameaux de La Grave",
+"texte": "6 km en boucle (environ 3 h, 563 m de dénivelé) par Les Terrasses, Le Chazelet, Les Clots et Ventelon, avec l'oratoire, le perchoir et la table d'orientation ; un passage équipé d'un câble."
+},
+{
+"nom": "Les Plagnes par les Clots et l'Ardoisière",
+"texte": "Boucle facile de 6,5 km à travers les hameaux et leurs terrasses fleuries."
+},
+{
+"nom": "Glacier de la Girose",
+"texte": "Par le téléphérique de la Meije : une ascension paisible vers 3 200 m pour un panorama sur l'Oisans et les Écrins."
+}
+]
+}
+}
+}

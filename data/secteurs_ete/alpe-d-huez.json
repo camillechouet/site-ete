@@ -1,0 +1,56 @@
+{
+"Alpe d'Huez": {
+"titre": "Alpe d'Huez, Huez, Auris ou Oz : quel village l'été ?",
+"intro": "L'Alpe d'Huez réunit cinq stations-villages : Alpe d'Huez, Auris-en-Oisans, Oz 3300, Vaujany et Villard-Reculas, du plateau des lacs jusqu'au Pic Blanc à 3 330 m.",
+"villages": [
+{
+"nom": "Alpe d'Huez station",
+"alt": "1 860 m",
+"texte": "Le cœur de la station, au pied des télécabines du Pic Blanc, d'où l'on rejoint les lacs et les belvédères.",
+"pour": "Qui veut les remontées, les restaurants et les lacs à portée",
+"activites": "Pic Blanc (3 330 m) en téléphérique, parapente depuis le Signal, piscine en plein air, escalade aux falaises du lac Besson.",
+"lacs": "Lac Besson (boucle de 3 km, environ 1 h, très facile) ; baignade interdite.",
+"vue": "Panorama à 360° sur l'Oisans depuis le Signal et le Pic Blanc.",
+"acces": "Navettes gratuites jusqu'au lac Besson."
+},
+{
+"nom": "Huez village",
+"alt": "1 450 m",
+"texte": "Le village d'origine, en contrebas de la station, relié par des sentiers à travers les alpages.",
+"pour": "Qui préfère un village et des balades au calme",
+"activites": "Visites commentées (sentier panoramique, balade historique du maquis de l'Oisans).",
+"vue": "Sentier qui domine le virage n°1 de la montée de l'Alpe."
+},
+{
+"nom": "Auris-en-Oisans",
+"alt": "environ 1 600 m",
+"texte": "Une station-village sur l'autre versant du plateau, avec forêt et alpages.",
+"pour": "Qui veut randonner en forêt et rejoindre le plateau en remontée",
+"activites": "Boucle du col de Maronne (1 h, 2 km) ; descente depuis la gare d'arrivée des Sûres (1 875 m), panorama à 360°."
+}
+],
+"apropos": "La station et les villages voisins s'explorent facilement en remontées mécaniques l'été.",
+"balades": {
+"resume": "Le plateau des lacs, face aux Écrins, offre des balades faciles et de grands panoramas.",
+"paysage": "Lacs d'altitude, alpages, massifs du Taillefer et de Belledonne, Grandes Rousses.",
+"liste": [
+{
+"nom": "Lac Besson",
+"texte": "Boucle de 3 km, environ 1 h, 80 m de dénivelé, très facile ; chalet au bord du lac et espace détente."
+},
+{
+"nom": "Sentier des lacs",
+"texte": "6,7 km, environ 2 h 30, par les lacs Besson, Faucille et Carrelet, avec vue sur Taillefer et Belledonne."
+},
+{
+"nom": "Lac Blanc",
+"texte": "Randonnée vers le célèbre lac au cœur des Grandes Rousses, avec vue sur la station au retour."
+},
+{
+"nom": "Pic Blanc",
+"texte": "3 330 m en téléphérique, panorama de l'horizon alpin à 360°."
+}
+]
+}
+}
+}

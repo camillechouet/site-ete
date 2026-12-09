@@ -1,0 +1,63 @@
+{
+"La Plagne": {
+"titre": "Plagne Centre, Belle Plagne, Aime 2000 ou Montalbert : quel village l'été ?",
+"intro": "La Plagne compte onze villages : une partie en altitude (1 800 à 2 100 m) et des villages de moyenne altitude plus proches de la forêt. Des navettes gratuites relient les villages l'été.",
+"villages": [
+{
+"nom": "Plagne Centre",
+"alt": "environ 1 970 m",
+"texte": "Le carrefour du domaine, relié à Aime 2000 par le télémétro.",
+"pour": "Qui veut être au centre des services et des départs",
+"activites": "Départs vers le bike park (11 pistes) et les sentiers balisés ; accès au trail mythique de la 6000D en randonnée tout l'été.",
+"acces": "Télémétro vers Aime 2000, navettes vers Plagne 1800 et Bellecôte."
+},
+{
+"nom": "Belle Plagne",
+"alt": "2 050 m",
+"texte": "Un village entièrement piéton, relié à Plagne Bellecôte par une télécabine.",
+"pour": "Qui veut séjourner en altitude et marcher sans reprendre la voiture",
+"activites": "Départs de randonnée au pied du village, remontées ouvertes l'été."
+},
+{
+"nom": "Plagne Aime 2000",
+"alt": "2 100 m",
+"texte": "Le village le plus haut, avec son grand bâtiment des années 1960 surnommé le « paquebot des neiges ».",
+"pour": "Qui aime l'architecture et les vues dégagées",
+"vue": "Regard direct sur le Mont-Blanc depuis le village."
+},
+{
+"nom": "Plagne 1800",
+"alt": "1 800 m",
+"texte": "Un village d'altitude moyenne, plus bas que les autres villages de la station, relié par navette à Plagne Centre.",
+"pour": "Qui veut une base plus basse sur le domaine",
+"acces": "Navettes toutes les 30 minutes vers Plagne Centre et Bellecôte."
+},
+{
+"nom": "Plagne Montalbert",
+"alt": "1 350 m",
+"texte": "Un village de forêt, plus traditionnel, tourné vers la randonnée.",
+"pour": "Qui veut le calme, la forêt et le village",
+"activites": "Randonnée en forêt, poney ou âne dès 2-3 ans, mini-ferme."
+}
+],
+"apropos": "Champagny-en-Vanoise et Montchavin-Les Coches, deux autres villages de La Plagne, ont leur propre fiche.",
+"balades": {
+"resume": "Un domaine de sentiers balisés au départ de chaque village, avec des remontées pour gagner de l'altitude.",
+"paysage": "Forêts de moyenne altitude, alpages d'altitude et vue sur le Mont-Blanc.",
+"liste": [
+{
+"nom": "Sentiers de la 6000D",
+"texte": "Les chemins du trail de 67 km entre Aime-la-Plagne et le glacier de Bellecôte sont accessibles en randonnée tout l'été."
+},
+{
+"nom": "Randonnées en forêt de Montalbert",
+"texte": "Sentiers ombragés au départ du village."
+},
+{
+"nom": "Balades avec ânes et poneys",
+"texte": "Au départ de Montalbert et de Champagny-en-Vanoise, de 30 minutes à la journée."
+}
+]
+}
+}
+}

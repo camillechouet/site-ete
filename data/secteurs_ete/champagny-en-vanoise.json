@@ -1,0 +1,43 @@
+{
+"Champagny-en-Vanoise": {
+"titre": "Champagny village ou Champagny-le-Haut : deux portes sur la Vanoise",
+"intro": "Champagny-en-Vanoise est la porte d'entrée sud du parc national de la Vanoise : un village savoyard au pied des sentiers, et un vallon classé en amont.",
+"villages": [
+{
+"nom": "Champagny village",
+"alt": "environ 1 250 m",
+"texte": "Le village savoyard, relié par la télécabine au domaine de La Plagne ; des sentiers partent du centre vers les alpages et les chalets d'alpage.",
+"pour": "Qui veut un village et des randonnées à la porte du logement",
+"activites": "Mont de la Guerre, Pointe de la Vélière en boucle (forêt, myrtilles et vues sur la Vanoise), balcon de la forêt du Miollet, deux via ferrata ; kids park.",
+"acces": "Télécabine de Champagny ; balade possible jusqu'à Bozel."
+},
+{
+"nom": "Champagny-le-Haut",
+"alt": "parking Le Bois à 1 470 m",
+"texte": "Le vallon classé site naturel, à environ 5 km du village, un des grands classiques de la Vanoise.",
+"pour": "Qui cherche la nature, le calme et les balades faciles",
+"activites": "Le Bois – refuge du Laisonnay (facile, environ 2 h 30, 120 m de dénivelé) ; Espace Glacialis ; départ vers le refuge du col de la Vanoise.",
+"cadre": "Vallon classé au cœur de la Vanoise."
+}
+],
+"apropos": "Champagny fait partie des villages de La Plagne qui prennent tout leur intérêt l'été : Vanoise, randonnée et calme.",
+"balades": {
+"resume": "Un point de départ idéal pour la Vanoise, avec des balades faciles en famille et de belles randonnées pour les marcheurs.",
+"paysage": "Forêts de mélèzes, alpages, vallon de Champagny-le-Haut et sommets de la Vanoise.",
+"liste": [
+{
+"nom": "Vallon de Champagny-le-Haut",
+"texte": "Du Bois vers le refuge du Laisonnay : balade facile d'environ 2 h 30, 120 m de dénivelé, sans difficulté."
+},
+{
+"nom": "Pointe de la Vélière",
+"texte": "Boucle variée entre forêt et vues dégagées sur le secteur de Pralognan et sur celui de Champagny."
+},
+{
+"nom": "Champagny jusqu'à Bozel",
+"texte": "Balade aller-retour entre le village et Bozel."
+}
+]
+}
+}
+}
