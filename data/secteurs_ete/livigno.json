@@ -1,0 +1,41 @@
+{
+"Livigno": {
+"titre": "Livigno en été : lac, Crap de la Parè et vallées latérales",
+"intro": "Entre Carosello 3000, Mottolino, le lac et les vallées latérales, Livigno propose environ 70 itinéraires cartographiés, à pied, en course ou à vélo.",
+"villages": [
+{
+"nom": "Livigno",
+"texte": "Station de la haute Valteline, entre le Carosello 3000 et le Mottolino, deux versants qui deviennent terrain de jeu pour randonneurs et vététistes en été.",
+"pour": "Randonneurs, familles, vététistes.",
+"activites": "Randonnée, VTT (bike parks du Mottolino et du Carosello 3000), balades en famille.",
+"lacs": "Lago di Livigno, encadré de versants herbeux et de cimes rocheuses ; Lago Nero près du Passo di Foscagno ; lac d'Alpisella.",
+"commerces": "Latteria di Livigno, Via Plan et centre historique.",
+"vue": "Depuis le Crap de la Parè (2 390 m), vue sur Livigno, la vallée vers la Forcola, le lac et la frontière suisse.",
+"cadre": "Larix Park et ses mélèzes séculaires, Val Federia, Tea dal Plan avec cuisine typique.",
+"acces": "Télécabines du Carosello 3000 et de Livigno Centro, téléphérique du Mottolino."
+}
+],
+"balades": {
+"resume": "Des promenades plates autour du lac aux belvédères du Crap de la Parè, avec de nombreux itinéraires en vallée.",
+"paysage": "Lac, vallées latérales, mélèzes séculaires, crêtes du Carosello.",
+"liste": [
+{
+"nom": "Crap de la Parè",
+"texte": "Belvédère à 2 390 m ; depuis le Passo Eira, environ 45 minutes de montée facile (190 m de dénivelé) ; on peut aussi partir du sommet du téléphérique du Mottolino."
+},
+{
+"nom": "Latteria – zone Forcola",
+"texte": "Chemin totalement plat avec zones de repos, parcs de jeux et aires de pique-nique."
+},
+{
+"nom": "Lago Nero par le Passo di Foscagno",
+"texte": "Sentier n° 130 qui monte le flanc du Monte Rocca."
+},
+{
+"nom": "Passo Alpisella – lac de San Giacomo",
+"texte": "Itinéraire par le col et le lac d'Alpisella jusqu'au lac de San Giacomo, avec aire de pique-nique."
+}
+]
+}
+}
+}

@@ -1,0 +1,39 @@
+{
+"Corvara": {
+"titre": "Corvara en été : Sassongher, lac de Boè et plateaux dolomitiques",
+"intro": "Corvara, blottie au pied du Sassongher, est le plus haut et le plus grand village du Val Badia. Les remontées d'été mènent au lac de Boè, au Piz Boè et au plateau de Pralongià.",
+"villages": [
+{
+"nom": "Corvara",
+"texte": "Village ladin au pied du Sassongher (2 665 m), aux portes du parc naturel Puez-Odle, sur le circuit du Sella Ronda.",
+"pour": "Randonneurs, familles, amateurs de grands panoramas dolomitiques.",
+"activites": "Randonnée, sentier Borest facile entre Corvara et Colfosco, boucle de Pralongià adaptée aux enfants.",
+"lacs": "Lago di Boè (Lech de Boè) à plus de 2 200 m, accessible par la télécabine Boè ; petit lac de Sompunt depuis La Villa.",
+"vue": "Sassongher qui ferme l'horizon au nord, parois du Sella avec le Piz Boè (3 152 m) ; vers le sud, la Marmolada.",
+"acces": "Télécabine Boè et Col Alt depuis Corvara."
+}
+],
+"balades": {
+"resume": "Des promenades faciles aux ascensions plus engagées, avec les remontées pour raccourcir les montées.",
+"paysage": "Dolomites, lacs d'altitude, plateaux herbeux, Sella et Sassongher.",
+"liste": [
+{
+"nom": "Lago di Boè",
+"texte": "Boucle de 5,1 km (environ 3 h 15, 464 m de dénivelé) au pied du groupe du Sella, au départ du refuge Piz Boè Alpine Lounge (2 224 m)."
+},
+{
+"nom": "Rifugio Pralongià",
+"texte": "Itinéraire en boucle facile, adapté aux enfants ; on peut aussi monter à pied pour allonger la balade."
+},
+{
+"nom": "Sassongher depuis Corvara",
+"texte": "Ascension engagée de la montagne symbole de Corvara."
+},
+{
+"nom": "Piz Boè",
+"texte": "Itinéraire exigeant de Corvara au Piz Boè (3 152 m) et descente à Colfosco, avec des passages équipés de câbles."
+}
+]
+}
+}
+}

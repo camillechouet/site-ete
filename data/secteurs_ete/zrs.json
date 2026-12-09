@@ -1,0 +1,36 @@
+{
+"Zürs": {
+"titre": "Zürs en été : Zürsersee, Seekopf et chemins du torrent",
+"intro": "Village d'altitude de l'Arlberg à 1 717 m, Zürs ouvre l'été sur le Zürsersee, caché sous le Seekopf, et sur des sentiers qui redescendent vers Lech le long du Zürsbach.",
+"villages": [
+{
+"nom": "Zürs am Arlberg",
+"alt": 1717,
+"texte": "Village de la commune de Lech ; la Seekopfbahn monte à 2 200 m et le sentier vers le Zürsersee part du village.",
+"pour": "Familles, randonneurs, pêcheurs, marcheurs au long cours.",
+"activites": "Randonnée, pêche à la truite au Zürsersee (permis au restaurant du Seekopf), Arlberg Trail et Lechweg.",
+"lacs": "Zürsersee à 2 160 m, caché sous le Seekopf ; on peut en faire le tour en 30 minutes.",
+"vue": "Depuis le Seekopf, vue sur le Zürsersee à vos pieds ; vues sur Lech depuis le chemin du Wiesele.",
+"acces": "Seekopfbahn jusqu'au restaurant d'altitude du Seekopf (environ 2 200 m)."
+}
+],
+"balades": {
+"resume": "Un tour du lac de 30 minutes aux boucles plus longues qui redescendent vers Lech.",
+"paysage": "Lac d'altitude, alpages, torrent du Zürsbach.",
+"liste": [
+{
+"nom": "Tour du Zürsersee",
+"texte": "Boucle facile d'environ 30 minutes (1,8 km) depuis le restaurant du Seekopf."
+},
+{
+"nom": "Seekopf par le Wiesele",
+"texte": "Descente de 6,1 km (environ 2 h 24) depuis la Seekopfbahn, calme en été, avec des vues sur Lech, puis le long d'un ruisseau paisible."
+},
+{
+"nom": "Zürs – Zürsersee – Madlochalpe – Lech",
+"texte": "Boucle de 8,2 km (environ 3 h 20) par le Zürsersee, les alpages de la Madlochalpe et le Zürsbach."
+}
+]
+}
+}
+}

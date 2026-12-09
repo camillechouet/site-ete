@@ -1,0 +1,36 @@
+{
+"Scuol": {
+"titre": "Scuol en été : Motta Naluns, eaux minérales et château de Tarasp",
+"intro": "Depuis Scuol, la télécabine monte à Motta Naluns (environ 2 140 m) d'où toute la Basse-Engadine s'étale. Le village est aussi connu pour ses eaux minérales, ses bains et le château de Tarasp.",
+"villages": [
+{
+"nom": "Scuol",
+"texte": "Chef-lieu de la Basse-Engadine ; la télécabine part de la gare vers le domaine de randonnée de Motta Naluns.",
+"pour": "Randonneurs, amateurs de bien-être et de patrimoine.",
+"activites": "Randonnée, bains Bogn Engiadina avec le premier bain romano-irlandais de Suisse, dégustation d'eau minérale aux fontaines du village.",
+"lacs": "Pas de lac majeur sur place ; sources minérales nombreuses (plus de 20 dans la région).",
+"vue": "De Motta Naluns, impression d'avoir toute la Basse-Engadine à ses pieds ; le château de Tarasp domine la pente d'en face.",
+"cadre": "Château de Tarasp, emblème de la vallée, avec les sculptures de l'artiste Not Vital ; vallées de Val Sinestra, Val d'Uina et Val S-charl.",
+"acces": "Télécabine de Motta Naluns depuis la gare ; bus postal vers le Val Sinestra."
+}
+],
+"balades": {
+"resume": "Des sentiers panoramiques depuis Motta Naluns aux grandes traversées vers le Val Sinestra.",
+"paysage": "Terrasses ensoleillées, mélèzes, vallées sauvages, ponts suspendus du Val Sinestra.",
+"liste": [
+{
+"nom": "Motta Naluns – Alp Clünas – Alp Laret – Ftan – Scuol",
+"texte": "Itinéraire de 15,4 km (environ 4 h 45) en descente, par le chemin panoramique avec vue sur le château de Tarasp."
+},
+{
+"nom": "Motta Naluns – Fuorcla Champatsch – Val Sinestra – Vnà",
+"texte": "Itinéraire de 18 km (environ 7 h 15), point haut 2 723 m, par le Val Laver puis le Val Sinestra, réputé pour ses sources minérales."
+},
+{
+"nom": "Via Engiadina",
+"texte": "Grand itinéraire d'altitude sur la rive ensoleillée de la Basse-Engadine."
+}
+]
+}
+}
+}

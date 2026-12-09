@@ -1,0 +1,46 @@
+{
+"Warth-Schröcken": {
+"titre": "Warth-Schröcken en été : Körbersee, sentiers walser et sommets du Tannberg",
+"intro": "Warth et Schröcken, villages walser du Tannberg, offrent l'été un vaste réseau de sentiers, des alpages, des sommets accessibles et le Körbersee, un lac sacré du Vorarlberg que l'on ne rejoint qu'à pied.",
+"villages": [
+{
+"nom": "Warth",
+"texte": "Village à environ 1 500 m sur la route du Hochtannbergpass, relié par la crête à Lech et à l'Arlberg ; sentiers vers le Widderstein, le Körbersee et le Warther Horn.",
+"pour": "Randonneurs, familles, amateurs d'alpages.",
+"activites": "Randonnée, remontée Steffisalp-Express pour gagner le sommet du Warther Horn (2 256 m), Alpmuseum « uf m Tannberg » installé dans l'Alpe Batzen.",
+"vue": "Depuis le Warther Horn, panorama avec le Widderstein et le Biberkopf.",
+"cadre": "Village walser, peuplé au XIVe siècle par des colons venus du Valais."
+},
+{
+"nom": "Schröcken",
+"texte": "Village de la vallée de la Bregenzer Ach, point de départ du chemin vers le Körbersee.",
+"pour": "Randonneurs, amateurs de lacs et de balades historiques.",
+"activites": "Randonnée, Seven Summits Schröcken, barques sur le Körbersee.",
+"lacs": "Körbersee à 1 675 m, désigné « plus bel endroit d'Autriche », où montagnes et alpages se reflètent ; on n'y accède qu'à pied. Kalbelesee sur le chemin depuis le Hochtannbergpass.",
+"cadre": "Alpages fleuris et eaux calmes du Körbersee."
+}
+],
+"balades": {
+"resume": "Du Körbersee aux sommets du Tannberg, des itinéraires pour tous les niveaux, souvent en suivant les traces des Walser.",
+"paysage": "Lacs de montagne, alpages, face du Widderstein.",
+"liste": [
+{
+"nom": "Hochtannbergpass – Kalbelesee – Körbersee",
+"texte": "Itinéraire à travers des alpages fleuris et des lacs, avec une vue qui s'ouvre d'un coup sur le Körbersee."
+},
+{
+"nom": "Steffisalp-Express – Körbersee – Kalbelesee – Warth",
+"texte": "Boucle de 13,9 km (environ 4 h 27, 343 m de montée) depuis la remontée jusqu'au Körbersee, retour par le Kalbelesee et la Jägeralpe."
+},
+{
+"nom": "Tannbergweg",
+"texte": "Sentier thématique de 85 km sur les traces des Walser, entre Lech, Warth et Schröcken."
+},
+{
+"nom": "Widderstein",
+"texte": "Circuit autour du Großer Widderstein (2 533 m) par le Hochalppass."
+}
+]
+}
+}
+}

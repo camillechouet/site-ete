@@ -1,0 +1,40 @@
+{
+"Bardonecchia": {
+"titre": "Bardonecchia en été : lac de Rochemolles, Lago Verde et sentiers panoramiques",
+"intro": "Bardonecchia occupe une vaste conca à 1 312 m où convergent les vallées du Fréjus, de la Rho et du Melezet. L'été, le lac de Rochemolles, le Lago Verde et des sentiers balcons y sont à portée.",
+"villages": [
+{
+"nom": "Bardonecchia",
+"alt": 1312,
+"texte": "Station piémontaise du val de Suse, point de départ de nombreux sentiers et boucles vers les lacs et les crêtes.",
+"pour": "Randonneurs, familles, amateurs de lacs.",
+"activites": "Randonnée, Passeggiata del Canale, sentier Balcone, pêche d'initiation au lac de Campo Smith.",
+"lacs": "Lac de Campo Smith (restaurant-bar, solarium, pêche d'initiation avec location de matériel) ; lac de Rochemolles, artificiel, aux eaux turquoise ; Lago Verde en Valle Stretta, non baignable en raison du froid.",
+"vue": "Panorama depuis la Punta Colomion (2 054 m).",
+"cadre": "Forêts, cascades et mélèzes autour de Rochemolles ; fortifications historiques en altitude."
+}
+],
+"balades": {
+"resume": "Des promenades faciles dans le village aux sentiers balcons vers la Punta Colomion et aux lacs de Rochemolles et de Valle Stretta.",
+"paysage": "Lacs turquoise, mélèzes, cascades, fortifications.",
+"liste": [
+{
+"nom": "Sentiero Balcone vers la Punta Colomion",
+"texte": "Depuis le parking de Campo Smith, une belle balade peu exigeante jusqu'à la Punta Colomion."
+},
+{
+"nom": "Lago di Rochemolles",
+"texte": "Lac situé à quelques kilomètres du hameau de Rochemolles ; le refuge Scarfiotti, proche, propose une halte et l'hébergement."
+},
+{
+"nom": "Lago Verde en Valle Stretta",
+"texte": "Environ 10 km depuis le centre ; sentier simple, adapté aux familles habituées à marcher ; le lac ne dispose d'aucune protection, surveiller les enfants."
+},
+{
+"nom": "Passeggiata del Canale",
+"texte": "Promenade simple et agréable à l'ombre, qui longe un ancien canal."
+}
+]
+}
+}
+}

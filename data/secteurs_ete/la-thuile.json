@@ -1,0 +1,39 @@
+{
+"La Thuile": {
+"titre": "La Thuile en été : lac Verney, cascades du Rutor et panoramas sur le Mont Blanc",
+"intro": "Au pied du col du Petit-Saint-Bernard, La Thuile, parsemée de hameaux et de forêts ombragées, est considérée comme la version sauvage du Mont Blanc. Lacs, cascades et grands panoramas s'y succèdent.",
+"villages": [
+{
+"nom": "La Thuile",
+"texte": "Station du Val d'Aoste au pied du col du Petit-Saint-Bernard, entourée de hameaux et de forêts ombragées.",
+"pour": "Randonneurs, amateurs de lacs et de cascades.",
+"activites": "Randonnée, trekking aux cascades du Rutor, balades autour du lac Verney, col du Petit-Saint-Bernard.",
+"lacs": "Lac Verney à 2 088 m, l'un des plus grands lacs du Val d'Aoste (20,3 ha), aux teintes allant du vert au bleu ; lac Tormotta bleu-vert qui reflète le Petit Mont Blanc ; lac d'Arpy à 2 066 m, accessible par une marche facile depuis le col Saint-Charles.",
+"vue": "Panorama à 360° depuis un belvédère de la région : Mont Colmet, massif du Mont Blanc, plaine des Suches, Grand Assaly et Rutor.",
+"cadre": "Forêts ombragées, cascades et torrents ; la région compte 22 plans d'eau d'altitude."
+}
+],
+"balades": {
+"resume": "Du tour du lac Verney aux montées vers les cascades du Rutor, avec le Mont Blanc en toile de fond.",
+"paysage": "Lacs d'altitude, cascades, vues sur le Mont Blanc et le glacier du Rutor.",
+"liste": [
+{
+"nom": "Tour du lac Verney",
+"texte": "Promenade au pied du col du Petit-Saint-Bernard ; on peut en faire le tour complet ou partiel."
+},
+{
+"nom": "Cascades du Rutor",
+"texte": "Sentier classique des cascades, qui monte jusqu'au refuge Deffeyes, avec une vue panoramique sur le massif du Mont Blanc et le glacier du Rutor."
+},
+{
+"nom": "Lac d'Arpy",
+"texte": "Marche facile, ouverte à tous, depuis le col Saint-Charles jusqu'au lac."
+},
+{
+"nom": "Lac Verney – lac Tormotta",
+"texte": "Itinéraire réservé aux randonneurs expérimentés, bien entraînés et bien équipés."
+}
+]
+}
+}
+}

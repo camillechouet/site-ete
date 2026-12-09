@@ -1,0 +1,37 @@
+{
+"Rifflsee": {
+"titre": "Rifflsee en été : le plus grand lac des Alpes de l'Ötztal et ses sentiers faciles",
+"intro": "Le Rifflsee est le plus grand lac des Alpes de l'Ötztal, dans le Pitztal. Une télécabine monte à environ 2 300 m, d'où partent tous les sentiers autour du lac.",
+"villages": [
+{
+"nom": "Rifflsee",
+"alt": 2232,
+"texte": "Lac et station d'altitude du fond du Pitztal ; la télécabine Rifflseebahn dépose à la Sunna Alm (environ 2 290 m).",
+"pour": "Familles, randonneurs tranquilles.",
+"activites": "Randonnée, tour du lac, sentier du Plodersee.",
+"lacs": "Rifflsee, le plus grand lac des Alpes de l'Ötztal ; l'eau fraîche rafraîchit les jours de chaleur ; des vaches et des chevaux y passent l'été.",
+"vue": "Vue sur le Pitztal et ses montagnes, avec des alpenroses en bordure du lac.",
+"commerces": "Sunna Alm et Riffelseehütte pour déguster des spécialités tyroliennes.",
+"acces": "Rifflseebahn (6 places) depuis Mandarfen."
+}
+],
+"balades": {
+"resume": "Un tour du lac facile, à la limite de la promenade, et des itinéraires plus longs vers le Plodersee.",
+"paysage": "Lac d'altitude, alpages, panoramas sur le Pitztal.",
+"liste": [
+{
+"nom": "Tour du Rifflsee",
+"texte": "Boucle facile de 3 km (environ 1 h) autour du lac, avec de beaux panoramas sur les sommets comme le Seekogel."
+},
+{
+"nom": "Randonnée des deux lacs : Rifflsee et Plodersee",
+"texte": "Itinéraire de 9,9 km (environ 4 h) de difficulté moyenne, à partir de la station supérieure de la Rifflseebahn."
+},
+{
+"nom": "Sagenweg vers la Gletscherstube",
+"texte": "Sentier de légendes familial d'environ 30 minutes depuis Mittelberg, jusqu'au refuge au pied du glacier."
+}
+]
+}
+}
+}
