@@ -1,0 +1,38 @@
+{
+"Auris-en-Oisans": {
+"titre": "Auris-en-Oisans en été : balcons face aux Écrins",
+"intro": "Face au massif des Écrins, Auris-en-Oisans propose hameaux d'alpage, gorges de la Sarenne et belvédères sur les Grandes Rousses et Belledonne.",
+"villages": [
+{
+"nom": "Auris-en-Oisans",
+"texte": "Station ouverte sur les Écrins, avec un large réseau de sentiers balisés.",
+"activites": "Tour du Signal de l'Homme, hameau de Cluy, chapelle Saint-Géraud, gorges de la Sarenne.",
+"vue": "Panorama sur le lac du Chambon, la Meije et le massif des Écrins depuis la chapelle Saint-Géraud.",
+"acces": "En été, des navettes gratuites relient Auris, Vaujany, Allemond et Le Bourg-d'Oisans."
+},
+{
+"nom": "Cluy",
+"texte": "Hameau d'estive où pâturent chaque été environ 2700 brebis.",
+"vue": "Du col de Cluy, panorama sur le Pic Blanc et l'Alpe d'Huez."
+}
+],
+"balades": {
+"resume": "Des balades panoramiques et fraîches, au-dessus de Bourg-d'Oisans.",
+"paysage": "Alpages, gorges et vues sur les Grandes Rousses, Belledonne et les Écrins.",
+"liste": [
+{
+"nom": "Gorges de la Sarenne",
+"texte": "Boucle fraîcheur entre Auris et l'Alpe d'Huez, pour public initié."
+},
+{
+"nom": "Tour du Signal de l'Homme",
+"texte": "Large vue sur l'Alpe d'Huez, Belledonne et les Grandes Rousses."
+},
+{
+"nom": "Chemin des sources chaudes de Mailloz",
+"texte": "Balade patrimoine vers l'ancien hameau de Mailloz."
+}
+]
+}
+}
+}

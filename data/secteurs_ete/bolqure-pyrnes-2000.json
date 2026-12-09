@@ -1,0 +1,39 @@
+{
+"Bolquère-Pyrénées 2000": {
+"titre": "Bolquère-Pyrénées 2000 en été : la haute Cerdagne, ses lacs et le Train Jaune",
+"intro": "Au cœur de la Cerdagne, Bolquère et Pyrénées 2000 ouvrent sur de vastes plateaux, des forêts et des panoramas qui vont du Carlit au Canigou, avec le Train Jaune à portée de main.",
+"villages": [
+{
+"nom": "Pyrénées 2000",
+"texte": "Le secteur d'altitude de la station, d'où l'on rejoint forêts et crêtes.",
+"activites": "Balade vers le refuge des Fornells et le Coll del Pam, boucle en forêt.",
+"vue": "Depuis le Coll del Pam, vue sur les montagnes du Carlit au Canigou.",
+"cadre": "Forêt de pins et plateaux pastoraux."
+},
+{
+"nom": "Bolquère village",
+"texte": "Village de haute Cerdagne, relié au Train Jaune dont la gare est la plus haute de France.",
+"activites": "Sentier des Cariolettes, Pla de Barrès (le « Petit Canada ») le long de la Têt.",
+"lacs": "Le lac des Bouillouses, à plus de 2000 m, est une sortie classique de la région."
+}
+],
+"balades": {
+"resume": "Entre forêt, rivière et lacs d'altitude, de la balade tranquille à la rando plus sportive.",
+"paysage": "Plateaux pastoraux et forêts de la haute Cerdagne, dans le parc naturel régional des Pyrénées catalanes.",
+"liste": [
+{
+"nom": "Refuge des Fornells et Coll del Pam",
+"texte": "Boucle en forêt au départ de Pyrénées 2000, avec point de vue sur les montagnes du Carlit au Canigou."
+},
+{
+"nom": "Pla de Barrès et barrage des Bouillouses",
+"texte": "Boucle le long de la Têt, dite « Petit Canada », sur la commune de Bolquère."
+},
+{
+"nom": "Les balcons de la Têt en Train Jaune",
+"texte": "Montée en Train Jaune de Fontpédrouse à La Cabanasse, puis descente le long de la Têt."
+}
+]
+}
+}
+}

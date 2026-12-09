@@ -1,0 +1,42 @@
+{
+"Les 7 Laux": {
+"titre": "Les 7 Laux en été : les lacs de Belledonne",
+"intro": "Répartie sur Prapoutel, Pipay et Le Pleynet, la station donne accès aux lacs d'altitude et aux sommets du massif de Belledonne.",
+"villages": [
+{
+"nom": "Prapoutel",
+"alt": 1350,
+"texte": "L'un des trois secteurs de la station, point de départ de balades en forêt.",
+"activites": "Boucle de la Cime de la Jasse, passerelles et Pré de l'Arc."
+},
+{
+"nom": "Le Pleynet",
+"texte": "Secteur situé dans la vallée du Haut-Bréda, départ vers les lacs.",
+"lacs": "Accès au plateau des lacs des Sept Laux.",
+"activites": "Randonnée jusqu'au refuge des 7 Laux."
+},
+{
+"nom": "Pipay",
+"texte": "Troisième secteur de la station."
+}
+],
+"balades": {
+"resume": "Un tour de lacs réputé et des sommets accessibles aux randonneurs.",
+"paysage": "Lacs d'altitude et crêtes de Belledonne, avec le Grand Pic en toile de fond.",
+"liste": [
+{
+"nom": "Lacs des Sept Laux",
+"texte": "Un refuge à 2135 m, entouré de lacs de montagne, sur le GR738."
+},
+{
+"nom": "Lac de la Sagne",
+"texte": "Vue sur le Rissiou et le Grand Pic de Belledonne."
+},
+{
+"nom": "Pic de la Belle Étoile (2718 m)",
+"texte": "Itinéraire plus engagé, au départ du Pleynet par les Sept Laux."
+}
+]
+}
+}
+}

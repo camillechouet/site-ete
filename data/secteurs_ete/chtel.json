@@ -1,0 +1,45 @@
+{
+"Châtel": {
+"titre": "Châtel en été : lacs, crêtes frontalières et vallée d'Abondance",
+"intro": "Station du Chablais savoyard, Châtel marie village fleuri, lac de Vonnes au pied des remontées et grandes randonnées vers la Suisse.",
+"villages": [
+{
+"nom": "Châtel village",
+"alt": 1200,
+"texte": "Village de la vallée d'Abondance, labellisé Station Verte et village fleuri (3 fleurs).",
+"activites": "Navette gratuite d'été, balades au lac de Vonnes, chemin des bords de Dranse jusqu'à Abondance (environ 16 km).",
+"lacs": "Lac de Vonnes, avec pêche, aires de jeux et pique-nique.",
+"acces": "Navette d'été (ligne 2) jusqu'à l'arrêt Vonnes."
+},
+{
+"nom": "Super-Châtel",
+"texte": "Le secteur d'altitude, accessible par la télécabine en juillet et août.",
+"lacs": "Lac de la Mouille (2 ha), à environ 50 minutes à pied depuis le village.",
+"activites": "Parcours aventure."
+},
+{
+"nom": "Pas de Morgins",
+"texte": "Col frontière vers la Suisse, au bout d'une balade facile depuis le lac de Vonnes.",
+"activites": "Boucle Pas de Morgins et lac de Vonnes, environ 6 km."
+}
+],
+"balades": {
+"resume": "Du tour de lac en famille aux Cornettes de Bise, belvédère de la frontière franco-suisse.",
+"paysage": "Alpages et forêts du Chablais, crêtes frontalières.",
+"liste": [
+{
+"nom": "Lac de Vonnes",
+"texte": "Départ des balades faciles vers le Pas de Morgins."
+},
+{
+"nom": "Cornettes de Bise (2432 m)",
+"texte": "Randonnée emblématique de Châtel, au départ du lac d'Arvouin."
+},
+{
+"nom": "Le Morclan",
+"texte": "L'un des belvédères les plus accessibles, juste au-dessus du village."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Larche": {
+"titre": "Larche en été : le Mercantour à la porte de l'Italie",
+"intro": "Dernier village de la haute Ubaye avant le col, Larche ouvre sur le vallon du Lauzanier, en cœur du parc national du Mercantour, et sur les lacs transfrontaliers.",
+"villages": [
+{
+"nom": "Larche",
+"texte": "Petit village de montagne de la haute vallée de l'Ubaye, à deux pas de l'Italie.",
+"activites": "Randonnées vers le Lauzanier et les lacs du col de Larche, étape du GR5.",
+"lacs": "Lac du Lauzanier, lacs de Roburent et de l'Orrenaye près du col.",
+"vue": "Beau panorama depuis le col de Larche (1991 m).",
+"acces": "Navette gratuite depuis Larche vers le vallon du Lauzanier en pleine saison (mi-juillet à mi-août)."
+}
+],
+"apropos": "Le vallon du Lauzanier est en zone cœur du Parc national du Mercantour : les chiens y sont interdits.",
+"balades": {
+"resume": "Le Lauzanier, grande classique familiale, et des lacs franco-italiens autour du col.",
+"paysage": "Haute montagne du Mercantour, vallon glaciaire, marmottes.",
+"liste": [
+{
+"nom": "Lac du Lauzanier",
+"texte": "Environ 9,7 km aller-retour, 413 m de dénivelé, depuis le parking du Pont Rouge, avec marmottes sur le parcours."
+},
+{
+"nom": "Tour des quatre lacs",
+"texte": "Circuit franco-italien depuis le col de Larche."
+},
+{
+"nom": "Lac de Roburent",
+"texte": "Un des plus beaux lacs de la haute Ubaye, randonnée facile."
+}
+]
+}
+}
+}

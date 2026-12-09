@@ -1,0 +1,39 @@
+{
+"Morillon": {
+"titre": "Morillon en été : Giffre, lacs et plateaux du Grand Massif",
+"intro": "Au bord du Giffre, Morillon donne accès au Grand Massif en télécabine, aux lacs de Gers et aux balades vers Samoëns et Sixt.",
+"villages": [
+{
+"nom": "Morillon village",
+"texte": "Village de la vallée du Giffre, point de départ de la télécabine du Grand Massif Express.",
+"lacs": "Lac Bleu de Morillon et lacs aux Dames, à Samoëns, au fil du Giffre.",
+"activites": "Balade le long du Giffre jusqu'à Samoëns, rando-bus en été.",
+"acces": "Télécabine du Grand Massif Express."
+},
+{
+"nom": "Morillon 1100 – Les Esserts",
+"texte": "Secteur d'altitude de la station, sur les hauteurs de Morillon.",
+"activites": "Balades sur le plateau des Esserts, Croix des 7 frères.",
+"vue": "Vues depuis la Tête du Pré des Saix, au sommet du Chariande Express."
+}
+],
+"balades": {
+"resume": "De la boucle facile au lac de Gers, entre alpages et cirques.",
+"paysage": "Vallée du Giffre, Dents Blanches, désert de Platé.",
+"liste": [
+{
+"nom": "Lac de Gers",
+"texte": "Remontée jusqu'au col des Grands Vans, puis descente vers le bassin de Gers et son refuge."
+},
+{
+"nom": "Lac Bleu et lacs aux Dames",
+"texte": "Boucle fraîche autour du Giffre, de Morillon à Samoëns."
+},
+{
+"nom": "Pointe de Marcelly",
+"texte": "Randonnée panoramique au départ de Sommand."
+}
+]
+}
+}
+}

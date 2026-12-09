@@ -1,0 +1,33 @@
+{
+"Alpe du Grand Serre": {
+"titre": "Alpe du Grand Serre en été : lacs et panoramas de la Matheysine",
+"intro": "Petite station familiale dominant la vallée de la Romanche, l'Alpe du Grand Serre offre balades tranquilles, lacs et belvédères sur le Vercors et Belledonne.",
+"villages": [
+{
+"nom": "Alpe du Grand Serre",
+"texte": "Station familiale de la commune de La Morte, dominée par le Grand Serre, sommet à 2119 m.",
+"activites": "Randonnées vers les lacs, sentier des 3 lacs de Poursollet, mini-golf, via ferrata encadrée.",
+"lacs": "Lacs de Prévourey, Brouffier, Poursollet, plateau des lacs et lac Fourchu.",
+"vue": "Retour des lacs avec vue plongeante sur la Matheysine, le Vercors et Belledonne."
+}
+],
+"balades": {
+"resume": "Des lacs du massif du Taillefer aux crêtes du Grand Serre.",
+"paysage": "Forêts, lacs et crêtes avec panoramas sur plusieurs massifs.",
+"liste": [
+{
+"nom": "Lac Prévourey et lac Brouffier",
+"texte": "Balade dans le massif du Taillefer jusqu'au bord d'un petit lac."
+},
+{
+"nom": "Crête du Grand Serre",
+"texte": "Montée par le domaine skiable jusqu'aux crêtes pour un superbe panorama."
+},
+{
+"nom": "Le Grand Serre",
+"texte": "Montagne symbolique qui a donné son nom à la station."
+}
+]
+}
+}
+}
