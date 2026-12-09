@@ -1,0 +1,41 @@
+{
+"Les Orres": {
+"titre": "Les Orres en été",
+"intro": "Les Orres, entre 1 650 et 2 720 m, offrent une vue sur le lac de Serre-Ponçon et sur la ville d'Embrun, dans des paysages où dominent le mélèze et le pin cembro.",
+"villages": [
+{
+"nom": "Les Orres 1650 et 1800",
+"alt": "1 650 à 1 800 m",
+"texte": "Les étages de la station, départs des sentiers vers le lac Sainte-Marguerite et la forêt de mélèzes.",
+"pour": "Familles et marcheurs qui aiment la forêt et les panoramas",
+"activites": "Bike park, luge sur rails, accrobranche ; table d'orientation à 2 769 m ; sommet du Méale par une belle forêt avec des points de vue sur Serre-Ponçon.",
+"lacs": "Lac Sainte-Marguerite, à plus de 2 200 m, but d'excursion plaisant avec des enfants ; lac de Serre-Ponçon en contrebas, aux nombreuses activités de détente.",
+"vue": "Panorama sur le parc national des Écrins d'un côté et sur le massif du Parpaillon de l'autre.",
+"cadre": "Forêt de mélèzes, marmottes fréquentes près du lac."
+}
+],
+"apropos": "Le restaurant d'altitude du Picvert, à 2 245 m après une montée en télésiège, offre une vue imprenable sur Serre-Ponçon.",
+"balades": {
+"resume": "Lac Sainte-Marguerite, belvédères et forêt de mélèzes.",
+"paysage": "Mélèzes, alpages, lac de Serre-Ponçon, Écrins et Parpaillon.",
+"liste": [
+{
+"nom": "Lac Sainte-Marguerite",
+"texte": "Boucle de 10,6 km, environ 4 h 30, 623 m de dénivelé, niveau moyen ; lac dans le vallon perché de l'Eysalette, entouré de sommets."
+},
+{
+"nom": "Table d'orientation et lac Sainte-Marguerite",
+"texte": "Belle boucle depuis Les Orres 1850 par la table d'orientation à 2 769 m."
+},
+{
+"nom": "Sources de Jérusalem",
+"texte": "6 km aller-retour, environ 2 h 30, 315 m de dénivelé, niveau moyen."
+},
+{
+"nom": "Sommet du Méale",
+"texte": "Départ de l'église des Orres, montée régulière sans difficulté, points de vue sur Serre-Ponçon."
+}
+]
+}
+}
+}

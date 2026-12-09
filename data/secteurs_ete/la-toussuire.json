@@ -1,0 +1,42 @@
+{
+"La Toussuire": {
+"titre": "La Toussuire en été",
+"intro": "La Toussuire (1 800 à 2 620 m) est reliée au Corbier et au domaine des Sybelles ; l'été, son plateau devient un vaste terrain de randonnée entre alpages, lacs et panoramas.",
+"villages": [
+{
+"nom": "La Toussuire",
+"alt": "1 800 m",
+"texte": "Station du plateau, avec sentiers balisés de différents niveaux dans les alpages.",
+"pour": "Familles et marcheurs",
+"activites": "Sentiers vers les alpages et les lacs de montagne ; cani-rando ; randonnée de l'Ouillon.",
+"vue": "Panorama de la station vers la vallée.",
+"commerces": "Coopérative Les Producteurs Savoyards, à La Toussuire."
+},
+{
+"nom": "Le Corbier",
+"texte": "Station voisine, reliée à La Toussuire par un itinéraire à pied qui évite la route.",
+"activites": "Télésiège Sybelles Express, 360° sur les sommets de la Vanoise, les Aiguilles d'Arves, les Écrins, la Meije, l'Étendard, Belledonne et le Mont-Blanc ; randonnée de la Croix de Coin Cavour (6,1 km, environ 2 h 30).",
+"cadre": "Aire de pique-nique de l'Oeillette."
+}
+],
+"apropos": "Une boucle familiale relie Le Corbier à La Toussuire par la Comborsière et l'Envers : bois, petits ponts sur le torrent du Garney, vue sur la vallée, pâturages et points de pique-nique équipés.",
+"balades": {
+"resume": "Panoramas à 360°, forêts et alpages entre Le Corbier et La Toussuire.",
+"paysage": "Alpages, bois, torrent du Garney, vue sur la vallée et sur les grands sommets.",
+"liste": [
+{
+"nom": "Boucle Le Corbier - La Toussuire",
+"texte": "Circuit familial avec attractions ludiques pour les enfants, passerelles sur le Garney et barbecue en dur au second pont."
+},
+{
+"nom": "Croix de Coin Cavour",
+"texte": "Par le télésiège Sybelles Express, 6,1 km, environ 2 h 30, 360° sur la Vanoise, les Écrins et le Mont-Blanc."
+},
+{
+"nom": "Boucle Le Corbier - Villarembert par le lac de l'Œillette",
+"texte": "Circuit presque entièrement dans les bois, idéal par temps chaud et sec."
+}
+]
+}
+}
+}

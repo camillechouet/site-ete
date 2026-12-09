@@ -1,0 +1,43 @@
+{
+"Orcières Merlette 1850": {
+"titre": "Orcières Merlette 1850 en été",
+"intro": "Orcières Merlette 1850 est le point de départ du « Monde des 6 lacs », un classique du Champsaur, aux portes du parc national des Écrins.",
+"villages": [
+{
+"nom": "Orcières Merlette 1850",
+"alt": "1 850 m",
+"texte": "Station du haut Champsaur, d'où des télémix donnent accès aux lacs d'altitude et aux belvédères.",
+"pour": "Marcheurs de tous niveaux et familles",
+"activites": "Télémix du Drouvet jusqu'au sommet (2 655 m) ; balade du Forest des Estaris dans les alpages ; 35 km de sentiers balisés dans la vallée du Champsaur et du Valgaudemar.",
+"lacs": "Lac des Estaris à 2 550 m, le plus grand lac d'Orcières, classé réserve naturelle ; lacs Jumeaux, Profond, Long et des Sirènes.",
+"vue": "Imposant panorama sur le haut Champsaur depuis le sommet du Drouvet.",
+"cadre": "Parc national des Écrins.",
+"acces": "Retour possible en télémix depuis Rocherousse ; parking P4 à la station."
+},
+{
+"nom": "Prapic",
+"texte": "Joli village du fond de vallée, au départ du lac des Pisses, petit lac isolé au cœur des Écrins.",
+"acces": "Navette payante entre Prapic et Orcières, à réserver auprès de l'office de tourisme."
+}
+],
+"apropos": "La randonnée des lacs, depuis la station ou le sommet du Drouvet, est présentée comme un classique incontournable de la vallée, pour tout public depuis 2020 grâce aux remontées.",
+"balades": {
+"resume": "Six lacs d'altitude reliés par un sentier, avec retour en télémix.",
+"paysage": "Lacs d'altitude, zones humides, alpages, faune et flore des Écrins.",
+"liste": [
+{
+"nom": "Le Monde des 6 lacs",
+"texte": "Départ d'Orcières Merlette 1850 ou du sommet du Drouvet ; lac des Estaris (2 550 m), lacs Jumeaux, Profond, Long, des Sirènes ; retour en télémix de Rocherousse."
+},
+{
+"nom": "Du sommet du Drouvet à Prapic",
+"texte": "Traversée de niveau moyen, entre lacs étincelants et vue sur le haut Champsaur."
+},
+{
+"nom": "Lac des Pisses depuis Prapic",
+"texte": "Aller-retour par une montée agréable et sauvage."
+}
+]
+}
+}
+}

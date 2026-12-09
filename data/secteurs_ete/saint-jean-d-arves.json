@@ -1,0 +1,31 @@
+{
+ "Saint-Jean-d'Arves": {
+  "titre": "Saint-Jean-d'Arves en été",
+  "intro": "Saint-Jean-d'Arves est une station familiale de Maurienne, au pied des Aiguilles d'Arves, avec des lacs accessibles depuis le col de la Croix de Fer.",
+  "villages": [
+   {
+    "nom": "Saint-Jean-d'Arves",
+    "texte": "Village des Arves, au pied des Aiguilles d'Arves, point de départ de circuits balisés partagés avec Saint-Sorlin.",
+    "pour": "Familles et marcheurs",
+    "activites": "Mont Charvin ; tour Col du Glandon - Col de la Croix de Fer.",
+    "lacs": "Lac Potron, à 2 050 m, non loin du col de la Croix de Fer ; lac Guichard ; lacs de Bramant.",
+    "vue": "Aiguilles d'Arves."
+   }
+  ],
+  "apropos": "Un topoguide de 27 circuits pour tous niveaux couvre Saint-Sorlin et Saint-Jean-d'Arves.",
+  "balades": {
+   "resume": "Lacs et cols autour du col de la Croix de Fer.",
+   "paysage": "Aiguilles d'Arves, lacs d'altitude et alpages.",
+   "liste": [
+    {
+     "nom": "Lac Potron",
+     "texte": "Balade à 2 050 m, non loin du col de la Croix de Fer."
+    },
+    {
+     "nom": "Mont Charvin",
+     "texte": "Randonnée incontournable de Saint-Jean-d'Arves."
+    }
+   ]
+  }
+ }
+}

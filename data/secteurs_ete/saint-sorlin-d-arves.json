@@ -1,0 +1,33 @@
+{
+"Saint-Sorlin-d'Arves": {
+"titre": "Saint-Sorlin-d'Arves en été",
+"intro": "Au pied du col de la Croix de Fer (2 067 m), Saint-Sorlin-d'Arves donne accès aux trois lacs de l'Étendard et au glacier de Saint-Sorlin.",
+"villages": [
+{
+"nom": "Saint-Sorlin-d'Arves",
+"texte": "Village d'altitude, bâti autour de la route du col de la Croix de Fer, avec chapelles et églises.",
+"pour": "Marcheurs et cyclistes",
+"activites": "Via ferrata au pied du col, avec vue sur le village ; col de la Croix de Fer, hors catégorie au Tour de France.",
+"lacs": "Lac Bramant (2 447 m, 15,2 ha), lac Blanc, lac Tournant ; lacs Potron et Guichard en aval du col.",
+"vue": "Aiguilles d'Arves depuis la descente du col de la Croix de Fer.",
+"cadre": "Zone naturelle d'intérêt écologique ; refuge de l'Étendard au pied du glacier.",
+"acces": "Route du col de la Croix de Fer ouverte de juin à octobre."
+}
+],
+"apropos": "Il faut compter 1 h 30 à 2 h de marche depuis le parking du col pour atteindre le lac Bramant.",
+"balades": {
+"resume": "Trois lacs au départ du col de la Croix de Fer.",
+"paysage": "Lacs d'altitude, zones humides, Aiguilles d'Arves et glacier de Saint-Sorlin.",
+"liste": [
+{
+"nom": "Circuit des trois lacs",
+"texte": "Environ 5 h 15, 13,8 km, 711 m de dénivelé ; lac Bramant, lac Blanc, lac Tournant ; ne pas progresser sur le glacier."
+},
+{
+"nom": "Pied du glacier de Saint-Sorlin",
+"texte": "Prolongation possible depuis le lac Blanc, environ 2 h aller-retour, départ conseillé tôt le matin."
+}
+]
+}
+}
+}

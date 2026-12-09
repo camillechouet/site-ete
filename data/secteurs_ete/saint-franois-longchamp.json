@@ -1,0 +1,44 @@
+{
+"Saint-François-Longchamp": {
+"titre": "Saint-François-Longchamp en été",
+"intro": "Au pied du célèbre col de la Madeleine, Saint-François-Longchamp (1 650 m) ouvre sur la Maurienne, avec le lac de la Grande Léchère et des sommets à vue à 360°.",
+"villages": [
+{
+"nom": "Saint-François-Longchamp",
+"alt": "1 650 m",
+"texte": "Station de la vallée de la Maurienne, en direction du col de la Madeleine.",
+"pour": "Marcheurs de tous niveaux",
+"activites": "Pic du Cheval Noir, panorama à 360° sur les montagnes de Savoie ; Grand Pic de la Lauzière ; cheminées des Fées.",
+"lacs": "Lac de la Grande Léchère, à 1 680 m, au pied du massif de la Lauzière, avec boucle pédestre autour du lac ; lacs Bleu et Blanc, vers 2 137 m et 2 139 m.",
+"vue": "Vue à 360° depuis le pic du Cheval Noir ; sur Belledonne, le col de la Madeleine, les Aiguilles d'Arves au loin."
+},
+{
+"nom": "Hameau du Loup",
+"texte": "Hameau de départ vers le col de Valbuche (2 410 m)."
+},
+{
+"nom": "Montgellafrey",
+"texte": "Authentique village de la vallée de la Maurienne, au départ de circuits vers le lac de la Grande Léchère."
+}
+],
+"apropos": "Les itinéraires partent au pied du col de la Madeleine, avec des sentiers vers le col du Gollet et les crêtes du Crêt du Rey depuis le lac.",
+"balades": {
+"resume": "Un lac accessible et des sommets aux vues à 360°.",
+"paysage": "Épicéas, lacs d'altitude, Belledonne, Lauzière et Aiguilles d'Arves à l'horizon.",
+"liste": [
+{
+"nom": "Pic du Cheval Noir",
+"texte": "Boucle de 8,12 km avec vue splendide ; départ à la sortie de la station vers le col de la Madeleine."
+},
+{
+"nom": "Cheval Noir (2 832 m) par les lacs Bleu et Blanc",
+"texte": "Difficile, 980 m de dénivelé, environ 5 h."
+},
+{
+"nom": "Tour du lac de la Grande Léchère",
+"texte": "Boucle pédestre au pied de la Lauzière, lac entouré d'épicéas."
+}
+]
+}
+}
+}

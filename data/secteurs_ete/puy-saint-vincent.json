@@ -1,0 +1,46 @@
+{
+"Puy-Saint-Vincent": {
+"titre": "Les secteurs de Puy-Saint-Vincent en été",
+"intro": "Entre le parc national des Écrins et la vallée de la Vallouise, Puy-Saint-Vincent s'étage en trois niveaux, 1 400, 1 600 et 1 800 m, et regarde les Écrins.",
+"villages": [
+{
+"nom": "Puy-Saint-Vincent 1400",
+"alt": "1 400 m",
+"texte": "Niveau du bas de la station, relié à 1 600 m par un sentier.",
+"activites": "Randonnée de Puy-Saint-Vincent 1400 à 1600 ; sentier des canaux depuis Le Puy, ombragé et peu fréquenté."
+},
+{
+"nom": "Puy-Saint-Vincent 1600",
+"alt": "1 600 m",
+"texte": "Cœur de la station et office de tourisme, point de départ de nombreuses balades.",
+"activites": "Descente douce jusqu'à Vallouise en 1 h 45 à 2 h, avec de petites pauses dans les hameaux ; col de la Pousterle (1 763 m) ; belvédère du Fournel ; col des Têtes.",
+"lacs": "Lac des Hermès, atteint par la balade des Prés ; balade de 6 km, environ 2 h à 2 h 30, +300 m, niveau intermédiaire, pour combiner marche et pause au bord de l'eau."
+},
+{
+"nom": "Puy-Saint-Vincent 1800",
+"alt": "1 800 m",
+"texte": "Niveau du haut, départ possible des mêmes itinéraires.",
+"vue": "Depuis les crêtes, vue spectaculaire, un véritable balcon sur les Écrins."
+}
+],
+"apropos": "Le village voisin de Vallouise se rejoint à pied depuis Puy-Saint-Vincent 1600.",
+"balades": {
+"resume": "Un balcon sur les Écrins, des lacs et des hameaux de la Vallouise.",
+"paysage": "Forêts, lacs, hameaux et crêtes qui dominent la Vallouise.",
+"liste": [
+{
+"nom": "Puy-Saint-Vincent 1600 - Vallouise",
+"texte": "Environ 1 h 45 à 2 h en descente douce, accessible, avec des pauses dans les hameaux."
+},
+{
+"nom": "Crêtes de la station",
+"texte": "Départ de Puy-Saint-Vincent 1600, 4 h à 4 h 30, environ 8,5 km, +600 à +650 m ; vue spectaculaire sur les Écrins."
+},
+{
+"nom": "Lacs des Neyzets",
+"texte": "Randonnée avec retour par les crêtes de Reychard, difficulté au rendez-vous mais rien d'insurmontable."
+}
+]
+}
+}
+}
