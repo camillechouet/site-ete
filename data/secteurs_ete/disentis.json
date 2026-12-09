@@ -1,0 +1,40 @@
+{
+"Disentis": {
+"titre": "Disentis en été : abbaye, forêt de Caischavedra et lacs au pied du Piz Medel",
+"intro": "Autour de la célèbre abbaye, Disentis marie patrimoine et nature : la télécabine de Caischavedra mène à des sentiers panoramiques et à des lacs de montagne.",
+"villages": [
+{
+"nom": "Disentis/Mustér",
+"texte": "Village de la Surselva dominé par l'abbaye bénédictine ; la première église y fut bâtie en 804. Le nom viendrait du latin « desertina », lieu inhabité.",
+"pour": "Randonneurs, amateurs de patrimoine, trailers.",
+"activites": "Randonnée, trail running, chemins de forêt, visite de l'abbaye et de ses chapelles.",
+"lacs": "Lag Serein, Lag Crest Ault et Lag da Laus (maillot de bain recommandé en été).",
+"vue": "Depuis Caischavedra, vue le long du Rhin antérieur vers Coire et la haute Surselva jusqu'au col du Lukmanier, avec le Piz Medel.",
+"cadre": "Abbaye de Disentis, forêts de montagne et chemins panoramiques au-dessus du village.",
+"acces": "Télécabine de Caischavedra, à l'est du village, accessible à pied depuis l'arrêt Acla da Fontauna."
+}
+],
+"balades": {
+"resume": "Du tour du Lag Serein aux grands trails au-dessus du village, avec la télécabine pour raccourcir la montée.",
+"paysage": "Forêts de montagne, lacs, panoramas sur le Piz Medel.",
+"liste": [
+{
+"nom": "Tour du Lag Serein à Caischavedra",
+"texte": "Depuis la station supérieure, sentier balisé à travers des prairies humides et la Val Magriel, puis alpenroses et myrtilles au retour."
+},
+{
+"nom": "Chemin d'altitude de Bostg",
+"texte": "Sentier qui monte et descend doucement à travers la Val Segnas, avec de beaux panoramas sur la vallée."
+},
+{
+"nom": "Senda dils Laruns",
+"texte": "Descente en lacets à travers la forêt de montagne sur un ancien sentier de chèvres, aménagé par les forestiers de la région."
+},
+{
+"nom": "Trail des trois lacs",
+"texte": "Boucle de près de 24 km et 1 400 m de dénivelé depuis l'abbaye, par des chemins panoramiques avec vues vers le monde glaciaire du Piz Medel."
+}
+]
+}
+}
+}

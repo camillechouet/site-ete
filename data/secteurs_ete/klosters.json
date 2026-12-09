@@ -1,0 +1,35 @@
+{
+"Klosters": {
+"titre": "Klosters en été : lacs walser, Madrisa et grandes boucles des Grisons",
+"intro": "Klosters ouvre l'été sur le domaine de la Madrisa, le petit village walser de Schlappin et ses lacs de montagne. Les itinéraires vont de la promenade familiale à la grande traversée des quatre lacs.",
+"villages": [
+{
+"nom": "Klosters Dorf",
+"texte": "Point de départ de la télécabine de la Madrisa, qui monte à la station supérieure, d'où l'on rejoint le Schlappiner Joch ou le val de Schlappin.",
+"pour": "Familles, randonneurs, amateurs de lacs et de villages walser.",
+"activites": "Randonnée, Madrisa-Land, premier parc d'aventure alpin accessible aussi aux personnes à mobilité réduite ou malvoyantes, où plus de 90 légendes de la région reprennent vie.",
+"lacs": "Schlappinersee, face au hameau walser de Schlappin, invite à la baignade en plein été ; lac de Seetal et Schottensee sur la boucle des quatre lacs.",
+"cadre": "Hameau walser de Schlappin à la lisière du domaine de la Madrisa, avec deux auberges (Erika et Gemsli) proposant repas et hébergement ; aires de pique-nique au bord du lac.",
+"acces": "Télécabine de la Madrisa depuis Klosters Dorf ; chemin de randonnée ou route jusqu'à Schlappin ; Alpentaxi jusqu'à l'Alp Garfiun ou l'Alp Sardasca."
+}
+],
+"balades": {
+"resume": "Des promenades vers Schlappin à la grande boucle des quatre lacs, avec des étapes à l'auberge.",
+"paysage": "Lacs de montagne, hameau walser, vallées de Schlappin et du Seetal.",
+"liste": [
+{
+"nom": "Randonnée des 4 lacs de Klosters",
+"texte": "Itinéraire exigeant de 18,3 km (environ 6 h 45) de Sardasca à Klosters Dorf par le Seetal, le Schottensee, le Hüenersee et Schlappin ; point culminant 2 644 m. Les auberges Erika et Gemsli permettent une pause avant les quatre derniers kilomètres."
+},
+{
+"nom": "Par le val de Schlappin jusqu'à la Madrisa",
+"texte": "Itinéraire de 8,4 km (environ 3 h 30), de 1 144 m à 2 069 m, qui longe la Schlappinstrasse puis remonte le côté droit de la vallée jusqu'à la station supérieure de la Madrisa."
+},
+{
+"nom": "Madrisa – Schlappin – Seetalhütte – Sardasca – Monbiel",
+"texte": "Grande traversée de 24,9 km (T3) entre la station supérieure de la Madrisa et Monbiel, avec étapes à Schlappin et à l'Alp Garfiun."
+}
+]
+}
+}
+}

@@ -1,0 +1,38 @@
+{
+"Sestrière": {
+"titre": "Sestrière en été : lacs d'altitude, Monte Fraiteve et Val Troncea",
+"intro": "À plus de 2 000 mètres, Sestrière sert de point de départ pour explorer cols d'altitude, lacs de montagne, fortifications historiques et forêts protégées.",
+"villages": [
+{
+"nom": "Sestrière",
+"alt": 2035,
+"texte": "Station piémontaise du cœur de la Via Lattea ; la télécabine de Sestrière mène au Monte Fraiteve, nœud des remontées de la Via Lattea.",
+"pour": "Randonneurs, familles, amateurs de grands panoramas.",
+"activites": "Randonnée, VTT, balades sur la piste large et facile du Monte Fraiteve en été, trekking vers le Parc naturel du Val Troncea.",
+"lacs": "Lago Nero et Lago Losetta, au pied du Monte Fraiteve ; le sentier simple vers le Lago Losetta convient aux plus petits.",
+"commerces": "Piazza Fraiteve, où se concentrent bars, restaurants et boutiques, avec des terrasses en été.",
+"vue": "Monte Fraiteve et Monte Motta offrent de beaux panoramas ; le col de Montgenèvre ouvre aussi de larges vues.",
+"cadre": "Alpages au-dessus de 2 000 m, pelouses rasées par le vent et pierriers clairs autour des lacs.",
+"acces": "Télécabine de Sestrière vers le Monte Fraiteve."
+}
+],
+"balades": {
+"resume": "Des promenades faciles au Lago Losetta aux boucles d'altitude autour du Monte Fraiteve, et jusqu'aux grands espaces du Val Troncea.",
+"paysage": "Lacs d'altitude, alpages, crêtes de la Via Lattea, vallons sauvages du Val Troncea.",
+"liste": [
+{
+"nom": "Sentier du Lago Losetta",
+"texte": "Balade simple et agréable au pied du Monte Fraiteve, adaptée aux familles avec de jeunes enfants."
+},
+{
+"nom": "Monte Fraiteve depuis Sestrière",
+"texte": "Boucle depuis le centre de Sestrière (14,2 km, environ 700 m de dénivelé) avec des vues à 360° au sommet ; la télécabine permet de gagner de l'altitude."
+},
+{
+"nom": "Parc naturel du Val Troncea",
+"texte": "Vallons plus sauvages, pâturages et alpages pour des randonnées à la journée ou des treks plus engagés."
+}
+]
+}
+}
+}
