@@ -1,0 +1,34 @@
+{
+"La Colmiane": {
+"titre": "La Colmiane en été : panoramas à 360° sur le Mercantour",
+"intro": "À une heure du littoral méditerranéen, La Colmiane est bordée de forêts, d'alpages et de crêtes, et ouvre sur le Mercantour et les vallées de la Vésubie et de la Tinée.",
+"villages": [
+{
+"nom": "La Colmiane",
+"alt": 1500,
+"texte": "Station montagnarde des Alpes-Maritimes, à environ une heure du littoral méditerranéen.",
+"activites": "Cime de la Colmiane (5 km, 3 h), randonnée des Baus de la Frema, Caïre Gros, rando-bus depuis Nice.",
+"vue": "Très beau panorama à 360° depuis la Cime de la Colmiane, sur les vallées de la Vésubie et de la Tinée et les sommets du Mercantour ; table d'orientation à l'arrivée des Baus de la Frema.",
+"cadre": "Forêts, alpages et crêtes au cœur du Mercantour."
+}
+],
+"balades": {
+"resume": "Belvédères sur les vallées de la Vésubie et de la Tinée, face au Mercantour.",
+"paysage": "Forêts de pins, alpages et crêtes du Mercantour.",
+"liste": [
+{
+"nom": "Cime de la Colmiane",
+"texte": "Boucle de 5 km, de nombreux panoramas sur la Vésubie, la Tinée et les sommets du Mercantour."
+},
+{
+"nom": "Baus de la Frema",
+"texte": "Randonnée de 4h30 de mai à octobre, qui se termine par une vue à couper le souffle avec une table d'orientation."
+},
+{
+"nom": "Caïre Gros",
+"texte": "Sente en lacets vers un sommet au panorama étendu, jusqu'à l'embouchure du Var."
+}
+]
+}
+}
+}

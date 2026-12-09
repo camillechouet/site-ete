@@ -1,0 +1,34 @@
+{
+"Beuil-les-Launes": {
+"titre": "Beuil-les-Launes en été : lac-doline, marmottes et panoramas sur le Mercantour",
+"intro": "Aux portes du parc national du Mercantour, Beuil-les-Launes offre un lac niché dans une doline, des alpages d'estive et des belvédères sur Beuil, Valberg et le Mont Mounier.",
+"villages": [
+{
+"nom": "Les Launes",
+"texte": "Hameau de départ de la boucle du lac de Beuil et de la Tête du Garnier.",
+"activites": "Lac de Beuil (2,4 km aller-retour, facile, de mai à novembre), Tête du Garnier, Tête de Chamia, Pin Pourri, corniches du Cians.",
+"lacs": "Lac de Beuil (1739 m), petit lac sans émissaire niché dans une doline au pied de la Tête de l'Ubac.",
+"vue": "Depuis la Tête du Garnier, panorama sur tout le secteur Beuil-Valberg jusqu'au Mont Mounier et au Mercantour ; panorama sur Beuil et Valberg depuis la balise 44 du hameau de la Colle.",
+"cadre": "Site très favorable à l'observation des marmottes ; pâturages d'estive et forêts de mélèzes."
+}
+],
+"balades": {
+"resume": "Un lac-doline, des marmottes et de beaux belvédères sur le Mercantour.",
+"paysage": "Forêts de mélèzes, alpages d'estive et vallons tranquilles du Mercantour.",
+"liste": [
+{
+"nom": "Lac de Beuil",
+"texte": "Balade facile au départ du col de l'Espaul (1748 m), avec plusieurs points de vue sur la station de Valberg."
+},
+{
+"nom": "Lac de Beuil et Tête du Garnier",
+"texte": "Boucle depuis les Launes jusqu'à un magnifique panorama sur Beuil-Valberg, le Mont Mounier et le Mercantour."
+},
+{
+"nom": "Le Pin Pourri",
+"texte": "Traversée du vallon de la Couillole, forêt de résineux et alpages encore utilisés pour la transhumance."
+}
+]
+}
+}
+}

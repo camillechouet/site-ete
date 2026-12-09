@@ -1,0 +1,39 @@
+{
+"Roubion-Les Buisses": {
+"titre": "Roubion-Les Buisses en été : village perché et belvédères sur le Mercantour",
+"intro": "Village perché aux portes peintes, Roubion mène à la station des Buisses et à des sommets offrant des vues à 360° sur le Mercantour.",
+"villages": [
+{
+"nom": "Roubion",
+"texte": "Village médiéval perché, réputé pour ses peintures sur porte, à environ 70 km de Nice.",
+"activites": "Chapelle Saint-Sébastien et ses fresques, GR 52 A, Tête du Pommier, Mont Gravières, forêt de Falcon.",
+"vue": "Panorama à 360° depuis la Tête de Pommier ; splendide panorama sur la station des Buisses depuis la crête de Falcon.",
+"cadre": "Parc national du Mercantour."
+},
+{
+"nom": "Les Buisses",
+"texte": "Station de Roubion aux pistes de VTT en été.",
+"activites": "Randonnées dans les alpages, VTT, escalade, kayak, balades à cheval dans le Mercantour, ferme des Buisses.",
+"vue": "Randonnée dans les alpages avec vue panoramique sur le Mercantour, les gorges du Cians et le Mounier."
+}
+],
+"balades": {
+"resume": "Alpages et crêtes aux vues à 360° sur le Mercantour.",
+"paysage": "Forêts d'épicéas et de pins sylvestres, alpages et crêtes du Mercantour.",
+"liste": [
+{
+"nom": "Tête du Pommier",
+"texte": "Très belle balade entre bois et alpages, avec un panorama à 360° au sommet."
+},
+{
+"nom": "Mont Gravières",
+"texte": "Panorama superbe tout au long de l'ascension et vue époustouflante à 360° au sommet."
+},
+{
+"nom": "Col de la Couillole et Pin Pourri",
+"texte": "Boucle au départ de Roubion, avec visite possible du village médiéval."
+}
+]
+}
+}
+}

@@ -1,0 +1,34 @@
+{
+"Saint-Jean-d'Aulps": {
+"titre": "Saint-Jean-d'Aulps en été : abbaye, alpages et vues sur le Mont-Blanc",
+"intro": "Havre de paix où la nature sauvage rencontre les traditions montagnardes, Saint-Jean-d'Aulps séduit par son abbaye du XIe siècle et ses alpages verdoyants.",
+"villages": [
+{
+"nom": "Saint-Jean-d'Aulps",
+"texte": "Village de la vallée d'Aulps à l'ambiance authentique et familiale ; l'ancienne abbaye d'Aulps, fondée à la fin du XIe siècle, est un site incontournable.",
+"activites": "Balade à la découverte du village (5,1 km, 1h35, avec l'église Saint-Jean-Baptiste, le pont de la Tassonnière et l'abbaye), randonnée du lac de Damoz des Moulins, VTT.",
+"lacs": "Lac de Damoz des Moulins, au cœur des alpages verdoyants et de leurs vieux chalets.",
+"vue": "Très belle vue sur le village et le Roc d'Enfer, avec le Mont-Blanc visible au loin par temps dégagé.",
+"cadre": "Alpages verdoyants et chalets d'alpage, vallée d'Aulps."
+}
+],
+"balades": {
+"resume": "Patrimoine, alpages et crêtes avec vue sur le Roc d'Enfer.",
+"paysage": "Alpages verdoyants, vieux chalets d'alpage et crêtes du Chablais.",
+"liste": [
+{
+"nom": "À la découverte de Saint-Jean-d'Aulps",
+"texte": "Promenade familiale entre ruelles, rivière et hameaux, jusqu'à l'abbaye d'Aulps et son domaine de découverte."
+},
+{
+"nom": "Lac de Damoz des Moulins",
+"texte": "Superbe randonnée à la frontière entre la vallée d'Aulps et la vallée d'Abondance."
+},
+{
+"nom": "Crêtes au-dessus du village",
+"texte": "Passage de deux cols, avec une très belle vue au nord sur les Cornettes de Bise et au sud sur le Roc d'Enfer."
+}
+]
+}
+}
+}

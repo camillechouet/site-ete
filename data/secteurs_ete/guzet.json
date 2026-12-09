@@ -1,0 +1,31 @@
+{
+"Guzet": {
+"titre": "Guzet en été : belvédère à 360° et étang au pied de la cascade d'Ars",
+"intro": "Au cœur du Couserans, Guzet propose un belvédère à 360° sur les Pyrénées ariégeoises et un étang accessible par l'une des plus belles cascades d'Ariège.",
+"villages": [
+{
+"nom": "Station de Guzet",
+"alt": 1500,
+"texte": "Station du Couserans, en Ariège, au parking de Guzet 1500.",
+"activites": "Randonnée du Belvédère de Guzet, étang de Guzet par la cascade d'Ars (12 km depuis Aulus-les-Bains), télésiège d'Escots avec restaurant d'altitude.",
+"lacs": "Étang de Guzet (1459 m).",
+"vue": "Vue panoramique à 360° depuis le Belvédère de Guzet.",
+"cadre": "Itinéraire ombragé de hêtres et de sapins ; cascade d'Ars, l'un des plus beaux sites naturels d'Ariège."
+}
+],
+"balades": {
+"resume": "Belvédère à 360° et cascade d'Ars, au cœur du Haut-Couserans.",
+"paysage": "Forêts de hêtres et de sapins, cascades et hautes montagnes d'Aulus.",
+"liste": [
+{
+"nom": "Belvédère de Guzet",
+"texte": "Superbe randonnée d'été avec vue panoramique à 360° et variantes pour adapter la longueur du parcours."
+},
+{
+"nom": "Étang de Guzet par la cascade d'Ars",
+"texte": "Randonnée à la journée depuis Aulus-les-Bains, par la somptueuse cascade d'Ars, balisée et validée par la FFRandonnée."
+}
+]
+}
+}
+}

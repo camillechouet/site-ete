@@ -1,0 +1,34 @@
+{
+"Gréolières-les-Neiges": {
+"titre": "Gréolières-les-Neiges en été : vue mer-montagne depuis la Cime du Cheiron",
+"intro": "Point de départ vers la Cime du Cheiron, point culminant des Préalpes d'Azur, Gréolières-les-Neiges offre une vue mer-montagne à 360° et de belles crêtes panoramiques.",
+"villages": [
+{
+"nom": "Gréolières-les-Neiges",
+"alt": 1400,
+"texte": "Station des Préalpes d'Azur, ouverte à la randonnée toute l'année.",
+"activites": "Les 6 sommets du Cheiron (15 km, boucle depuis la Maison du Fondeur), circuit des Pivoines, Croix de Verse, Jérusalem, VTT.",
+"vue": "Vue mer-montagne à 360° depuis la Cime du Cheiron (1778 m), sur le Mercantour et la côte de Nice à Cannes.",
+"cadre": "Vautours, chamois et marmottes selon les rencontres."
+}
+],
+"balades": {
+"resume": "Crêtes panoramiques entre Alpes et Méditerranée.",
+"paysage": "Longues crêtes calcaires du Cheiron, forêts et alpages des Préalpes d'Azur.",
+"liste": [
+{
+"nom": "Boucle Croix de Verse, Jérusalem et Cime du Cheiron",
+"texte": "Superbe boucle de 11 km avec large passage en crête et vue à 360°."
+},
+{
+"nom": "Les 6 sommets du Cheiron",
+"texte": "Chevauchée panoramique de 15 km au départ de la Maison du Fondeur (difficile)."
+},
+{
+"nom": "Cime du Cheiron",
+"texte": "Point culminant du massif : vue sur la baie de Nice d'un côté et sur les Alpes de l'autre."
+}
+]
+}
+}
+}

@@ -1,0 +1,38 @@
+{
+"Saint-Pierre-de-Chartreuse": {
+"titre": "Saint-Pierre-de-Chartreuse en été : Charmant Som et Chamechaude",
+"intro": "Au cœur du massif de la Chartreuse, Saint-Pierre-de-Chartreuse donne accès aux belvédères du Charmant Som et de Chamechaude, plus haut sommet du massif.",
+"villages": [
+{
+"nom": "Saint-Pierre-de-Chartreuse",
+"texte": "Village du Parc naturel régional de Chartreuse, entouré de sommets.",
+"activites": "Charmant Som, Petit Som, tour de la vallée, circuit des sources du Guiers, la Pinéa.",
+"vue": "Vue sur trois sommets de Chartreuse : le Charmant Som, Chamechaude et le Grand Som.",
+"cadre": "Alpages et forêts de Chartreuse, auberge et fromagerie du Charmant Som en été."
+},
+{
+"nom": "Charmant Som",
+"texte": "Peut-être le sommet de Chartreuse le plus accessible en été, avec départ à l'auberge du Charmant Som.",
+"vue": "Panorama sur Belledonne, la Chartreuse et le Vercors depuis le sommet (1867 m)."
+}
+],
+"balades": {
+"resume": "Belvédères sur la Chartreuse, Belledonne et le Vercors, accessibles à tous.",
+"paysage": "Alpages, lapiaz et sommets de Chartreuse.",
+"liste": [
+{
+"nom": "Charmant Som",
+"texte": "Randonnée familiale très courte pour un superbe panorama sur Belledonne, la Chartreuse et le Vercors."
+},
+{
+"nom": "Chamechaude (2082 m)",
+"texte": "Point culminant du massif de la Chartreuse, panorama exceptionnel sur Grenoble et les montagnes environnantes."
+},
+{
+"nom": "La Pinéa (1771 m)",
+"texte": "Éperon rocheux en face de Chamechaude, avec un magnifique panorama sur la Chartreuse."
+}
+]
+}
+}
+}
