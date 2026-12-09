@@ -1,0 +1,42 @@
+{
+"Champoluc": {
+"titre": "Champoluc l'été : village walser du Val d'Ayas, Resy et le Lago Blu",
+"intro": "Champoluc est la station la plus connue du Val d'Ayas, au pied du Monte Rosa. L'été, ses sentiers traversent des forêts de mélèzes et de pins jusqu'aux hameaux walser comme Resy, au bord de l'ancienne route walser.",
+"villages": [
+{
+"nom": "Champoluc",
+"alt": 1560,
+"texte": "Centre touristique du Val d'Ayas, d'origine walser, siège de Monterosa Ski. L'été, les sentiers conviennent à tous, entre mélèzes et pins.",
+"pour": "Les familles, les marcheurs et les amateurs de forêts de montagne.",
+"activites": "Randonnées vers Resy, Pian di Verra, le Lago Blu, balades dans le bois de Pian Villy, sentiers vers Périasc et Amponey.",
+"lacs": "Le Lago Blu, au bout d'une grande randonnée par Resy et Pian di Verra Inferiore.",
+"vue": "Le glacier de Verra, la Rocca di Verra et le Palon di Resy dominent le panorama.",
+"cadre": "Val d'Ayas, au milieu de forêts de mélèzes, avec le massif du Monte Rosa en toile de fond."
+},
+{
+"nom": "Resy",
+"alt": 2066,
+"texte": "Petit groupe de maisons accroché à la montagne, étape millénaire sur le chemin qui relie les vallées de Gressoney, d'Ayas et de Valtournenche. Le refuge Frachey s'y trouve, à environ 2 070 m.",
+"activites": "Étape de la grande boucle du Lago Blu ; sentiers T.M.R. vers Saint-Jacques."
+}
+],
+"balades": {
+"resume": "Un réseau de sentiers sans difficulté technique, de la balade en forêt à la grande boucle jusqu'au Lago Blu.",
+"paysage": "Forêts de mélèzes, hameaux walser et glaciers du massif du Monte Rosa.",
+"liste": [
+{
+"nom": "Lago Blu, grand tour",
+"texte": "Parcours de 12 km et environ 5 h 10, niveau moyen, par Champoluc, Crest, Resy, Pian di Verra Inferiore, le Lago Blu et Saint-Jacques. Prévoir du temps pour la descente."
+},
+{
+"nom": "Bois de Pian Villy",
+"texte": "Promenade en forêt au départ de Champoluc, à environ 1 500 m, avec le Pian Villy comme oasis de la station."
+},
+{
+"nom": "Ru Courtod",
+"texte": "L'un des plus longs canaux d'irrigation du Val d'Aoste court sur la rive droite de la vallée, vers 1 900 m."
+}
+]
+}
+}
+}

@@ -1,0 +1,47 @@
+{
+"Val Senales": {
+"titre": "Val Senales l'été : lac de Vernago, glacier et traces d'Ötzi",
+"intro": "La Val Senales est une haute vallée du Haut-Adige connue pour son glacier, son lac de Vernago et le lieu de découverte d'Ötzi, l'homme des glaces. L'été, Maso Corto est le point de départ d'excursions en altitude comme de balades de demi-journée.",
+"villages": [
+{
+"nom": "Maso Corto",
+"alt": 2011,
+"texte": "Le plus haut et le plus ancien village de la vallée, au fond de la Val Senales. L'été, point de départ idéal pour des excursions en haute altitude ou plus courtes ; la télécabine mène à la Croda delle Cornacchie, à plus de 3 200 m.",
+"pour": "Les randonneurs, les familles et les curieux de l'histoire d'Ötzi.",
+"activites": "Remontées d'été (téléphérique des glaciers, télésiège Roter Kofel, télécabine Lazaun), randonnées vers l'alpage Bergl, le glacier et le refuge Similaun.",
+"vue": "Depuis le glacier du Haut Giogo, vue sur les grandes cimes du massif ; les ascensions mènent à la Palla Bianca, à la Punta di Finale et au Similaun (3 599 m).",
+"cadre": "Haute vallée glaciaire entre prairies, bois et sommets de plus de 3 000 m."
+},
+{
+"nom": "Vernago et le lac",
+"alt": 1700,
+"texte": "Village au bord du lac de Vernago, retenue artificielle construite entre les années 1950 et le début des années 1960, avec un clocher englouti.",
+"lacs": "Le lac de Vernago, alimenté par le Rio Senales, où l'on peut pêcher, faire du canoë ou du bateau.",
+"vue": "Depuis le Finailhof (1 973 m), vue sur tout le lac.",
+"activites": "Tour du lac, chemin des anciens fermes de céréales d'altitude."
+}
+],
+"balades": {
+"resume": "Une grande variété d'itinéraires : tour du lac, chemin des fermes d'altitude, excursion vers les traces d'Ötzi et ascensions en altitude.",
+"paysage": "Lac de retenue, fermes d'altitude, glaciers et sommets de plus de 3 000 m.",
+"liste": [
+{
+"nom": "Tour du lac de Vernago",
+"texte": "Balade facile autour de la retenue, avec son clocher englouti, à environ 1 700 m."
+},
+{
+"nom": "Chemin historique des fermes (Finail, Raffein, Tisen)",
+"texte": "Descente depuis Maso Corto vers les anciennes fermes de céréales les plus hautes de l'arc alpin, à 1 973 m ; pause au Finailhof avec vue sur le lac, puis retour par Raffein et Tisenhof jusqu'à Vernago."
+},
+{
+"nom": "Lieu de découverte d'Ötzi",
+"texte": "Excursion en altitude par le val de Tisa jusqu'au refuge Similaun puis au site où fut trouvé l'homme des glaces, à environ 3 200 m."
+},
+{
+"nom": "Chemin de pèlerinage de Madonna di Senales",
+"texte": "Promenade facile d'environ 27 minutes avec 139 m de dénivelé."
+}
+]
+}
+}
+}

@@ -1,0 +1,45 @@
+{
+"Solda": {
+"titre": "Solda l'été : au pied de l'Ortles, refuge Payer et yacks de Madriccio",
+"intro": "Solda est un village de montagne à 1 896 m, entouré des plus hautes cimes du Haut-Adige et situé dans le parc national du Stelvio. L'été, les remontées mènent aux sentiers du refuge Città di Milano, et les hauteurs offrent des vues sur l'Ortles.",
+"villages": [
+{
+"nom": "Solda",
+"alt": 1896,
+"texte": "Village du fond de la vallée de Solda, entouré des plus hautes cimes du Haut-Adige. Une veste y est souvent utile, même en été. Les yacks tibétains y sont à l'aise : ils sont conduits en été aux pâturages d'altitude de Madriccio.",
+"pour": "Les randonneurs, les familles et les alpinistes.",
+"activites": "Remontées mécaniques vers les sentiers du refuge Città di Milano, sentier glaciologique, randonnée vers le refuge Payer.",
+"vue": "Depuis le chemin sous le refuge Payer, belles vues sur la vallée de Solda et le village ; l'Ortles, 3 905 m, domine la vallée.",
+"cadre": "Parc national du Stelvio, au pied du massif Ortles-Cevedale."
+},
+{
+"nom": "Madriccio",
+"alt": 2820,
+"texte": "Refuge et pâturages d'altitude accessibles depuis la gare supérieure du téléphérique de Solda, avec une promenade familiale d'environ 45 minutes. Les yacks de Reinhold Messner y passent l'été.",
+"activites": "Promenade familiale du téléphérique au refuge Madriccio."
+}
+],
+"balades": {
+"resume": "Des sentiers de haute montagne accessibles par remontées, du chemin glaciologique au refuge Payer face à l'Ortles.",
+"paysage": "Moraines, pâturages d'altitude, glaciers et parois de l'Ortles.",
+"liste": [
+{
+"nom": "Refuge Payer",
+"texte": "Randonnée exigeante par le sentier n° 4 depuis l'église de Solda : environ 11,9 km et 5 h 20, point culminant 3 029 m, avec un panorama de haute montagne."
+},
+{
+"nom": "Sentier glaciologique de Solda",
+"texte": "Départ du téléphérique par le sentier n° 2 jusqu'au refuge Coston, à travers un champ morainique qui livre parfois des vestiges de la Première Guerre mondiale."
+},
+{
+"nom": "Mémorial de l'Ortles – refuge Tabaretta",
+"texte": "Boucle d'environ 9,7 km et 4 h 30 qui offre de belles vues sur la vallée ; le refuge Tabaretta se trouve à 2 556 m sur le chemin du refuge Payer."
+},
+{
+"nom": "Passo dell'Orso (Bärenkopf-Joch)",
+"texte": "À 2 870 m, vue au loin sur le lac de Résia et le lac de San Valentino alla Muta."
+}
+]
+}
+}
+}

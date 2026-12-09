@@ -1,0 +1,45 @@
+{
+"Glacier de Hintertux": {
+"titre": "Le glacier de Hintertux l'été : belvédère à 3 250 m, grotte de Spannagel et chutes d'eau",
+"intro": "Le glacier de Hintertux, au fond du Tuxertal, se visite aussi l'été : le Gletscherbus monte à 3 250 m, avec une terrasse panoramique sur les Alpes de Tux et du Zillertal. Plus bas, chutes d'eau, alpages et grotte de Spannagel complètent un séjour nature.",
+"villages": [
+{
+"nom": "Hintertux et le glacier",
+"alt": 3250,
+"texte": "Village du fond du Tuxertal, à l'entrée du glacier de Hintertux. Le Gletscherbus mène randonneurs et alpinistes à la station sommitale de la Gefrorene Wand, à 3 250 m.",
+"pour": "Les familles, les amateurs de panoramas en haute montagne et les curieux de nature.",
+"activites": "Montée en téléphérique, visite de la Spannagelhöhle et du Natur Eis Palast, sentiers vers les chutes d'eau, randonnée sur la montagne de Sommerberg (environ 2 100 m).",
+"vue": "La montée accessible aux personnes à mobilité réduite se fait avec la plus haute télécabine à deux câbles du monde ; depuis la terrasse panoramique, la vue porte sur le Großglockner, les Dolomites et la Zugspitze.",
+"cadre": "Haute vallée de Tux, glacier à l'année et sommets du Zillertal."
+},
+{
+"nom": "Spannagelhaus",
+"alt": 2530,
+"texte": "Refuge et point de départ de la visite de la Spannagelhöhle, la plus haute grotte aménagée d'Europe, avec environ 13 km de galeries explorées.",
+"activites": "Visite guidée de la grotte d'environ 60 minutes."
+}
+],
+"balades": {
+"resume": "Un belvédère de haute montagne, des chutes d'eau accessibles à tous et une grotte glaciaire.",
+"paysage": "Glacier, chutes d'eau, alpages et grotte de montagne.",
+"liste": [
+{
+"nom": "Schleierwasserfall",
+"texte": "Boucle familiale sur chemins larges et pistes forestières, avec la chute d'eau et une pause à l'alpage Bichlalm ; avec remontée, environ 8 km, niveau moyen, et des vues sur le glacier."
+},
+{
+"nom": "Wasserfallweg Hintertux",
+"texte": "Sentier des chutes d'eau le long du Tuxbach, jusqu'à l'auberge Höllensteinhütte (1 700 m) et au-delà dans les Alpes de Tux."
+},
+{
+"nom": "Spannagelhöhle",
+"texte": "Grotte naturelle avec passage d'eau et pont suspendu, monument protégé depuis 1964."
+},
+{
+"nom": "Natur Eis Palast",
+"texte": "Palais de glace naturel dans le glacier, présenté comme l'attraction principale du site."
+}
+]
+}
+}
+}

@@ -1,0 +1,45 @@
+{
+"Arabba": {
+"titre": "Arabba l'été : Sass Pordoi, Piz Boè et panorama sur la Marmolada",
+"intro": "Arabba est un village de montagne caractéristique à 1 600 m, entre le col du Pordoi et le col de Campolongo, face à la Marmolada, la « reine » des Dolomites. L'été, les téléphériques mènent à des belvédères comme le Sass Pordoi, et les sentiers parcourent des itinéraires historiques.",
+"villages": [
+{
+"nom": "Arabba",
+"alt": 1600,
+"texte": "Village de montagne du Livinallongo (Fodom), entre les cols du Pordoi et de Campolongo, face à la paroi de la Marmolada, qui culmine à Punta Penia (3 343 m), le point le plus haut des Dolomites.",
+"pour": "Les randonneurs, les amateurs de via ferrata et de VTT, et ceux qui cherchent de grands panoramas.",
+"activites": "Randonnées, via ferrata, VTT, trekking et promenades entre refuges ; visite des villages de Fodom.",
+"vue": "Face à la Marmolada, avec sa paroi et son glacier ; le Burz, colline sous le Sella, ouvre sur Porta Vescovo, le col du Pordoi, le Col di Lana, le Pelmo, le Sett Sass et le Bec de Roces.",
+"cadre": "Dolomites, entre le groupe du Sella et la Marmolada."
+},
+{
+"nom": "Col du Pordoi",
+"alt": 2239,
+"texte": "Col des Dolomites à 2 239 m qui sépare le groupe du Sella de celui de la Marmolada et relie Arabba à Canazei. Il fait partie de la Route des Dolomites.",
+"activites": "Départ du téléphérique du Sass Pordoi, ancienne voie du Viel dal Pan, sentiers et via ferrata."
+}
+],
+"balades": {
+"resume": "Des itinéraires panoramiques depuis les cols et les remontées, du belvédère du Sass Pordoi aux sentiers historiques.",
+"paysage": "Dolomites, Marmolada, groupe du Sella et alpages.",
+"liste": [
+{
+"nom": "Sass Pordoi",
+"texte": "Le téléphérique relie le col du Pordoi (2 239 m) à la terrasse du Sass Pordoi (2 950 m) en quatre minutes, pour un panorama à 360° sur tout l'arc alpin."
+},
+{
+"nom": "Piz Boè",
+"texte": "Depuis la gare supérieure du Sass Pordoi, environ 1 h 30 jusqu'au sommet (3 152 m), souvent considéré comme le « trois mille » le plus fréquenté des Dolomites grâce à son accès facile et à son panorama."
+},
+{
+"nom": "Viel dal Pan",
+"texte": "Ancienne voie des marchands de pain entre la Vénétie et le Trentin, parcourue en environ 3 h de Porta Vescovo au col du Pordoi, avec une vue sur la Marmolada par temps clair."
+},
+{
+"nom": "Traversée du groupe du Sella",
+"texte": "Boucle depuis Arabba en bus jusqu'au col du Pordoi, puis téléphérique du Sass Pordoi et sentiers 627 et 638 vers le Piz Boè."
+}
+]
+}
+}
+}

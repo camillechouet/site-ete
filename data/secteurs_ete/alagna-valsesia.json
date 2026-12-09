@@ -1,0 +1,45 @@
+{
+"Alagna Valsesia": {
+"titre": "Alagna Valsesia l'été : village walser sous la face sud-est du Monte Rosa",
+"intro": "Alagna est le dernier village de la Valsesia, au pied de la face sud du Monte Rosa et au cœur du parc naturel de l'Alta Valsesia. Village walser, il combine architectures de bois et de pierre, alpages et sentiers vers lacs et refuges.",
+"villages": [
+{
+"nom": "Alagna Valsesia",
+"texte": "Village walser colonisé au XIIIe siècle par des populations venues de Suisse, qui parlaient une variante du dialecte allemand appelée Titzsch. Il est reconnu Bandiera arancione du Touring Club Italiano.",
+"pour": "Les randonneurs, les amateurs de culture walser et d'alpinisme.",
+"activites": "Randonnées vers les alpages et les refuges, sentiers botaniques et géologiques, visite des musées, itinéraires en altitude vers le Monte Rosa.",
+"lacs": "Lago della Peccia, par le Val Vogna, ancien chemin muletier walser ; en Valsesia, le lac de Baranca.",
+"vue": "Le village se trouve sous la grande paroi sud-est du Monte Rosa, que l'on découvre depuis l'Alpe Pile.",
+"cadre": "Haute Valsesia, dite la vallée la plus verte d'Italie, entre forêts, torrents et cimes enneigées."
+},
+{
+"nom": "Alpe Pile et Wold",
+"alt": 1575,
+"texte": "L'Alpe Pile, à environ 1 575 m, est un ancien pâturage walser sous le Monte Rosa, avec le refuge Pastore. La route carrossable s'arrête à Wold, d'où l'on poursuit à pied.",
+"vue": "Une boucle facile et courte depuis Alagna monte à l'Alpe Pile, avec des vues panoramiques sur la grande paroi du Monte Rosa."
+}
+],
+"balades": {
+"resume": "Des boucles faciles vers les alpages walser et des itinéraires plus longs vers les lacs et les refuges, avec le Monte Rosa en toile de fond.",
+"paysage": "Alpages walser, Val d'Otro, Val Vogna et paroi du Monte Rosa.",
+"liste": [
+{
+"nom": "Boucle de l'Alpe Pile",
+"texte": "Anneau facile et bref depuis Alagna, avec des vues sur la grande paroi du Monte Rosa et sur les témoignages de la vie walser."
+},
+{
+"nom": "Les hameaux walser du Val d'Otro",
+"texte": "Un itinéraire à la rencontre des hameaux d'alpage de cette vallée latérale."
+},
+{
+"nom": "Val Vogna et lac de Peccia",
+"texte": "Chemin doux depuis Riva Valdobbia, ancien chemin muletier walser vers le Lago della Peccia."
+},
+{
+"nom": "Du Colle del Turlo à Alagna",
+"texte": "Parcours historique walser à travers des prairies alpines, sur les traces des colons du XIVe siècle (parcours difficile)."
+}
+]
+}
+}
+}

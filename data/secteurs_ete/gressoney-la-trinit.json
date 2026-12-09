@@ -1,0 +1,46 @@
+{
+"Gressoney-La-Trinité": {
+"titre": "Gressoney-La-Trinité l'été : village walser, lac Gabiet et Monte Rosa",
+"intro": "Gressoney-La-Trinité est le village walser le plus haut de la vallée du Lys, sous le Lyskamm. L'été, on y découvre l'Ecomusée walser, des sentiers vers le lac Gabiet et un panorama de haute montagne qui monte jusqu'à Punta Indren.",
+"villages": [
+{
+"nom": "Gressoney-La-Trinité",
+"alt": 1635,
+"texte": "Village walser de la haute vallée du Lys, avec une maison walser conservée telle qu'elle était habitée, galerie de bois et toit de pierre.",
+"pour": "Les marcheurs, les amateurs de culture walser et de grands paysages.",
+"activites": "Randonnées vers le lac Gabiet et le refuge Gabiet, balades vers Sant'Anna, découverte de l'Ecomusée walser.",
+"lacs": "Le lac Gabiet, à environ 2 370 m, accessible par télécabine ou par plusieurs sentiers depuis les hameaux.",
+"vue": "Panorama sur le massif du Monte Rosa et vues sur la vallée de Gressoney depuis le sentier walser.",
+"cadre": "Haute vallée du Lys, au pied du Lyskamm."
+},
+{
+"nom": "Gabiet et Punta Jolanda",
+"alt": 2375,
+"texte": "Le refuge Gabiet se trouve à 2 375 m au bord du lac ; la télécabine de Staffal monte au Gabiet, tandis que la chaise de Punta Jolanda (2 238 m) permet de raccourcir la montée.",
+"activites": "Sentier 5 de Punta Jolanda au lac Gabiet ; sentiers vers le refuge Orestes Hütte (2 625 m)."
+}
+],
+"balades": {
+"resume": "Des sentiers balisés vers le lac Gabiet et les refuges, plus quelques classiques de moyenne altitude autour de Sant'Anna.",
+"paysage": "Lac d'altitude, alpages walser et massif du Monte Rosa.",
+"liste": [
+{
+"nom": "Punta Jolanda – lac Gabiet",
+"texte": "Sentier 5, niveau E, d'environ 1 h 30 avec 193 m de dénivelé, entre Punta Jolanda (2 238 m) et le lac Gabiet (2 370 m)."
+},
+{
+"nom": "Gressoney-La-Trinité – lac Gabiet à pied",
+"texte": "Montée d'environ 2 h 30 depuis le village par les sentiers des hameaux, pour ceux qui préfèrent marcher plutôt que prendre les remontées."
+},
+{
+"nom": "Gabiet – refuge Orestes Hütte",
+"texte": "Sentiers 6, 6a et 6b, environ 1 h 30 et 350 m de dénivelé, du Gabiet (2 314 m) au refuge Orestes (2 625 m)."
+},
+{
+"nom": "Selbsteg – Sant'Anna",
+"texte": "Montée d'environ 1 h 20 et 404 m de dénivelé jusqu'à Sant'Anna (2 171 m), avec vue sur Gressoney-La-Trinité."
+}
+]
+}
+}
+}
