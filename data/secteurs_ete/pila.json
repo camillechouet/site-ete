@@ -1,0 +1,41 @@
+{
+"Pila": {
+"titre": "Pila en été : lac Chamolé, balcon d'Aoste et panoramas sur le Mont Blanc",
+"intro": "Pila, à 1 800 m, est surnommée le balcon d'Aoste. Une télécabine la relie à la ville en une vingtaine de minutes, et de là partent des sentiers vers le lac Chamolé et de grands panoramas.",
+"villages": [
+{
+"nom": "Pila",
+"alt": 1800,
+"texte": "Station accessible depuis Aoste par la télécabine Aosta–Pila ; les sentiers partent de l'arrivée de la télécabine.",
+"pour": "Randonneurs, familles, vététistes.",
+"activites": "Randonnée, VTT et bike park, promenade facile jusqu'à l'ermitage de San Grato, sentier des marmottes.",
+"lacs": "Lac Chamolé, dans un écrin de verdure, accessible en été grâce aux remontées ; sentier n° 22 à travers la cuvette de Pila (1 h 40).",
+"vue": "Depuis le lac Chamolé, panorama sur le Mont Blanc, la vallée du Grand-Saint-Bernard et le Grand Combin ; la télécabine Pila–Stella monte à 2 723 m.",
+"cadre": "Alpages, mélèzes et sapins ; refuge Arbolle.",
+"acces": "Télécabine Aosta–Pila (environ 20 minutes)."
+}
+],
+"balades": {
+"resume": "Des promenades faciles sur les chemins de la cuvette de Pila aux montées vers le refuge Arbolle et le lac Chamolé.",
+"paysage": "Lac d'altitude, alpages, vue sur les plus hauts sommets d'Europe.",
+"liste": [
+{
+"nom": "Lac Chamolé",
+"texte": "Itinéraire facile et bien indiqué (sentier 19c) depuis l'arrivée du télésiège, avec un panorama exceptionnel sur le Mont Blanc."
+},
+{
+"nom": "Sentiero n. 22",
+"texte": "Traversée de la cuvette de Pila, de la télécabine au lac Chamolé, en environ 1 h 40."
+},
+{
+"nom": "Refuge Arbolle",
+"texte": "Un des trekkings à ne pas manquer à Pila, avec les flèches jaunes des sentiers régionaux dès l'arrivée de la télécabine."
+},
+{
+"nom": "Ermitage de San Grato",
+"texte": "Promenade de plain-pied, facile."
+}
+]
+}
+}
+}

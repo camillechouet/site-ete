@@ -1,0 +1,36 @@
+{
+"Courmayeur": {
+"titre": "Courmayeur en été : Val Ferret, Val Veny et panoramas sur le Mont Blanc",
+"intro": "Courmayeur est l'une des capitales historiques de l'alpinisme et de la randonnée, au pied du Mont Blanc. Le Val Ferret et le Val Veny encadrent le massif côté italien, et le Skyway rapproche des sommets.",
+"villages": [
+{
+"nom": "Courmayeur",
+"texte": "Chef-lieu et hameaux au pied du Mont Blanc, point de départ vers le Val Veny, le Val Ferret et le téléphérique Skyway ; le musée alpin Duc des Abruzzes est installé dans la Maison des guides.",
+"pour": "Randonneurs, amateurs de grands panoramas, familles.",
+"activites": "Randonnée, trekking, jardin alpin Saussurea (l'un des plus hauts d'Europe) accessible par le Skyway, VTT et e-bike dans le Val Veny.",
+"lacs": "Lac Miage, vert émeraude, formé au front du glacier ; lac Chécrouit, belvédère sur toute la chaîne du Mont Blanc et sur le Val Veny.",
+"vue": "Panoramas sur le massif du Mont Blanc depuis le Val Veny, le Val Ferret et le Skyway.",
+"cadre": "Val Ferret, traversé par un itinéraire facile et bien balisé, passage du Tour du Mont Blanc ; jardin alpin Saussurea.",
+"acces": "Téléphérique Skyway Monte Bianco ; bus du Combal jusqu'à La Visaille."
+}
+],
+"balades": {
+"resume": "Des promenades faciles vers les lacs aux traversées de vallées, toujours avec le Mont Blanc dans le décor.",
+"paysage": "Glaciers, lacs verts, grandes vallées, jardin alpin.",
+"liste": [
+{
+"nom": "La Visaille – lac Miage",
+"texte": "Sentier qui monte sur la moraine puis descend vers le lac d'une couleur vert émeraude ; 357 m de dénivelé, environ 1 h 20."
+},
+{
+"nom": "Refuge Maison Vieille – lac Chécrouit",
+"texte": "Courte montée d'environ 40 minutes vers un lac aux eaux vertes et bleues dans lesquelles se reflètent les sommets du Mont Blanc."
+},
+{
+"nom": "Val Ferret, d'Entrèves au col du Petit Ferret",
+"texte": "Itinéraire facile et bien balisé qui traverse toute la vallée, avec panorama sur le Val Ferret, le Val Veny et le Mont Blanc."
+}
+]
+}
+}
+}

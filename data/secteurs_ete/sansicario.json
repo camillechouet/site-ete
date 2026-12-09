@@ -1,0 +1,31 @@
+{
+"Sansicario": {
+"titre": "Sansicario en été : Monte Fraiteve et panoramas de la Via Lattea",
+"intro": "Sansicario, hameau de Cesana Torinese au centre de la Via Lattea, ouvre l'été sur le Monte Fraiteve, point nodal du domaine, avec un panorama à 360° sur les vallées de Suse et du Chisone.",
+"villages": [
+{
+"nom": "San Sicario Alto",
+"texte": "Hameau de Cesana Torinese, point de départ du sentier n° 44 vers le Monte Fraiteve.",
+"pour": "Randonneurs, amateurs de grands panoramas.",
+"activites": "Randonnée, itinéraires vers Sestrière par les sentiers Louis XIV et Gelindo Bordin, VTT sur le Via Lattea Bike Park.",
+"vue": "Du Monte Fraiteve, vue à 360° sur les vallées de Suse et du Chisone.",
+"cadre": "Via Lattea, entre Sestrière et Sauze d'Oulx ; Cesana Torinese se trouve sur l'ancien tracé de la Via Francigena.",
+"commerces": "Restaurants et refuges à Cesana Torinese."
+}
+],
+"balades": {
+"resume": "Un itinéraire principal vers le Monte Fraiteve, et des liaisons à pied vers Sestrière.",
+"paysage": "Crêtes dominant les vallées de Suse et du Chisone.",
+"liste": [
+{
+"nom": "San Sicario Alto – Monte Fraiteve (n° 44)",
+"texte": "Itinéraire de 8,2 km (environ 3 h 45, 943 m de montée) entre 1 705 et 2 692 m, jusqu'au plus haut sommet de la ligne de partage entre Sauze d'Oulx et Sestrière."
+},
+{
+"nom": "Sansicario – Sestrière par les sentiers Louis XIV et Gelindo Bordin",
+"texte": "Liaison à pied vers Sestrière par les sentiers Louis XIV et Gelindo Bordin."
+}
+]
+}
+}
+}

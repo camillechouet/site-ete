@@ -1,0 +1,37 @@
+{
+"San Cassiano": {
+"titre": "San Cassiano en été : plateau de Fanes, Lagazuoi et prairies d'Armentarola",
+"intro": "San Cassiano, village à environ 1 500 m niché entre Lavarela, Conturines, Lagazuoi et Settsass, est le point de départ de belles excursions vers le parc naturel Fanes-Sennes-Braies, inscrit à l'UNESCO.",
+"villages": [
+{
+"nom": "San Cassiano",
+"alt": 1500,
+"texte": "Village de l'Alta Badia au pied de grands massifs dolomitiques ; les sentiers montent vers le plateau de Fanes et vers les pâturages d'altitude.",
+"pour": "Randonneurs, amateurs d'histoire et de grands paysages.",
+"activites": "Randonnée dans le parc naturel Fanes-Sennes-Braies, visite du secteur du Lagazuoi et de son musée de plein air.",
+"lacs": "Lech de Lagacio, sur le plateau du Lagazuoi, atteint par un itinéraire alpin panoramique depuis San Cassiano.",
+"vue": "Depuis la Forcela dl Lech, vue sur l'alpe de Fanes au nord, le Conturines à l'ouest, les parois du groupe Fanis à l'est et le plateau du Lagazuoi au sud.",
+"cadre": "Parc naturel Fanes-Sennes-Braies, patrimoine mondial UNESCO ; traces de la Première Guerre mondiale autour du Lagazuoi et des Cinque Torri.",
+"acces": "Téléphérique du Lagazuoi depuis le col de Falzarego."
+}
+],
+"balades": {
+"resume": "Des randonnées d'une journée vers Fanes et Pralongià, et des itinéraires historiques autour du Lagazuoi.",
+"paysage": "Plateau de Fanes, grands pâturages alpins, prés fleuris.",
+"liste": [
+{
+"nom": "San Cassiano – plateau de Fanes",
+"texte": "Itinéraire de 13,6 km (environ 5 h 30, 563 m de montée, 739 m de descente) dans le parc naturel, depuis Sciaré."
+},
+{
+"nom": "Passo Valparola – Pralongià – San Cassiano",
+"texte": "Randonnée variée en altitude de 13,8 km (environ 4 h 20) à travers de vastes pâturages alpins et des prés fleuris, avec vue sur la Lavarela et les Conturines."
+},
+{
+"nom": "Forcela dl Lech – Lech de Lagacio",
+"texte": "Excursion alpine très panoramique dans le parc, par l'Ütia Scotoni."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Boí Taüll": {
+"titre": "Boí Taüll en été : Aigüestortes, roman catalan et grands lacs pyrénéens",
+"intro": "Boí Taüll est la station la plus haute des Pyrénées, à l'entrée du parc national d'Aigüestortes et Estany de Sant Maurici. En été, elle s'allie au roman catalan de la Vall de Boí, inscrit à l'UNESCO.",
+"villages": [
+{
+"nom": "Boí Taüll",
+"texte": "Station de montagne à quelques minutes de Taüll, dans la commune de la Vall de Boí ; pas de transport public direct en été, on y accède en véhicule privé ou en taxi.",
+"pour": "Randonneurs, amateurs de patrimoine, familles.",
+"activites": "Randonnée vers le parc national, visite des églises romanes, chemins de promenade et belvédères de la vallée.",
+"lacs": "Plus de 300 lacs dans le secteur ; dans le parc, Planell d'Aigüestortes et Estany Llong.",
+"vue": "Belvédères de la Vall de Boí et sommets de plus de 3 000 m.",
+"cadre": "Vall de Boí : neuf églises romanes classées à l'UNESCO en 2000, dont Sant Climent et Santa Maria de Taüll ; Taüll est le village le plus haut de la vallée ; station thermale de Caldes de Boí à 1 500 m."
+}
+],
+"balades": {
+"resume": "Des chemins de promenade dans la vallée aux itinéraires du parc national, entre lacs et villages romans.",
+"paysage": "Parc national d'Aigüestortes, lacs de montagne, villages romans.",
+"liste": [
+{
+"nom": "Planell d'Aigüestortes – Estany Llong",
+"texte": "Itinéraire du parc national, proposé par l'office de tourisme de la Vall de Boí."
+},
+{
+"nom": "Camí dels Enamorats",
+"texte": "Chemin de promenade de la Vall de Boí, parmi les itinéraires de la carte des balades et belvédères."
+},
+{
+"nom": "Églises romanes de la Vall de Boí",
+"texte": "Sant Climent de Taüll, Santa Maria de Taüll (entrée gratuite), Sant Joan de Boí et Santa Eulàlia d'Erill la Vall."
+}
+]
+}
+}
+}

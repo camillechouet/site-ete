@@ -1,0 +1,36 @@
+{
+"Savognin": {
+"titre": "Savognin en été : Piz Martegnas, Parc Ela et lacs du Surses",
+"intro": "Savognin, dans le Surses, ouvre l'été sur un grand panorama depuis Somtgant et le Piz Martegnas, sur le Parc Ela et sur le lac de baignade Lai Barnagn, au cœur du village.",
+"villages": [
+{
+"nom": "Savognin",
+"texte": "Village du Val Surses au cœur du Parc Ela, relié par la télécabine à Somtgant ; accès en transports publics par le chemin de fer rhétique jusqu'à Tiefencastel, puis en car postal.",
+"pour": "Randonneurs, familles, baigneurs.",
+"activites": "Randonnée, baignade au Lai Barnagn, sentier Alplebenweg.",
+"lacs": "Lai Barnagn, lac de baignade au cœur du village, apprécié des familles, avec pelouse et jeux ; Lai Tigiel à 2 462 m dans le Parc Ela.",
+"vue": "Depuis le Piz Martegnas : Piz Mitgel, Corn da Tinizong, Piz d'Err, Piz Calderas (3 397 m, plus haut sommet du Surses), Piz Arblatsch et Piz Forbesch.",
+"cadre": "Parc Ela, parc naturel de 600 km² ouvert en 2006.",
+"acces": "Télécabine de Savognin à Somtgant (2 116 m)."
+}
+],
+"balades": {
+"resume": "Des boucles depuis Somtgant vers le Piz Martegnas, et des itinéraires plus longs vers les lacs d'altitude du Parc Ela.",
+"paysage": "Sommets du Surses, lacs, alpages.",
+"liste": [
+{
+"nom": "Somtgant – Piz Martegnas – Somtgant",
+"texte": "Boucle de 8,2 km (environ 3 h, 791 m de dénivelé), de difficulté moyenne, avec un vaste panorama depuis le sommet."
+},
+{
+"nom": "Savognin – Motta Tscharnoz – Alp Tarvisch",
+"texte": "Circuit vers l'Alp Tarvisch avec une belle vue sur le Piz Calderas."
+},
+{
+"nom": "Lai Tigiel et Pass digls Orgels",
+"texte": "Itinéraire par le Pass d'Ela et le Pass digls Orgels jusqu'au lac, dans le Parc Ela."
+}
+]
+}
+}
+}

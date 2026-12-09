@@ -1,0 +1,41 @@
+{
+"Nauders": {
+"titre": "Nauders en été : Bergkastel, lacs Goldseen et Reschensee",
+"intro": "Nauders, à environ 1 400 m au col de Reschen, compte plus de 300 km de sentiers balisés. La télécabine Bergkastel monte à 2 175 m, d'où partent les balades vers les lacs Goldseen.",
+"villages": [
+{
+"nom": "Nauders",
+"alt": 1394,
+"texte": "Village tyrolien du col de Reschen, frontalier de l'Italie et de la Suisse, avec une forteresse et le château de Naudersberg.",
+"pour": "Randonneurs, familles, amateurs d'histoire et de grands lacs.",
+"activites": "Randonnée, vélo autour du Reschensee, visite de la forteresse de Nauders et du château de Naudersberg.",
+"lacs": "Goldseen sous le Bergkastel ; Reschensee, lac de retenue de 6 km côté Haut-Adige.",
+"vue": "Depuis la Rescher Alm, belle vue sur le Reschensee et le haut Val Venosta.",
+"cadre": "Alpages, ruisseaux et sentiers historiques jusqu'à la pierre des trois frontières.",
+"acces": "Télécabine Bergkastelbahn jusqu'à 2 175 m."
+}
+],
+"balades": {
+"resume": "Un réseau de plus de 300 km de sentiers, des familles aux montées plus longues vers les belvédères sur le Reschensee.",
+"paysage": "Lacs d'altitude, alpages, vue sur le Reschensee.",
+"liste": [
+{
+"nom": "Goldseen depuis le Bergkastel",
+"texte": "Depuis la station haute à 2 175 m, sentiers 33 puis 20 jusqu'aux lacs ; environ 3 h aller-retour, difficulté moyenne."
+},
+{
+"nom": "Plamortweg",
+"texte": "Boucle de 4,9 km (environ 3 h, 386 m de montée), adaptée aux familles, au départ de la station haute du Bergkastel."
+},
+{
+"nom": "Rescher Alm",
+"texte": "Itinéraire de 8,9 km (environ 3 h) avec une vue superbe sur le Reschensee et le haut Val Venosta."
+},
+{
+"nom": "Lärchenalm – Etschquelle",
+"texte": "Boucle d'environ 5 h par la Lärchenalm, la chapelle de Kompatschhof et la source de l'Adige, à la limite entre les bassins de la mer Noire et de la Méditerranée."
+}
+]
+}
+}
+}

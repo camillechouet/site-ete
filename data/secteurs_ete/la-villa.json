@@ -1,0 +1,32 @@
+{
+"La Villa": {
+"titre": "La Villa en été : lac de Sompunt et sentiers faciles de l'Alta Badia",
+"intro": "La Villa, dans la commune de Badia, est le point de départ de promenades faciles à travers bois et prés, avec le Sas dla Crusc, la Lavarela et les Conturines en toile de fond, jusqu'au petit lac de Sompunt.",
+"villages": [
+{
+"nom": "La Villa",
+"alt": 1427,
+"texte": "Village de l'Alta Badia, desservi par le bus ; les sentiers partent du centre et montent vers La Villa Alta et son église.",
+"pour": "Familles, promeneurs, randonneurs tranquilles.",
+"activites": "Randonnée, promenade au lac de Sompunt, itinéraire vers l'Ütia Sponata.",
+"lacs": "Lech da Sompunt, lac entouré d'une forêt de mélèzes où nagent cygnes et truites ; un sentier en fait le tour.",
+"vue": "Vues sur le Sas dla Crusc, la Lavarela et les Conturines ; ces sommets se reflètent dans l'eau du lac.",
+"cadre": "Bois, prés et mélèzes."
+}
+],
+"balades": {
+"resume": "Des balades douces vers le lac de Sompunt, adaptées aux familles et prolongeables à volonté.",
+"paysage": "Lac de mélèzes, prés, sommets dolomitiques en reflet.",
+"liste": [
+{
+"nom": "La Villa – Ütia Sponata – Lêch da Sompunt",
+"texte": "Promenade tranquille de 5,1 km (environ 1 h 30) à travers bois et prés, par la cabane Sponata jusqu'au lac."
+},
+{
+"nom": "La Villa – Lech da Sompunt – Pedraces – La Villa",
+"texte": "Boucle facile de 7,5 km (environ 2 h 30, 174 m de dénivelé), entre La Villa et Badia, adaptée aux poussettes."
+}
+]
+}
+}
+}
