@@ -1,0 +1,48 @@
+{
+"Bonneval-sur-Arc": {
+"titre": "Le vieux village, Tralenta ou l'Écot : trois ambiances de haute Maurienne",
+"intro": "Bonneval-sur-Arc (1 800 m), au pied du col de l'Iseran, est classé parmi les Plus Beaux Villages de France ; ses maisons de pierre et ses toits de lauzes sont préservés.",
+"villages": [
+{
+"nom": "Le vieux village",
+"alt": "1 800 m",
+"texte": "Le village de pierre classé, un havre de paix aux confins des parcs de la Vanoise et du Grand Paradis.",
+"pour": "Qui veut le charme d'un village préservé et le calme",
+"activites": "Flâner dans les ruelles ; départ de la boucle vers l'Écot, du col de l'Iseran et du cirque des Évettes.",
+"commerces": "Bar, tabac, presse et boutique de la coopérative laitière au village.",
+"vue": "Sommets alpins tout autour ; décor de cinéma."
+},
+{
+"nom": "L'Écot",
+"alt": "2 000 m",
+"texte": "Un hameau de pierre chargé d'histoire, site classé, avec sa chapelle Sainte-Marguerite.",
+"pour": "Qui aime les balades faciles dans un décor préservé",
+"activites": "Bonneval – L'Écot en boucle (facile, 10 km, 300 m, environ 3 h).",
+"vue": "Décor où a été tourné le film Belle et Sébastien."
+}
+],
+"apropos": "Le col de l'Iseran, plus haut col routier des Alpes à 2 770 m, est franchissable de juin à octobre.",
+"balades": {
+"resume": "Une belle destination pour randonner doucement, avec un village et un hameau classés au départ.",
+"paysage": "Prairies d'altitude, glaciers et vallées de la Vanoise.",
+"liste": [
+{
+"nom": "Bonneval – L'Écot",
+"texte": "Boucle facile de 10 km, 300 m de dénivelé, environ 3 h, très fréquentée à juste titre."
+},
+{
+"nom": "Cirque des Évettes",
+"texte": "Randonnée vers le glacier des Évettes."
+},
+{
+"nom": "Col de l'Iseran",
+"texte": "Au départ du village, vers le plus haut col routier des Alpes."
+},
+{
+"nom": "Sources de l'Arc",
+"texte": "Randonnée plus engagée d'environ 7 h vers la naissance du torrent."
+}
+]
+}
+}
+}

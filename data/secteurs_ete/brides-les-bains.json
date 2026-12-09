@@ -1,0 +1,32 @@
+{
+"Brides-les-Bains": {
+"titre": "Brides-les-Bains : la station thermale et sa télécabine vers Méribel",
+"intro": "Brides-les-Bains (600 m) est une station-village thermale à l'entrée du parc national de la Vanoise. La télécabine de l'Olympe la relie à Méribel en 25 minutes.",
+"villages": [
+{
+"nom": "Centre de Brides-les-Bains",
+"alt": "600 m",
+"texte": "Une station-village à taille humaine, qui vit toute l'année autour des thermes, du parc thermal et des commerces.",
+"pour": "Qui veut détente, thermes et balades faciles",
+"activites": "Spa des Thermes, sentiers de promenade, sport en plein air.",
+"commerces": "Commerces et casino à deux pas ; résidences à 50 à 250 m du centre.",
+"acces": "Télécabine de l'Olympe vers Méribel (25 min), ouverte aux piétons en été ; gare TGV de Moûtiers à 6 km."
+}
+],
+"apropos": "Selon les années, la télécabine ouvre en été certains jours seulement : à vérifier avant de partir.",
+"balades": {
+"resume": "Un camp de base pour randonner facilement, au pied de la Vanoise, de Méribel et de Courchevel.",
+"paysage": "Vallée de la Vanoise, village thermal et crêtes de Méribel.",
+"liste": [
+{
+"nom": "Promenades dans le village",
+"texte": "Sentiers pour se promener autour de la station-village."
+},
+{
+"nom": "Plan de Tuéda",
+"texte": "Depuis Méribel (via la télécabine), la réserve naturelle et les sentiers vers le refuge du Saut."
+}
+]
+}
+}
+}

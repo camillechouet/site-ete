@@ -1,0 +1,52 @@
+{
+"Val Thorens": {
+"titre": "Val Thorens en été : glaciers, lacs et vallée des Belleville",
+"intro": "Val Thorens (2 300 m) est le plus haut village d'Europe, au pied des aiguilles de Péclet. Elle fait partie de la commune des Belleville avec Les Menuires et Saint-Martin-de-Belleville, reliées par navettes gratuites et sentiers.",
+"villages": [
+{
+"nom": "Val Thorens",
+"alt": "2 300 m",
+"texte": "Une station de haute altitude, au cœur d'un univers minéral dominé par le glacier du Péclet, point de départ des lacs et des balcons.",
+"pour": "Qui veut la haute montagne, les glaciers et les lacs d'altitude",
+"activites": "Tour du lac Blanc (2 749 m), lac de la Portette (2 h 30 aller-retour), randonnée glaciaire accompagnée vers 3 100 m.",
+"lacs": "Lac Blanc, lac de la Portette, lac du Lou entre Val Thorens et Les Menuires.",
+"vue": "Le glacier du Péclet domine la station et se voit depuis le lac Blanc.",
+"acces": "Télécabine Orelle-Caron en été ; navettes gratuites vers Les Menuires et Saint-Martin."
+},
+{
+"nom": "Les Menuires",
+"alt": "vallée des Belleville",
+"texte": "La station voisine, traversée de cours d'eau : promenades au bord du plan d'eau des Bruyères, du Doron de Belleville et du torrent du Péclet.",
+"pour": "Qui veut des balades faciles au bord de l'eau et l'accès au lac du Lou",
+"activites": "Lac du Lou depuis le plan d'eau des Bruyères (2 h 15, 276 m de dénivelé, facile).",
+"lacs": "Lac du Lou à 2 035 m, dans un vallon sans remontée mécanique, avec son refuge."
+},
+{
+"nom": "Saint-Martin-de-Belleville",
+"alt": "1 450 m",
+"texte": "Le village de basse altitude, fleuri et traditionnel, avec son musée installé dans une ancienne ferme.",
+"pour": "Qui préfère un village de vallée au calme",
+"cadre": "Village de montagne fleuri, à 8 km des Menuires."
+}
+],
+"apropos": "La vallée des Belleville compte environ 50 itinéraires de randonnée et quelque 300 km de sentiers balisés.",
+"balades": {
+"resume": "Une vallée de sentiers avec des balades faciles autour des lacs et des randonnées glaciaires pour les plus aventureux.",
+"paysage": "Glacier du Péclet, lacs d'altitude, vallon préservé du Lou.",
+"liste": [
+{
+"nom": "Lac du Lou",
+"texte": "Sentier du lac entre Les Menuires et Val Thorens, à 2 035 m ; boucle de 6,7 km, 3 h, 350 m de dénivelé pour en faire le tour, avec flore, lac et vue sur le glacier."
+},
+{
+"nom": "Lac Blanc",
+"texte": "À 2 749 m, face au glacier du Péclet."
+},
+{
+"nom": "Plan d'eau des Bruyères",
+"texte": "Promenade facile au bord de l'eau aux Menuires."
+}
+]
+}
+}
+}

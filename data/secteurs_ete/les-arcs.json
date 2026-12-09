@@ -1,0 +1,64 @@
+{
+"Les Arcs": {
+"titre": "Arc 1600, 1800, 1950, 2000 ou Bourg-Saint-Maurice : quel séjour d'été ?",
+"intro": "Les Arcs, en face du Mont Blanc, forment six sites très différents. Le funiculaire relie Bourg-Saint-Maurice à Arc 1600 en 7 minutes et des navettes gratuites circulent entre les villages.",
+"villages": [
+{
+"nom": "Arc 1600",
+"alt": "1 600 m",
+"texte": "Le berceau de la station, à 7 minutes en funiculaire de la gare de Bourg-Saint-Maurice.",
+"pour": "Qui voyage sans voiture et veut un séjour pratique",
+"activites": "Balades vers Notre-Dame des Vernettes, le col des Frettes, ou vers Arc 1800 par le chemin des Espagnols.",
+"acces": "Funiculaire vers Bourg-Saint-Maurice (7 min) ; gare TGV en vallée."
+},
+{
+"nom": "Arc 1800",
+"alt": "1 800 m",
+"texte": "Le village central et animé, avec commerces, services et activités ; il permet de rejoindre facilement plusieurs sentiers et remontées ouvertes aux piétons.",
+"pour": "Qui veut de l'animation et des services",
+"activites": "Sentier du Mont-Blanc (1 h 30, 150 m, facile, vue sur le Mont Blanc) ; lac de l'Étroit ; sentier des Arollins (45 min en forêt, adapté aux enfants).",
+"commerces": "Le cœur commerçant et animé des Arcs ; piscine, bowling et cinéma pour les jours de météo capricieuse.",
+"vue": "Le Mont Blanc en face."
+},
+{
+"nom": "Arc 1950 et Arc 2000",
+"alt": "1 950 et 2 000 m",
+"texte": "Les villages d'altitude, de départ des sentiers vers les lacs et vers le Mont Pourri.",
+"pour": "Qui veut randonner depuis l'altitude",
+"activites": "Lac de la Vallée de l'Arc depuis Arc 2000 (boucle de 4 km, 150 m, 1 h 30, lac à 2 260 m) ; sentier des Lacs (3,18 km, 2 h, point haut 2 565 m).",
+"lacs": "Lac de la Vallée de l'Arc, eau turquoise."
+},
+{
+"nom": "Bourg-Saint-Maurice",
+"alt": "vallée",
+"texte": "La ville de vallée, vivante toute l'année, avec la gare et les commerces.",
+"pour": "Qui veut un séjour pratique avec commerces et gare",
+"activites": "Petit Balcon Nord, chapelle Saint-Michel ; pump track.",
+"acces": "Gare TGV ; funiculaire vers Arc 1600."
+}
+],
+"apropos": "Les Arcs comptent plus de 250 km de sentiers, avec une carte IGN de plus de 60 itinéraires disponible auprès des offices de tourisme.",
+"balades": {
+"resume": "Un grand terrain de rando face au Mont Blanc, avec des balades faciles depuis les villages.",
+"paysage": "Le Mont Blanc, lacs d'altitude turquoise, forêts et hameaux traditionnels.",
+"liste": [
+{
+"nom": "Sentier du Mont-Blanc",
+"texte": "Depuis Arc 1800, 1 h 30, 150 m, facile, vue sur le Mont Blanc sans effort."
+},
+{
+"nom": "Lac de la Vallée de l'Arc",
+"texte": "Depuis Arc 2000, boucle de 4 km, lac d'altitude à 2 260 m."
+},
+{
+"nom": "Chemin des Espagnols",
+"texte": "De montagnette en montagnette, entre Arc 1600 et Arc 1800, ou vers Peisey-Vallandry."
+},
+{
+"nom": "Sentier des Arollins",
+"texte": "45 min en forêt, parfait avec des enfants."
+}
+]
+}
+}
+}

@@ -1,0 +1,62 @@
+{
+"Méribel": {
+"titre": "Les Allues, Village, Centre ou Mottaret : quatre quartiers d'été",
+"intro": "Méribel s'étage de 1 100 m (Les Allues) à 1 750 m (Mottaret) et compte quatre quartiers : Méribel Mottaret, Centre, Village et Les Allues. L'été, plus de 200 km de sentiers s'ouvrent depuis chaque quartier.",
+"villages": [
+{
+"nom": "Les Allues",
+"alt": "environ 1 100 m",
+"texte": "Le chef-lieu traditionnel, entouré de hameaux comme Mussillon, Le Villaret ou La Gittaz.",
+"pour": "Qui veut le charme des hameaux savoyards",
+"activites": "Village Circuit (4 h, 400 m), départs de sentiers.",
+"acces": "Arrêt de navettes des Allues."
+},
+{
+"nom": "Méribel Village",
+"alt": "environ 1 400 m",
+"texte": "Un quartier calme, point de départ de balades faciles vers les hameaux.",
+"pour": "Qui veut des balades faciles à pied du village",
+"activites": "Le Plantin (2,3 km, 1 h) ; La Petite Rosière (4,7 km)."
+},
+{
+"nom": "Méribel Centre",
+"alt": "environ 1 450 m",
+"texte": "Le cœur de la vie de la station, avec accès aux remontées piétonnes qui permettent de gagner de l'altitude sans effort.",
+"pour": "Qui veut les services et l'accès aux belvédères",
+"activites": "Col de la Loze (4 h 10, 600 m) depuis l'altiport.",
+"vue": "Beaux points de vue accessibles en quelques minutes par les remontées piétonnes."
+},
+{
+"nom": "Méribel-Mottaret",
+"alt": "environ 1 750 m",
+"texte": "Le quartier le plus haut, à l'entrée de la réserve naturelle du Plan de Tuéda et de la Vanoise.",
+"pour": "Qui veut les lacs et la nature au pied de la porte",
+"activites": "Plan de Tuéda (facile, 1 h) ; tour des lacs (difficile, 9 h) ; refuge du Saut.",
+"lacs": "Lac de Tuéda, lac des Fées et lacs du Mont Coua (plus de 2 500 m)."
+}
+],
+"apropos": "La vallée de Méribel compte plus d'une dizaine de lacs de montagne.",
+"balades": {
+"resume": "Des sentiers pour toute la famille, de la balade en forêt à la randonnée de crête.",
+"paysage": "Lacs de montagne, réserve naturelle de Tuéda, crêtes dominant les 3 Vallées.",
+"liste": [
+{
+"nom": "Réserve naturelle du Plan de Tuéda",
+"texte": "Boucle verte autour du lac de Tuéda, facile, environ 1 h."
+},
+{
+"nom": "Lac des Fées",
+"texte": "Vers le refuge du Saut, au milieu de pâturages fleuris, repère de marmottes."
+},
+{
+"nom": "Crête de Tougnète",
+"texte": "Descente en pente douce jusqu'aux Allues, majoritairement sur les crêtes."
+},
+{
+"nom": "Village Circuit",
+"texte": "Boucle de 4 h par les hameaux de la commune des Allues."
+}
+]
+}
+}
+}

@@ -1,0 +1,44 @@
+{
+"Peisey-Vallandry": {
+"titre": "Peisey-Nancroix, Plan Peisey ou Vallandry : l'entrée de la Vanoise",
+"intro": "Peisey-Vallandry est un point d'accès direct au parc national de la Vanoise, relié au domaine des Arcs et de La Plagne par le Vanoise Express.",
+"villages": [
+{
+"nom": "Peisey-Nancroix",
+"alt": "village",
+"texte": "Le village authentique au pied du Mont Pourri, point de départ vers le vallon de Rosuel et la Vanoise.",
+"pour": "Qui veut l'authenticité et les départs de randonnée en Vanoise",
+"activites": "Lac de la Plagne (grande classique de la vallée de Peisey, environ 2 h 30 de marche depuis le refuge-porte de Rosuel) ; cascades de Rosuel ; Notre-Dame des Vernettes.",
+"lacs": "Lac de la Plagne, accès en rive gauche.",
+"acces": "Navettes depuis la gare de Landry et depuis Peisey jusqu'à Rosuel ; refuge-porte de Rosuel ouvert du 1er juin au 30 septembre."
+},
+{
+"nom": "Plan Peisey et Vallandry",
+"alt": "station",
+"texte": "Les deux sites de la station, entre Peisey-Nancroix et Arc 1800, au milieu des forêts.",
+"pour": "Qui veut des balades en forêt et un accès aux remontées",
+"activites": "Découverte de Vallandry et Plan Peisey ; bergerie du Rey ; via ferrata des Bettières.",
+"acces": "Vanoise Express vers La Plagne et Les Arcs."
+}
+],
+"apropos": "Le parc national de la Vanoise, le premier créé en France en 1963, est accessible depuis le village.",
+"balades": {
+"resume": "Une des plus belles portes d'entrée de la Vanoise, avec balades faciles en forêt et randonnées de montagne.",
+"paysage": "Vallon de Rosuel, cascades, Mont Pourri et Vanoise.",
+"liste": [
+{
+"nom": "Lac de la Plagne",
+"texte": "Boucle depuis Rosuel, environ 2 h 30 de marche sur un bon sentier."
+},
+{
+"nom": "Cascades de Rosuel",
+"texte": "Au fond du vallon, avec un peu de chance on y croise des marmottes."
+},
+{
+"nom": "Refuge d'Entre-le-Lac",
+"texte": "Randonnée dans la diversité des paysages de la Vanoise."
+}
+]
+}
+}
+}
