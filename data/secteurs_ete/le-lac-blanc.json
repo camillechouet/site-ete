@@ -1,0 +1,44 @@
+{
+"Le Lac Blanc": {
+"titre": "Le Lac Blanc l'été : lacs glaciaires et belvédères des Hautes-Vosges",
+"intro": "Le lac Blanc, à environ 1 055 m, est l'un des plus grands lacs glaciaires du massif des Vosges. Il fait partie du parc naturel régional des Ballons des Vosges et ouvre sur une boucle classique avec le lac Noir, le Rocher du Hans et l'observatoire de Belmont.",
+"villages": [
+{
+"nom": "Le lac Blanc",
+"texte": "Un lac glaciaire niché dans un bassin granitique, point de départ de randonnées à l'année, de la balade familiale à la boucle plus longue vers les lacs voisins.",
+"pour": "Les randonneurs de tous niveaux, des familles aux marcheurs plus sportifs.",
+"activites": "Tour du lac Blanc, tour des lacs Blanc et Noir, ascension du Rocher du Hans.",
+"lacs": "Le lac Blanc, à 1 055 m, doit son nom à la couleur du sable qui le tapisse ; le lac Noir, à 950 m, se rejoint à pied.",
+"vue": "Le Rocher du Hans domine le lac Blanc ; l'observatoire de Belmont ouvre sur la plaine d'Alsace, la Forêt-Noire et, par temps clair, les Alpes.",
+"cadre": "Cirques glaciaires et forêts vosgiennes, avec un sentier facile vers l'auberge du Blancrupt au départ du parking du lac Blanc."
+},
+{
+"nom": "Le lac Noir",
+"texte": "Un lac d'altitude sauvage, entouré de rochers, accessible par la boucle des lacs Blanc et Noir.",
+"lacs": "Le lac Noir, à 950 m, est relié aux lacs des Truites, Vert et du Forlet par plusieurs boucles."
+}
+],
+"balades": {
+"resume": "Une boucle classique relie le lac Blanc au lac Noir par le Rocher du Hans et l'observatoire de Belmont ; des variantes plus longues passent par le Gazon du Faing et les lacs voisins.",
+"paysage": "Lacs glaciaires, rochers granitiques, forêts et crêtes avec vue sur la plaine d'Alsace.",
+"liste": [
+{
+"nom": "Le tour du lac Blanc",
+"texte": "Balade balisée par le Club Vosgien qui fait le tour du lac Blanc par les hauteurs."
+},
+{
+"nom": "Le tour des lacs Blanc et Noir",
+"texte": "Un classique du secteur d'environ dix kilomètres avec de très beaux points de vue sur deux lacs d'origine glaciaire."
+},
+{
+"nom": "Du lac Blanc au Gazon du Faing",
+"texte": "Montée sportive vers le Rocher du Hans et ses panoramas, passage à l'observatoire de Belmont, puis descente vers le lac Noir."
+},
+{
+"nom": "Circuit des trois lacs par le Gazon du Faing",
+"texte": "Une randonnée plus longue qui enchaîne le lac Noir, le Gazon du Faing et le lac Blanc, avec de belles vues sur les crêtes."
+}
+]
+}
+}
+}

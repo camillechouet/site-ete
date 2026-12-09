@@ -1,0 +1,47 @@
+{
+"Le Schnepfenried": {
+"titre": "Le Schnepfenried l'été : un balcon sur la vallée de Munster et les Hautes-Vosges",
+"intro": "Petite station vosgienne au cadre intime, le Schnepfenried sert de base pour randonner dans les Hautes-Vosges, au-dessus de la vallée de Munster. Le tour de la station ouvre des panoramas sur la plupart des sommets de la vallée et sur une bonne partie de la ligne bleue des Vosges.",
+"villages": [
+{
+"nom": "La station du Schnepfenried",
+"texte": "Une petite station de montagne vosgienne, bien loin des grandes stations alpines, d'où partent des sentiers vers les crêtes et les sommets de la vallée de Munster.",
+"pour": "Les marcheurs qui aiment les panoramas sur les Hautes-Vosges dans un cadre calme.",
+"activites": "Randonnée au départ de la station, avec le tour du Schnepfenried et l'ascension du sommet du Schnepfenried.",
+"vue": "Le tour du Schnepfenried offre de beaux panoramas sur presque tous les sommets de la vallée de Munster (Hohneck, Spitzkoepfe, Petit Ballon) et sur une bonne partie de la célèbre ligne bleue des Vosges.",
+"cadre": "Station vosgienne familiale, avec une petite aire de jeux pour les enfants."
+},
+{
+"nom": "La vallée de Munster",
+"texte": "En contrebas de la station, la vallée de Munster donne accès à de nombreux itinéraires : lacs glaciaires, cascades, fermes-auberges et sommets emblématiques des Vosges.",
+"activites": "Randonnées vers le Petit Ballon, le Frankenthal, le lac du Forlet et le lac Vert."
+}
+],
+"balades": {
+"resume": "Du tour de la station aux grands sommets voisins, le secteur propose des sorties adaptées à tous les niveaux, entre crêtes, lacs et cascades.",
+"paysage": "Hautes chaumes, cirques glaciaires, lacs d'altitude et vastes panoramas sur les vallées vosgiennes.",
+"liste": [
+{
+"nom": "Le tour du Schnepfenried",
+"texte": "Boucle autour de la station avec des panoramas sur les sommets de la vallée de Munster et sur la ligne bleue des Vosges."
+},
+{
+"nom": "Le Petit Ballon",
+"texte": "Un des sommets emblématiques des Vosges : vue à 360° sur les vallées de Guebwiller et de Munster, sur le Hohneck et le Grand Ballon, avec le cirque glaciaire du Petit Ballon à la descente."
+},
+{
+"nom": "Le lac du Ballon",
+"texte": "Lac d'origine glaciaire perché à 986 m, au pied du Grand Ballon, atteint par une montée dans la vallée de Guebwiller."
+},
+{
+"nom": "Lac du Forlet et lac Vert",
+"texte": "Randonnée assez variée au départ de Soultzeren qui relie le lac du Forlet au lac Vert."
+},
+{
+"nom": "Le Frankenthal, le Stolz Ablass et le sentier des Mulets",
+"texte": "Une randonnée qui compte parmi les plus intéressantes de la vallée de Munster, avec le Frankenthal et des cascades."
+}
+]
+}
+}
+}

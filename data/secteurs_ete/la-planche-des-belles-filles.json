@@ -1,0 +1,36 @@
+{
+"La Planche des Belles Filles": {
+"titre": "La Planche des Belles Filles l'été : mythique sommet du Tour de France et forêts vosgiennes",
+"intro": "Avec ses 1 148 m, la Planche des Belles Filles est l'un des points culminants de la Haute-Saône, juste sous le Ballon de Servance, dans le parc naturel régional des Ballons des Vosges. Devenue indissociable du Tour de France, elle propose l'été randonnée, VTT, trail, tubing et trottinette sur herbe.",
+"villages": [
+{
+"nom": "La station de la Planche des Belles Filles",
+"alt": 1148,
+"texte": "Station familiale du massif des Vosges saônoises, connue pour ses arrivées du Tour de France, dont une première arrivée en 2012, remportée par Chris Froome, et pour la dernière étape du premier Tour de France Femmes en 2022.",
+"pour": "Cyclistes, randonneurs, trailers et familles.",
+"activites": "Parcours balisés de randonnée, VTT, trail, tubing (descente en bouée) et trottinette sur herbe.",
+"commerces": "Une buvette est possible à la station en période estivale ; sur les sentiers, il n'y a pas de point d'eau, il faut donc prévoir sa réserve.",
+"vue": "La randonnée du sommet offre quelques beaux panoramas.",
+"cadre": "Forêts vosgiennes, étang des Belles Filles, abri et Vierge du Mont Ménard."
+}
+],
+"balades": {
+"resume": "Une randonnée à la journée relie les mines, l'étang des Belles Filles, le sommet de la Planche et la Vierge du Mont Ménard.",
+"paysage": "Forêts vosgiennes, étang, anciennes mines, sommet de la Planche.",
+"liste": [
+{
+"nom": "Boucle de la Planche des Belles Filles",
+"texte": "Randonnée d'une journée qui synthétise le secteur : les mines, l'étang des Belles Filles, le Querty, le sommet de la Planche, l'abri et la Vierge du Mont Ménard. Table et abri à l'étang."
+},
+{
+"nom": "Depuis Plancher-les-Mines",
+"texte": "Balade qui traverse de belles forêts vosgiennes et offre quelques beaux panoramas, jusqu'à la mythique Planche."
+},
+{
+"nom": "La Super Planche à vélo",
+"texte": "Montée de la Super Planche : 6 km d'ascension à 8,5 % de moyenne pour les cyclistes qui veulent gravir un monument du Tour de France."
+}
+]
+}
+}
+}

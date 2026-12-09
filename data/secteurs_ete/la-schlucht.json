@@ -1,0 +1,36 @@
+{
+"La Schlucht": {
+"titre": "Le col de la Schlucht l'été : sentier des Roches, Hohneck et lacs glaciaires",
+"intro": "Le col de la Schlucht est un point de départ réputé pour randonner dans les Hautes-Vosges : le sentier des Roches, taillé à flanc de rocher en balcon au-dessus de la vallée de Munster, y est considéré comme l'une des plus belles randonnées du massif, et le Hohneck est tout proche.",
+"villages": [
+{
+"nom": "Le col de la Schlucht",
+"texte": "Col des Hautes-Vosges avec parkings, toilettes publiques, hôtels et restaurants. Il est le point de départ de nombreux itinéraires vers le Hohneck, le Frankenthal et les crêtes.",
+"pour": "Randonneurs en quête de grands paysages vosgiens, familles à la recherche de loisirs d'été.",
+"activites": "Randonnées sur le sentier des Roches, vers le Hohneck et le Petit Hohneck, descente des pistes de luge d'été près de l'auberge des Trois Fours.",
+"commerces": "Hôtels et restaurants au col, avec une auberge aux Trois Fours sur le GR5.",
+"vue": "Le sentier des Roches offre des points de vue naturels en balcon sur la vallée de Munster, avec une vue sur le lac du Schiessrothried.",
+"cadre": "Ambiance de col de montagne, au cœur du massif des Vosges, entre forêts, rochers et chaumes.",
+"acces": "La ligne qui relie Munster à Gérardmer s'arrête au col de la Schlucht, ce qui permet de rejoindre le sentier des Roches en transport public."
+}
+],
+"balades": {
+"resume": "Le col offre des boucles pour randonneurs entraînés (sentier des Roches, Hohneck) comme des sorties plus accessibles vers les fermes-auberges.",
+"paysage": "Forêts de sapins, rochers en balcon, cirque du Frankenthal, crêtes et lacs glaciaires.",
+"liste": [
+{
+"nom": "Le sentier des Roches",
+"texte": "Sentier proposé dès 1910 pour relier le col de la Schlucht au Frankenthal. Taillé à flanc de roche, équipé d'échelles et de mains courantes, il demande un pied sûr et de bonnes chaussures."
+},
+{
+"nom": "Boucle sentier des Roches, Hohneck et Petit Hohneck",
+"texte": "Boucle sportive qui enchaîne le sentier des Roches, la montée au Hohneck par le col de Falimont, le tour du Petit Hohneck et le retour par les Trois Fours."
+},
+{
+"nom": "Le Frankenthal",
+"texte": "Cirque glaciaire et marcairie accessibles depuis le col par le sentier des Roches, avec une halte possible à l'auberge du Frankenthal."
+}
+]
+}
+}
+}

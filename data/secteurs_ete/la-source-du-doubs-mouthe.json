@@ -1,0 +1,36 @@
+{
+"La Source du Doubs-Mouthe": {
+"titre": "Mouthe et la source du Doubs l'été : tourbières, belvédère et Haut-Jura",
+"intro": "À Mouthe, dans le Haut-Doubs, le Doubs jaillit d'un siphon de 55 m à environ 942 m d'altitude. Un sentier facile, jalonné de panneaux d'interprétation, mène à la source et à la tourbière du Moutat.",
+"villages": [
+{
+"nom": "Mouthe",
+"texte": "Village du Haut-Doubs, au cœur du massif du Jura et dans le parc naturel régional du Haut-Jura, célèbre en hiver pour l'arrivée de la Trans'jurassienne et en été pour ses balades vers la source du Doubs.",
+"pour": "Familles et promeneurs, amateurs de nature et de faune.",
+"activites": "Promenade vers la source du Doubs, GR5, montée au belvédère du Gros Crêt.",
+"lacs": "Le Doubs alimente ensuite le lac Saint-Point.",
+"commerces": "Un bureau d'information touristique du Val de Mouthe accueille les visiteurs au village.",
+"vue": "Le belvédère de la source du Doubs, au sommet d'un petit cirque rocheux, offre une vue complète sur la vallée de Mouthe ; le belvédère du Gros Crêt ouvre sur la forêt du Noirmont.",
+"cadre": "Village de montagne du Haut-Doubs, entre prés, tourbières et forêts."
+}
+],
+"balades": {
+"resume": "Une promenade très facile au départ du village, ponctuée de dix panneaux d'interprétation, pour découvrir la source du Doubs, son val et ses tourbières.",
+"paysage": "Val de Mouthe, prés, tourbière du Moutat, cirque rocheux et forêt.",
+"liste": [
+{
+"nom": "La source du Doubs",
+"texte": "Boucle facile d'environ 4,8 km, 1 h 30, 75 m de dénivelé positif : prés, tourbière avec platelage et panneau d'information, puis la source et son belvédère."
+},
+{
+"nom": "De Mouthe à la source du Doubs",
+"texte": "Parcours d'interprétation sur l'histoire du village, la source et la tourbière du Moutat, avec un dépliant à l'office de tourisme."
+},
+{
+"nom": "Faune et flore des tourbières",
+"texte": "Sur les panneaux d'interprétation, on découvre les sphaignes, le cincle plongeur et la bergeronnette des ruisseaux."
+}
+]
+}
+}
+}

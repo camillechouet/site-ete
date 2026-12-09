@@ -1,0 +1,43 @@
+{
+"Le Ballon d'Alsace": {
+"titre": "Le Ballon d'Alsace l'été : sommet panoramique, lacs et cascades",
+"intro": "Sommet le plus au sud des Vosges, le Ballon d'Alsace culmine à 1 247 m. Il offre un panorama à 360° sur les Vosges, la plaine d'Alsace, la Forêt-Noire et, par temps clair, jusqu'aux Alpes. Une table d'orientation aide à lire le paysage.",
+"villages": [
+{
+"nom": "Le col et le sommet du Ballon d'Alsace",
+"texte": "Le sommet est un carrefour de sentiers : on y trouve la statue de la Vierge (installée en 1862), la statue équestre de Jeanne d'Arc et la table d'orientation, à quelques pas du col.",
+"pour": "Les amateurs de panoramas et les familles qui veulent un sommet accessible.",
+"activites": "Randonnées vers le sommet, tours des lacs de Sewen et d'Alfeld, cascades de la vallée de Sewen.",
+"vue": "Panorama à 360° sur les Vosges, la plaine d'Alsace, la Forêt-Noire et, par temps clair, les Alpes ; une table d'orientation en fonte se trouve près de la statue.",
+"cadre": "Site à la croisée de l'Alsace, de la Franche-Comté et des Vosges, ouvert à la visite libre et gratuite."
+},
+{
+"nom": "Sewen et les lacs",
+"texte": "Côté alsacien, la vallée de Sewen donne accès aux lacs de Sewen et d'Alfeld, aux gorges et à des cascades, sur les sentiers qui montent vers le Ballon.",
+"lacs": "Lac de Sewen et lac d'Alfeld, point de départ de plusieurs randonnées vers le sommet."
+}
+],
+"balades": {
+"resume": "Des boucles accessibles autour du sommet comme des itinéraires plus sportifs depuis les lacs alsaciens.",
+"paysage": "Hêtres déformés par le vent, lacs glaciaires, cascades et grands horizons sur trois régions.",
+"liste": [
+{
+"nom": "Le tour du Ballon d'Alsace",
+"texte": "Boucle depuis la Jumenterie par la statue de Jeanne d'Arc, la table d'orientation, la Vierge du Ballon et le sommet."
+},
+{
+"nom": "Le Ballon d'Alsace depuis Sewen",
+"texte": "Itinéraire qui passe par le lac de Sewen, les gorges et les cascades, le lac d'Alfeld et de nombreux points de vue sur les crêtes avant le panorama du sommet."
+},
+{
+"nom": "Le Ballon d'Alsace depuis le lac d'Alfeld",
+"texte": "Faible distance mais fort dénivelé : une randonnée sportive pour découvrir les pentes raides du côté alsacien."
+},
+{
+"nom": "Saut de la Truite, cascade du Rummel, étang du Petit Haut",
+"texte": "Une randonnée qui relie ces sites remarquables avec la Vierge du Ballon."
+}
+]
+}
+}
+}

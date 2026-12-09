@@ -1,0 +1,47 @@
+{
+"La Loge des Gardes": {
+"titre": "La Loge des Gardes l'été : forêt, rochers panoramiques et Montagne Bourbonnaise",
+"intro": "La Loge des Gardes est le point le plus haut de la Montagne Bourbonnaise, dans l'Allier. Au cœur de la forêt domaniale de l'Assise, ce vaste espace de loisirs de plein air est une porte d'entrée vers les monts de la Madeleine, leurs rochers panoramiques et leurs tourbières.",
+"villages": [
+{
+"nom": "Le plateau de la Loge des Gardes",
+"texte": "Station de loisirs située au sommet des monts de la Madeleine, au cœur de 600 hectares de forêt domaniale de hêtres et d'épicéas. Le col de la Loge des Gardes est le plus élevé du département de l'Allier.",
+"pour": "Les familles et les marcheurs qui cherchent la fraîcheur de la forêt.",
+"activites": "Randonnées en forêt, disc golf, parcours permanents de course d'orientation, circuit des Pierres.",
+"cadre": "Forêt domaniale de l'Assise, ambiance calme de moyenne montagne."
+},
+{
+"nom": "Lavoine et le Rocher Saint-Vincent",
+"texte": "Depuis Lavoine et la vallée du Sichon, un sentier mène au pied du Rocher Saint-Vincent, qui veille sur le village.",
+"vue": "Le rocher offre une table d'orientation et les ruines de la tour du château de Pyramont ; plusieurs points de vue se découvrent aussi depuis le calvaire Notre-Dame-de-la-Montagne."
+},
+{
+"nom": "Saint-Nicolas-des-Biefs et le plateau de la Verrerie",
+"texte": "Une tourbière aménagée de pontons de découverte, où vit la drosera, plante carnivore rare.",
+"lacs": "Le plan d'eau de Saint-Clément et son parc aventure sont proposés parmi les activités de la région."
+}
+],
+"balades": {
+"resume": "Des boucles faciles et ombragées au départ du plateau, et des sorties vers les rochers panoramiques et les tourbières voisines.",
+"paysage": "Forêt domaniale, crêtes percées de rochers qui offrent de vastes panoramas, tourbières et zones humides.",
+"liste": [
+{
+"nom": "Boucle à la Loge des Gardes",
+"texte": "Balade calme et ombragée à travers la forêt de l'Assise."
+},
+{
+"nom": "Le circuit des Pierres",
+"texte": "Jolie boucle facile et ombragée depuis la Loge des Gardes."
+},
+{
+"nom": "Le Rocher Saint-Vincent",
+"texte": "Balade entre futaies et pâturages jusqu'au rocher, avec sa table d'orientation et ses points de vue."
+},
+{
+"nom": "La tourbière de la Verrerie",
+"texte": "Découverte des zones humides sur des pontons, avec la drosera, plante carnivore."
+}
+]
+}
+}
+}
