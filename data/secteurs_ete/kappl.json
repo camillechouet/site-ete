@@ -1,0 +1,32 @@
+{
+"Kappl": {
+"titre": "Kappl en été : lacs du Verwall et panorama sur la Silvretta",
+"intro": "Kappl s'étire sur plusieurs versants ensoleillés du Paznaun. L'été, ses sentiers mènent aux lacs du Verwall, comme le Blankasee, sous le regard des sommets de la Silvretta.",
+"villages": [
+{
+"nom": "Kappl",
+"texte": "Commune du Paznaun répartie sur plusieurs versants ensoleillés ; la Diasbahn dépose sur les hauteurs, d'où partent les balades vers les lacs.",
+"pour": "Familles, randonneurs, amateurs de lacs et de bonne table.",
+"activites": "Randonnée, Bike & Hike, circuits gourmands : sept cabanes du Paznaun s'associent chaque été à un chef local pour un plat signature.",
+"lacs": "Blankasee, lac turquoise au-dessus de 2 400 m dans le Verwall ; Grübelesee, aux eaux claires et à l'ambiance paisible.",
+"vue": "Depuis la vallée du Paznaun, vue sur les trois-mille enneigés de la Silvretta.",
+"cadre": "Prairies d'altitude, cascade et lacs dans le massif du Verwall.",
+"acces": "Diasbahn (télécabine) au départ de Kappl."
+}
+],
+"balades": {
+"resume": "Des lacs turquoise du Verwall aux itinéraires plus longs, avec l'aide de la télécabine pour gagner de l'altitude.",
+"paysage": "Lacs turquoise, prairies d'altitude, hauts sommets de la Silvretta.",
+"liste": [
+{
+"nom": "Bergwiesen – Jägersteig – Blankasee",
+"texte": "Itinéraire de 16,8 km (environ 5 h 30, point haut à 2 405 m) vers le lac turquoise, avec l'appui de la télécabine."
+},
+{
+"nom": "Grübelesee",
+"texte": "Boucle de 15,7 km (environ 8 h 10) avec environ 1 000 m de dénivelé ; une cascade et un lac de montagne jalonnent le parcours."
+}
+]
+}
+}
+}

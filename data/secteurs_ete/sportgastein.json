@@ -1,0 +1,35 @@
+{
+"Sportgastein": {
+"titre": "Sportgastein en été : haute vallée, alpages et Gamskarkogel",
+"intro": "Au bout du Gasteinertal, Sportgastein ouvre l'été sur un haut plateau de vallée, dans le parc national Hohe Tauern, entouré de sommets de plus de 3 000 m et d'alpages.",
+"villages": [
+{
+"nom": "Sportgastein",
+"alt": 1590,
+"texte": "Haute vallée au fond du Gasteinertal, point de départ idéal de promenades tranquilles sur un large fond de vallée, avec de nombreuses cabanes d'alpage.",
+"pour": "Randonneurs, familles, amateurs d'alpages.",
+"activites": "Randonnées et promenades de 1 à 2 h 30, randonnée minéralogique (Mineralienwanderung), promenade gourmande d'alpage dans le parc national Hohe Tauern.",
+"vue": "Des trois-mille se dressent au bout de la vallée.",
+"cadre": "Parc national Hohe Tauern, cabanes d'alpage et Astenalmen."
+}
+],
+"balades": {
+"resume": "Du fond de vallée de Sportgastein aux sommets herbeux et alpages, avec le parc national pour décor.",
+"paysage": "Haute vallée, alpages, trois-mille, parc national Hohe Tauern.",
+"liste": [
+{
+"nom": "Promenades dans le fond de vallée",
+"texte": "Itinéraires de 1 à 2 h 30 sur le large fond de la vallée, entre cabanes d'alpage."
+},
+{
+"nom": "Gamskarkogel",
+"texte": "Ascension de la plus haute montagne herbeuse d'Europe (2 467 m), réservée aux randonneurs sportifs."
+},
+{
+"nom": "Zittrauer Tisch",
+"texte": "Sommet de 2 463 m, au départ de Sportgastein."
+}
+]
+}
+}
+}

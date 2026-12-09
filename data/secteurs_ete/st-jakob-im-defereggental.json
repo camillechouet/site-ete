@@ -1,0 +1,41 @@
+{
+"St. Jakob im Defereggental": {
+"titre": "St. Jakob im Defereggental en été : eau, alpages et parc national Hohe Tauern",
+"intro": "Au cœur du parc national Hohe Tauern, St. Jakob est l'un des villages les moins peuplés des Alpes autrichiennes. Lacs d'altitude, cascades et alpages anciens y composent un paysage d'eau et de calme.",
+"villages": [
+{
+"nom": "St. Jakob im Defereggental",
+"alt": 1389,
+"texte": "Village du Defereggental, dans le Tyrol oriental, dont 123 km² du territoire communal sont protégés par le parc national Hohe Tauern.",
+"pour": "Randonneurs, familles, amateurs de nature préservée.",
+"activites": "Randonnée avec les rangers du parc national, sentier thématique de l'eau (Wassererlebnisweg), Lasörlingtreck en trois jours, aire de jeux d'eau naturelle.",
+"lacs": "Lacs d'altitude, cascades, torrents de montagne et sources dans le Defereggental ; Haus des Wassers, centre d'éducation du parc national.",
+"vue": "Vallée encadrée de sommets de plus de 3 000 m ; vues sur le Großvenediger depuis le groupe du Lasörling.",
+"cadre": "Jagdhausalm, alpage cité dès 1212, à 2 009 m, avec ses bâtiments de pierre.",
+"acces": "Parking gratuit et bus pour accéder au Wassererlebnisweg."
+}
+],
+"balades": {
+"resume": "Un sentier de l'eau de 11 km, des chemins d'alpage et des itinéraires de refuge dans le parc national.",
+"paysage": "Alpages, torrents, grands sommets, forêt d'aroles.",
+"liste": [
+{
+"nom": "Wassererlebnisweg",
+"texte": "Sentier d'interprétation de 11 km de St. Jakob à Mariahilf, sur la flore, la faune et le paysage d'alpages du parc national."
+},
+{
+"nom": "Jagdhausalm",
+"texte": "Alpage cité dès 1212 et l'un des plus anciens alpages exploités d'Autriche, à 2 009 m."
+},
+{
+"nom": "Lasörlingtreck",
+"texte": "Trek de trois jours dans le parc national, ; bonne condition physique et équipement requis."
+},
+{
+"nom": "Seespitzhütte",
+"texte": "Randonnée de 3,3 km (environ 2 h) depuis St. Jakob."
+}
+]
+}
+}
+}

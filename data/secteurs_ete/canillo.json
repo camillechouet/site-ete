@@ -1,0 +1,34 @@
+{
+"Canillo": {
+"titre": "Canillo en été : Vall d'Incles, lacs d'altitude et sanctuaire de Meritxell",
+"intro": "Canillo, paroisse haute d'Andorre, ouvre l'été sur la Vall d'Incles, vallée glaciaire en U protégée, et sur des lacs d'altitude à rejoindre à pied.",
+"villages": [
+{
+"nom": "Canillo",
+"texte": "Paroisse andorrane abritant le sanctuaire de Meritxell, dédié à Notre-Dame de Meritxell, sainte patronne d'Andorre ; la Vall d'Incles s'ouvre juste à côté.",
+"pour": "Randonneurs, amateurs de lacs et de patrimoine.",
+"activites": "Randonnée dans la Vall d'Incles, circuit en boucle dans la paroisse de Canillo, visite du sanctuaire de Meritxell.",
+"lacs": "Estany del Querol, Estany de la Cabana Sorda et Estany d'Anrodat, dans la Vall d'Incles ; d'autres petits étangs sur le parcours.",
+"cadre": "Vall d'Incles : torrent, pins à crochets et rhododendrons, joyau protégé loin des foules."
+}
+],
+"balades": {
+"resume": "Un refuge accessible en boucle dans la vallée, et une randonnée exigeante qui relie plusieurs lacs d'altitude.",
+"paysage": "Vallée glaciaire, pins à crochets, rhododendrons, lacs d'altitude.",
+"liste": [
+{
+"nom": "Refuge de Juclar depuis la Vall d'Incles",
+"texte": "Aller-retour de 7,3 km (environ 3 h 20, 470 m de dénivelé), difficulté modérée, avec un refuge gardé où se restaurer."
+},
+{
+"nom": "Estany de la Cabana Sorda par la Vall d'Incles",
+"texte": "Boucle exigeante de 13,9 km (environ 6 h 10, point haut à 2 441 m) par plusieurs lacs d'altitude."
+},
+{
+"nom": "Bordes d'Envalira – refuge de Coms de Jan",
+"texte": "Itinéraire par la Vall d'Incles, avec le refuge de Juclar, des vues sur la vallée et une pause possible au bord du lac de la Cabana Sorda."
+}
+]
+}
+}
+}

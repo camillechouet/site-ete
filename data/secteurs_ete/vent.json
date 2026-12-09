@@ -1,0 +1,40 @@
+{
+"Vent": {
+"titre": "Vent en été : village d'alpinistes, Rofenhöfe et vue sur la Wildspitze",
+"intro": "Au fond du Ventertal, Vent est le village d'alpinistes (Bergsteigerdorf) du Ötztal, au pied de la Wildspitze. Des promenades faciles aux Rofenhöfe aux grandes courses vers les refuges, tout part du village.",
+"villages": [
+{
+"nom": "Vent",
+"alt": 1900,
+"texte": "Village de montagne au bout du Ventertal, entouré de trois-mille et de glaciers, point de départ de randonnées faciles comme de courses de haute montagne.",
+"pour": "Randonneurs, alpinistes, familles.",
+"activites": "Randonnée, itinéraires de refuge (Breslauer Hütte, Martin-Busch-Hütte, Hochjoch Hospiz), parc aquatique pour enfants en été.",
+"vue": "Depuis le Mutsbühel (2 316 m), vue sur la Wildspitze, la Weißkugel et le Similaun.",
+"cadre": "Rofenhöfe à 2 014 m, plus haute colonie habitée à l'année des Alpes orientales ; élevage de chevaux Haflinger.",
+"commerces": "Auberge et restauration aux Rofenhöfe."
+}
+],
+"balades": {
+"resume": "Une balade très facile vers les Rofenhöfe, des itinéraires de refuge et de grands trekkings dans le Ventertal.",
+"paysage": "Alpages, glaciers, trois-mille, torrent du Rofenache.",
+"liste": [
+{
+"nom": "Rofenhöfe",
+"texte": "Promenade facile de 2,4 km (environ 45 minutes) par la passerelle suspendue, à travers des pâturages où paissent des Haflinger en été."
+},
+{
+"nom": "Mutsbühel",
+"texte": "Montée par la forêt d'aroles (2 316 m), belle vue sur la Wildspitze, la Weißkugel et le Similaun."
+},
+{
+"nom": "Breslauer Hütte (2 844 m)",
+"texte": "Randonnée de refuge classique depuis Vent, par les Rofenhöfe."
+},
+{
+"nom": "Venter Runde",
+"texte": "Tour de cinq jours sur cinq classiques de l'Ötztal, avec la Wildspitze (plus haut sommet du Tyrol) en point d'orgue."
+}
+]
+}
+}
+}

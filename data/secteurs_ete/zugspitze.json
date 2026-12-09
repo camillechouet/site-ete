@@ -1,0 +1,44 @@
+{
+"Zugspitze": {
+"titre": "Zugspitze en été : sommet de l'Allemagne, Zugspitzplatt et Eibsee",
+"intro": "À 2 962 m, la Zugspitze est le plus haut sommet d'Allemagne. L'été, trois remontées mènent à un panorama à 360° sur des centaines de sommets alpins, et l'Eibsee, au pied du massif, se contourne à pied.",
+"villages": [
+{
+"nom": "Zugspitze et Zugspitzplatt",
+"texte": "Sommet du Wetterstein, à la frontière entre l'Allemagne et l'Autriche ; le Zugspitzplatt (2 588 m) accueille l'église la plus haute d'Allemagne et un réseau de sentiers d'altitude en été.",
+"pour": "Familles, randonneurs, amateurs de panoramas.",
+"activites": "Randonnée sur le Zugspitzplatt, plateforme panoramique AlpspiX avec vue sur le Höllental, ascensions pour randonneurs aguerris.",
+"vue": "Panorama à 360° sur des centaines de sommets alpins ; depuis l'AlpspiX, vue vers le Höllental, 1 000 m plus bas.",
+"cadre": "Plus haut sommet d'Allemagne, Gletscherbahn, restaurants d'altitude.",
+"acces": "Zahnradbahn depuis Garmisch-Partenkirchen jusqu'au Zugspitzplatt ; téléphérique depuis l'Eibsee jusqu'au sommet en 10 minutes ; Gletscherbahn du plateau au sommet."
+},
+{
+"nom": "Eibsee et Grainau",
+"alt": 950,
+"texte": "L'Eibsee, au pied du massif, est le point de départ du téléphérique ; Grainau se présente comme le « village de la Zugspitze ».",
+"pour": "Promeneurs, familles.",
+"activites": "Tour de l'Eibsee, balade de Grainau à la Neuneralm, boucle prolongeable par le Badersee.",
+"lacs": "Eibsee, avec le massif de la Zugspitze en toile de fond, motif photographique très prisé ; Badersee près de Grainau.",
+"vue": "Le massif de la Zugspitze se dresse derrière l'Eibsee."
+}
+],
+"balades": {
+"resume": "Des promenades faciles autour de l'Eibsee, des sentiers d'altitude sur le plateau, et des ascensions exigeantes pour randonneurs expérimentés.",
+"paysage": "Lac, plateau d'altitude, glacier, parois du Wetterstein.",
+"liste": [
+{
+"nom": "Tour de l'Eibsee",
+"texte": "Boucle facile de 7 km autour du lac, dans l'ombre du massif de la Zugspitze."
+},
+{
+"nom": "Grainau – Neuneralm – Badersee",
+"texte": "Balade tranquille depuis Grainau, prolongeable en boucle par le Badersee."
+},
+{
+"nom": "Ascensions de la Zugspitze",
+"texte": "Par le Reintal, le Höllental ou le Stopselzieher : trois itinéraires exigeants, réservés aux randonneurs entraînés, à l'équipement alpin et au pied sûr."
+}
+]
+}
+}
+}

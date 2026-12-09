@@ -1,0 +1,43 @@
+{
+"El Tarter": {
+"titre": "El Tarter en été : Vall d'Incles, lacs et cirque de Pessons",
+"intro": "El Tarter, au pied de la Vall d'Incles dans la paroisse de Canillo, donne accès à la vallée glaciaire et, côté Grandvalira, aux lacs du cirque de Pessons depuis Grau Roig.",
+"villages": [
+{
+"nom": "El Tarter",
+"texte": "Village de Canillo, point de départ des balades vers la Vall d'Incles, vallée glaciaire en forme de U située entre El Tarter et Canillo.",
+"pour": "Randonneurs, vététistes, amateurs de lacs.",
+"activites": "Randonnée dans la Vall d'Incles, parcours VTT depuis El Tarter vers l'Estany Primer.",
+"lacs": "Estany Primer (cirque de Pessons), très fréquenté en été et site remarquable ; lacs de la Vall d'Incles : Querol, Cabana Sorda, Anrodat.",
+"cadre": "Vall d'Incles protégée, avec son torrent, ses pins à crochets et ses rhododendrons."
+},
+{
+"nom": "Grau Roig",
+"alt": 2100,
+"texte": "Secteur du domaine Grandvalira à environ 2 100 m, départ du chemin du cirque de Pessons depuis le parking du Cubil.",
+"pour": "Randonneurs, familles (boucle facile jusqu'au premier lac).",
+"activites": "Randonnée vers l'Estany Primer et le cirque de Pessons, randonnées vers les refuges de Montmalús et de l'Illa.",
+"lacs": "Estany Primer, Estany Rodó et lacs du cirque de Pessons.",
+"cadre": "Certains itinéraires voisins, vers le refuge de l'Illa, traversent la vallée du Madriu-Perafita-Claror, classée à l'UNESCO."
+}
+],
+"balades": {
+"resume": "Une boucle facile jusqu'à l'Estany Primer, des itinéraires de refuge et la Vall d'Incles depuis El Tarter.",
+"paysage": "Vallée glaciaire, lacs d'altitude, cirque de Pessons.",
+"liste": [
+{
+"nom": "Estany Primer depuis Grau Roig",
+"texte": "Boucle facile de 4,7 km (environ 1 h 40, 280 m de dénivelé) qui part du parking du Cubil et monte au premier lac du cirque de Pessons."
+},
+{
+"nom": "Estany de la Cabana Sorda par la Vall d'Incles",
+"texte": "Boucle exigeante de 13,9 km (environ 6 h 10) par plusieurs lacs d'altitude, point haut à 2 441 m."
+},
+{
+"nom": "Refuge de Montmalús",
+"texte": "Itinéraire d'environ 3 h 30 depuis le parking du Cubil à Grau Roig."
+}
+]
+}
+}
+}

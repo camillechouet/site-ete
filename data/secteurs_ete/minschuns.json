@@ -1,0 +1,36 @@
+{
+"Minschuns": {
+"titre": "Minschuns en été : Senda Val Müstair, Lai da Rims et réserve de biosphère",
+"intro": "Minschuns est la montagne de ski du Val Müstair, dans la réserve de biosphère UNESCO Biosfera Val Müstair, voisine du Parc national suisse. Le sentier panoramique Senda Val Müstair passe à ses pieds, avec des vues sur l'Ortler.",
+"villages": [
+{
+"nom": "Minschuns / Ofenpass",
+"texte": "Montagne de ski du Val Müstair, au départ du col de l'Ofenpass (2 149 m) ; les sentiers longent le domaine de ski de Minschuns côté sud.",
+"pour": "Randonneurs, amateurs de nature et de réserve de biosphère.",
+"activites": "Randonnée panoramique, sentier Senda Val Müstair, trails en forêt de mélèzes, découverte du Parc national suisse tout proche.",
+"lacs": "Lai da Juata, petit lac de montagne à environ 2 260 m sur la Senda ; Lai da Rims, perle du Val Müstair, avec une vue unique à l'arrivée.",
+"vue": "Vues sur les sommets du massif de l'Ortler depuis la Senda Val Müstair.",
+"cadre": "Biosfera Val Müstair, réserve de biosphère UNESCO et parc naturel ; 80 % des agriculteurs locaux travaillent en bio.",
+"acces": "CarPostal jusqu'à Süsom Givè (col de l'Ofenpass)."
+}
+],
+"balades": {
+"resume": "Un sentier panoramique sur le versant ensoleillé du Val Müstair, des lacs et des alpages, au cœur de la réserve de biosphère.",
+"paysage": "Forêts d'aroles, alpages, petits lacs, vue sur l'Ortler.",
+"liste": [
+{
+"nom": "Senda Val Müstair",
+"texte": "Sentier panoramique de 19,5 km (environ 6 h) de l'Ofenpass à Müstair par l'Alp da Munt, le lac Lai da Juata et Lü ; point haut à environ 2 260 m."
+},
+{
+"nom": "Lai da Rims",
+"texte": "Randonnée vers le lac, mise en avant par l'office de tourisme comme l'une des plus belles du Val Müstair."
+},
+{
+"nom": "Lü – God da Tamangur – S-charl",
+"texte": "Itinéraire par la forêt de God da Tamangur, la plus haute forêt d'aroles d'Europe."
+}
+]
+}
+}
+}
