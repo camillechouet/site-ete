@@ -1,0 +1,40 @@
+{
+"Val-Louron": {
+"titre": "Val Louron en été : lac, cols et Pyrénées Central Park",
+"intro": "Face à Peyragudes, de l'autre côté du lac de Loudenvielle, Val Louron ouvre sur une vallée glaciaire jalonnée de lacs, labellisée station de randonnée.",
+"villages": [
+{
+"nom": "Val Louron",
+"alt": 1600,
+"texte": "Station entre la vallée du Louron et la vallée d'Aure, qui fait face à Peyragudes.",
+"activites": "Randonnées vers le col de Peyresourde, cols du Tour de France pour les cyclistes.",
+"lacs": "Lac de Génos-Loudenvielle (32 ha), au cœur de la vallée."
+},
+{
+"nom": "Loudenvielle",
+"texte": "Village typique de la vallée du Louron, au bord du lac.",
+"activites": "Tour du lac de Génos-Loudenvielle, balade familiale très accessible ; centre de détente Balnéa.",
+"acces": "Cabines panoramiques Skyvall vers Peyragudes."
+}
+],
+"apropos": "Vallée glaciaire parsemée de lacs, labellisée station de randonnée.",
+"balades": {
+"resume": "Du tour du lac aux lacs d'altitude et aux gorges de Clarabide.",
+"paysage": "Vallée glaciaire, lacs, villages perchés et cols mythiques.",
+"liste": [
+{
+"nom": "Tour du lac de Génos-Loudenvielle",
+"texte": "Balade familiale très accessible."
+},
+{
+"nom": "Lac de Sarrouyes et lac de Caillauas",
+"texte": "Ascensions plus sportives vers les lacs d'altitude."
+},
+{
+"nom": "Gorges de Clarabide",
+"texte": "Sortie dans la haute vallée du Louron."
+}
+]
+}
+}
+}

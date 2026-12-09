@@ -1,0 +1,35 @@
+{
+"Artouste": {
+"titre": "Artouste en été : le lac de Fabrèges et le petit train d'altitude",
+"intro": "Au bord du lac de Fabrèges, Artouste est le point de départ du petit train d'Artouste, qui mène à 2000 m face au pic du Midi d'Ossau.",
+"villages": [
+{
+"nom": "Artouste-Fabrèges",
+"texte": "Station de la vallée d'Ossau, au bord du lac de Fabrèges et aux portes du Parc national des Pyrénées.",
+"activites": "Pêche de mars à septembre, paddle et pédalo sur le lac, petit train d'Artouste de mai à octobre.",
+"lacs": "Le lac de Fabrèges et, en altitude, le lac d'Artouste et son barrage.",
+"vue": "Pendant la montée en télécabine, panorama sur le lac de Fabrèges et le pic du Midi d'Ossau.",
+"acces": "Télécabine de la Sagette (environ 15 minutes) jusqu'à la gare du train."
+}
+],
+"apropos": "Le petit train d'Artouste est présenté comme le plus haut train touristique d'Europe : environ 55 minutes à flanc de montagne, au-dessus de la vallée du Soussouéou.",
+"balades": {
+"resume": "Une excursion à la carte, du lac d'Artouste en une courte marche à des randonnées plus sportives.",
+"paysage": "Haute montagne pyrénéenne, lac turquoise et pic du Midi d'Ossau.",
+"liste": [
+{
+"nom": "Lac d'Artouste",
+"texte": "Depuis la gare d'arrivée du train, une courte marche mène au lac et à son impressionnant barrage."
+},
+{
+"nom": "Descente à pied jusqu'à Fabrèges",
+"texte": "Formule aller simple en train, puis environ 8,5 km de descente."
+},
+{
+"nom": "Col d'Artouste",
+"texte": "Randonnée d'environ 8 km, accessible depuis la gare d'arrivée du train."
+}
+]
+}
+}
+}

@@ -1,0 +1,39 @@
+{
+"Arvieux-en-Queyras": {
+"titre": "Arvieux en été : le val d'Izoard, entre alpages et Casse Déserte",
+"intro": "Village traditionnel du parc naturel régional du Queyras, Arvieux ouvre sur le val d'Izoard, les alpages de Clapeyto et de Furfande et la célèbre Casse Déserte.",
+"villages": [
+{
+"nom": "Arvieux",
+"alt": 1540,
+"texte": "Village du Queyras, porte d'entrée du val d'Izoard.",
+"activites": "Randonnée vers le refuge de Furfande par le GR58, chalets d'alpage de Clapeyto, vélo sur la route du col d'Izoard.",
+"vue": "Sommets de la commune : Grand Rochebrune (3320 m) et crêtes de Coste Belle, au-dessus de la Casse Déserte."
+},
+{
+"nom": "Brunissard",
+"texte": "Hameau typique sur la route du col d'Izoard, avec la Tour du Procureur.",
+"lacs": "Départ pour le lac de Souliers, par la forêt et la Casse Déserte.",
+"activites": "Boucle entre alpages, hameau et forêt."
+}
+],
+"balades": {
+"resume": "Alpages, lacs et paysages minéraux autour du col d'Izoard.",
+"paysage": "Forêts de mélèzes, alpages, éboulis de la Casse Déserte.",
+"liste": [
+{
+"nom": "Chalets d'alpage de Clapeyto",
+"texte": "Une incontournable de séjour à Arvieux."
+},
+{
+"nom": "Refuge de Furfande",
+"texte": "Montée par le GR58 au travers de la forêt, des alpages et du hameau des Granges de Furfande."
+},
+{
+"nom": "Lac de Souliers",
+"texte": "Boucle depuis Brunissard par la Casse Déserte."
+}
+]
+}
+}
+}

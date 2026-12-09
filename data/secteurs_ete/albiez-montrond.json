@@ -1,0 +1,38 @@
+{
+"Albiez-Montrond": {
+"titre": "Albiez-Montrond en été : le plateau face aux Aiguilles d'Arves",
+"intro": "Village posé sur un îlot de prairies horizontales, Albiez-Montrond offre un grand balcon face aux Aiguilles d'Arves, sur un plateau d'alpages facile à parcourir.",
+"villages": [
+{
+"nom": "Albiez-Montrond",
+"texte": "Village niché sur un îlot de prairies horizontales, d'où l'on parle du plateau des Albiez.",
+"activites": "Boucle vers le plateau de Montrond depuis le hameau du Chalmieu, tour des Aiguilles d'Arves entre le chalet d'la Croë et le chalet du Perron.",
+"vue": "Le plateau de Montrond offre un magnifique point de vue sur les Aiguilles d'Arves, avec des tables d'orientation.",
+"commerces": "Supermarché Sherpa au village."
+},
+{
+"nom": "Albiez-le-Jeune",
+"texte": "Village du plateau, avec son sentier des légendes et ses cheminées de fées (le Moine de Champlan).",
+"activites": "Découverte du patrimoine, du Beaufort et des curiosités géologiques."
+}
+],
+"balades": {
+"resume": "Alpages sans grande difficulté, avec les Aiguilles d'Arves en ligne de mire.",
+"paysage": "Alpages du plateau de Montrond, trois aiguilles dont l'Aiguille Centrale (3513 m).",
+"liste": [
+{
+"nom": "Plateau de Montrond",
+"texte": "Départ du Chalmieu, vues sur les Aiguilles d'Arves."
+},
+{
+"nom": "Tour des Aiguilles d'Arves",
+"texte": "Du chalet d'la Croë au chalet du Perron, une journée sans grande difficulté sur les alpages."
+},
+{
+"nom": "Basse du Gerbier",
+"texte": "Montée au pied des Aiguilles d'Arves, plus soutenue."
+}
+]
+}
+}
+}

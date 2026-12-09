@@ -1,0 +1,41 @@
+{
+"Le Grand-Bornand": {
+"titre": "Le Grand-Bornand en été : village de caractère et lacs des Aravis",
+"intro": "Village de caractère au cœur des Aravis, Le Grand-Bornand s'étire jusqu'au Chinaillon, avec des lacs d'altitude et des panoramas sur le massif du Mont-Blanc.",
+"villages": [
+{
+"nom": "Le Grand-Bornand village",
+"alt": 1000,
+"texte": "Chef-lieu de la commune, point de départ de balades dans la vallée du Bouchet.",
+"activites": "Sentiers en forêt, vallée du Bouchet, sortie nature le long du Borne.",
+"vue": "Le village se découvre avec la chaîne des Aravis en arrière-plan.",
+"acces": "Navettes en été entre le village et Le Chinaillon."
+},
+{
+"nom": "Le Chinaillon",
+"texte": "Hameau d'alpage au cœur des Aravis, avec son vieux village et sa chapelle.",
+"lacs": "Départ du lac de Lessy, du lac de la Cour et du lac de Peyre.",
+"activites": "Sentier en balcon vers le Grand-Bornand village, avec vue panoramique sur le mont Lachat.",
+"vue": "Randonnée facile avec vue sur le col de la Colombière."
+}
+],
+"balades": {
+"resume": "Des balades faciles aux grandes boucles, autour de lacs d'altitude.",
+"paysage": "Alpages de la vallée du Bouchet, chaîne des Aravis, panoramas sur le Mont-Blanc.",
+"liste": [
+{
+"nom": "Lac de Lessy",
+"texte": "L'un des plus beaux lacs de montagne des Aravis, au-delà du col de la Forclaz (1844 m)."
+},
+{
+"nom": "Lac de la Cour",
+"texte": "Petit lac d'altitude, facile d'accès depuis le Chinaillon."
+},
+{
+"nom": "Col des Annes",
+"texte": "Départ de la Pointe Percée (2750 m) pour un panorama sur les cimes environnantes."
+}
+]
+}
+}
+}

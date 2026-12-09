@@ -1,0 +1,34 @@
+{
+"Crévoux": {
+"titre": "Crévoux en été : un village des Hautes-Alpes entre torrent et lacs d'altitude",
+"intro": "Plus haut village de la communauté de communes de Serre-Ponçon, Crévoux se niche dans une vallée encaissée au pied du massif du Parpaillon.",
+"villages": [
+{
+"nom": "Crévoux",
+"texte": "Village d'une vallée encaissée, entouré de sommets proches de 3000 m comme le Grand Parpaillon et le Pic Saint-André.",
+"activites": "Randonnées sur sentiers ou promenades faciles, VTT et VTT à assistance électrique, sentiers d'art de juin à septembre.",
+"lacs": "Lac du Crachet, lac Sainte-Marguerite et les lacs d'altitude de la vallée.",
+"vue": "Vue sur le lac de Serre-Ponçon depuis les crêtes de Crévoux.",
+"cadre": "Quiétude, pistes ombragées et hameaux le long du torrent."
+},
+{
+"nom": "La Chalp",
+"texte": "Hameau de Crévoux, point de départ de randonnées dans la vallée."
+}
+],
+"balades": {
+"resume": "Des promenades faciles aux crêtes, avec des lacs d'altitude au bout du chemin.",
+"paysage": "Mélézins, torrent, crêtes du Parpaillon et lac de Serre-Ponçon en toile de fond.",
+"liste": [
+{
+"nom": "Lac du Crachet",
+"texte": "Randonnée facile dans la vallée de Crévoux."
+},
+{
+"nom": "Tour de Crévoux",
+"texte": "Boucle qui relie les hameaux le long du torrent."
+}
+]
+}
+}
+}

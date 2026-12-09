@@ -1,0 +1,35 @@
+{
+"La Pierre-Saint-Martin": {
+"titre": "La Pierre-Saint-Martin en été : lapiaz, pic d'Anie et frontière espagnole",
+"intro": "Station de la commune d'Arette, perchée en haute Soule, La Pierre-Saint-Martin donne accès à l'un des plus grands lapiaz d'Europe, au pic d'Anie et au col frontière.",
+"villages": [
+{
+"nom": "La Pierre-Saint-Martin",
+"alt": 1650,
+"texte": "Station de la commune d'Arette, point de départ de nombreuses balades.",
+"activites": "Boucle du boulevard des Pyrénées, pic d'Arlas, col de la Pierre Saint-Martin, forêt de Braca.",
+"vue": "Depuis le pic d'Arlas (2044 m), panorama sur la station et la chaîne des Pyrénées.",
+"cadre": "Estives où paissent les brebis, lapiaz calcaires, grands espaces frontaliers."
+}
+],
+"apropos": "Le massif est un immense bloc de calcaire frontalier, à l'origine de formations géologiques exceptionnelles, dont le gouffre de La Pierre Saint-Martin.",
+"balades": {
+"resume": "Des sommets accessibles aux randonneurs, entre lapiaz et estives.",
+"paysage": "Désert calcaire à l'est du pic d'Anie, pelouses d'estive et vues sur le Béarn et la Navarre.",
+"liste": [
+{
+"nom": "Pic d'Arlas (2044 m)",
+"texte": "Sommet qui domine la station, pour un panorama à 360°."
+},
+{
+"nom": "Pic d'Anie (2504 m)",
+"texte": "Sommet emblématique du secteur, une randonnée franco-espagnole au départ de la station ; par temps clair, la vue s'étend sur le Béarn et la Navarre."
+},
+{
+"nom": "Col de la Pierre Saint-Martin",
+"texte": "Boucle autour du col, sur la frontière entre France et Espagne."
+}
+]
+}
+}
+}
