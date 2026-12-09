@@ -1,0 +1,33 @@
+{
+"Les Aillons-Margeriaz": {
+"titre": "Les Aillons-Margériaz en été : panoramas sur les Bauges et le Mont-Blanc",
+"intro": "Entre alpages, forêts et falaises calcaires, Les Aillons-Margériaz offrent de nombreuses randonnées balisées pour tous niveaux, avec des panoramas qui s'ouvrent jusqu'au Mont-Blanc.",
+"villages": [
+{
+"nom": "Les Aillons-Margériaz",
+"texte": "Station des Bauges, à environ 30 minutes de Chambéry.",
+"activites": "Sentiers thématiques (sentier des orchidées, parcours « Le Monde de Karst »), circuit des Tannes et Glacières, Mont Morbié.",
+"vue": "Panorama circulaire sur le massif des Bauges depuis le Mont Morbié ; depuis la falaise du Margériaz, vue sur les massifs alentour avec le Mont-Blanc à portée de regard.",
+"cadre": "Alpages, forêts et falaises calcaires du Parc naturel régional du Massif des Bauges."
+}
+],
+"balades": {
+"resume": "Belvédères sur les Bauges et balades thématiques en famille.",
+"paysage": "Alpages, forêts, lapiaz et falaises calcaires.",
+"liste": [
+{
+"nom": "Mont Morbié – Mont Pelat",
+"texte": "Randonnée de 11 km vers le haut du domaine, à 1543 m, avec de beaux panoramas sur le massif des Bauges."
+},
+{
+"nom": "Le Margériaz depuis Aillon-le-Jeune",
+"texte": "Montée entre gouffres et lapiaz jusqu'à la falaise du Margériaz et son panorama sur les massifs, Mont-Blanc compris."
+},
+{
+"nom": "Sentiers thématiques",
+"texte": "Sentier des orchidées et parcours ludique « Le Monde de Karst » pour découvrir le site en famille."
+}
+]
+}
+}
+}

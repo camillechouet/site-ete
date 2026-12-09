@@ -1,0 +1,33 @@
+{
+"Ancelle": {
+"titre": "Ancelle en été : village niché dans la plaine de Lachaup, face au Champsaur",
+"intro": "Niché au bout de la plaine de Lachaup, Ancelle offre de jolis points de vue sur le village, des sommets qui dominent le Champsaur et un panorama sur le lac de Serre-Ponçon.",
+"villages": [
+{
+"nom": "Ancelle",
+"texte": "Village niché au bout de la plaine de Lachaup, dominé par des crêtes.",
+"activites": "Boucle autour d'Ancelle, plateau de Libouze et son lac, Tour de la Rouanne, lac de Faudon.",
+"lacs": "Plateau de Libouze et son lac ; lac de Faudon.",
+"vue": "Beaux panoramas sur le Dévoluy, le Champsaur et la vallée de la Rouanne depuis les sommets qui dominent le village."
+}
+],
+"balades": {
+"resume": "Boucles et belvédères sur le Champsaur, le bassin de Gap et les Écrins.",
+"paysage": "Plaine de Lachaup, forêts et crêtes.",
+"liste": [
+{
+"nom": "Boucle autour d'Ancelle",
+"texte": "Rivière, chemin de crête dominant le village puis plateau de Libouze et son lac."
+},
+{
+"nom": "Sommet de l'Arche (2194 m)",
+"texte": "Aller-retour avec un panorama inoubliable sur le lac de Serre-Ponçon et le Gapençais."
+},
+{
+"nom": "Croix de Saint-Philippe",
+"texte": "Sommet au-dessus d'Ancelle avec un beau panorama sur le bassin de Gap, le Champsaur et le massif des Écrins."
+}
+]
+}
+}
+}

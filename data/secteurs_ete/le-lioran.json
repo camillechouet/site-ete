@@ -1,0 +1,33 @@
+{
+"Le Lioran": {
+"titre": "Le Lioran en été : le Plomb du Cantal et le plus grand volcan d'Europe",
+"intro": "Au cœur du plus vaste ensemble volcanique d'Europe, Le Lioran donne accès par téléphérique au Plomb du Cantal et à un panorama sur les monts du Cantal, les monts Dore et la vallée de la Cère.",
+"villages": [
+{
+"nom": "Super-Lioran",
+"texte": "Station nichée dans la forêt du Lioran, point de départ du téléphérique du Plomb du Cantal et de nombreuses randonnées.",
+"activites": "Téléphérique du Plomb du Cantal (ouvert l'été), luges d'été, randonnées vers le Puy du Rocher, le Puy Griou et le Puy Mary.",
+"vue": "Table d'orientation au sommet du Plomb du Cantal (1855 m) : panorama sur les monts Dore, la vallée de la Cère, le puy Griou, le puy Mary et le puy de Peyre-Arse.",
+"acces": "Téléphérique jusqu'à l'aplomb du sommet."
+}
+],
+"balades": {
+"resume": "Crêtes volcaniques et grands panoramas, à pied ou avec le téléphérique.",
+"paysage": "Forêt de pins, estives et sommets volcaniques des monts du Cantal.",
+"liste": [
+{
+"nom": "Plomb du Cantal",
+"texte": "Point culminant des monts du Cantal, avec l'un des plus beaux panoramas du Massif central ; accessible à pied ou avec le téléphérique."
+},
+{
+"nom": "Du Plomb du Cantal au Lioran par le Puy du Rocher",
+"texte": "Petite randonnée sur les crêtes avec une vue imprenable sur les monts du Cantal, retour par la forêt du Lioran."
+},
+{
+"nom": "Puy Griou",
+"texte": "Vues étendues sur le cirque de Font d'Alagnon, le Plomb du Cantal et le Puy Mary."
+}
+]
+}
+}
+}

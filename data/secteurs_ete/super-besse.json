@@ -1,0 +1,33 @@
+{
+"Super Besse": {
+"titre": "Super Besse en été : lacs, puys et vue sur le lac Pavin",
+"intro": "Station du massif du Sancy, Super Besse propose une randonnée à 360° sur les paysages d'Auvergne, ses lacs et une base aquatique au bord du lac des Hermines.",
+"villages": [
+{
+"nom": "Super-Besse",
+"texte": "Station du massif du Sancy, active été comme hiver.",
+"activites": "Randonnée au puy de Chambourguet (3 km, 1h30), téléphérique de la Perdrix, tyrolienne Fantasticable, base aqualudique.",
+"lacs": "Lac des Hermines avec sa base aquatique et ses jeux gonflables ; lac Pavin et lac Chambon à proximité.",
+"vue": "Panorama à 360° depuis le puy de Chambourguet : la station, le lac Pavin en contrebas et les monts du Cantal au sud par beau temps."
+}
+],
+"balades": {
+"resume": "Volcans, lacs et panoramas à 360° autour du massif du Sancy.",
+"paysage": "Puys volcaniques, forêts et lacs d'origine volcanique.",
+"liste": [
+{
+"nom": "Puy de Chambourguet",
+"texte": "Courte montée jusqu'à un panorama à 360° sur la station et le lac Pavin."
+},
+{
+"nom": "Lac Pavin",
+"texte": "Tour du lac, avec la chapelle de Vassivière où réside en été la Vierge Noire."
+},
+{
+"nom": "Tour du lac des Hermines",
+"texte": "Balade au départ de la station, au bord du lac et de la base aquatique."
+}
+]
+}
+}
+}

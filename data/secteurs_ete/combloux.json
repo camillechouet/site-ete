@@ -1,0 +1,34 @@
+{
+"Combloux": {
+"titre": "Combloux en été : le village face au Mont-Blanc",
+"intro": "Village de Haute-Savoie entre Sallanches et Megève, Combloux est réputé pour sa vue sur le Mont-Blanc, un plan d'eau de baignade et de nombreux itinéraires face au massif.",
+"villages": [
+{
+"nom": "Combloux village",
+"texte": "Village où l'on alterne balade en forêt, terrasse gourmande et baignade avec l'un des plus beaux panoramas des Alpes ; église baroque au cœur du bourg.",
+"activites": "Dizaines d'itinéraires pour tous niveaux entre alpages fleuris et forêts ombragées, VTT, bike park, pumptrack.",
+"lacs": "Plan d'eau biotope, lieu de vie numéro 1 de Combloux en été, aux berges enherbées et au panorama sur les montagnes.",
+"vue": "Panorama exceptionnel à 360° sur la chaîne du Mont-Blanc, la chaîne des Fiz et la chaîne des Aravis ; tables d'orientation à La Cry, au centre du village et au plan d'eau.",
+"cadre": "Le Bois des Mélèzes offre l'une des vues les plus photographiées : le village, le Mont-Blanc, les Aravis et les Fiz."
+}
+],
+"balades": {
+"resume": "Alpages, forêts et balcons avec le Mont-Blanc en toile de fond permanente.",
+"paysage": "Alpages fleuris, forêts ombragées et panoramas sur le massif du Mont-Blanc.",
+"liste": [
+{
+"nom": "Balade du Bois des Mélèzes",
+"texte": "À quelques minutes de l'église, l'une des vues les plus photographiées de Combloux."
+},
+{
+"nom": "Crêt du Midi",
+"texte": "Panorama sur les parois des Aravis, la vallée de l'Arly, les massifs environnants et le Mont-Blanc."
+},
+{
+"nom": "Crêtes du Torraz",
+"texte": "Panorama sur la chaîne des Aravis et le Mont-Blanc."
+}
+]
+}
+}
+}

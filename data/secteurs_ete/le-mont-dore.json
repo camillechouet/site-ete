@@ -1,0 +1,34 @@
+{
+"Le Mont Dore": {
+"titre": "Le Mont-Dore en été : Puy de Sancy, cascades et lacs volcaniques",
+"intro": "Au cœur du Parc naturel des Volcans d'Auvergne, Le Mont-Dore est le point de départ idéal pour découvrir lacs, cascades et sommets volcaniques, dont le Puy de Sancy.",
+"villages": [
+{
+"nom": "Le Mont-Dore",
+"texte": "Ville thermale au pied du Puy de Sancy ; ses thermes, bâtiment à l'architecture somptueuse, sont classés.",
+"activites": "Randonnée à la Grande Cascade, boucle du Puy de Sancy, chemin des Montagnes et Capucin, téléphérique du Sancy.",
+"lacs": "Lac de Guéry et lac Chambon visibles depuis le puy de l'Angle.",
+"vue": "Panorama à 360° depuis le Puy de Sancy (1885 m), sommet du Massif central, avec table d'orientation.",
+"acces": "Téléphérique du Sancy jusqu'à proximité du sommet."
+}
+],
+"balades": {
+"resume": "Cascades, crêtes volcaniques et lacs, dans l'un des plus beaux massifs d'Auvergne.",
+"paysage": "Vallée glaciaire du Mont-Dore, crêtes du Sancy, volcans et lacs.",
+"liste": [
+{
+"nom": "Grande Cascade",
+"texte": "Balade en forêt bien balisée jusqu'à une très belle cascade, avec un beau point de vue sur le Puy de Sancy en poursuivant un peu plus haut."
+},
+{
+"nom": "Puy de Sancy",
+"texte": "Montée vers le plus haut sommet du Massif central (1885 m), panorama à 360°."
+},
+{
+"nom": "Puy de l'Angle",
+"texte": "Panorama sur le Sancy, les monts du Cantal, la chaîne des Puys et les lacs de Guéry et Chambon."
+}
+]
+}
+}
+}

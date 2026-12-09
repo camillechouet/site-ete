@@ -1,0 +1,29 @@
+{
+"Beille": {
+"titre": "Plateau de Beille en été : balcon naturel sur les Pyrénées ariégeoises",
+"intro": "Réputé pour son panorama exceptionnel, le plateau de Beille est un balcon naturel sur les Pyrénées ariégeoises, idéal pour une première randonnée en famille.",
+"villages": [
+{
+"nom": "Plateau de Beille",
+"texte": "Plateau familial où les marmottes observent les pique-niques, selon le guide Ryo.",
+"activites": "Tour du plateau de Beille, randonnée à l'étang d'Appy, refuge de Rulhe.",
+"lacs": "Étang d'Appy, petit lac de montagne niché dans les Pyrénées.",
+"vue": "Jolis panoramas tout au long du tour sur la partie orientale des Pyrénées ariégeoises."
+}
+],
+"balades": {
+"resume": "Balades faciles en famille et panoramas sur les Pyrénées ariégeoises.",
+"paysage": "Plateau d'altitude, pins et crêtes ariégeoises.",
+"liste": [
+{
+"nom": "Tour du plateau de Beille",
+"texte": "Boucle avec de jolis panoramas, d'abord ombragée puis ensoleillée."
+},
+{
+"nom": "Étang d'Appy",
+"texte": "Dénivelé raisonnable, panorama à couper le souffle autour d'un petit lac de montagne, paysages fleuris."
+}
+]
+}
+}
+}
