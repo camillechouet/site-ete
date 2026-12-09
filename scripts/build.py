@@ -796,6 +796,41 @@ def savoir_html(it: dict) -> str:
             f'<p><a href="/hebergement/">Voir les hébergements</a> · <a href="/meteo/">Voir la météo</a></p></div>')
 
 
+SECTEURS_ETE = load_json(ROOT / "data" / "secteurs_ete.json", {})
+
+
+def secteurs_ete_html(it: dict) -> str:
+    """Onglet « Les secteurs » : villages/secteurs de la station et balades, rédigés à la main (data/secteurs_ete.json)."""
+    d = SECTEURS_ETE.get(it["name"])
+    if not d:
+        return ""
+    out = [f'<div class="panel"><h2>{esc(d.get("titre") or "Les secteurs")}</h2>']
+    if d.get("intro"):
+        out.append(f'<p>{esc(d["intro"])}</p>')
+    for v in d.get("villages", []):
+        alt = f' <span class="notice">· {esc(v["alt"])}</span>' if v.get("alt") else ""
+        out.append(f'<h3>{esc(v["nom"])}{alt}</h3><p>{esc(v.get("texte", ""))}</p>')
+        lignes = [("Pour qui", v.get("pour")), ("Activités", v.get("activites")), ("Cadre", v.get("cadre")), ("Accès", v.get("acces"))]
+        lis = "".join(f"<li><b>{esc(k)}</b> : {esc(x)}</li>" for k, x in lignes if x)
+        if lis:
+            out.append(f'<ul class="pts">{lis}</ul>')
+    if d.get("apropos"):
+        out.append(f'<p class="notice">{esc(d["apropos"])}</p>')
+    out.append("</div>")
+    b = d.get("balades")
+    if b:
+        out.append('<div class="panel"><h2>Paysages et balades</h2>')
+        if b.get("resume"):
+            out.append(f'<p>{esc(b["resume"])}</p>')
+        if b.get("paysage"):
+            out.append(f'<p>{esc(b["paysage"])}</p>')
+        lis = "".join(f'<li><b>{esc(x["nom"])}</b> : {esc(x["texte"])}</li>' for x in b.get("liste", []))
+        if lis:
+            out.append(f'<ul class="pts">{lis}</ul>')
+        out.append("</div>")
+    return "".join(out)
+
+
 def build_item(it: dict) -> None:
     path = item_url(it)
     tiles = "".join(f'<div class="tile"><span>{esc(f["label"])}</span><b>{esc(fmt_field(f, it.get(f["key"])))}</b></div>'
@@ -845,6 +880,9 @@ def build_item(it: dict) -> None:
         more_js = ("<script>(function(){var b=document.getElementById('fxMore');if(!b)return;var t=document.getElementById('fxAbout');b.addEventListener('click',function(){var o=t.classList.toggle('fx-clamp')===false;b.textContent=o?'Lire moins ▴':'Lire plus ▾';b.setAttribute('aria-expanded',o)})})();</script>")
     else:
         more_js = ""
+    sect = secteurs_ete_html(it)
+    sect_btn = '<button class="fx-tab" type="button" data-tab="secteurs">🏘 Les secteurs</button>' if sect else ""
+    sect_tab = f'<div class="fx-tab-c" id="tab-secteurs">{sect}</div>' if sect else ""
     body = f"""<section class="fx-hero{' fx-car' if carrousel else ''}" style="{hero_style}">{carrousel}
 <div class="fx-top"><div class="fx-btns"><a class="fx-round" href="#votre-selection" aria-label="Ajouter aux favoris" title="Ajouter aux favoris">☆</a><a class="fx-round" href="/comparer/?s={esc(it['slug'])}" aria-label="Comparer" title="Comparer">⚖</a></div>
 <div class="fx-topr">{note}<a class="fx-close" href="/tous/" aria-label="Retour" title="Retour">✕</a></div></div>
@@ -854,7 +892,7 @@ def build_item(it: dict) -> None:
 {"" if (it.get("summary", "") or "").strip() == desc_txt else '<p class="fx-sum">' + esc(it.get("summary", "")) + "</p>"}
 </div></section>
 <div class="fx-strip"><div class="fx-strip-in"><span class="fx-strip-t">🔥 Bons plans été</span><span class="fx-strip-s">Hébergement et séjours pour {esc(it['name'])}</span><a class="fx-strip-btn" href="#ou-dormir">Voir les offres ▾</a></div></div>
-<nav class="fx-tabs" id="fxTabs"><button class="fx-tab active" type="button" data-tab="infos">📖 La station</button><button class="fx-tab" type="button" data-tab="pourqui">👥 Pour qui ?</button><button class="fx-tab" type="button" data-tab="meteo">🌤 Météo été</button></nav>
+<nav class="fx-tabs" id="fxTabs"><button class="fx-tab active" type="button" data-tab="infos">📖 La station</button>{sect_btn}<button class="fx-tab" type="button" data-tab="pourqui">👥 Pour qui ?</button><button class="fx-tab" type="button" data-tab="meteo">🌤 Météo été</button></nav>
 <main><div class="wrap layout fiche-layout">
 <section class="main">
 <div class="fx-tab-c active" id="tab-infos">
@@ -871,7 +909,7 @@ def build_item(it: dict) -> None:
 {eau_html(it)}
 {carte_fiche(it)}
 </div>
-<div class="fx-tab-c" id="tab-pourqui"><div class="panel"><h2>Pour qui ?</h2>{pour_qui_html(it)}</div></div>
+{sect_tab}<div class="fx-tab-c" id="tab-pourqui"><div class="panel"><h2>Pour qui ?</h2>{pour_qui_html(it)}</div></div>
 <div class="fx-tab-c" id="tab-meteo">{meteo_station_html(it)}</div>
 <h2 class="sect">{esc(VOC['items'].capitalize())} similaires</h2>
 <div class="grid">{sims}</div>
