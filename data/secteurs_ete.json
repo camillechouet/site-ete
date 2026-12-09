@@ -1,1 +1,240 @@
-{}
+{
+"Chamonix": {
+"apropos": "Les sentiers d'altitude sont à aborder avec équipement adapté, météo vérifiée et neige résiduelle possible en début d'été.",
+"balades": {
+"liste": [
+{
+"nom": "Lac des Gaillands",
+"texte": "Tour du lac en 30 min à 1 h, quasi plat, face au glacier des Bossons."
+},
+{
+"nom": "Lac Blanc",
+"texte": "Le « miroir du Mont-Blanc » à 2 352 m, depuis la Flégère ; sentier bien balisé avec vues permanentes sur les glaciers."
+},
+{
+"nom": "Moraine d'Argentière",
+"texte": "3 km, environ 45 minutes, la plus facile avec de petits enfants."
+},
+{
+"nom": "Sentier du Paradis des Praz",
+"texte": "Promenade où les enfants jouent dans le ruisseau et observent les chevaux."
+}
+],
+"paysage": "Face à face avec le Mont-Blanc, ses glaciers et les Aiguilles Rouges.",
+"resume": "Une vallée où les balades faciles de fond de vallée côtoient les grands classiques d'altitude."
+},
+"intro": "La vallée de Chamonix s'étire du village de Servoz à celui de Vallorcine, avec le massif du Mont-Blanc en toile de fond. Bus et train relient les villages entre eux.",
+"titre": "Centre, Les Praz, Argentière ou Les Houches : où poser ses valises l'été ?",
+"villages": [
+{
+"acces": "Bus et train vers les autres villages de la vallée.",
+"activites": "Tour du lac des Gaillands (30 min à 1 h, quasi plat), sentier du Paradis des Praz, gorges de la Diosaz.",
+"alt": "environ 1 035 m",
+"lacs": "Lac des Gaillands, à quelques minutes du centre, face au glacier des Bossons ; certains s'y baignent en été.",
+"nom": "Chamonix centre",
+"pour": "Qui veut tout faire à pied : commerces, restaurants, promenades",
+"texte": "Le cœur de la vallée, au pied des aiguilles et face au Mont-Blanc. On rejoint à pied le lac des Gaillands (à 2 km, 1 030 m), le sentier du Paradis des Praz et les départs en téléphérique.",
+"vue": "Panorama direct sur les aiguilles et le massif du Mont-Blanc depuis les rives du lac."
+},
+{
+"acces": "Gare des Praz-de-Chamonix (1 064 m) ; remontées de la Flégère ouvertes en été.",
+"activites": "Lac Blanc depuis la Flégère (2 h 30 à 3 h aller-retour, 300 m de dénivelé selon l'itinéraire), sentier du Paradis des Praz.",
+"alt": "environ 1 060 m",
+"nom": "Les Praz",
+"pour": "Qui veut partir en rando sans repasser par le centre",
+"texte": "Un hameau plus calme au bord de la vallée, d'où part le téléphérique de la Flégère (1 877 m) vers le Lac Blanc et ses vues sur le Mont-Blanc."
+},
+{
+"activites": "Moraine d'Argentière (facile, idéale avec de petits enfants), Lac Blanc par l'Index.",
+"alt": "environ 1 250 m",
+"nom": "Argentière",
+"pour": "Qui aime l'ambiance montagne et les départs vers les glaciers",
+"texte": "Le village du fond de vallée, tourné vers les glaciers, avec la moraine d'Argentière à 3 km (45 min) pour une première balade facile.",
+"vue": "Vues sur les glaciers d'Argentière et les Aiguilles Rouges."
+},
+{
+"acces": "Gare des Houches ; bus et train vers Chamonix.",
+"activites": "Aiguillette des Houches par Bellachat, chemin de la Diosaz (1 h 30 à 2 h, 150 m de dénivelé), balade jusqu'à Chamonix.",
+"alt": "environ 1 000 m",
+"nom": "Les Houches",
+"pour": "Qui veut une rando au départ du village et un cadre plus tranquille",
+"texte": "Le village d'entrée de la vallée, point de départ de l'Aiguillette des Houches et du refuge de Bellachat, ou d'une balade vers Chamonix le long de l'Arve (environ 7 km)."
+}
+]
+},
+"Les Deux Alpes": {
+"apropos": "Venosc et Mont-de-Lans sont à découvrir en été : sentiers ombragés et vues sur le lac du Chambon et le Vénéon.",
+"balades": {
+"liste": [
+{
+"nom": "Balcons des 2 Alpes",
+"texte": "3,1 km faciles avec vue sur toute la station, jusqu'au côté de Venosc."
+},
+{
+"nom": "Mont-de-Lans – Venosc par le Clos des Balmettes",
+"texte": "7 km, facile, avec une belle vue sur la station ; forêt à la montée."
+},
+{
+"nom": "Cascade de la Muzelle",
+"texte": "Depuis Venosc, à travers la forêt, jusqu'à une chute de plus de 40 mètres."
+},
+{
+"nom": "Lac du Lauvitel",
+"texte": "Le plus beau lac d'altitude du secteur selon les guides, pour randonneurs réguliers."
+}
+],
+"paysage": "Le lac du Chambon, la vallée du Vénéon, ses cascades et ses glaciers.",
+"resume": "Des promenades faciles sur le balcon de la station aux grandes randonnées dans les Écrins."
+},
+"intro": "Les Deux Alpes s'étagent entre la station (1 650 m, Deux Alpes 1800 au nord et Alpe de Venosc au sud) et les villages de la vallée, Mont-de-Lans et Venosc.",
+"titre": "Station, Mont-de-Lans ou Venosc : où séjourner l'été ?",
+"villages": [
+{
+"activites": "Balcons des 2 Alpes (3,1 km, facile, au départ du télésiège de la Vallée Blanche).",
+"alt": "environ 1 650 m",
+"nom": "Centre des Deux Alpes",
+"pour": "Qui veut commerces, activités et départs de rando à proximité",
+"texte": "Le cœur de la station, avec ses navettes gratuites et ses départs de sentiers.",
+"vue": "Sentier du balcon avec vue sur toute la station et, du côté de Venosc, sur la Muzelle."
+},
+{
+"activites": "Tour du plateau, lac du Chambon et miroir en mouvement (6,7 km au départ de Mizoën).",
+"alt": "environ 1 270 à 1 300 m",
+"lacs": "Lac du Chambon, bleu laiteux en été, sous le village.",
+"nom": "Mont-de-Lans",
+"pour": "Qui aime les villages traditionnels et les vues sur le lac",
+"texte": "Le village ancien qui domine le lac du Chambon, avec le musée de la vie d'autrefois (Chasal Lento).",
+"vue": "Vue spectaculaire sur le lac du Chambon et sur la station."
+},
+{
+"activites": "Cascade de la Muzelle (plus de 40 m de haut), lac de la Muzelle, lac du Lauvitel (environ 6 h, 800 m de dénivelé).",
+"alt": "environ 960 m",
+"nom": "Venosc",
+"pour": "Qui cherche le calme et le charme d'un village de vallée",
+"texte": "Un village de pierre au cœur de la vallée du Vénéon, réputé pour son artisanat et son calme."
+}
+]
+},
+"Tignes": {
+"apropos": "Le lac n'est pas baignable, mais la station propose centre aqualudique, activités nautiques et mini-train.",
+"balades": {
+"liste": [
+{
+"nom": "Tour du lac de Tignes",
+"texte": "3 km presque plats, environ 1 h, facile pour tous."
+},
+{
+"nom": "Pointe du Lavachet",
+"texte": "Environ 1 h 30 depuis Tignes le Lac, point de vue sur le lac et la Grande Motte."
+},
+{
+"nom": "Pointe et col de Fresse",
+"texte": "Randonnée facile signalée au départ de la station."
+},
+{
+"nom": "Les Brévières, Les Boisses et le lac",
+"texte": "Sous-bois de mélèzes puis sentier en balcon au-dessus du lac."
+}
+],
+"paysage": "Le lac turquoise, la Grande Motte et les sommets de la Vanoise.",
+"resume": "Une station très complète l'été, avec le lac pour balades faciles et les hauteurs pour les randonneurs."
+},
+"intro": "Tignes compte cinq villages : Val Claret, Le Lac et Le Lavachet à 2 100 m, Les Boisses (1 800 m) et Les Brévières (1 550 m) plus bas dans la vallée.",
+"titre": "Val Claret, Le Lac, Lavachet ou 1800 : quel village l'été ?",
+"villages": [
+{
+"activites": "Départs de randonnée vers le col du Palet.",
+"alt": "2 100 m",
+"commerces": "Village le plus animé, avec de nombreuses infrastructures.",
+"lacs": "Base nautique du lac de Tignes (paddle, kayak, pédalo, catamaran).",
+"nom": "Val Claret",
+"pour": "Qui veut de l'animation, des activités et le lac à portée de main",
+"texte": "Le village le plus haut et le plus sportif, à la sortie duquel s'ouvre la base nautique du lac."
+},
+{
+"activites": "Pointe du Lavachet (2 642 m, environ 1 h 30) avec vue sur le lac et la Grande Motte ; luge sur rails dès 5 ans.",
+"alt": "2 100 m",
+"commerces": "Centre station avec commerces et restaurants.",
+"lacs": "Tour du lac plat de 3 km (1 h), agréable au lever ou au coucher du soleil ; baignade non autorisée, eau très froide.",
+"nom": "Tignes le Lac",
+"pour": "Qui veut être au centre de tout",
+"texte": "Le centre de la station, au bord du lac de 25 hectares dont on fait le tour à pied sur 3 km."
+},
+{
+"acces": "Navettes gratuites en continu entre les villages.",
+"alt": "2 100 m",
+"nom": "Le Lavachet",
+"pour": "Qui cherche plus de calme à quelques minutes des deux centres",
+"texte": "Un petit hameau paisible entre Le Lac et Val Claret."
+},
+{
+"acces": "En juillet et août, navettes gratuites entre Tignes 1800 et Val Claret.",
+"alt": "1 800 m",
+"nom": "Tignes 1800 (Les Boisses)",
+"pour": "Qui préfère la quiétude et un ton plus résidentiel",
+"texte": "Un quartier plus posé et résidentiel, au-dessus du barrage."
+},
+{
+"acces": "Télécabine gratuite vers les autres villages.",
+"activites": "Boucle par Les Boisses : mélèzes, puis sentier en balcon au-dessus des eaux turquoise du lac.",
+"alt": "1 550 m",
+"nom": "Les Brévières",
+"pour": "Qui veut un vrai village et des sentiers en sous-bois",
+"texte": "Le village à l'atmosphère savoyarde, en contrebas du barrage, relié aux autres par une télécabine gratuite jusque tard le soir."
+}
+]
+},
+"Val d'Isère": {
+"apropos": "Le bivouac est interdit dans le parc national de la Vanoise.",
+"balades": {
+"liste": [
+{
+"nom": "Sentier balcon Val d'Isère – Le Fornet",
+"texte": "6,3 km, 2 h à 2 h 30, chalets, hameaux et vues sur la Vanoise."
+},
+{
+"nom": "Cascade du Fornet",
+"texte": "2,4 km sous le couvert de la forêt, jusqu'à une chute d'eau dans un écrin de verdure."
+},
+{
+"nom": "Lac du Chevril",
+"texte": "Boucle de 9 km depuis La Daille, avec vues sur le lac et son barrage."
+},
+{
+"nom": "Col de la Lose",
+"texte": "Randonnée de haute montagne vers la frontière italienne, panorama sur les gorges du Malpasset."
+}
+],
+"paysage": "Cascades, forêts de mélèzes, lac du Chevril et sommets de la Vanoise.",
+"resume": "Un terrain de randonnée dans le cœur de la Vanoise, avec des balades faciles de fond de vallée et de grands panoramas."
+},
+"intro": "En été, le village sert de point de départ vers la Vanoise : sentiers balcons, cascades et lac du Chevril.",
+"titre": "Val d'Isère, La Daille ou Le Fornet : trois ambiances d'été",
+"villages": [
+{
+"activites": "Sentier balcon Val d'Isère – Le Fornet (6,3 km, 2 h à 2 h 30, relativement facile).",
+"alt": "1 850 m",
+"nom": "Val d'Isère centre",
+"pour": "Qui veut commerces, restaurants et départs de rando à pied",
+"texte": "Le cœur du village, d'où part le sentier balcon qui rejoint Le Fornet en passant par Le Laisinant.",
+"vue": "Beaux points de vue sur le massif de la Vanoise et le village depuis le sentier balcon."
+},
+{
+"activites": "La Daille – bois de Laye – lac du Chevril (9 km en boucle, 350 m de dénivelé), via ferrata des Plates de la Daille.",
+"alt": "environ 1 785 m",
+"lacs": "Lac du Chevril, avec son barrage, le plus haut de France.",
+"nom": "La Daille",
+"pour": "Qui veut randonner depuis le logement, au bord du lac et de la forêt",
+"texte": "Le hameau d'entrée de la vallée, au départ de la boucle du bois de Laye et du lac du Chevril ; deux itinéraires tranquilles de 3 km sont aussi accessibles dans la plaine."
+},
+{
+"activites": "Cascade du Fornet (2,4 km, sous le couvert de la forêt, le long du ruisseau de l'Iseran).",
+"alt": "environ 1 930 m",
+"commerces": "Restaurant au téléphérique du Fornet (Les Crozets).",
+"nom": "Le Fornet",
+"pour": "Qui cherche le calme au fond de la vallée",
+"texte": "Le dernier hameau de la vallée, en direction du col de l'Iseran, avec la cascade du Fornet à quelques kilomètres de balade ombragée."
+}
+]
+}
+}
