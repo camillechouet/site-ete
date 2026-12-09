@@ -1,0 +1,32 @@
+{
+"Vars": {
+"titre": "Vars en été",
+"intro": "La commune de Vars réunit deux vallées principales parsemées de petits vallons, avec ses quatre hameaux de montagne dans la vallée de Vars, et ses lacs d'altitude.",
+"villages": [
+{
+"nom": "Vars",
+"texte": "Station reliée à Risoul par la Forêt Blanche ; l'été, les remontées donnent accès aux lacs de Chabrières et de Peyrol.",
+"pour": "Familles et marcheurs",
+"activites": "Randonnées découverte avec les professionnels de la station pour observer les bouquetins ; lac de l'Étoile par la tête de Paneyron (2 785 m).",
+"lacs": "Lacs de Chabrières (2 210 m) et de Peyrol (2 140 m), accessibles depuis l'arrivée de la télécabine de Chabrières et du télésiège de Sainte-Marie, propices aux balades en famille ; lac de la Selle ; lac des 9 couleurs.",
+"vue": "Vue magnifique depuis le lac de l'Étoile.",
+"cadre": "Sur les rives du lac de Peyrol, le refuge Napoléon, construit en 1856 sous Napoléon III."
+}
+],
+"apropos": "Deux cartes IGN au 1/25 000 se chevauchent pour couvrir la commune.",
+"balades": {
+"resume": "Des lacs d'altitude et des bouquetins à portée de randonnée.",
+"paysage": "Lacs d'altitude, vallons, territoire des bouquetins et des chamois.",
+"liste": [
+{
+"nom": "Lacs de Chabrières et de Peyrol",
+"texte": "Chabrières (2 210 m) et Peyrol (2 140 m), accessibles par la télécabine de Chabrières et le télésiège de Sainte-Marie."
+},
+{
+"nom": "Lac de l'Étoile",
+"texte": "Magnifique point de vue en passant par la tête de Paneyron (2 785 m)."
+}
+]
+}
+}
+}

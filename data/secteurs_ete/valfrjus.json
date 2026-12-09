@@ -1,0 +1,31 @@
+{
+"Valfréjus": {
+"titre": "Valfréjus en été",
+"intro": "Valfréjus est le point de départ d'itinéraires vers le Mont Thabor et la vallée de la Guisane, au cœur de la Haute Maurienne Vanoise.",
+"villages": [
+{
+"nom": "Valfréjus",
+"texte": "Station de Maurienne avec point d'information touristique et poste sur place.",
+"pour": "Marcheurs qui visent les cols et les refuges",
+"activites": "Itinéraire facile vers le refuge du Thabor ; traversée Valfréjus - Alpe du Lauzet entre Maurienne et vallée de la Guisane ; lac du Peyron, au départ du lavoir de Valfréjus.",
+"vue": "Belle vue depuis le col du Fréjus et l'ouvrage militaire.",
+"cadre": "Chemin du Mont Thabor."
+}
+],
+"apropos": "La Haute Maurienne Vanoise compte de nombreux lacs d'altitude autour des villages et stations, dont Valfréjus.",
+"balades": {
+"resume": "Refuge du Thabor, lac du Peyron et col du Fréjus.",
+"paysage": "Paysages de haute montagne, lacs et ouvrages militaires.",
+"liste": [
+{
+"nom": "Refuge du Thabor",
+"texte": "Itinéraire facile pour accéder au refuge, avant de traverser vers le Mont Thabor."
+},
+{
+"nom": "Lac du Peyron",
+"texte": "Belle randonnée avec de beaux paysages, au départ du lavoir de Valfréjus."
+}
+]
+}
+}
+}

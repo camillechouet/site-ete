@@ -1,0 +1,41 @@
+{
+"La Norma": {
+"titre": "La Norma en été",
+"intro": "La Norma est une station de Maurienne qui donne accès à la vallée de l'Orgère et aux lacs de Vanoise, depuis Villarodin-Bourget et Modane.",
+"villages": [
+{
+"nom": "La Norma",
+"texte": "Station de Maurienne reliée par la télécabine du Mélézet.",
+"pour": "Marcheurs qui apprécient les forêts et les vallons",
+"activites": "Sentier de découverte de l'Orgère à pied ; randonnée vers la redoute Marie-Thérèse depuis La Norma, avec de beaux panoramas.",
+"lacs": "Lac de la Partie, à rejoindre par un sentier de 10 km, environ 3 h 30 et 670 m de dénivelé.",
+"vue": "Beaux panoramas depuis la balade vers la redoute Marie-Thérèse."
+},
+{
+"nom": "Villarodin-Bourget (vallée de l'Orgère)",
+"texte": "Commune au pied de la vallée de l'Orgère, avec chalets d'alpage et refuge.",
+"activites": "Découverte du vallon de l'Orgère ; fort de l'Esseillon accessible depuis Avrieux.",
+"cadre": "Refuge de l'Orgère au cœur de la vallée, parc national de la Vanoise."
+}
+],
+"apropos": "Le lac de la Partie est l'un des lacs d'altitude de la Haute Maurienne Vanoise, à rejoindre par un sentier qui monte dans la forêt.",
+"balades": {
+"resume": "Forêts, vallon de l'Orgère et lacs de Vanoise.",
+"paysage": "Forêts, vallon d'alpage, lacs d'altitude et panoramas sur la Maurienne.",
+"liste": [
+{
+"nom": "Lac de la Partie",
+"texte": "Sentier de 10 km, environ 3 h 30, 670 m de dénivelé."
+},
+{
+"nom": "Redoute Marie-Thérèse",
+"texte": "Balade depuis La Norma, avec de beaux panoramas."
+},
+{
+"nom": "Vallon de l'Orgère",
+"texte": "Sentier de découverte à pied depuis La Norma."
+}
+]
+}
+}
+}

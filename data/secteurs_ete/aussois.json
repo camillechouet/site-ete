@@ -1,0 +1,41 @@
+{
+"Aussois": {
+"titre": "Aussois en été",
+"intro": "Porte d'entrée de la Haute-Maurienne, Aussois s'ouvre sur le parc national de la Vanoise. On y découvre d'abord le village et les forts de l'Esseillon, avant de monter vers les lacs d'altitude de Plan d'Amont et Plan d'Aval.",
+"villages": [
+{
+"nom": "Aussois",
+"texte": "Station-village ensoleillée, gardienne d'un patrimoine remarquable : forts de l'Esseillon, cascade Saint-Benoît, monolithe de Sardières.",
+"pour": "Marcheurs, familles et amateurs de patrimoine",
+"activites": "Visite de la barrière de l'Esseillon et de ses cinq forts ; via ferrata ; parapente ; pique-nique à la cascade Saint-Benoît.",
+"lacs": "Lacs de barrage de Plan d'Amont et Plan d'Aval, à 7 km du village (parking gratuit au pied des barrages).",
+"vue": "Belle vue sur les deux lacs et les sommets depuis le tour des lacs ; Râteau d'Aussois (3 128 m).",
+"cadre": "Fort Marie-Christine, avec restaurant et gîte d'étape ; parc national de la Vanoise.",
+"acces": "Ligne régionale S52 entre Saint-Michel-de-Maurienne, Aussois et Val Cenis Lanslebourg."
+}
+],
+"apropos": "Les lacs de Plan d'Amont et Plan d'Aval sont les sorties phares du village, avec le Râteau d'Aussois.",
+"balades": {
+"resume": "Des lacs de barrage aux couleurs intenses, à rejoindre en sentier facile.",
+"paysage": "Lacs d'altitude, forts historiques et sommets de la Vanoise.",
+"liste": [
+{
+"nom": "Lac de Plan d'Amont et refuge du Fond d'Aussois",
+"texte": "Facile, 8,5 km, environ 2 h 45, 420 m de dénivelé ; départ du parking du barrage de Plan d'Amont (accès possible par le télésiège du Grand Jeu en été)."
+},
+{
+"nom": "Tour du barrage de Plan d'Amont",
+"texte": "Sentier en terrasses, à faire par temps favorable ; chiens non admis."
+},
+{
+"nom": "Lac du Génépy",
+"texte": "Départ sous le barrage de Plan d'Amont, vers 2 023 m ; passage au pont de la Sétéria vers 2 207 m."
+},
+{
+"nom": "Forts de l'Esseillon",
+"texte": "Barrière de cinq forts entre Aussois et Avrieux, dont le fort Victor-Emmanuel."
+}
+]
+}
+}
+}

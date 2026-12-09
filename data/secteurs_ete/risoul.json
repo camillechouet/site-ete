@@ -1,0 +1,37 @@
+{
+ "Risoul": {
+  "titre": "Risoul en été",
+  "intro": "Risoul est reliée à Vars par le domaine de la Forêt Blanche, une mer de sapins qui offre des vues jusqu'aux Écrins ; l'été, la station donne accès aux sentiers de la Durance et du Queyras.",
+  "villages": [
+   {
+    "nom": "Risoul 1850",
+    "alt": "1 850 m",
+    "texte": "Station de la Forêt Blanche, en pleine nature, avec balades gourmandes et circuits balisés.",
+    "pour": "Familles et marcheurs qui cherchent la fraîcheur",
+    "activites": "Balade gourmande à Risoul 1850, chemin de l'Écureuil, tour du village.",
+    "vue": "Vue magnifique sur la vallée de la Durance depuis la montée Guillestre - Risoul.",
+    "cadre": "Forêt Blanche, mer de sapins."
+   },
+   {
+    "nom": "Guillestre",
+    "texte": "Village de la vallée, point de départ de boucles vers Risoul et de balades autour du Rocher de l'Aigle.",
+    "activites": "Boucle Guillestre - Risoul ; autour du Rocher de l'Aigle par la route de la Viste, ancienne route des diligences du Queyras."
+   }
+  ],
+  "apropos": "Le Queyras voisin offre les lacs Sainte-Anne et Miroir, parmi les pépites de randonnée du parc naturel régional.",
+  "balades": {
+   "resume": "Des panoramas sur la Durance et sur Vars, Risoul et Ceillac.",
+   "paysage": "Forêt de sapins, vallée de la Durance et sommets du Queyras.",
+   "liste": [
+    {
+     "nom": "Boucle Guillestre - Risoul",
+     "texte": "Parcours bien balisé, longue montée jusqu'à Risoul, vue magnifique sur la vallée de la Durance."
+    },
+    {
+     "nom": "Refuge de Furfande",
+     "texte": "Randonnée sans difficulté, secteur peu fréquenté, panorama sur les stations de Vars, Risoul et Ceillac."
+    }
+   ]
+  }
+ }
+}

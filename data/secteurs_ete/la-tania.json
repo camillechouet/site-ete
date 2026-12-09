@@ -1,0 +1,31 @@
+{
+"La Tania": {
+"titre": "La Tania en été",
+"intro": "Courchevel La Tania (1 400 m) est nichée au cœur de la forêt, reliée aux autres villages de Courchevel par télécabine et navette gratuite.",
+"villages": [
+{
+"nom": "La Tania",
+"alt": "1 400 m",
+"texte": "Village niché au cœur de la forêt, avec télécabine vers les hauteurs de Courchevel.",
+"pour": "Marcheurs qui aiment la forêt",
+"activites": "Chemin des Chevreuils, sentier taillé dans la roche entre Le Praz et La Tania, avec jolies vues sur les villages d'en face ; sentier forestier entre Le Praz et La Tania (15 km) ; randonnée de La Tania à La Nouvaz ; le Grand Bois.",
+"acces": "Télécabine de La Tania, ouverte de 9 h 30 à 12 h 30 et de 13 h 30 à 16 h 45 en saison."
+}
+],
+"apropos": "Le Bouc Blanc, au départ de Courchevel 1850, rejoint La Tania, lieu de pique-nique face à la vallée.",
+"balades": {
+"resume": "Forêts et sentiers en balcon entre La Tania et Le Praz.",
+"paysage": "Forêt, sentiers taillés dans le rocher, vues sur les villages voisins.",
+"liste": [
+{
+"nom": "Chemin des Chevreuils",
+"texte": "Sentier taillé dans la roche qui relie Le Praz à La Tania, avec jolies vues sur les villages en face."
+},
+{
+"nom": "Le Grand Bois",
+"texte": "Randonnée au départ de La Tania."
+}
+]
+}
+}
+}

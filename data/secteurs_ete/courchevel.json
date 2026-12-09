@@ -1,0 +1,64 @@
+{
+"Courchevel": {
+"titre": "Les secteurs de Courchevel en été",
+"intro": "Courchevel s'étage en plusieurs villages reliés par des navettes gratuites ou des télécabines : Le Praz, La Tania, Village, Moriond et 1850. L'été, la station offre lacs, forêts et sommets au bord de la Vanoise.",
+"villages": [
+{
+"nom": "Courchevel Le Praz",
+"alt": "1 300 m",
+"texte": "Village au charme discret, au bord du lac du Praz, au pied des tremplins olympiques.",
+"lacs": "Lac du Praz, aux abords aménagés pour la promenade et la baignade.",
+"activites": "Chemin du Paradis (5 km, 2 h 15) ; sentier des Contemplations avec guide, depuis le lac, à travers la forêt de Mateigena.",
+"acces": "Télécabine du Praz vers Courchevel 1850."
+},
+{
+"nom": "Courchevel Village",
+"alt": "1 550 m",
+"texte": "Choix idéal pour les familles, relié par la télécabine des Grangettes à Courchevel 1850.",
+"pour": "Familles"
+},
+{
+"nom": "Courchevel Moriond",
+"alt": "1 650 m",
+"texte": "Village baigné de soleil, proche du lac de la Rosière.",
+"lacs": "Lac de la Rosière, site paisible avec lac turquoise, passerelle et buvette.",
+"activites": "Sentier botanique et cascade des Poux ; départ de plusieurs randonnées."
+},
+{
+"nom": "Courchevel 1850",
+"alt": "1 850 m",
+"texte": "Le village le plus haut de la station, d'où l'on rejoint la Saulire et la vallée de Méribel.",
+"acces": "Télécabine des Verdons jusqu'à la Saulire (2 740 m) pour passer à Méribel."
+},
+{
+"nom": "La Tania",
+"alt": "1 400 m",
+"texte": "Village niché au cœur de la forêt, relié à Courchevel par télécabine.",
+"activites": "Chemin des Chevreuils, sentier taillé dans la roche qui relie Le Praz à La Tania ; boucle depuis Le Praz vers Saint-Bon."
+}
+],
+"apropos": "Les six villages de Courchevel sont reliés par des navettes gratuites ou en télécabine depuis Le Praz ou Courchevel 1550.",
+"balades": {
+"resume": "Du lac de la Rosière aux crêtes de la Vanoise.",
+"paysage": "Lacs turquoise, forêts d'épicéas, hameaux d'alpage et panorama jusqu'au Mont-Blanc.",
+"liste": [
+{
+"nom": "Lac de la Rosière et cascade des Poux",
+"texte": "Torrent et lac de la Rosière, facile, 1,7 km, environ 1 h 30, +40 m ; adapté aux enfants."
+},
+{
+"nom": "Le chemin du Paradis",
+"texte": "Modéré, 5 km, environ 2 h 15, +190 m, au départ de Courchevel Le Praz."
+},
+{
+"nom": "Dent du Villard",
+"texte": "Pour randonneurs expérimentés, 9,4 km, environ 4 h 30, +757 m."
+},
+{
+"nom": "Lac Bleu",
+"texte": "Boucle depuis Courchevel Moriond, environ 1 h 30 aller-retour."
+}
+]
+}
+}
+}
