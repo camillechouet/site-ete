@@ -1,0 +1,34 @@
+{
+"Les Angles": {
+"titre": "Les Angles en été",
+"intro": "Au cœur du Parc naturel régional des Pyrénées catalanes, la station des Angles est le point de départ de randonnées vers les lacs de Balcère et des Bouillouses.",
+"villages": [
+{
+"nom": "Les Angles",
+"texte": "Station du Capcir, point de départ de randonnées entre forêts de pins et lacs.",
+"pour": "Randonneurs et familles",
+"activites": "Mont Llaret et Roc d'Aude depuis la station ; ruines de la Iglesieta et lac de Balcère, en sous-bois et sans réelle difficulté ; de l'étang de Balcère à l'étang de la Balmette.",
+"lacs": "Lac de Balcère (Estany de Vallsera), avec les ruines de l'église de Vallsera ; lac des Bouillouses à proximité.",
+"vue": "Paysages saisissants et vues imprenables depuis le Mont Llaret et le Roc d'Aude."
+}
+],
+"balades": {
+"resume": "Lac de Balcère et lacs des Bouillouses.",
+"paysage": "Forêts de pins, lacs et sommets du Carlit.",
+"liste": [
+{
+"nom": "Tour du lac de Balcère",
+"texte": "Belle balade familiale, ouverte à tous, d'environ 3 h à 3 h 30 avec le passage aux ruines de l'église de Vallsera."
+},
+{
+"nom": "Lacs des Bouillouses",
+"texte": "12 lacs pour le prix d'un, point de départ de randonnées vers le pic Carlit (2 921 m)."
+},
+{
+"nom": "Mont Llaret et Roc d'Aude",
+"texte": "Randonnée panoramique au départ de la station."
+}
+]
+}
+}
+}

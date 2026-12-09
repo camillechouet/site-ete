@@ -1,0 +1,53 @@
+{
+"Gavarnie-Gèdre": {
+"titre": "Gavarnie-Gèdre en été",
+"intro": "Gèdre, à 1 000 m dans les Hautes-Pyrénées, ouvre l'accès aux cirques de Troumouse, d'Estaubé et de Gavarnie, classés à l'UNESCO, au cœur du Parc national des Pyrénées.",
+"villages": [
+{
+"nom": "Gèdre",
+"alt": 1000,
+"texte": "Village de la vallée, point de départ vers les trois cirques.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnées vers le lac des Gloriettes (8 km), les lacs de Cestrède et d'Antarrouyes, le lac de Bassia ; plateau de Saugué, balade facile.",
+"lacs": "Lac des Gloriettes à 8 km ; lac de Cestrède (1 960 m).",
+"vue": "Vue sur le cirque de Gavarnie depuis le col du Pourteillou (2 238 m).",
+"acces": "Sur la D921 entre Luz-Saint-Sauveur et Gavarnie ; Gavarnie est à 7 km."
+},
+{
+"nom": "Gavarnie",
+"texte": "Village au pied du célèbre cirque.",
+"pour": "Randonneurs et familles",
+"activites": "Circuit du cirque de Gavarnie ; lac des Espécières depuis le col des Tentes, sentier plat et facile pour les familles ; Brèche de Roland.",
+"lacs": "Lac des Espécières, niché dans un petit cirque abrupt.",
+"vue": "Le lac des Espécières offre un autre visage au randonneur avec en arrière-plan les hauts sommets de Gavarnie."
+},
+{
+"nom": "Pragnères",
+"texte": "Hameau de départ d'itinéraires vers les cirques d'altitude, près de l'usine hydroélectrique de Pragnères.",
+"activites": "Randonnée vers le cirque de Lis et la cabane d'Estaubé."
+}
+],
+"balades": {
+"resume": "Trois cirques UNESCO et de nombreux lacs d'altitude.",
+"paysage": "Cirques, lacs, estives et hauts sommets pyrénéens.",
+"liste": [
+{
+"nom": "Cirque de Gavarnie",
+"texte": "Le circuit du cirque est l'un des grands classiques de la vallée."
+},
+{
+"nom": "Cirque d'Estaubé et lac des Gloriettes",
+"texte": "Un cirque moins fréquenté que Gavarnie, mais sublime."
+},
+{
+"nom": "Lac des Espécières",
+"texte": "Boucle facile d'environ 1 h 30 depuis le col des Tentes."
+},
+{
+"nom": "Lacs de Cestrède et d'Antarrouyes",
+"texte": "Randonnée jusqu'aux lacs, avec une eau potable à la cabane de Cestrède."
+}
+]
+}
+}
+}

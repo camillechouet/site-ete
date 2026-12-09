@@ -1,0 +1,40 @@
+{
+"Les Bottières": {
+"titre": "Les Bottières en été",
+"intro": "Petite station de Maurienne sur la commune de Saint-Pancrace, près de Jarrier, Les Bottières fait partie du pays des Aiguilles d'Arves et des Sybelles, avec 38 itinéraires de balades et randonnées au topo-guide.",
+"villages": [
+{
+"nom": "Les Bottières",
+"texte": "Petite station de Maurienne, proche de Jarrier.",
+"pour": "Balades et randonnées",
+"activites": "Itinéraires du topo-guide du pays des Aiguilles d'Arves, tous niveaux.",
+"acces": "À environ 10 minutes de La Toussuire et de Jarrier."
+},
+{
+"nom": "La Toussuire",
+"texte": "Station voisine des Sybelles.",
+"activites": "Randonnées vers les crêtes des Sybelles.",
+"acces": "À environ 5 minutes du Corbier."
+},
+{
+"nom": "Jarrier",
+"texte": "Village de départ du Grand Châtelard.",
+"activites": "Le Grand Châtelard depuis Jarrier : aller-retour de 8,6 km, 646 m de dénivelé, environ 4 h, sommet à 2 143 m."
+}
+],
+"balades": {
+"resume": "Crêtes panoramiques des Sybelles.",
+"paysage": "Vues à 360° sur les Aiguilles d'Arves, le glacier de Saint-Sorlin-d'Arves et les Écrins depuis l'Ouillon.",
+"liste": [
+{
+"nom": "Le Grand Châtelard",
+"texte": "Randonnée assez difficile depuis Jarrier, jusqu'à 2 143 m."
+},
+{
+"nom": "Crêtes entre Le Corbier et La Toussuire",
+"texte": "Balade panoramique accessible avec 360° sur les sommets alentour, après la montée en télésiège Sybelles Express."
+}
+]
+}
+}
+}

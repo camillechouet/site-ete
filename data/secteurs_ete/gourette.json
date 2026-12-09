@@ -1,0 +1,43 @@
+{
+"Gourette": {
+"titre": "Gourette en été",
+"intro": "Perchée à 1 400 m au pied du cirque de Gourette, dans la vallée d'Ossau, la station est encerclée par un amphithéâtre naturel de calcaire sculpté par les glaciers, décor de chaque randonnée.",
+"villages": [
+{
+"nom": "Gourette",
+"alt": 1400,
+"texte": "Station au pied du pic de Ger, montagne d'estive des bergers.",
+"pour": "Randonneurs et familles",
+"activites": "Lac d'Anglas ; pic du Ger ; Tour du Sanctus (4 lacs) ; sentier des anciennes mines d'Arre ; col d'Aubisque ; col de Sanctus ; lac d'Uzious.",
+"lacs": "Lac d'Anglas (2 068 m), lac glaciaire entouré de pâturages ; lacs Louesques, Uzious et Lavedan sur le Tour du Sanctus.",
+"vue": "Vue à 360° sur la chaîne des Pyrénées et le pic d'Ossau depuis le pic du Ger.",
+"cadre": "Marmottes, isards, vautours fauves, aigles royaux et gypaètes barbus peuplent le cirque et la vallée d'Ossau.",
+"acces": "Une ligne de bus relie la vallée d'Ossau à Gourette."
+},
+{
+"nom": "Eaux-Bonnes",
+"texte": "Village de la vallée d'Ossau, en contrebas de Gourette.",
+"pour": "Familles",
+"activites": "Accrobranche dans la forêt du Gourzy, à 5 minutes à pied du centre ; hêtraie du Gourzy ; cascade du Gros Hêtre sur la route de Gourette ; GRP Tour de la Vallée d'Ossau."
+}
+],
+"balades": {
+"resume": "Le pic du Ger et les lacs du cirque.",
+"paysage": "Falaises calcaires, lacs glaciaires et estives.",
+"liste": [
+{
+"nom": "Pic du Ger",
+"texte": "Sommet à 2 613 m entre le col d'Aubisque et le pic du Midi d'Ossau, avec de belles falaises de calcaire, parmi les plus emblématiques de la région."
+},
+{
+"nom": "Lac d'Anglas",
+"texte": "Itinéraire incontournable d'un peu moins de 4 heures au départ de Gourette."
+},
+{
+"nom": "Tour du Sanctus",
+"texte": "Boucle à la découverte de 4 lacs de montagne : Louesques, Uzious, Lavedan et Anglas."
+}
+]
+}
+}
+}

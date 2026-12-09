@@ -1,0 +1,43 @@
+{
+"Peyragudes": {
+"titre": "Peyragudes en été",
+"intro": "Station estivale de la vallée du Louron, Peyragudes est reliée en moins de 10 minutes par la télécabine Skyvall à Loudenvielle, au bord du lac de Génos-Loudenvielle et près de Balnéa, plus grand centre de balnéo des Pyrénées.",
+"villages": [
+{
+"nom": "Peyragudes",
+"texte": "Station à cheval sur la vallée du Louron et la vallée d'Aure, labellisée Famille +.",
+"pour": "Familles et sportifs",
+"activites": "Sapinière de Balestas, petite boucle ombragée au départ de la station ; plus de 20 itinéraires de balades et randonnées dans la vallée.",
+"acces": "Reliée à Loudenvielle par la télécabine Skyvall en moins de 10 minutes."
+},
+{
+"nom": "Loudenvielle",
+"texte": "Village de charme et de caractère, fait de vieilles pierres et de ruelles animées, adossé au lac de Génos-Loudenvielle.",
+"pour": "Familles et amateurs de nature",
+"activites": "Tour du lac de Génos-Loudenvielle, randonnée facile ; navigation sur le lac ; Balnéa.",
+"lacs": "Lac de Génos-Loudenvielle, miroir des sommets de 32 hectares."
+},
+{
+"nom": "Génos",
+"texte": "Village au bord du lac.",
+"activites": "Chemin des ardoisiers depuis Génos.",
+"vue": "Beau point de vue sur les montagnes et la vallée en haut de Génos.",
+"lacs": "Passage au bord du lac de Génos-Loudenvielle."
+}
+],
+"balades": {
+"resume": "Lac de Génos-Loudenvielle et sommets du Louron.",
+"paysage": "Lac, villages de pierre et sommets des Pyrénées centrales.",
+"liste": [
+{
+"nom": "Tour du lac de Génos-Loudenvielle",
+"texte": "La randonnée la plus facile de Loudenvielle."
+},
+{
+"nom": "Sapinière de Balestas",
+"texte": "Petite boucle au départ de Peyragudes, en grande partie à l'ombre."
+}
+]
+}
+}
+}

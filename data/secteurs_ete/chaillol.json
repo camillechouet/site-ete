@@ -1,0 +1,41 @@
+{
+"Chaillol": {
+"titre": "Chaillol en été",
+"intro": "Au cœur du Champsaur, Chaillol est le point de départ de nombreuses randonnées et de circuits VTT, entre la vallée du Champsaur et celle du Valgaudemar.",
+"villages": [
+{
+"nom": "Chaillol 1600",
+"alt": 1600,
+"texte": "La station de Saint-Michel-de-Chaillol, départ de nombreux itinéraires sur les balcons du Champsaur.",
+"pour": "Randonneurs et vététistes",
+"activites": "Randonnée, VTT ; circuit des Balcons du Champsaur (12 km, 470 m de dénivelé) au départ de la station ; accès au Vieux Chaillol.",
+"vue": "Panorama sur la vallée du Drac depuis les itinéraires du Tour du Vieux Chaillol."
+},
+{
+"nom": "Saint-Michel-de-Chaillol",
+"texte": "Village du Champsaur traversé par le Tour du Vieux Chaillol, GR de Pays de 5 jours reliant le Champsaur au Valgaudemar.",
+"pour": "Balades et itinérance",
+"activites": "Randonnée sur les vestiges du canal de Malcros, qui de 1881 à 1923 amenait l'eau d'un glacier jusqu'aux vallées ; col de Palastre ; Notre-Dame de Bois-Vert, balade en forêt avec vue sur la vallée du Champsaur et son bocage.",
+"vue": "Vue sur la vallée du Champsaur et son bocage typique depuis la forêt de Notre-Dame de Bois-Vert."
+}
+],
+"balades": {
+"resume": "Le Vieux Chaillol, sommet emblématique du Champsaur, et ses circuits de crêtes.",
+"paysage": "Crêtes, alpages et vues sur la vallée du Drac et le Champsaur.",
+"liste": [
+{
+"nom": "Le Vieux Chaillol",
+"texte": "Le sommet qui symbolise le plus le Champsaur : un décor minéral et un panorama sur les derniers mètres (21 km, 1 600 m de dénivelé depuis la vallée)."
+},
+{
+"nom": "Tour du Vieux Chaillol",
+"texte": "GR de Pays de 96 km en 5 jours entre les vallées étroites du Valgaudemar et les paysages de bocage du Champsaur, avec des points de vue depuis les cols."
+},
+{
+"nom": "Balcons du Champsaur",
+"texte": "Boucle de 12 km au départ de la station de Chaillol."
+}
+]
+}
+}
+}

@@ -1,0 +1,37 @@
+{
+"Formiguères": {
+"titre": "Formiguères en été",
+"intro": "Ancienne capitale du Capcir, Formiguères est appréciée depuis longtemps pour la fraîcheur de ses étés et la beauté des lacs des Camporells, dans le Parc naturel régional des Pyrénées catalanes.",
+"villages": [
+{
+"nom": "Formiguères",
+"texte": "Village du Capcir où le roi Sanche d'Aragon avait établi sa résidence d'été, au pied du Pic Bastard.",
+"pour": "Randonneurs et amateurs de fraîcheur",
+"activites": "Randonnée vers les lacs des Camporells depuis la station ; Chemin Vauban entre Formiguères et Rouze ; Tour du Capcir (GR de pays, 63,4 km en 4 jours).",
+"lacs": "Lacs des Camporells, au cœur d'un site Natura 2000.",
+"cadre": "Forêts de pins à crochets et de pins sylvestres du Capcir."
+},
+{
+"nom": "Matemale",
+"texte": "Village voisin au bord du lac de Matemale.",
+"pour": "Balades en famille",
+"activites": "Boucle depuis le lac de Matemale entre la forêt de la Matte et la Tour de Creu, accessible à tous.",
+"lacs": "Lac de Matemale ; lac de Puyvalador à proximité."
+}
+],
+"balades": {
+"resume": "Les Camporells et les lacs du Capcir.",
+"paysage": "Crêtes, lacs et forêts de pins du Capcir.",
+"liste": [
+{
+"nom": "Pic de Mortiers et lacs des Camporells",
+"texte": "Circuit sportif au départ de la station de Formiguères, jusqu'à l'un des plus beaux sites des Pyrénées-Orientales ; il est possible de l'écourter."
+},
+{
+"nom": "Crête des Camporells",
+"texte": "Une montée de plus de 700 m de dénivélé mène à la crête, à 2 428 m, qui domine les lacs."
+}
+]
+}
+}
+}
