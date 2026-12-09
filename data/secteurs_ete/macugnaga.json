@@ -1,0 +1,48 @@
+{
+"Macugnaga": {
+"titre": "Macugnaga en été : village walser face à la paroi est du Monte Rosa",
+"intro": "Village walser au pied de la paroi est du Monte Rosa, Macugnaga conjugue sentiers faciles vers le Lago delle Fate et excursions panoramiques sous les glaciers.",
+"villages": [
+{
+"nom": "Macugnaga",
+"texte": "Petit bourg d'origine ancienne : les premières installations remontent au XIIIe siècle, quand les Walser arrivèrent du Haut-Valais.",
+"pour": "Randonneurs et familles.",
+"activites": "Randonnée, VTT (boucle Macugnaga – Lago delle Fate), vue sur la paroi est.",
+"vue": "Paroi est du Monte Rosa, visible dès Pecetto entre les toits ; Nordend, Dufour, Zumstein et Gnifetti.",
+"cadre": "Hameaux walser de Staffa, Pecetto et Isella, au fond de la vallée Anzasca.",
+"acces": "Remontées mécaniques vers le Belvedere et le Passo di Monte Moro (2 868 m, à la frontière suisse)."
+},
+{
+"nom": "Lago delle Fate",
+"texte": "Lac enchanteur du Val Quarazza, entouré de légendes locales.",
+"pour": "Familles et marcheurs tranquilles.",
+"lacs": "Lago delle Fate, accessible d'Isella en environ une heure de marche.",
+"commerces": "Plusieurs lieux de restauration à Staffa, Pecetto, Alpe Burki, Isella et au lac."
+},
+{
+"nom": "Belvedere et Rifugio Zamboni-Zappa",
+"texte": "Belvédère face à la paroi est, 2 600 m de dénivelé au-dessus du glacier du Belvedere ; le Rifugio Zamboni-Zappa, construit en 1925 sur l'Alpe Pedriola, se trouve en position panoramique entre les moraines.",
+"pour": "Marcheurs qui veulent approcher la paroi.",
+"vue": "Paroi est du Monte Rosa, la plus haute des Alpes, d'aspect himalayen."
+}
+],
+"balades": {
+"resume": "Un lac accessible à tous, un belvédère et des chemins vers le pied de la paroi est.",
+"paysage": "Paroi est du Monte Rosa, moraines, forêts de mélèzes et alpages.",
+"liste": [
+{
+"nom": "Lago delle Fate",
+"texte": "Promenade depuis Isella en environ une heure, ou boucle à VTT passant par l'Alpe Burki."
+},
+{
+"nom": "Belvedere – Rifugio Zamboni-Zappa",
+"texte": "Excursion vers le pied de la paroi est, avec vue sur le glacier du Belvedere."
+},
+{
+"nom": "Bivacco Hinderbalmo",
+"texte": "Simple montée depuis le bourg walser entre les couleurs des mélèzes, balcon panoramique sur la paroi est."
+}
+]
+}
+}
+}

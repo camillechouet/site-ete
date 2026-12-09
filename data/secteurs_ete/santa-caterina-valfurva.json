@@ -1,0 +1,48 @@
+{
+"Santa Caterina Valfurva": {
+"titre": "Santa Caterina Valfurva en été : vallée des Forni, refuges et Sunny Valley",
+"intro": "Au cœur du Parc national du Stelvio, au pied de l'Ortles-Cevedale, Santa Caterina ouvre sur la vallée des Forni, ses refuges face au glacier et la Valle dell'Alpe.",
+"villages": [
+{
+"nom": "Santa Caterina Valfurva",
+"texte": "Village sur un plateau verdoyant à l'embouchure des vallées des Forni et du Gavia, entouré de forêts de conifères et base d'excursions vers l'Ortles-Cevedale.",
+"pour": "Randonneurs et alpinistes.",
+"activites": "Cabinovia Santa Caterina – Vallalpe (Sunny Valley) ; randonnées dans la vallée des Forni ; sentiers sur les traces de la Grande Guerre.",
+"vue": "Depuis le Rifugio Branca (2 493 m), vues spectaculaires sur le glacier des Forni.",
+"cadre": "Environ dix kilomètres de Bormio, dans l'Alta Valtellina."
+},
+{
+"nom": "Valle dei Forni",
+"texte": "Vallée sous le glacier des Forni, le plus grand glacier de vallée d'Italie, avec le Rifugio Forni à 2 178 m.",
+"pour": "Randonneurs qui aiment les refuges et les glaciers.",
+"activites": "Forni – Pizzini – Branca (boucle entre marmottes et glaciers) ; panoramique Forni – Baite dei Forni – Santa Caterina.",
+"vue": "Glacier des Forni et sommets de l'Ortles-Cevedale."
+},
+{
+"nom": "Valle dell'Alpe – Sunny Valley",
+"texte": "Sentier du Ponte dell'Alpe au Rifugio Sunny Valley, parmi les restes de tranchées et de fortins de la Grande Guerre.",
+"pour": "Marcheurs curieux d'histoire.",
+"activites": "Randonnée de 3,96 km, environ 1 h 30, difficulté moyenne.",
+"cadre": "Petit lac alpin, edelweiss, vestiges de la Grande Guerre."
+}
+],
+"balades": {
+"resume": "Des sentiers de haute montagne et de refuge, des forêts de pin cembro aux vestiges de la Grande Guerre.",
+"paysage": "Glacier des Forni, forêts de pin cembro et Ortles-Cevedale.",
+"liste": [
+{
+"nom": "Panoramica di Santa Caterina",
+"texte": "Des Forni à Santa Caterina par les Baite dei Forni et Ables : 7,9 km, difficulté moyenne, dans une forêt de pin cembro jugée parmi les plus intéressantes du parc."
+},
+{
+"nom": "Forni – Pizzini – Branca",
+"texte": "Randonnée en boucle dans la vallée du Cedec, au départ du Rifugio Forni, vers le Rifugio Branca."
+},
+{
+"nom": "Ponte dell'Alpe – Sunny Valley",
+"texte": "3,96 km parmi les tranchées de la Grande Guerre, jusqu'au Rifugio Sunny Valley."
+}
+]
+}
+}
+}

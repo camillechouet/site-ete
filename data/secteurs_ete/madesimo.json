@@ -1,0 +1,42 @@
+{
+"Madesimo": {
+"titre": "Madesimo en été : Lago Azzurro, cascades et lacs de la Valchiavenna",
+"intro": "Madesimo ouvre sur le Lago Azzurro, rendu célèbre par un poème de Giosuè Carducci de 1888, sur des cascades et sur des lacs d'altitude comme le Lago di Montespluga et le Val di Lei.",
+"villages": [
+{
+"nom": "Madesimo",
+"texte": "Station de la Valchiavenna, point de départ de randonnées vers refuges, alpages et lacs d'altitude.",
+"pour": "Familles et randonneurs de tous niveaux.",
+"activites": "Boucle Madesimo – Motta – Lago Azzurro – Alpe Groppera – Alpe Pianello (7,66 km, 377 m de dénivelé) ; promenade sur la vieille route de Pianazzo (1,3 km).",
+"lacs": "Lago Azzurro (Lago di Motta), alimenté par une source souterraine : il se remplit au printemps et se vide à l'arrivée de l'hiver ; Lago di Montespluga, beau l'été.",
+"cadre": "Deux cascades du torrent Scalcoggia : la Cascata del Catino, dont le nom vient de la forme de la roche, et la Cascata di Pianazzo.",
+"acces": "Cabinovia Madesimo – Larici."
+},
+{
+"nom": "Alpe Angeloga",
+"texte": "Plaine pastorale parsemée de constructions en pierre bien entretenues, habitées l'été, avec le Rifugio Chiavenna (2 044 m).",
+"pour": "Randonneurs en quête de lacs minuscules et de grands panoramas.",
+"lacs": "Lago Caldera et Lago delle Streghe, deux petits bassins naturels.",
+"vue": "Depuis le Passo Angeloga (2 391 m), croix de bois et vue sur le Val di Lei."
+}
+],
+"balades": {
+"resume": "Des promenades faciles autour du Lago Azzurro et des itinéraires plus engagés vers l'Angeloga et le Val di Lei.",
+"paysage": "Lacs d'altitude, alpages et cascades de la Valchiavenna.",
+"liste": [
+{
+"nom": "Madesimo – Motta – Lago Azzurro – Alpe Groppera – Alpe Pianello",
+"texte": "Boucle de 7,66 km. De Madesimo à Motta, 2,5 km ; de Motta au Lago Azzurro, 1,8 km."
+},
+{
+"nom": "Vieille route de Pianazzo",
+"texte": "1,3 km de promenade avec 150 m de dénivelé, à côté des deux cascades de la Scalcoggia."
+},
+{
+"nom": "Alpe Angeloga – Passo Angeloga",
+"texte": "Chemin par le rifugio Chiavenna, puis les lacs Caldera et delle Streghe, jusqu'à la croix du col."
+}
+]
+}
+}
+}

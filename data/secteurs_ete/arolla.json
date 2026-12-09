@@ -1,0 +1,37 @@
+{
+"Arolla": {
+"titre": "Arolla en été : Lac Bleu, Aiguilles Rouges et hauts sommets du Val d'Hérens",
+"intro": "À près de 2 000 m, Arolla offre le Lac Bleu aux eaux turquoise, une cabane face aux Aiguilles Rouges et des vues sur le Pigne d'Arolla, le Mont Collon et la Dent Blanche.",
+"villages": [
+{
+"nom": "Arolla",
+"alt": 1989,
+"texte": "Village de haute montagne du Val d'Hérens, entouré de forêts d'aroles et de mélèzes.",
+"pour": "Randonneurs de moyenne et haute montagne.",
+"activites": "Circuit des Aiguilles Rouges et du Lac Bleu ; Cabane des Dix par le Pas de Chèvres ; Tour du Val d'Hérens.",
+"vue": "Mont Collon, Pigne d'Arolla et Dent Blanche."
+},
+{
+"nom": "Lac Bleu",
+"texte": "Lac forestier d'un bleu intense, avec source et cascade, sans route d'accès : il faut marcher pour le voir.",
+"pour": "Marcheurs de tous niveaux qui veulent une balade courte vers un lac.",
+"lacs": "Lac Bleu, turquoise, entouré d'aroles et de mélèzes, sur la commune d'Evolène.",
+"acces": "Depuis La Gouille, hameau en bord de route."
+}
+],
+"balades": {
+"resume": "Un circuit emblématique vers les Aiguilles Rouges et le Lac Bleu, et des itinéraires de haute montagne vers les cabanes.",
+"paysage": "Forêts d'aroles et de mélèzes, glaciers et sommets comme le Pigne d'Arolla et le Mont Blanc de Cheilon.",
+"liste": [
+{
+"nom": "Cabane des Aiguilles Rouges et Lac Bleu",
+"texte": "Boucle panoramique de 14 km, environ 5 h 30, difficile : montée par la limite de la forêt jusqu'à la cabane (2 821 m), descente vers le Lac Bleu, puis retour par un sentier géologique (GéoGuide Val d'Hérens)."
+},
+{
+"nom": "Cabane des Dix – Pas de Chèvres",
+"texte": "Étape de haute montagne avec échelles au Pas de Chèvres et vues sur le Mont Collon et la Pigne d'Arolla ; des névés peuvent subsister selon la saison."
+}
+]
+}
+}
+}

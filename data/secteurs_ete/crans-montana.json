@@ -1,0 +1,43 @@
+{
+"Crans-Montana": {
+"titre": "Crans-Montana en été : lacs, bisses et panorama sur les 4 000 m du Valais",
+"intro": "Sur le Haut-Plateau, la station aligne neuf lacs et étangs, des bisses vertigineux et une vue sur les sommets enneigés du Weisshorn et du Zinalrothorn.",
+"villages": [
+{
+"nom": "Crans-Montana",
+"texte": "Station du Haut-Plateau, qualifiée de région d'eau avec ses lacs, canaux d'irrigation et cascades.",
+"pour": "Familles, golfeurs et marcheurs qui aiment l'eau et les panoramas.",
+"activites": "Tour des lacs de la station (3,8 km, environ 1 h 15) ; pédalo sur l'étang Grenon et le lac de la Moubra ; paddle ; golf.",
+"lacs": "Étang Grenon (environ 1 500 m), étang Long, lac de la Moubra (1 420 m), lac de Chermignon, lac Miriouges, étang d'Ycoor, lac de Tseuzier ; l'étang Long se transforme chaque été en plage de sable avec bar et transats.",
+"vue": "Vue sur le Weisshorn et le Zinalrothorn enneigés, avec en face Vercorin et la vallée d'Anniviers.",
+"cadre": "Golf Club de Crans-sur-Sierre, qui accueille l'Omega European Masters ; trois parcours.",
+"commerces": "Offre commerciale et gastronomique dans la station."
+},
+{
+"nom": "Bisses de Crans-Montana",
+"texte": "Chemins d'eau qui mènent de la passerelle vertigineuse du bisse du Ro aux panoramas sauvages du Tsittoret.",
+"pour": "Marcheurs de moyenne montagne.",
+"activites": "Bisse du Tsittoret (1 860 m), vallée de la Tièche et ses cascades, chemin des bisses du lac de Tseuzier à Crans-Montana, Sentier de l'air entre Vermala (1 660 m) et la Cave du Scex (1 880 m).",
+"vue": "Panoramas sur les sommets de la vallée du Rhône."
+}
+],
+"balades": {
+"resume": "Du tour des lacs aux bisses vertigineux, des chemins pour tous les niveaux.",
+"paysage": "Lacs de plateau, bisses et vue sur les 4 000 m.",
+"liste": [
+{
+"nom": "Tour des lacs de la station",
+"texte": "Boucle de 3,8 km, environ 1 h 15, avec 84 m de dénivelé, par l'étang Grenon, la Moubra, l'étang Blanc et l'étang Long. Une version thématique de dix kilomètres relie cinq étendues d'eau."
+},
+{
+"nom": "Bisse du Tsittoret",
+"texte": "Sentier qui suit le bisse et passe par la vallée de la Tièche, où l'on admire plusieurs cascades ; la promenade commence par une montée exigeante et offre de beaux panoramas."
+},
+{
+"nom": "Chemin des bisses : lac de Tseuzier – Crans-Montana",
+"texte": "Itinéraire le long de parois abruptes, depuis le barrage du Rawyl et le lac de Tseuzier."
+}
+]
+}
+}
+}

@@ -1,0 +1,45 @@
+{
+"Heiligenblut": {
+"titre": "Heiligenblut en été : Grossglockner, Pasterze et village de pèlerinage",
+"intro": "Au pied du Grossglockner (3 798 m), plus haut sommet d'Autriche, Heiligenblut est la porte sud de la Grossglockner Hochalpenstrasse. L'été, on y marche vers la Kaiser-Franz-Josefs-Höhe et le glacier de la Pasterze.",
+"villages": [
+{
+"nom": "Heiligenblut",
+"alt": 1288,
+"texte": "Village aux bâtiments chargés d'histoire, dominé par l'église de pèlerinage Saint-Vincent et son cimetière des alpinistes.",
+"pour": "Randonneurs et amateurs de panoramas glaciaires.",
+"activites": "Randonnée vers la Kaiser-Franz-Josefs-Höhe ; Fleißtal avec village de chercheurs d'or et orpaillage ; départ de l'Alpe-Adria-Trail.",
+"vue": "Grossglockner avec la Pasterze dans la région du parc national des Hohe Tauern.",
+"cadre": "Wallfahrtskirche St. Vinzenz, église gothique avec un autel sculpté du gothique tardif.",
+"acces": "Bus de randonnée du parc national par la Grossglockner-Hochalpenstrasse jusqu'à la Kaiser-Franz-Josefs-Höhe."
+},
+{
+"nom": "Kaiser-Franz-Josefs-Höhe",
+"alt": 2369,
+"texte": "Belvédère avec centre d'accueil, face au Grossglockner et à la Pasterze, le plus grand glacier des Alpes orientales (environ huit kilomètres de long).",
+"pour": "Visiteurs qui veulent un grand panorama sans longue marche.",
+"activites": "Gletscherweg Pasterze ; marmottes à entendre l'été et au début de l'automne ; langue glaciaire accessible par un sentier d'environ 2 km près du Sandersee.",
+"vue": "Grossglockner (3 798 m) et Pasterze.",
+"acces": "Grossglockner-Hochalpenstrasse, route asphaltée de 36 virages depuis Heiligenblut."
+}
+],
+"balades": {
+"resume": "La montée à la Kaiser-Franz-Josefs-Höhe, les sentiers du glacier et la première étape de l'Alpe-Adria-Trail.",
+"paysage": "Plus haut sommet d'Autriche, glacier de la Pasterze et chutes d'eau.",
+"liste": [
+{
+"nom": "Heiligenblut – Kaiser-Franz-Josefs-Höhe",
+"texte": "13,5 km, environ 6 h, 1 107 m de montée, difficile, avec Trogalm et le Leiterfall en chemin."
+},
+{
+"nom": "Alpe-Adria-Trail, étape 1",
+"texte": "De la Kaiser-Franz-Josefs-Höhe à Heiligenblut, avec la Pasterze, le Gößnitzfall et l'église de pèlerinage comme temps forts."
+},
+{
+"nom": "Gletscherweg Pasterze",
+"texte": "Sentier du glacier avec pont suspendu et passage près du Sandersee, vers la Pasterze."
+}
+]
+}
+}
+}

@@ -1,0 +1,48 @@
+{
+"Gemsstock (Andermatt)": {
+"titre": "Andermatt en été : Schöllenen, sources du Rhin et cols alpins",
+"intro": "Andermatt, dans la vallée d'Urseren, invite l'été à randonner dans la gorge de la Schöllenen, vers le Tomasee, source du Rhin, ou sur le sentier des Quatre Sources, avec environ 500 km de sentiers balisés autour du village.",
+"villages": [
+{
+"nom": "Andermatt",
+"texte": "Village de la vallée d'Urseren, dont l'église au clocher pointu possède un riche décor baroque de stucs.",
+"pour": "Randonneurs et amateurs de cols alpins et d'histoire.",
+"activites": "Randonnées dans la Schöllenen, sentier des Quatre Sources, cols alpins ; via ferrata Diavolo dans la gorge.",
+"vue": "Vue sur la Reuss qui gronde, depuis le pont du Diable.",
+"cadre": "Environ 500 km de sentiers de randonnée dans la région."
+},
+{
+"nom": "Gorge de la Schöllenen",
+"texte": "Gorge de la Reuss, longtemps le plus grand obstacle de la route nord-sud du Gothard, rendue franchissable au XIIIe siècle par la construction du pont du Diable.",
+"pour": "Marcheurs qui aiment l'histoire et les paysages dramatiques.",
+"activites": "Boucle autour du pont du Diable ; randonnée Andermatt – Göschenen par la gorge.",
+"cadre": "Pont du Diable, avec sa légende ; monument de Souvorov, qui commémore une bataille de 1799 ; Urnerloch, l'un des premiers tunnels des Alpes."
+},
+{
+"nom": "Oberalppass – Tomasee",
+"texte": "Au col, le Lai da Tuma ou Tomasee marque la source du Rhin ; le Lai Urlaun reste dans son ombre.",
+"pour": "Randonneurs à la recherche d'une balade à lac.",
+"lacs": "Tomasee (source du Rhin) et Lai Urlaun.",
+"acces": "En voiture ou en train d'Andermatt à l'Oberalppass."
+}
+],
+"balades": {
+"resume": "De la gorge de la Schöllenen aux lacs de l'Oberalppass, des sentiers variés autour d'Andermatt.",
+"paysage": "Gorge, vallée d'Urseren, lacs et sommets comme le Gemsstock.",
+"liste": [
+{
+"nom": "Boucle du pont du Diable",
+"texte": "Environ 6,7 km avec près de 500 m de dénivelé depuis Andermatt, par la gorge de la Schöllenen."
+},
+{
+"nom": "Oberalppass – Tomasee",
+"texte": "Sentier qui part du col vers le Lai da Tuma, source du Rhin ; on voit le Rhin naître en petit ruisseau en route."
+},
+{
+"nom": "Gemsstock par Gafallenstafel",
+"texte": "Itinéraire balisé depuis la Vermigelhütte par Sunnsbiel et Gafallenstafel ; en été, nettement moins de monde qu'en hiver sur ce versant."
+}
+]
+}
+}
+}

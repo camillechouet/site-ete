@@ -1,0 +1,51 @@
+{
+"Grimentz-Zinal": {
+"titre": "Grimentz et Zinal en été : lac de Moiry, Couronne Impériale et cabanes",
+"intro": "Dans le Val d'Anniviers, qui compte plus de cent kilomètres de sentiers, Grimentz et Zinal offrent le lac de Moiry aux eaux émeraude, des cabanes face aux glaciers et la vue sur les cinq 4 000 m de la Couronne Impériale.",
+"villages": [
+{
+"nom": "Grimentz",
+"texte": "Village historique aux maisons en bois fleuries.",
+"pour": "Familles et marcheurs qui aiment les villages de caractère.",
+"activites": "Grimentz – Saint-Jean par le Chemin des Animaux (3 km, 1 h) ; Grimentz – Mayoux par le Grand Bisse (5,3 km, 1 h 30) ; Maison du Grand-Maman.",
+"lacs": "Lac de Moiry, tout proche.",
+"commerces": "Restaurants, cafés et boutiques autour de la télécabine.",
+"acces": "Télécabine de Grimentz à l'Espace Weisshorn, à 2 700 m."
+},
+{
+"nom": "Zinal",
+"texte": "Village au fond de la vallée de Zinal, face à la Couronne Impériale, les cinq sommets de plus de 4 000 m.",
+"pour": "Randonneurs de moyenne et haute montagne.",
+"activites": "Zinal – Sorebois (5,7 km), Cabane du Petit Mountet (5,4 km), Zinal – lac d'Arpitettaz (12,9 km).",
+"vue": "Depuis Sorebois, Couronne Impériale ; depuis le Petit Mountet, glacier de Zinal, Pointe de Zinal et Dent Blanche.",
+"acces": "Téléphérique Zinal – Sorebois."
+},
+{
+"nom": "Lac de Moiry",
+"texte": "Lac de retenue au barrage impressionnant de 150 m, aux eaux émeraude, point de départ de randonnées vers la cabane de Moiry et celle des Becs-de-Bosson.",
+"pour": "Randonneurs et familles.",
+"activites": "Tour du lac de Moiry : 13,4 km, environ 4 h 35, de difficulté moyenne, avec vue sur le glacier de Moiry.",
+"lacs": "Lac de Moiry et petit lac glaciaire émeraude à la cabane de Moiry.",
+"vue": "Barrage, val de Moiry sauvage et glacier de Moiry."
+}
+],
+"balades": {
+"resume": "Du tour du lac de Moiry aux cabanes d'altitude, des itinéraires dans un cadre glaciaire.",
+"paysage": "Alpages, mélèzes et glaciers entre Zinal et Grimentz.",
+"liste": [
+{
+"nom": "Tour du lac de Moiry",
+"texte": "13,4 km autour du lac, à environ 2 500 m, avec vue sur le barrage et le glacier de Moiry."
+},
+{
+"nom": "Zinal – Grimentz (étape 3 du Tour du Val d'Anniviers)",
+"texte": "Traversée de deux vallées, par le col de Sorebois (2 835 m) puis le barrage de Moiry et la descente jusqu'à Grimentz."
+},
+{
+"nom": "Cabane de Moiry",
+"texte": "Vue sur la langue du glacier, les moraines et le petit lac glaciaire vert émeraude, accessible même aux enfants depuis le restaurant du lac."
+}
+]
+}
+}
+}
