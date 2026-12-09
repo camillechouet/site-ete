@@ -1,0 +1,36 @@
+{
+"Valmeinier": {
+"titre": "Valmeinier en été",
+"intro": "Valmeinier se découvre dans ses hameaux et sa station, avant de monter au lac Vert et à ses alpages, ou de prendre la direction du col du Galibier.",
+"villages": [
+{
+"nom": "Valmeinier 1800",
+"alt": "1 800 m",
+"texte": "Station de départ du tour du Mont Thabor et de nombreux sentiers.",
+"pour": "Marcheurs et familles",
+"activites": "Petit tour du Mont Thabor ; lac de Curtalès et fond de Valmeinier ; lac Vert ; mont Thabor (3 178 m).",
+"lacs": "Lac Vert et ses alpages, accès parking de Chenalette ; lac de Pramol, courte balade familiale presque entièrement en forêt depuis le col d'Albanne.",
+"vue": "Vues sur la vallée depuis la balade du fort du Télégraphe."
+}
+],
+"apropos": "Les sorties phares sont le mont Thabor, le lac de Curtalès, Notre-Dame-des-Neiges, les lacs des Cerces et le col du Galibier.",
+"balades": {
+"resume": "Lac Vert, lac de Curtalès et Thabor.",
+"paysage": "Alpages, lacs, forêts et grands sommets.",
+"liste": [
+{
+"nom": "Lac de Curtalès et fond de Valmeinier",
+"texte": "Départ du parking de Chenalette."
+},
+{
+"nom": "Lac de Pramol",
+"texte": "Courte balade familiale depuis le col d'Albanne."
+},
+{
+"nom": "Fort du Télégraphe",
+"texte": "Randonnée pas très difficile depuis Valmeinier, avec de belles vues sur la vallée."
+}
+]
+}
+}
+}

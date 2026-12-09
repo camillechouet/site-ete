@@ -1,0 +1,41 @@
+{
+ "Valloire": {
+  "titre": "Valloire en été",
+  "intro": "Valloire, entre le col du Télégraphe et le col du Galibier, est un authentique village savoyard au cœur de la Maurienne, avec dix-sept hameaux.",
+  "villages": [
+   {
+    "nom": "Valloire",
+    "alt": "1 430 m",
+    "texte": "Village au pied du Galibier, terre de randonnée de 14 000 hectares, capitale mondiale de la sculpture éphémère.",
+    "pour": "Marcheurs, cyclistes et amateurs de patrimoine",
+    "activites": "Fort du Télégraphe, vue panoramique sur la vallée et la Vanoise ; via ferrata du fort du Télégraphe ; brasserie du Galibier à 1 430 m.",
+    "vue": "Vue sur Saint-Michel-de-Maurienne et la Vanoise depuis le fort du Télégraphe.",
+    "cadre": "Église baroque, joyau de Savoie."
+   },
+   {
+    "nom": "Plan-Lachat",
+    "texte": "Point de départ sur la route du Galibier des randonnées vers les lacs des Cerces.",
+    "lacs": "Lac des Cerces et randonnée des Trois Lacs, accessibles au plus grand nombre."
+   }
+  ],
+  "apropos": "Le nom de Valloire vient de « Vallée d'Or ».",
+  "balades": {
+   "resume": "Trois lacs et le Galibier, depuis un village de Maurienne.",
+   "paysage": "Alpages, balcons, lacs, col du Galibier (2 642 m).",
+   "liste": [
+    {
+     "nom": "Randonnée des Trois Lacs et lac des Cerces",
+     "texte": "Départ de Plan-Lachat, journée accessible au plus grand nombre."
+    },
+    {
+     "nom": "Col du Télégraphe - Les Verneys",
+     "texte": "Balade d'acclimatation en balcon au-dessus de la vallée."
+    },
+    {
+     "nom": "Lac du Goléon",
+     "texte": "Lac avec vue sur le glacier de la Meije."
+    }
+   ]
+  }
+ }
+}

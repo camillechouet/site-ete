@@ -1,0 +1,49 @@
+{
+ "Val d'Allos": {
+  "titre": "Les secteurs du Val d'Allos en été",
+  "intro": "Le Val d'Allos réunit trois sites complémentaires : Allos, village traditionnel, Le Seignus, station familiale, et La Foux, station de haute montagne, aux portes du parc national du Mercantour.",
+  "villages": [
+   {
+    "nom": "Allos village",
+    "texte": "Village traditionnel, avec l'église romane Notre-Dame de Valvert (XIIIe siècle) et des concerts l'été.",
+    "pour": "Marcheurs et amateurs de patrimoine",
+    "activites": "Randonnées, VTT, parapente, tir à l'arc ; départ de la route du lac d'Allos par la D226 (13 km).",
+    "cadre": "Marchés et fêtes tout l'été."
+   },
+   {
+    "nom": "Le Seignus",
+    "alt": "1 500 m",
+    "texte": "Station-village née en 1936, terre d'élection du VTT.",
+    "pour": "Vététistes et familles",
+    "activites": "Remontées ouvertes tout l'été pour les vététistes et randonneurs.",
+    "vue": "Panorama sur la vallée du Verdon, le col d'Allos et le Mercantour."
+   },
+   {
+    "nom": "La Foux d'Allos",
+    "alt": "1 800 m",
+    "texte": "Station de haute montagne, à 9 km au nord du village et à 7 km du col d'Allos.",
+    "lacs": "Lac des Grenouilles, petit lac de montagne entouré de mélèzes ; lac d'Allos, à environ 2 228 m.",
+    "activites": "Sentier forestier vers Le Seignus ; hameaux du Val d'Allos."
+   }
+  ],
+  "apropos": "Le val compte 1 000 km de sentiers balisés ; le lac d'Allos est le premier objectif de randonnée selon l'office de tourisme.",
+  "balades": {
+   "resume": "Le plus grand lac naturel d'altitude d'Europe, à pied uniquement.",
+   "paysage": "Lac glaciaire, mélèzes, cascade de Valplane et sommets du Mercantour.",
+   "liste": [
+    {
+     "nom": "Lac d'Allos",
+     "texte": "Plus grand lac naturel d'altitude d'Europe (60 ha), au cœur du Mercantour ; environ 4 h 30 ; animaux interdits ; parking payant en été."
+    },
+    {
+     "nom": "Boucle des lacs",
+     "texte": "Découverte des 4 lacs glaciaires du parc national."
+    },
+    {
+     "nom": "Plateau de Montgros",
+     "texte": "Randonnée familiale avec vue sur le Val d'Allos, Le Seignus et la Rochecline."
+    }
+   ]
+  }
+ }
+}

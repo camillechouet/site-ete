@@ -1,0 +1,46 @@
+{
+"Isola 2000": {
+"titre": "Isola 2000 en été",
+"intro": "Isola 2000 est la porte du parc national du Mercantour, avec des lacs de Terre Rouge, la Tête Mercière et des itinéraires jusqu'à la frontière italienne.",
+"villages": [
+{
+"nom": "Isola 2000",
+"alt": "2 000 m",
+"texte": "Station des Alpes-Maritimes d'où partent de nombreux sentiers vers les lacs et les cols du Mercantour.",
+"pour": "Marcheurs de tous niveaux",
+"activites": "Tour du Malinvern, avec le mont Malinvern, le plus haut d'Isola 2000 ; Cime de Merlier, environ 5 h depuis le front de neige ; randonnées gourmandes avec accompagnateur et dégustation à la vacherie de Chastillon.",
+"lacs": "Lacs de Terre Rouge, randonnée emblématique de la station ; lac de Combe Grosse ; lacs de Tavels.",
+"vue": "Tête Mercière à 2 491 m, cirque alpin qui entoure la station.",
+"cadre": "Parc national du Mercantour, Grande Traversée du Mercantour."
+},
+{
+"nom": "Isola village",
+"texte": "Village de la vallée, au pied de la cascade de Louch, d'environ 90 m de haut.",
+"activites": "Boucle de la cascade de Louch depuis le village."
+}
+],
+"apropos": "Les lacs de Terre Rouge se découvrent aussi en randonnée gourmande avec accompagnateur en montagne.",
+"balades": {
+"resume": "Lacs de Terre Rouge, Tête Mercière et cols frontaliers.",
+"paysage": "Lacs d'altitude, cirque alpin et sommets du Mercantour.",
+"liste": [
+{
+"nom": "Lacs de Terre Rouge",
+"texte": "Randonnée emblématique d'Isola 2000."
+},
+{
+"nom": "Lacs de Tavels par la Tête Mercière",
+"texte": "Belle randonnée de 5 h 30 qui permet de découvrir le cirque alpin autour de la station et le haut vallon de Mollières."
+},
+{
+"nom": "Col et Tête Mercière",
+"texte": "Montée par la crête jusqu'à la Tête Mercière (2 491 m)."
+},
+{
+"nom": "Pas du Loup",
+"texte": "Les lacs de Terre Rouge, le lac de Combe Grosse, puis la borne frontière du Pas du Loup."
+}
+]
+}
+}
+}

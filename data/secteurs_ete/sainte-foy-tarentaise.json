@@ -1,0 +1,48 @@
+{
+"Sainte-Foy-Tarentaise": {
+"titre": "Sainte-Foy-Tarentaise en été",
+"intro": "Montagne authentique de Haute-Tarentaise, Sainte-Foy-Tarentaise met en valeur le hameau classé du Monal et la réserve naturelle de la Grande Sassière.",
+"villages": [
+{
+"nom": "Le Monal",
+"texte": "Site classé de longue date, un ensemble de maisons en pierre entre les mélèzes au bord d'un petit lac, avec le Mont Pourri en toile de fond.",
+"pour": "Marcheurs qui aiment le patrimoine et les grands panoramas",
+"activites": "Boucle du village du Monal, environ 3 h 45, 240 m de dénivelé ; vallon du Clou, environ 4 h 30.",
+"lacs": "Petit lac du hameau ; lac du Clou, par le Monal.",
+"vue": "Vue sur le Mont Pourri.",
+"cadre": "Haute-Tarentaise, hameau classé.",
+"acces": "Arrêté municipal 2024/36 réglementant l'accès aux routes d'alpage de Bonconseil vers Planbois et vers Le Monal."
+},
+{
+"nom": "Bonconseil",
+"texte": "Hameau de départ du sentier vers Le Monal et de balades au Planay.",
+"activites": "Hameau du Monal et panoramas en haute altitude ; de Notre-Dame de Bonconseil au Planay-dessus."
+},
+{
+"nom": "La Sassière",
+"texte": "Hameau de la réserve naturelle de la Grande Sassière, accessible aussi depuis Tignes et Val d'Isère.",
+"lacs": "Lac Noir.",
+"cadre": "Réserve naturelle de la Grande Sassière."
+}
+],
+"apropos": "Les vallons de la commune reçoivent les eaux de fonte des glaciers du Fond et de la Sassière, deux glaciers majeurs des Alpes Grées de Haute-Tarentaise.",
+"balades": {
+"resume": "Un hameau classé, des vallons glaciaires et des lacs d'altitude.",
+"paysage": "Maisons de pierre et mélèzes, lacs, glaciers et vue sur le Mont Pourri.",
+"liste": [
+{
+"nom": "Village du Monal",
+"texte": "Boucle d'environ 3 h 45, 240 m de dénivelé, idéale pour visiter le hameau."
+},
+{
+"nom": "Vallon du Clou",
+"texte": "Environ 4 h 30 ; vallon classé."
+},
+{
+"nom": "Lacs de Bellacomba",
+"texte": "Présentés comme l'une des plus belles randonnées de Haute-Tarentaise."
+}
+]
+}
+}
+}

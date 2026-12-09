@@ -1,0 +1,46 @@
+{
+"Pra-Loup": {
+"titre": "Pra-Loup en été",
+"intro": "Pra-Loup réunit Pra-Loup 1500 (Les Molanès) et Pra-Loup 1600, au pied du massif du Pelat, dans la haute vallée de l'Ubaye.",
+"villages": [
+{
+"nom": "Pra-Loup 1600",
+"alt": "1 600 m",
+"texte": "Cœur de la station, avec un balisage jaune des sentiers pédestres et plusieurs points de vue.",
+"pour": "Familles et marcheurs",
+"activites": "Table d'orientation à l'arrivée du téléski du lac ; crête de Costebelle ; parcours de santé ; restaurants d'altitude.",
+"lacs": "Lac de Pra-Loup, à 2 248 m ; ouvert du 5 juillet au 31 août de 10 h 30 à 16 h 30 depuis la télécabine de la Clappe.",
+"vue": "Table d'orientation et points de vue indiqués sur le plan des randonnées."
+},
+{
+"nom": "Pra-Loup 1500 (Les Molanès)",
+"alt": "1 500 m",
+"texte": "Niveau bas de la station, relié à 1 600 par balade avec vue sur la vallée de l'Abbaye."
+},
+{
+"nom": "Barcelonnette",
+"alt": "1 130 m",
+"texte": "Ville de la vallée de l'Ubaye, au départ d'itinéraires vers Pra-Loup."
+}
+],
+"apropos": "Le massif du Pelat abrite le lac d'Allos, plus grand lac naturel d'altitude d'Europe, à moins de 20 km.",
+"balades": {
+"resume": "Un lac d'altitude, des crêtes et le massif du Pelat à proximité.",
+"paysage": "Crêtes, lacs et vallée de l'Ubaye.",
+"liste": [
+{
+"nom": "Lac de Pra-Loup",
+"texte": "À 2 248 m, accessible depuis la télécabine de la Clappe en saison."
+},
+{
+"nom": "Mont Pelat",
+"texte": "Itinéraire difficile, environ 7 h, 950 m de dénivelé, avec une vue extraordinaire sur le lac d'Allos."
+},
+{
+"nom": "Barcelonnette - Pra-Loup 1600",
+"texte": "Belle randonnée de montagne qui monte progressivement de la vallée de l'Ubaye à Pra-Loup."
+}
+]
+}
+}
+}

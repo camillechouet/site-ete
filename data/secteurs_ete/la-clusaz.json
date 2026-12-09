@@ -1,0 +1,44 @@
+{
+"La Clusaz": {
+"titre": "La Clusaz en été",
+"intro": "La Clusaz est un village aux chalets traditionnels et au clocher à bulbes, au pied de la chaîne des Aravis, avec le lac des Confins à 4 km.",
+"villages": [
+{
+"nom": "La Clusaz village",
+"texte": "Village charmant avec son clocher à bulbes et ses nombreux chalets traditionnels.",
+"pour": "Familles et randonneurs",
+"activites": "Quatre remontées ouvertes l'été vers la luge d'été, le décollage des parapentes et les sentiers ; belvédère de la Perrière ; Hameau des Alpes, balade courte.",
+"commerces": "Commerces et services dans le village.",
+"vue": "Vue grandiose sur La Clusaz et la chaîne des Aravis depuis la télécabine.",
+"cadre": "Aires de pique-nique : col des Aravis, derrière l'église, Pré de Foire, lac de la Ferriaz, sommet de Beauregard."
+},
+{
+"nom": "Les Confins",
+"alt": "1 350 m",
+"texte": "Hameau au pied des combes des Aravis, avec chapelle et lac naturel à 4 km du village.",
+"lacs": "Lac des Confins, tour d'environ 1 h, 2,5 km, +65 m, partiellement accessible en poussette ; tables de pique-nique et restauration au bord du lac.",
+"activites": "Tête du Danay depuis les Confins ; lac de Tardevant, atteint depuis le lac des Confins.",
+"vue": "Panorama sur la chaîne des Aravis, le Grand-Bornand, le mont Lachat et les combes."
+}
+],
+"apropos": "Le lac des Confins se trouve dans la réserve naturelle des Aravis.",
+"balades": {
+"resume": "Lac des Confins et panoramas sur les Aravis.",
+"paysage": "Alpages, combes, chaîne des Aravis, réserve naturelle.",
+"liste": [
+{
+"nom": "Tour du lac des Confins",
+"texte": "Balade familiale, cadre exceptionnel et vue magnifique sur les montagnes."
+},
+{
+"nom": "Tête du Danay",
+"texte": "Depuis la chapelle des Confins, environ 2 h, 354 m de dénivelé aller-retour, facile."
+},
+{
+"nom": "Lac de Tardevant",
+"texte": "Lac à 2 110 m, unique lac des combes ; aller-retour de 5 h 45 depuis le lac des Confins."
+}
+]
+}
+}
+}
