@@ -1,0 +1,42 @@
+{
+"Praz-de-Lys Sommand": {
+"titre": "Praz-de-Lys Sommand en été : lacs d'altitude face au Mont-Blanc",
+"intro": "Station familiale sur deux plateaux faisant face au Mont-Blanc, Praz-de-Lys Sommand réunit lacs d'altitude, alpages verdoyants et panoramas à 360° depuis le Haut-Fleury.",
+"villages": [
+{
+"nom": "Praz de Lys",
+"alt": 1500,
+"texte": "Plateau faisant face au Mont-Blanc, point de départ de nombreux sentiers.",
+"activites": "Lac de Roy (30 min, accessible aux familles), pointe du Haut-Fleury, alpage de Gron, escalade, parapente.",
+"lacs": "Lac de Roy (1660 m), lac glaciaire face au Mont-Blanc, accessible aussi depuis le col de la Ramaz.",
+"vue": "Panorama sur la chaîne du Mont-Blanc depuis le lac de Roy ; depuis le Haut-Fleury (environ 2000 m), vue à 360° sur le massif du Mont-Blanc et le Jura ; vue du Léman aux Alpes depuis un belvédère.",
+"cadre": "Alpages avec vaches et paysages ouverts."
+},
+{
+"nom": "Sommand",
+"alt": 1500,
+"texte": "Second plateau de la station, plus sauvage, avec la randonnée du parapente.",
+"activites": "Lac de Sommand, randonnées faciles aux alentours, route de la Ramaz jusqu'au col (1619 m).",
+"lacs": "Lac de Sommand, au cœur des alpages (accès libre du 1er mai au 31 octobre), pour son calme et sa fraîcheur."
+}
+],
+"balades": {
+"resume": "Lacs, alpages et panoramas face au Mont-Blanc.",
+"paysage": "Alpages ouverts et lacs d'altitude face aux Grandes Alpes.",
+"liste": [
+{
+"nom": "Lac de Roy",
+"texte": "Balade familiale par excellence en alpage, à environ 30 minutes de Praz de Lys, face au Mont-Blanc."
+},
+{
+"nom": "Pointe du Haut-Fleury",
+"texte": "Montée en une demi-heure depuis le télésiège, avec un superbe panorama pendant la montée."
+},
+{
+"nom": "Alpage de Gron",
+"texte": "Randonnée familiale facile avec une vue somptueuse sur le Mont-Blanc et les montagnes du Chablais."
+}
+]
+}
+}
+}

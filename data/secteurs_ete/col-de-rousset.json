@@ -1,0 +1,33 @@
+{
+"Col de Rousset": {
+"titre": "Col de Rousset en été : tables d'orientation et pelouses face au Grand Veymont",
+"intro": "Porte des Hauts Plateaux du Vercors côté Diois, le col de Rousset offre deux tables d'orientation, de vastes pelouses d'altitude et des crêtes face au Grand Veymont.",
+"villages": [
+{
+"nom": "Col de Rousset",
+"texte": "Station et col routier du Vercors, dans la Drôme.",
+"activites": "Boucle des crêtes du col de Rousset (9,16 km, 3h30), pelouses des Gauras, col de Chironne (GR 93), But Saint-Genix, télésiège d'été.",
+"vue": "Deux tables d'orientation : l'une à la sortie du tunnel côté Diois, l'autre au sommet du télésiège (accessible en été) ; belvédère sur la vallée de Die, les falaises du Glandasse et la Réserve naturelle des Hauts-Plateaux ; vue à 360° au But Saint-Genix.",
+"cadre": "Pelouses d'altitude qui annoncent les grands espaces des Hauts Plateaux ; Parc naturel régional du Vercors."
+}
+],
+"balades": {
+"resume": "Pelouses d'altitude et vues sur le Diois et le Grand Veymont.",
+"paysage": "Vastes pelouses d'altitude, crêtes et falaises du Vercors.",
+"liste": [
+{
+"nom": "Les Gauras",
+"texte": "Pelouses pour admirer toute la chaîne des Hauts Plateaux du Vercors et son point culminant, le Grand Veymont ; à faire en famille."
+},
+{
+"nom": "Du col de Rousset au col de Chironne",
+"texte": "Randonnée familiale sur le GR 93, avec des vues sur le Diois et le plateau de Vassieux."
+},
+{
+"nom": "Les crêtes du col de Rousset",
+"texte": "Boucle de 9,16 km, l'un des paysages les plus emblématiques du Vercors."
+}
+]
+}
+}
+}

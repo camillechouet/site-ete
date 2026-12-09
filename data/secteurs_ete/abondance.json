@@ -1,0 +1,34 @@
+{
+"Abondance": {
+"titre": "Abondance en été : abbaye, lacs de montagne et alpages",
+"intro": "Village de la vallée d'Abondance, dominé par son abbaye, Abondance ouvre sur le lac des Plagnes, le lac de Tavaneuse et de vastes alpages du Chablais.",
+"villages": [
+{
+"nom": "Abondance",
+"texte": "Village au cœur de la vallée d'Abondance, dont l'abbaye fondée au XIIe siècle par des chanoines de Saint-Augustin dévoile une architecture gothique de montagne.",
+"activites": "Visite de l'abbaye d'Abondance, tour du lac des Plagnes (accessible à tous), boucle des Plagnes, randonnée vers le lac de Tavaneuse, refuge des Tindérêts.",
+"lacs": "Lac des Plagnes, le plus grand lac de la vallée d'Abondance, à 5 km du village et accessible en voiture ; lac de Tavaneuse, réputé comme l'un des plus beaux du Chablais.",
+"commerces": "Restaurants au bord du lac des Plagnes (Chez Rémy, Cœur des Plagnes).",
+"cadre": "Alpages du versant sud du mont de Grange ; le lac des Plagnes et le site de Cubourré font partie du Géoparc du Chablais (UNESCO)."
+}
+],
+"balades": {
+"resume": "Des lacs d'altitude accessibles et des alpages du Géoparc du Chablais.",
+"paysage": "Lacs, alpages et cadre montagnard du Chablais.",
+"liste": [
+{
+"nom": "Tour du lac des Plagnes",
+"texte": "Petite randonnée facile et agréable l'été, aménagée pour le tout-public, avec tables de pique-nique et bancs ; ouverte du 1er mai au 1er novembre."
+},
+{
+"nom": "Boucle des Plagnes",
+"texte": "Randonnée de niveau modéré à la découverte des alpages du versant sud du mont de Grange."
+},
+{
+"nom": "Lac des Plagnes et lac de Tavaneuse",
+"texte": "Randonnée à la journée pour découvrir les deux lacs de montagne d'Abondance."
+}
+]
+}
+}
+}

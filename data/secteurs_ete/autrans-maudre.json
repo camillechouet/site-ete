@@ -1,0 +1,41 @@
+{
+"Autrans-Méaudre": {
+"titre": "Autrans-Méaudre en été : val ouvert, belvédères et forêt des Narces",
+"intro": "Station à taille humaine du Vercors, Autrans-Méaudre en Vercors offre un val ouvert et boisé, des belvédères sur le synclinal d'Autrans-Méaudre et des itinéraires jalonnés de hameaux.",
+"villages": [
+{
+"nom": "Autrans",
+"alt": 1050,
+"texte": "Village du val d'Autrans-Méaudre, avec son bureau d'information touristique et un parcours patrimoine.",
+"activites": "Via Vercors à pied ou à vélo, parcours patrimoine « Autrans glisse dans le temps », VTT (256 km d'itinéraires), balade familiale autour du bourg.",
+"cadre": "Val ouvert et boisé aux nombreux hameaux ; activités d'été tournées vers la nature : randonnée, vélo, escalade, spéléologie."
+},
+{
+"nom": "Méaudre",
+"alt": 990,
+"texte": "Village du val d'Autrans-Méaudre, avec commerces et parking à proximité de l'office de tourisme.",
+"activites": "Via Vercors au départ du parking de la piscine, parcours patrimoine « Méaudre au fil des lauzes », forêt des Narces, accès à l'aire de décollage de parapente.",
+"vue": "Point de vue du Crêt sur le synclinal Autrans-Méaudre ; panorama sur le massif des Bornes depuis le refuge des Narces ; vue sur la chaîne du Gerbier dominée par la Grande Moucherolle depuis le Gros Martel.",
+"cadre": "Forêt des Narces."
+}
+],
+"balades": {
+"resume": "Belvédères et forêts d'un val de caractère, à 50 minutes de Grenoble.",
+"paysage": "Forêts, hameaux et belvédères sur le synclinal d'Autrans-Méaudre.",
+"liste": [
+{
+"nom": "Point de vue du Crêt",
+"texte": "Itinéraire facile dans la forêt des Narces, avec une belle vue sur la vallée d'Autrans-Méaudre."
+},
+{
+"nom": "Gros Martel",
+"texte": "Ascension à travers la forêt des Narces jusqu'à une vue dégagée sur la chaîne du Gerbier dominée par la Grande Moucherolle."
+},
+{
+"nom": "Via Vercors",
+"texte": "Chemins d'un val ouvert et boisé, au départ d'Autrans ou de Méaudre."
+}
+]
+}
+}
+}

@@ -1,0 +1,34 @@
+{
+"Le Bleymard-Mont Lozère": {
+"titre": "Le Bleymard-Mont Lozère en été : crêtes à 360° et sources du Lot",
+"intro": "Au pied du Mont Lozère, point culminant des Cévennes, la station du Bleymard donne accès à des crêtes panoramiques et aux sources du Lot et du Tarn, dans le Parc national des Cévennes.",
+"villages": [
+{
+"nom": "Station du Bleymard-Mont Lozère",
+"texte": "Centre de ski du Bleymard-Mont Lozère, à environ 6 km du village du Bleymard sur la D20, dans le Parc national des Cévennes.",
+"activites": "Sommet de Finiels, crêtes du Mont Lozère, sources du Lot (7,3 km, facile), source du Tarn près du col de Finiels, GR 70 (chemin de Stevenson).",
+"commerces": "Commerces au Bleymard et à Villefort.",
+"vue": "Crêtes du Mont Lozère sur plus de 5 km avec des vues à 360° ; trois tables d'orientation au sommet de Finiels (1699 m) ; les Alpes visibles par temps clair.",
+"cadre": "Parc national des Cévennes ; sources du Lot dans une zone de tourbière."
+}
+],
+"balades": {
+"resume": "Le toit des Cévennes à portée de randonnée, et les sources de deux rivières.",
+"paysage": "Crêtes granitiques, plateau du Mont Lozère et tourbières.",
+"liste": [
+{
+"nom": "Sommet de Finiels",
+"texte": "Point culminant du Mont Lozère (1699 m), plus haut sommet de la Lozère et des Cévennes, accessible depuis la station."
+},
+{
+"nom": "Sources du Lot",
+"texte": "Balade facile le long des premiers kilomètres du Lot, entre forêts et prairies, jusqu'à la source dans une tourbière."
+},
+{
+"nom": "Traversée du Mont Lozère par le GR 70",
+"texte": "Étape du chemin de Stevenson entre Le Bleymard et Le Pont-de-Montvert."
+}
+]
+}
+}
+}

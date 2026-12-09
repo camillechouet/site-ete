@@ -1,0 +1,34 @@
+{
+"Chastreix-Sancy": {
+"titre": "Chastreix-Sancy en été : le toit du Massif central et sa réserve naturelle",
+"intro": "Côté ouest du massif du Sancy, Chastreix-Sancy donne accès à la réserve naturelle et au Puy de Sancy, sommet du Massif central, avec vue à 360°.",
+"villages": [
+{
+"nom": "Chastreix-Sancy",
+"texte": "Station du Parc naturel régional des volcans d'Auvergne, au départ de la montée du Puy de Sancy par le versant ouest.",
+"activites": "Montée au Puy de Sancy, cascade des Essarts, balades sur les crêtes, lac Chauvet.",
+"lacs": "Lac Chauvet, petit lac rond vestige du passé volcanique de l'Auvergne, à proximité (côté Picherande).",
+"vue": "Vue à 360° depuis le Puy de Sancy (1885 m), sur un septième de la France.",
+"cadre": "Réserve naturelle de Chastreix-Sancy ; chiens interdits dans la réserve."
+}
+],
+"balades": {
+"resume": "Volcans, crêtes et lacs d'Auvergne à l'ouest du Sancy.",
+"paysage": "Réserve naturelle, crêtes et volcans du massif du Sancy.",
+"liste": [
+{
+"nom": "Puy de Sancy par Chastreix",
+"texte": "Randonnée difficile au cœur de la réserve naturelle, jusqu'au toit du Massif central."
+},
+{
+"nom": "Lac Chauvet",
+"texte": "Boucle de 7,5 km dans la forêt de Montbert et retour par les berges, pour un panorama sur le lac."
+},
+{
+"nom": "Cascade des Essarts",
+"texte": "Boucle depuis Chastreix à la découverte de la cascade ; peu d'eau en été."
+}
+]
+}
+}
+}

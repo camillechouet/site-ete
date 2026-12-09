@@ -1,0 +1,33 @@
+{
+"Col de Marcieu": {
+"titre": "Col de Marcieu en été : balcons sur la Chartreuse et Belledonne",
+"intro": "Au cœur du Parc naturel régional de Chartreuse, le col de Marcieu est un point de départ vers l'Aulp du Seuil, avec des vues sur Belledonne et le Mont-Blanc.",
+"villages": [
+{
+"nom": "Col de Marcieu",
+"texte": "Col du plateau des Petites Roches (Saint-Bernard-du-Touvet) dans le massif de la Chartreuse, avec un espace ludique de loisirs été comme hiver.",
+"activites": "Aulp du Seuil, Pas de l'Écharasson, étape du GR de Pays Tour des Petites Roches, parcours du plateau de Marcieu.",
+"vue": "Depuis l'Aulp du Seuil (environ 1830 m), très belle vue sur la chaîne de Belledonne jusqu'au Mont-Blanc et sur l'immense alpage suspendu du vallon de Marcieu ; plusieurs belvédères sur les falaises de la Chartreuse le long du GR de Pays.",
+"cadre": "Réserve naturelle des Hauts de Chartreuse ; restaurant La Renardière au col."
+}
+],
+"balades": {
+"resume": "Belvédères, alpage suspendu et falaises de Chartreuse.",
+"paysage": "Alpages, forêts et falaises du plateau des Petites Roches.",
+"liste": [
+{
+"nom": "Aulp du Seuil",
+"texte": "Randonnée classée parmi les plus belles de Chartreuse, par la diversité de ses paysages ; vue sur Belledonne et le Mont-Blanc."
+},
+{
+"nom": "Tour des Petites Roches",
+"texte": "Itinéraire en GR de Pays entre Saint-Pancrasse et le col de Marcieu, avec belvédères sur les falaises de la Chartreuse."
+},
+{
+"nom": "Pas de l'Écharasson",
+"texte": "Randonnée au départ du col, d'abord en forêt, puis par une sente jusqu'au pied de la crête de l'Alpette."
+}
+]
+}
+}
+}
