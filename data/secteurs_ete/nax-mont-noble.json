@@ -1,0 +1,36 @@
+{
+"Nax Mont-Noble": {
+"titre": "Nax Mont-Noble en été : balcon sur le Valais, Mont-Noble et vallon de Réchy",
+"intro": "Nax, à 1 260 m, est l'un des villages les plus ensoleillés du Valais. Perché sur une terrasse au-dessus de la vallée du Rhône, il offre une vue superbe et des sentiers vers le Mont-Noble.",
+"villages": [
+{
+"nom": "Nax",
+"alt": 1260,
+"texte": "Village valaisan sur une terrasse au-dessus de la vallée du Rhône, à l'entrée du Val d'Hérens ; ses pentes sont couvertes de mélèzes et d'aroles.",
+"pour": "Randonneurs, familles, amateurs de panoramas.",
+"activites": "Randonnée, swin-golf, Espace Loisirs Mont-Noble à Tsébetta.",
+"vue": "Le Panorama des Jausses, surnommé « balcon du ciel » par les habitants, ouvre la vue sur la vallée du Rhône, le Val d'Hérens et le Bas-Valais.",
+"cadre": "Vallon de Réchy, vallée sauvage entre Nax et Vercorin. La commune de Mont-Noble réunit Mase, Vernamiège et Nax.",
+"acces": "À environ 20 minutes de Sion."
+}
+],
+"balades": {
+"resume": "Du tour du Mont-Noble aux balades familiales, avec le vallon de Réchy tout proche.",
+"paysage": "Mélèzes, aroles, alpages.",
+"liste": [
+{
+"nom": "Tour du Mont-Noble",
+"texte": "Itinéraire de 9,9 km (environ 4 h 50, 693 m de montée, point haut à 2 520 m), de difficulté moyenne : trois vallées (Valais central, val de Réchy, Val d'Hérens) par le col de Cou."
+},
+{
+"nom": "Boucle Nax – Chiesso – Prarion",
+"texte": "Boucle familiale de 5,3 km (environ 1 h 45) avec la Pierre des Enfants, un cimetière miniature, et une vue sur le Val d'Hérens et le Val des Dix."
+},
+{
+"nom": "Cabane des Becs de Bosson – Nax",
+"texte": "Étape 5 du Tour du Val d'Hérens : passage au lac du Louché et au flanc sud du Mont-Noble, à travers alpages puis forêt."
+}
+]
+}
+}
+}

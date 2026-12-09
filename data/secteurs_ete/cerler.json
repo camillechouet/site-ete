@@ -1,0 +1,35 @@
+{
+"Cerler": {
+"titre": "Cerler en été : aux pieds de l'Aneto, trois cascades et vallée de Benasque",
+"intro": "Cerler, village de la municipalité de Benasque, en Ribagorza, est à environ 6 km de Benasque. Il sert de base à la région de l'Aneto (3 404 m) et du Posets (3 375 m).",
+"villages": [
+{
+"nom": "Cerler",
+"texte": "Village de la Ribagorza, relié à Benasque par le sentier PR-HU 26.",
+"pour": "Randonneurs, familles, vététistes.",
+"activites": "Randonnée, itinéraires VTT par le télésiège d'El Molino, ascension du Pico Cerler et du Pico Gallinero depuis Ampriu, Ruta de las Tres Cascadas.",
+"vue": "Depuis La Besurta (Forau de Aigualluts), on voit l'Aneto.",
+"cadre": "Base pour l'Aneto (3 404 m) et le Posets (3 375 m).",
+"acces": "Cerler est à environ 6 km de Benasque."
+}
+],
+"balades": {
+"resume": "Un circuit de trois cascades accessible à tous et des sommets au départ d'Ampriu.",
+"paysage": "Cascades et grands sommets pyrénéens.",
+"liste": [
+{
+"nom": "Ruta de las Tres Cascadas",
+"texte": "Circuit sans difficulté technique, qui part de Cerler et y revient ; recommandé à tous les randonneurs, débutants compris."
+},
+{
+"nom": "Pico Cerler depuis Ampriu",
+"texte": "Boucle de 7,4 km (535 m de montée) jusqu'à 2 407 m, de difficulté modérée."
+},
+{
+"nom": "Cerler – Benasque (PR-HU 26)",
+"texte": "Itinéraire à pied entre Cerler et Benasque."
+}
+]
+}
+}
+}

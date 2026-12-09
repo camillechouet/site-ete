@@ -1,0 +1,36 @@
+{
+"Soldeu": {
+"titre": "Soldeu en été : Vall d'Incles, Cabana Sorda et refuges",
+"intro": "Soldeu est le point de départ de la Vall d'Incles, fermée à la circulation, facile à remonter à pied, avec ses lacs et le refuge de la Cabana Sorda.",
+"villages": [
+{
+"nom": "Soldeu",
+"texte": "Village d'où part la Vall d'Incles, fermée à la circulation motorisée.",
+"pour": "Randonneurs, amateurs de lacs et de refuges.",
+"activites": "Randonnée dans la Vall d'Incles, circuit des six lacs, itinéraires vers le refuge de Juclà.",
+"lacs": "Estany de la Cabana Sorda, à environ 2 290 m, dans un cirque glaciaire, l'un des plus grands lacs d'Andorre ; six lacs de montagne sur le circuit, à 2 300 m en moyenne.",
+"commerces": "Supermarché et arrêt de bus au village.",
+"cadre": "Vall d'Incles : torrent, pins à crochets et rhododendrons, petit joyau protégé loin des foules ; les bergers y pratiquent encore la transhumance d'été. Église Sant Bartomeu de Soldeu.",
+"acces": "Montée facile à pied depuis Soldeu."
+}
+],
+"balades": {
+"resume": "Une vallée facile à remonter à pied et des circuits de lacs jusqu'à la Cabana Sorda.",
+"paysage": "Cirque glaciaire, lacs d'altitude, pins à crochets.",
+"liste": [
+{
+"nom": "Circuit des six lacs",
+"texte": "Circuit de 14,3 km (environ 6 h) par six lacs de montagne, à 2 300 m d'altitude moyenne."
+},
+{
+"nom": "Refuge de Juclà",
+"texte": "Refuge gardé, à 2 310 m."
+},
+{
+"nom": "Refuge de la Cabana Sorda",
+"texte": "Refuge de 20 places, près du lac, dans un cirque glaciaire."
+}
+]
+}
+}
+}

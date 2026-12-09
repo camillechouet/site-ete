@@ -1,0 +1,47 @@
+{
+"Evolène": {
+"titre": "Evolène en été : Lac Bleu d'Arolla, villages historiques et Tour du Val d'Hérens",
+"intro": "Evolène, à 1 373 m, est un village du Val d'Hérens aux chalets traditionnels et au charme historique bien préservé. Les sentiers y mènent au Lac Bleu d'Arolla et aux villages de la vallée.",
+"villages": [
+{
+"nom": "Evolène",
+"alt": 1373,
+"texte": "Village du Val d'Hérens aux chalets traditionnels, connu pour son carnaval et ses vaches d'Hérens.",
+"pour": "Randonneurs, familles, amateurs de traditions valaisannes.",
+"activites": "Randonnée, Tour du Val d'Hérens (étape 3 : Arolla – Evolène).",
+"lacs": "Lac d'Arbey à 1 766 m, sur un plateau panoramique.",
+"cadre": "Pyramides d'Euseigne à l'entrée de la vallée : colonnes morainiques coiffées d'un bloc de roche."
+},
+{
+"nom": "Arolla",
+"texte": "Lieu de départ des balades vers le Lac Bleu et la cabane des Aiguilles Rouges.",
+"pour": "Randonneurs, familles.",
+"activites": "Sentier thématique de l'arolle (300 m dans une vieille forêt), circuit des Aiguilles Rouges et du Lac Bleu.",
+"lacs": "Lac Bleu, turquoise, entouré d'aroles et de mélèzes.",
+"vue": "Vue sur les sommets depuis le Lac Bleu."
+}
+],
+"balades": {
+"resume": "Du lac d'Arbey au Lac Bleu et aux Aiguilles Rouges, avec le Tour du Val d'Hérens pour fil conducteur.",
+"paysage": "Lac turquoise, aroles et mélèzes, villages valaisans.",
+"liste": [
+{
+"nom": "Lac Bleu depuis La Gouille",
+"texte": "Petit lac turquoise entouré de pins arolles et de mélèzes, avec une vue sur les sommets."
+},
+{
+"nom": "Cabane des Aiguilles Rouges et Lac Bleu",
+"texte": "Circuit de 14 km (environ 5 h 30), difficile ; un sentier thématique sur la géologie accompagne le retour, avec l'application gratuite GéoGuide Val d'Hérens. Variante par le Lac Bleu, à 2 090 m (environ 45 minutes de plus)."
+},
+{
+"nom": "Tour du Val d'Hérens, étape 3 : Arolla – Evolène",
+"texte": "Étape qui relie des villages historiques de la vallée."
+},
+{
+"nom": "Lac d'Arbey",
+"texte": "Plus court, ce lac à 1 766 m se trouve sur un plateau panoramique."
+}
+]
+}
+}
+}

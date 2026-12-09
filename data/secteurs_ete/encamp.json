@@ -1,0 +1,36 @@
+{
+"Encamp": {
+"titre": "Encamp en été : Funicamp, lacs de Pessons et chemin d'Engolasters",
+"intro": "Encamp, au cœur des Pyrénées andorranes, est reliée au domaine Grandvalira par le Funicamp. L'été, il donne accès à des sentiers d'altitude, à des lacs et à plusieurs refuges communaux.",
+"villages": [
+{
+"nom": "Encamp",
+"texte": "Paroisse andorrane où le Funicamp, funitel en deux tronçons, monte jusqu'à environ 2 500 m sur le domaine Grandvalira.",
+"pour": "Randonneurs, amateurs de lacs et de refuges.",
+"activites": "Randonnée au départ du Funicamp, promenade autour du lac d'Engolasters, chemin botanique des Pardines.",
+"lacs": "Lac d'Engolasters et lacs du cirque de Pessons.",
+"vue": "Belles perspectives sur la vallée depuis le chemin des Pardines.",
+"cadre": "Cinq refuges communaux : les Agols, Ensagents, l'Illa, Montmalús et Pla de les Pedres. Près du lac d'Engolasters se trouve une église romane.",
+"acces": "Funicamp (funitel) jusqu'au domaine Grandvalira, à environ 2 500 m."
+}
+],
+"balades": {
+"resume": "Des sentiers faciles autour du lac d'Engolasters et des itinéraires d'altitude vers les lacs de Pessons.",
+"paysage": "Lacs, forêts, vallée de la Valira d'Orient.",
+"liste": [
+{
+"nom": "Lac d'Engolasters",
+"texte": "Itinéraire facile de 1,9 km (350 m de dénivelé), ou boucle d'environ 4,5 à 4,9 km (1 h 20 à 1 h 25, facile)."
+},
+{
+"nom": "Chemin des Pardines",
+"texte": "Sentier botanique facile qui rejoint le lac d'Engolasters, avec de belles vues sur la vallée."
+},
+{
+"nom": "Cirque de Pessons",
+"texte": "Sentier du cirque de Pessons, accessible depuis Grau Roig, avec ses lacs."
+}
+]
+}
+}
+}

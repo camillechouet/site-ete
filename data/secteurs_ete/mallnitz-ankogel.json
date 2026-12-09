@@ -1,0 +1,36 @@
+{
+"Mallnitz – Ankogel": {
+"titre": "Mallnitz – Ankogel en été : Seebachtal, Stappitzer See et parc national des Hohe Tauern",
+"intro": "Mallnitz, en Carinthie, est située dans le parc national des Hohe Tauern. Son Seebachtal est décrit comme l'une des plus belles vallées de haute montagne des Tauern : fond presque plat, cascades, ruisseau cristallin et sommets imposants.",
+"villages": [
+{
+"nom": "Mallnitz",
+"texte": "Village de Carinthie, dans le parc national des Hohe Tauern, au pied de l'Ankogel (3 252 m).",
+"pour": "Familles, randonneurs, amateurs de nature.",
+"activites": "Randonnée, sentier d'interprétation du Seebachtal (aires de jeux pour les enfants), randonnées avec les lamas des Tauern, centre du parc national BIOS.",
+"lacs": "Stappitzer See, « joyau naturel », à 1,7 km du parking de l'Ankogelbahn par un chemin sans obstacle (environ 25 minutes).",
+"vue": "Depuis la station haute de l'Ankogelbahn, panorama grandiose et vues plongeantes sur le Seebachtal et Mallnitz.",
+"cadre": "Seebachtal : fond de vallée presque plat, cascades, ruisseau cristallin.",
+"acces": "Parking gratuit de l'Ankogelbahn."
+}
+],
+"balades": {
+"resume": "Un chemin très accessible jusqu'au Stappitzer See et des randonnées dans le Seebachtal.",
+"paysage": "Cascades, ruisseau cristallin et sommets des Tauern.",
+"liste": [
+{
+"nom": "Stappitzer See",
+"texte": "Chemin sans obstacle de 1,7 km (environ 25 minutes) depuis le parking de l'Ankogelbahn."
+},
+{
+"nom": "Randonnée dans le Seebachtal",
+"texte": "Itinéraire d'environ 2 h 20, de difficulté moyenne ; une boucle passe par la Schwussnerhütte, à 1 330 m."
+},
+{
+"nom": "Ankogelbahn – Hannoverhaus",
+"texte": "Depuis la mi-station, un sentier passe par le Hannoverhaus, dont les environs sont connus pour leurs minéraux, jusqu'à la station haute."
+}
+]
+}
+}
+}

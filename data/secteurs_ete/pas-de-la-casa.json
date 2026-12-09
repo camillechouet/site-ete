@@ -1,0 +1,35 @@
+{
+"Pas de la Casa": {
+"titre": "Pas de la Casa en été : pics d'Envalira, lacs et trois frontières",
+"intro": "Pas de la Casa, porte d'entrée de l'Andorre depuis la France, se trouve sous le Pic d'Envalira (2 827 m). L'été, des sentiers mènent aux sommets, aux lacs et à la Portella Blanca, où se rejoignent France, Andorre et Espagne.",
+"villages": [
+{
+"nom": "Pas de la Casa",
+"alt": 2080,
+"texte": "Ville-frontière de la paroisse d'Encamp, avec l'église Sant Pere.",
+"pour": "Randonneurs, amateurs de sommets faciles et de lacs.",
+"activites": "Randonnée vers le Pic d'Envalira et le Pic Nègre d'Envalira, vers le lac des Abelletes et vers les refuges de l'Illa et de Juclar.",
+"lacs": "Lac des Abelletes ; lac de Font Nègre.",
+"cadre": "Le Port d'Envalira, à 2 408 m, est le plus haut col routier goudronné des Pyrénées."
+}
+],
+"balades": {
+"resume": "Deux sommets de plus de 2 800 m sans difficulté technique, et des itinéraires vers les lacs et les refuges.",
+"paysage": "Crêtes ouvertes et lacs d'altitude.",
+"liste": [
+{
+"nom": "Lac des Abelletes et Pic Nègre d'Envalira",
+"texte": "Itinéraire d'environ 3 h, de difficulté notable, depuis Pas de la Casa."
+},
+{
+"nom": "Randonnée des Trois Nations (PR 51)",
+"texte": "Itinéraire de 12,5 km (environ 5 h 45), difficile : Pic d'Envalira et Pic Nègre d'Envalira, source de l'Ariège, lac de Font Nègre et Portella Blanca d'Andorre, où se rejoignent France, Andorre et Espagne."
+},
+{
+"nom": "Refuge de l'Illa par la Collada dels Pessons",
+"texte": "Itinéraire difficile (904 m de montée) où les lacs se succèdent, dans la vallée du Madriu-Perafita-Claror, classée à l'UNESCO."
+}
+]
+}
+}
+}

@@ -1,0 +1,36 @@
+{
+"Grau Roig": {
+"titre": "Grau Roig en été : cirque de Pessons, Estany Primer et refuges",
+"intro": "Grau Roig, à environ 2 100 m dans le domaine Grandvalira, est le point de départ du sentier du cirque de Pessons et d'itinéraires vers les refuges de Montmalús et de l'Illa.",
+"villages": [
+{
+"nom": "Grau Roig",
+"alt": 2100,
+"texte": "Secteur de Grandvalira ; le parking d'El Cubil, à environ 2 100 m, marque le départ du sentier du cirque de Pessons.",
+"pour": "Randonneurs, familles (boucle facile jusqu'au premier lac).",
+"activites": "Randonnée vers l'Estany Primer et le cirque de Pessons, itinéraires vers les refuges de Montmalús et de l'Illa.",
+"lacs": "Estany Primer, Estany Rodó, Estany Forcat, Estany Tercer et, sur le GR7, Estany Meligar.",
+"commerces": "Restaurant de Pessons.",
+"cadre": "Certains itinéraires voisins, vers le refuge de l'Illa, traversent la vallée du Madriu-Perafita-Claror, classée à l'UNESCO."
+}
+],
+"balades": {
+"resume": "Une boucle facile jusqu'au premier lac et des itinéraires plus longs vers les refuges.",
+"paysage": "Cirque glaciaire et lacs d'altitude.",
+"liste": [
+{
+"nom": "Estany Primer",
+"texte": "Boucle facile de 4,7 km (environ 1 h 40, 280 m de dénivelé) depuis le parking d'El Cubil, qui commence par une montée en forêt."
+},
+{
+"nom": "Refuge de Montmalús",
+"texte": "Itinéraire d'environ 3 h 30 par le chemin de l'étang de Montmalús."
+},
+{
+"nom": "Lac de l'Illa",
+"texte": "Itinéraire circulaire au départ de Grau Roig, proposé par le site de la vallée du Madriu-Perafita-Claror."
+}
+]
+}
+}
+}
