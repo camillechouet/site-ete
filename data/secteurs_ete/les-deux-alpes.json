@@ -1,0 +1,55 @@
+{
+"Les Deux Alpes": {
+"titre": "Station, Mont-de-Lans ou Venosc : où séjourner l'été ?",
+"intro": "Les Deux Alpes s'étagent entre la station (1 650 m, Deux Alpes 1800 au nord et Alpe de Venosc au sud) et les villages de la vallée, Mont-de-Lans et Venosc.",
+"villages": [
+{
+"nom": "Centre des Deux Alpes",
+"alt": "environ 1 650 m",
+"texte": "Le cœur de la station, avec ses navettes gratuites et ses départs de sentiers.",
+"pour": "Qui veut commerces, activités et départs de rando à proximité",
+"activites": "Balcons des 2 Alpes (3,1 km, facile, au départ du télésiège de la Vallée Blanche).",
+"vue": "Sentier du balcon avec vue sur toute la station et, du côté de Venosc, sur la Muzelle."
+},
+{
+"nom": "Mont-de-Lans",
+"alt": "environ 1 270 à 1 300 m",
+"texte": "Le village ancien qui domine le lac du Chambon, avec le musée de la vie d'autrefois (Chasal Lento).",
+"pour": "Qui aime les villages traditionnels et les vues sur le lac",
+"lacs": "Lac du Chambon, bleu laiteux en été, sous le village.",
+"activites": "Tour du plateau, lac du Chambon et miroir en mouvement (6,7 km au départ de Mizoën).",
+"vue": "Vue spectaculaire sur le lac du Chambon et sur la station."
+},
+{
+"nom": "Venosc",
+"alt": "environ 960 m",
+"texte": "Un village de pierre au cœur de la vallée du Vénéon, réputé pour son artisanat et son calme.",
+"pour": "Qui cherche le calme et le charme d'un village de vallée",
+"activites": "Cascade de la Muzelle (plus de 40 m de haut), lac de la Muzelle, lac du Lauvitel (environ 6 h, 800 m de dénivelé)."
+}
+],
+"apropos": "Venosc et Mont-de-Lans sont à découvrir en été : sentiers ombragés et vues sur le lac du Chambon et le Vénéon.",
+"balades": {
+"resume": "Des promenades faciles sur le balcon de la station aux grandes randonnées dans les Écrins.",
+"paysage": "Le lac du Chambon, la vallée du Vénéon, ses cascades et ses glaciers.",
+"liste": [
+{
+"nom": "Balcons des 2 Alpes",
+"texte": "3,1 km faciles avec vue sur toute la station, jusqu'au côté de Venosc."
+},
+{
+"nom": "Mont-de-Lans – Venosc par le Clos des Balmettes",
+"texte": "7 km, facile, avec une belle vue sur la station ; forêt à la montée."
+},
+{
+"nom": "Cascade de la Muzelle",
+"texte": "Depuis Venosc, à travers la forêt, jusqu'à une chute de plus de 40 mètres."
+},
+{
+"nom": "Lac du Lauvitel",
+"texte": "Le plus beau lac d'altitude du secteur selon les guides, pour randonneurs réguliers."
+}
+]
+}
+}
+}

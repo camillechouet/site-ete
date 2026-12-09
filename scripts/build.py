@@ -797,6 +797,8 @@ def savoir_html(it: dict) -> str:
 
 
 SECTEURS_ETE = load_json(ROOT / "data" / "secteurs_ete.json", {})
+for _f in sorted((ROOT / "data" / "secteurs_ete").glob("*.json")):
+    SECTEURS_ETE.update(load_json(_f, {}))
 
 
 def secteurs_ete_html(it: dict) -> str:

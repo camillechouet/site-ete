@@ -1,0 +1,65 @@
+{
+"Chamonix": {
+"titre": "Centre, Les Praz, Argentière ou Les Houches : où poser ses valises l'été ?",
+"intro": "La vallée de Chamonix s'étire du village de Servoz à celui de Vallorcine, avec le massif du Mont-Blanc en toile de fond. Bus et train relient les villages entre eux.",
+"villages": [
+{
+"nom": "Chamonix centre",
+"alt": "environ 1 035 m",
+"texte": "Le cœur de la vallée, au pied des aiguilles et face au Mont-Blanc. On rejoint à pied le lac des Gaillands (à 2 km, 1 030 m), le sentier du Paradis des Praz et les départs en téléphérique.",
+"pour": "Qui veut tout faire à pied : commerces, restaurants, promenades",
+"activites": "Tour du lac des Gaillands (30 min à 1 h, quasi plat), sentier du Paradis des Praz, gorges de la Diosaz.",
+"lacs": "Lac des Gaillands, à quelques minutes du centre, face au glacier des Bossons ; certains s'y baignent en été.",
+"vue": "Panorama direct sur les aiguilles et le massif du Mont-Blanc depuis les rives du lac.",
+"acces": "Bus et train vers les autres villages de la vallée."
+},
+{
+"nom": "Les Praz",
+"alt": "environ 1 060 m",
+"texte": "Un hameau plus calme au bord de la vallée, d'où part le téléphérique de la Flégère (1 877 m) vers le Lac Blanc et ses vues sur le Mont-Blanc.",
+"pour": "Qui veut partir en rando sans repasser par le centre",
+"activites": "Lac Blanc depuis la Flégère (2 h 30 à 3 h aller-retour, 300 m de dénivelé selon l'itinéraire), sentier du Paradis des Praz.",
+"acces": "Gare des Praz-de-Chamonix (1 064 m) ; remontées de la Flégère ouvertes en été."
+},
+{
+"nom": "Argentière",
+"alt": "environ 1 250 m",
+"texte": "Le village du fond de vallée, tourné vers les glaciers, avec la moraine d'Argentière à 3 km (45 min) pour une première balade facile.",
+"pour": "Qui aime l'ambiance montagne et les départs vers les glaciers",
+"activites": "Moraine d'Argentière (facile, idéale avec de petits enfants), Lac Blanc par l'Index.",
+"vue": "Vues sur les glaciers d'Argentière et les Aiguilles Rouges."
+},
+{
+"nom": "Les Houches",
+"alt": "environ 1 000 m",
+"texte": "Le village d'entrée de la vallée, point de départ de l'Aiguillette des Houches et du refuge de Bellachat, ou d'une balade vers Chamonix le long de l'Arve (environ 7 km).",
+"pour": "Qui veut une rando au départ du village et un cadre plus tranquille",
+"activites": "Aiguillette des Houches par Bellachat, chemin de la Diosaz (1 h 30 à 2 h, 150 m de dénivelé), balade jusqu'à Chamonix.",
+"acces": "Gare des Houches ; bus et train vers Chamonix."
+}
+],
+"apropos": "Les sentiers d'altitude sont à aborder avec équipement adapté, météo vérifiée et neige résiduelle possible en début d'été.",
+"balades": {
+"resume": "Une vallée où les balades faciles de fond de vallée côtoient les grands classiques d'altitude.",
+"paysage": "Face à face avec le Mont-Blanc, ses glaciers et les Aiguilles Rouges.",
+"liste": [
+{
+"nom": "Lac des Gaillands",
+"texte": "Tour du lac en 30 min à 1 h, quasi plat, face au glacier des Bossons."
+},
+{
+"nom": "Lac Blanc",
+"texte": "Le « miroir du Mont-Blanc » à 2 352 m, depuis la Flégère ; sentier bien balisé avec vues permanentes sur les glaciers."
+},
+{
+"nom": "Moraine d'Argentière",
+"texte": "3 km, environ 45 minutes, la plus facile avec de petits enfants."
+},
+{
+"nom": "Sentier du Paradis des Praz",
+"texte": "Promenade où les enfants jouent dans le ruisseau et observent les chevaux."
+}
+]
+}
+}
+}

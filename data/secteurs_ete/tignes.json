@@ -1,0 +1,71 @@
+{
+"Tignes": {
+"titre": "Val Claret, Le Lac, Lavachet ou 1800 : quel village l'été ?",
+"intro": "Tignes compte cinq villages : Val Claret, Le Lac et Le Lavachet à 2 100 m, Les Boisses (1 800 m) et Les Brévières (1 550 m) plus bas dans la vallée.",
+"villages": [
+{
+"nom": "Val Claret",
+"alt": "2 100 m",
+"texte": "Le village le plus haut et le plus sportif, à la sortie duquel s'ouvre la base nautique du lac.",
+"pour": "Qui veut de l'animation, des activités et le lac à portée de main",
+"lacs": "Base nautique du lac de Tignes (paddle, kayak, pédalo, catamaran).",
+"activites": "Départs de randonnée vers le col du Palet.",
+"commerces": "Village le plus animé, avec de nombreuses infrastructures."
+},
+{
+"nom": "Tignes le Lac",
+"alt": "2 100 m",
+"texte": "Le centre de la station, au bord du lac de 25 hectares dont on fait le tour à pied sur 3 km.",
+"pour": "Qui veut être au centre de tout",
+"lacs": "Tour du lac plat de 3 km (1 h), agréable au lever ou au coucher du soleil ; baignade non autorisée, eau très froide.",
+"activites": "Pointe du Lavachet (2 642 m, environ 1 h 30) avec vue sur le lac et la Grande Motte ; luge sur rails dès 5 ans.",
+"commerces": "Centre station avec commerces et restaurants."
+},
+{
+"nom": "Le Lavachet",
+"alt": "2 100 m",
+"texte": "Un petit hameau paisible entre Le Lac et Val Claret.",
+"pour": "Qui cherche plus de calme à quelques minutes des deux centres",
+"acces": "Navettes gratuites en continu entre les villages."
+},
+{
+"nom": "Tignes 1800 (Les Boisses)",
+"alt": "1 800 m",
+"texte": "Un quartier plus posé et résidentiel, au-dessus du barrage.",
+"pour": "Qui préfère la quiétude et un ton plus résidentiel",
+"acces": "En juillet et août, navettes gratuites entre Tignes 1800 et Val Claret."
+},
+{
+"nom": "Les Brévières",
+"alt": "1 550 m",
+"texte": "Le village à l'atmosphère savoyarde, en contrebas du barrage, relié aux autres par une télécabine gratuite jusque tard le soir.",
+"pour": "Qui veut un vrai village et des sentiers en sous-bois",
+"activites": "Boucle par Les Boisses : mélèzes, puis sentier en balcon au-dessus des eaux turquoise du lac.",
+"acces": "Télécabine gratuite vers les autres villages."
+}
+],
+"apropos": "Le lac n'est pas baignable, mais la station propose centre aqualudique, activités nautiques et mini-train.",
+"balades": {
+"resume": "Une station très complète l'été, avec le lac pour balades faciles et les hauteurs pour les randonneurs.",
+"paysage": "Le lac turquoise, la Grande Motte et les sommets de la Vanoise.",
+"liste": [
+{
+"nom": "Tour du lac de Tignes",
+"texte": "3 km presque plats, environ 1 h, facile pour tous."
+},
+{
+"nom": "Pointe du Lavachet",
+"texte": "Environ 1 h 30 depuis Tignes le Lac, point de vue sur le lac et la Grande Motte."
+},
+{
+"nom": "Pointe et col de Fresse",
+"texte": "Randonnée facile signalée au départ de la station."
+},
+{
+"nom": "Les Brévières, Les Boisses et le lac",
+"texte": "Sous-bois de mélèzes puis sentier en balcon au-dessus du lac."
+}
+]
+}
+}
+}

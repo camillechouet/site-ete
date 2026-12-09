@@ -1,0 +1,55 @@
+{
+"Val d'Isère": {
+"titre": "Val d'Isère, La Daille ou Le Fornet : trois ambiances d'été",
+"intro": "En été, le village sert de point de départ vers la Vanoise : sentiers balcons, cascades et lac du Chevril.",
+"villages": [
+{
+"nom": "Val d'Isère centre",
+"alt": "1 850 m",
+"texte": "Le cœur du village, d'où part le sentier balcon qui rejoint Le Fornet en passant par Le Laisinant.",
+"pour": "Qui veut commerces, restaurants et départs de rando à pied",
+"activites": "Sentier balcon Val d'Isère – Le Fornet (6,3 km, 2 h à 2 h 30, relativement facile).",
+"vue": "Beaux points de vue sur le massif de la Vanoise et le village depuis le sentier balcon."
+},
+{
+"nom": "La Daille",
+"alt": "environ 1 785 m",
+"texte": "Le hameau d'entrée de la vallée, au départ de la boucle du bois de Laye et du lac du Chevril ; deux itinéraires tranquilles de 3 km sont aussi accessibles dans la plaine.",
+"pour": "Qui veut randonner depuis le logement, au bord du lac et de la forêt",
+"activites": "La Daille – bois de Laye – lac du Chevril (9 km en boucle, 350 m de dénivelé), via ferrata des Plates de la Daille.",
+"lacs": "Lac du Chevril, avec son barrage, le plus haut de France."
+},
+{
+"nom": "Le Fornet",
+"alt": "environ 1 930 m",
+"texte": "Le dernier hameau de la vallée, en direction du col de l'Iseran, avec la cascade du Fornet à quelques kilomètres de balade ombragée.",
+"pour": "Qui cherche le calme au fond de la vallée",
+"activites": "Cascade du Fornet (2,4 km, sous le couvert de la forêt, le long du ruisseau de l'Iseran).",
+"commerces": "Restaurant au téléphérique du Fornet (Les Crozets)."
+}
+],
+"apropos": "Le bivouac est interdit dans le parc national de la Vanoise.",
+"balades": {
+"resume": "Un terrain de randonnée dans le cœur de la Vanoise, avec des balades faciles de fond de vallée et de grands panoramas.",
+"paysage": "Cascades, forêts de mélèzes, lac du Chevril et sommets de la Vanoise.",
+"liste": [
+{
+"nom": "Sentier balcon Val d'Isère – Le Fornet",
+"texte": "6,3 km, 2 h à 2 h 30, chalets, hameaux et vues sur la Vanoise."
+},
+{
+"nom": "Cascade du Fornet",
+"texte": "2,4 km sous le couvert de la forêt, jusqu'à une chute d'eau dans un écrin de verdure."
+},
+{
+"nom": "Lac du Chevril",
+"texte": "Boucle de 9 km depuis La Daille, avec vues sur le lac et son barrage."
+},
+{
+"nom": "Col de la Lose",
+"texte": "Randonnée de haute montagne vers la frontière italienne, panorama sur les gorges du Malpasset."
+}
+]
+}
+}
+}

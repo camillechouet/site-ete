@@ -1,10 +1,10 @@
 # Secteurs et balades en été — mode d'emploi (pour Claude, séance automatique)
 
-Objectif : remplir `data/secteurs_ete.json` pour les 718 stations (onglet « 🏘 Les secteurs » de chaque fiche, déjà géré par `scripts/build.py`).
+Objectif : remplir `data/secteurs_ete/` (un fichier par station) pour les 718 stations (onglet « 🏘 Les secteurs » de chaque fiche, déjà géré par `scripts/build.py`).
 Camille ne code pas et travaille depuis son téléphone : tout est poussé directement sur `main`, sans lui demander.
 
 ## Un lot = 10 à 12 stations
-1. `python3 scripts/secteurs_lot.py next 12` → stations à traiter (France d'abord, plus hautes d'abord).
+1. `python3 scripts/secteurs_lot.py next 12 K/4` (K = ton numéro de séance, 0 à 3, donné par la consigne) → stations à traiter (France d'abord, plus hautes d'abord). Quatre séances tournent en parallèle, chacune sur ses propres stations.
 2. Base de départ : la fiche hiver de SnowFinder, si elle existe (villages, altitudes, accès) :
    `gh api repos/camillechouet/snowfinder/contents/secteurs.json -H "Accept: application/vnd.github.raw" > /tmp/hiver.json`
    (le ski est à REFORMULER pour l'été ; ne rien copier de « pistes » ou « ski aux pieds »).
