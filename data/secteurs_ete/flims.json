@@ -1,0 +1,46 @@
+{
+"Flims": {
+"titre": "Flims en été : Caumasee, Rheinschlucht et belvédères sur le Grand Canyon suisse",
+"intro": "Entre forêt, lacs et gorge du Rhin, Flims propose des balades faciles vers le Caumasee et la Ruinaulta, surnommée le Grand Canyon suisse, ainsi que des sorties en altitude vers le Flimserstein.",
+"villages": [
+{
+"nom": "Flims – Caumasee",
+"texte": "Le Caumasee, lac de forêt de 625 m sur 325 m, est le point d'orgue d'une boucle facile depuis Flims Waldhaus.",
+"pour": "Familles et amateurs de baignade et de balades faciles.",
+"activites": "Baignade, boucle Flims – Caumasee – Conn – Flims (8 km, environ 2 h 20, facile), camping Flims à proximité.",
+"lacs": "Caumasee (997 m), à l'eau de 20 à 24 degrés l'été ; Crestasee (844 m).",
+"vue": "Plateforme panoramique Il Spir à Conn au-dessus de la Rheinschlucht.",
+"acces": "Bus postal depuis Coire ou bus local Flims Laax Falera ; parking de 60 places à Flims Waldhaus Caumasee."
+},
+{
+"nom": "Rheinschlucht (Ruinaulta)",
+"texte": "Gorge surnommée le Grand Canyon suisse, née de l'éboulement de Flims il y a presque 10 000 ans.",
+"pour": "Marcheurs et curieux de géologie.",
+"vue": "Plateformes panoramiques Il Spir, Zault, Islabord et Alix.",
+"cadre": "Falaises de calcaire aux formes d'érosion marquées ; pont suspendu Punt Ruinaulta."
+}
+],
+"balades": {
+"resume": "Des sentiers faciles autour du Caumasee, des balades vers la gorge du Rhin et des itinéraires d'altitude vers le Flimserstein.",
+"paysage": "Lacs, forêts, falaises de la Ruinaulta et plateau du Flimserstein, dans la Tektonikarena Sardona.",
+"liste": [
+{
+"nom": "Flims – Caumasee – Conn – Flims",
+"texte": "Boucle de 8 km, environ 2 h 20, facile, avec 225 m de dénivelé."
+},
+{
+"nom": "Senda Ruinaulta",
+"texte": "9,4 km, environ 3 h, facile : Staderas – Caumasee – Conn – Staderas, avec Il Spir et le Caumasee comme temps forts."
+},
+{
+"nom": "Flims – Caumasee – Conn – Versam-Safien",
+"texte": "8,2 km, environ 2 h 25, de mai à octobre, vers la gare de Versam-Safien."
+},
+{
+"nom": "Kulinarik-Trail Berg et Sicht",
+"texte": "Parcours de 17,3 km, environ 6 h, inscrit au guide de randonnée de Flims Laax Falera."
+}
+]
+}
+}
+}

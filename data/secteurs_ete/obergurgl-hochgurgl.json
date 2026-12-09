@@ -1,0 +1,51 @@
+{
+"Obergurgl – Hochgurgl": {
+"titre": "Obergurgl et Hochgurgl en été : haute montagne, panoramas et col du Timmelsjoch",
+"intro": "Deux villages d'altitude de l'Ötztal reliés par des sentiers qui passent par le Königstal et le Top Mountain Crosspoint. Depuis le Timmelsjoch, accessible en bus depuis Obergurgl, le panorama embrasse les 21 trois-mille mètres du parc naturel de l'Ötztal.",
+"villages": [
+{
+"nom": "Obergurgl",
+"texte": "Point de départ de la liaison en bus vers le Rasthaus Timmelsjoch, à 2 475 m, que l'on atteint en une dizaine de minutes.",
+"pour": "Randonneurs et amateurs de haute montagne : randonnée, hautes tours, via ferrata et vélo sont au programme l'été.",
+"activites": "Randonnée, hautes tours, via ferrata, vélo.",
+"vue": "Depuis le Rasthaus Timmelsjoch, panorama sur les 21 trois-mille mètres du parc naturel de l'Ötztal.",
+"acces": "Bus d'Obergurgl au Timmelsjoch en environ dix minutes."
+},
+{
+"nom": "Hochgurgl",
+"texte": "Petit village d'hôtels d'altitude. En marchant vers le nord, le Top Mountain Crosspoint se rejoint en moins d'une demi-heure par un chemin large et facile (1,3 km).",
+"pour": "Promeneurs qui veulent un point de vue sans effort et randonneurs qui partent vers le Königstal.",
+"commerces": "Un restaurant avec service à table au Top Mountain Crosspoint.",
+"vue": "Vue sur le monde de montagnes de l'Ötztal tout au long du sentier vers le Crosspoint.",
+"cadre": "Le Crosspoint abrite le musée de la moto le plus haut d'Europe.",
+"acces": "Parking gratuit au Top Mountain Crosspoint."
+}
+],
+"balades": {
+"resume": "Un réseau de sentiers de moyenne et haute montagne autour de Gurgl, du chemin facile du Crosspoint à la boucle par le Königstal.",
+"paysage": "Haute montagne de l'Ötztal, avec la route du Timmelsjoch en toile de fond.",
+"liste": [
+{
+"nom": "Hochgurgl – Top Mountain Crosspoint",
+"texte": "Sentier facile de 1,3 km, environ 30 minutes, avec 35 m de montée et un point culminant à 2 169 m."
+},
+{
+"nom": "Höhenweg Hochgurgl",
+"texte": "Boucle Obergurgl – Ferwalltal – Königstal – Hochgurgl – Obergurgl, sentier de montagne de difficulté moyenne pour marcheurs au pied sûr et expérimentés."
+},
+{
+"nom": "Randonnée de village de Gurgl",
+"texte": "Du Sahne Stüberl, le chemin longe le Timmelsbach, monte doucement par Windegg jusqu'à la route du Timmelsjoch, passe près du Crosspoint puis redescend par le Königstal vers Obergurgl."
+},
+{
+"nom": "Hochgurgl – Top Mountain Star",
+"texte": "Itinéraire difficile de 8,1 km (environ 4 h) par le Königstal. L'été, le Top Mountain Star ne s'atteint qu'à pied et n'est pas exploité."
+},
+{
+"nom": "Route du Timmelsjoch",
+"texte": "Route à péage ouverte seulement l'été, plus de 60 virages à travers un paysage rude, jusqu'au plus haut col des Alpes orientales et au Passeiertal en Tyrol du Sud."
+}
+]
+}
+}
+}

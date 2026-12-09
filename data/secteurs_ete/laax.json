@@ -1,0 +1,47 @@
+{
+"Laax": {
+"titre": "Laax en été : Crap Sogn Gion, panoramas à 2 300 m et lacs",
+"intro": "Depuis la station de vallée de Laax, la télécabine monte au Crap Sogn Gion, point de départ de crêtes panoramiques vers Crap Masegn, Vorab et Nagens. En bas, le Laaxersee propose baignade et pêche.",
+"villages": [
+{
+"nom": "Laax",
+"texte": "Station de vallée au pied du Crap Sogn Gion, avec parking du Rocksresort Laax Murschetg de 750 places.",
+"pour": "Marcheurs de tous niveaux et amateurs de lac.",
+"activites": "Tour audio du Laaxersee (30 min, 1,2 km), baignade et pêche.",
+"lacs": "Laaxersee ; Lag digl Oberst, bas-marais d'importance nationale ; Lag Prau Pulté, boucle de 30 min.",
+"acces": "Bus postal depuis Coire à l'arrêt Laax Murschetg, relié aux remontées."
+},
+{
+"nom": "Crap Sogn Gion",
+"alt": 2228,
+"texte": "Station d'altitude de la télécabine, départ de nombreux itinéraires panoramiques.",
+"pour": "Randonneurs en quête de grands panoramas.",
+"activites": "Crap Sogn Gion – Crap Masegn (route 102), Crap Sogn Gion – Fuorcla – Alp Nagens, tour du Crap Masegn.",
+"vue": "Panorama à 360 degrés sur le Panorama Trail Vorab, parcours entièrement au-dessus de 2 100 m.",
+"acces": "Télécabine depuis la station de vallée de Laax."
+}
+],
+"balades": {
+"resume": "Crêtes ouvertes entre 2 000 et 2 500 m depuis le Crap Sogn Gion, avec options faciles et sommets plus engagés.",
+"paysage": "Haute montagne des Grisons, lacs et vues sur le Vorab et le Piz Grisch.",
+"liste": [
+{
+"nom": "Crap Sogn Gion – Crap Masegn (route 102)",
+"texte": "3,1 km, environ 1 h, facile, avec point culminant à 2 468 m."
+},
+{
+"nom": "Panorama Höhenwanderung : Crap Sogn Gion – Fuorcla – Alp Nagens",
+"texte": "9,5 km, environ 3 h 15, difficulté moyenne, point culminant à 2 309 m, par Crest la Siala, Fuorcla et Camona Vorab."
+},
+{
+"nom": "Crap Sogn Gion – Vorab – Laaxer Stöckli – Nagens",
+"texte": "Parcours de sommet difficile qui culmine au Piz Grisch (Laaxer Stöckli, 2 898 m), sur sentiers ludiques et terrain hors sentier."
+},
+{
+"nom": "Panorama Trail Vorab",
+"texte": "Parcours en altitude de 11,1 km entièrement au-dessus de 2 100 m, avec panorama à 360 degrés dans un secteur peu fréquenté l'été."
+}
+]
+}
+}
+}

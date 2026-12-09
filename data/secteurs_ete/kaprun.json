@@ -1,0 +1,50 @@
+{
+"Kaprun": {
+"titre": "Kaprun en été : lacs d'altitude, belvédère à 3 000 m et gorges",
+"intro": "Au pied du Kitzsteinhorn, Kaprun est le point de départ des lacs de barrage de haute montagne, d'une plateforme panoramique parmi les plus hautes de Salzbourg et de la gorge de Sigmund Thun. La région Zell am See-Kaprun associe aussi randonnée, baignade et paddle.",
+"villages": [
+{
+"nom": "Kaprun",
+"texte": "Station au pied du glacier du Kitzsteinhorn, avec l'ancien château de Kaprun et la gorge de Sigmund Thun comme sorties d'été.",
+"pour": "Familles et randonneurs qui veulent combiner gorge, château, lacs d'altitude et belvédère.",
+"activites": "Randonnée vers la Schmiedhofalm, l'Alexander-Enzinger-Weg ou l'ascension du Kitzsteinhorn ; vélo ; paddle et baignade dans la région de Zell am See.",
+"vue": "Vue sur les plus hauts sommets d'Autriche depuis la Gipfelwelt 3000.",
+"cadre": "Sigmund Thun Klamm : 30 m de profondeur pour 320 m de longueur."
+},
+{
+"nom": "Lacs d'altitude de Kaprun (Wasserfallboden et Mooserboden)",
+"texte": "Deux lacs de barrage nichés à environ 2 040 m, qui évoquent des fjords dans le paysage alpin. L'été, on y visite les barrages ou on s'en sert de départ de randonnées.",
+"pour": "Randonneurs et visiteurs curieux de voir comment nature et ouvrage se répondent.",
+"lacs": "Mooserboden et Wasserfallboden ; sentier d'herbes aromatiques jusqu'au Mooserboden depuis la Fürthermoar Alm.",
+"vue": "Eau turquoise du Wasserfallboden, notamment depuis le barrage de Limberg.",
+"acces": "Bus et funiculaire ouvert de Lärchwand, le plus grand d'Europe, depuis la caisse de Kesselfall jusqu'à 2 040 m."
+},
+{
+"nom": "Kitzsteinhorn – Gipfelwelt 3000",
+"alt": 3029,
+"texte": "Plateforme panoramique à 3 029 m, présentée comme la plus haute de Salzbourg, desservie par la télécabine du glacier. Un tunnel de 360 m mène à la seconde plateforme, la Nationalpark Gallery.",
+"pour": "Ceux qui veulent un panorama de haute montagne sans effort de marche.",
+"vue": "Par beau temps, la Nationalpark Gallery ouvre sur le Grossglockner, plus haut sommet d'Autriche.",
+"acces": "Télécabine depuis la vallée."
+}
+],
+"balades": {
+"resume": "Des sentiers autour des lacs de barrage, de la Schmiedhofalm et du Kitzsteinhorn, du chemin d'herbes aromatiques à l'ascension du sommet.",
+"paysage": "Lacs de barrage turquoise, haute montagne des Hohe Tauern et glacier.",
+"liste": [
+{
+"nom": "Alpenhaus Kesselfall – Mooserboden",
+"texte": "Randonnée de difficulté moyenne, environ 4 h pour 8,4 km et 1 091 m de montée. Elle passe le barrage de Limberg, longe la rive ouest du Wasserfallboden et la Fürthermoar Alm, puis suit le sentier d'herbes jusqu'au Mooserboden."
+},
+{
+"nom": "Sigmund Thun Klamm",
+"texte": "Gorge de 30 m de profondeur et 320 m de long, accessible à pied."
+},
+{
+"nom": "Schmiedhofalm et Alexander-Enzinger-Weg",
+"texte": "Deux randonnées que les vacanciers retiennent l'été depuis Kaprun, avec l'ascension du Kitzsteinhorn pour les plus aguerris."
+}
+]
+}
+}
+}

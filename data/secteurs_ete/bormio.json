@@ -1,0 +1,42 @@
+{
+"Bormio": {
+"titre": "Bormio en été : Parc national du Stelvio, lacs de Cancano et thermes",
+"intro": "Porte d'entrée du Parc national du Stelvio, Bormio réunit plus de 600 km de sentiers, les lacs de Cancano et des thermes réputés dans la vieille ville.",
+"villages": [
+{
+"nom": "Bormio",
+"texte": "Station au cœur du Parc national du Stelvio, connue pour ses eaux thermales millénaires et son centre historique.",
+"pour": "Randonneurs, cyclistes et amateurs de détente thermale.",
+"activites": "Randonnée dans le parc, VTT, e-bike, thermes, guides alpins pour des sorties accompagnées.",
+"cadre": "Giardino del Tempo, espace vert du musée civique avec un jardin botanique conçu par le Parc national du Stelvio ; QC Terme Bagni Vecchi, présenté comme le plus grand parc thermal des Alpes ; Bormio Terme, adapté aux familles avec un toboggan de 60 m.",
+"acces": "Départ des routes vers les lacs de Cancano par la SS 301 en direction de Livigno."
+},
+{
+"nom": "Laghi di Cancano (Val di Fraele)",
+"texte": "Deux lacs artificiels contigus, San Giacomo et Cancano II, à près de 2 000 m dans la Val di Fraele (commune de Valdidentro).",
+"pour": "Familles et marcheurs ; sentier très facile.",
+"lacs": "Lago di San Giacomo et Lago di Cancano II, en turquoise entre les sommets du parc.",
+"vue": "Sommets du Parc national du Stelvio tout autour des deux lacs.",
+"cadre": "Aires de pique-nique équipées et points de restauration valtellinois le long du tour."
+}
+],
+"balades": {
+"resume": "Un grand choix de sentiers et chemins muletiers dans le Parc national du Stelvio, du tour facile des lacs aux itinéraires historiques de haute altitude.",
+"paysage": "Lacs de Cancano, haute montagne et histoire militaire de la Première Guerre mondiale.",
+"liste": [
+{
+"nom": "Giro dei Laghi di Cancano",
+"texte": "Tour à pied, à vélo ou en e-bike autour des barrages de Cancano et San Giacomo di Fraele, très accessible."
+},
+{
+"nom": "Stelvio Historical Trek",
+"texte": "Réseau de parcours dans le parc, au-dessus de 3 000 m, sur d'anciens sites de la Première Guerre mondiale."
+},
+{
+"nom": "Capanna Dosdè",
+"texte": "Excursion à pied ou en VTT dans la région de Bormio."
+}
+]
+}
+}
+}

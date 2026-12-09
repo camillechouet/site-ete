@@ -1,0 +1,54 @@
+{
+"Engelberg": {
+"titre": "Engelberg en été : le Titlis, le Trübsee et la randonnée des 4 lacs",
+"intro": "Autour du Titlis (3 238 m), Engelberg donne accès à des lacs de montagne et à des sentiers aux panoramas sur les Alpes bernoises, dont la célèbre randonnée des 4 lacs.",
+"villages": [
+{
+"nom": "Engelberg",
+"texte": "Point de départ des sentiers vers le Trübsee : la gare est à quelques minutes à pied de la station de vallée du Titlis.",
+"pour": "Randonneurs de tous niveaux : promenades faciles autour du village comme treks exigeants.",
+"activites": "Randonnée thématique (Murmeliwanderung, sentiers de fleurs de montagne), randonnée des 4 lacs.",
+"acces": "Gare d'Engelberg à quelques minutes à pied de la remontée du Titlis ; remontées de Trübsee, Jochpass et Engstlenalp."
+},
+{
+"nom": "Trübsee",
+"alt": 1764,
+"texte": "Lac de montagne au pied du Titlis, atteint par le Titlis Xpress depuis Engelberg. Un chemin facile en fait le tour.",
+"pour": "Familles et marcheurs peu pressés.",
+"lacs": "Le Trübsee aux eaux très calmes.",
+"vue": "Vue sur le puissant Titlis depuis l'hôtel de montagne et le tour du lac.",
+"acces": "Titlis Xpress depuis Engelberg."
+},
+{
+"nom": "Jochpass et Engstlenalp",
+"alt": 2207,
+"texte": "Col reliant le Trübsee à la vallée de Gand, avec le Bärghuis Jochpass pour une cuisine régionale. Plus bas, l'Engstlenalp s'ouvre sur le lac.",
+"pour": "Randonneurs en quête d'un grand panorama et d'un lac bleu profond.",
+"lacs": "Engstlensee, au pied du Titlis.",
+"vue": "Alpes bernoises lointaines visibles depuis le Jochpass."
+}
+],
+"balades": {
+"resume": "Du tour facile du Trübsee à la grande boucle des 4 lacs, avec des remontées pour raccourcir les efforts.",
+"paysage": "Lacs de montagne, flore alpine et vues sur le Titlis et les Alpes bernoises.",
+"liste": [
+{
+"nom": "Randonnée des 4 lacs",
+"texte": "24,8 km, difficile, au départ d'Engelberg vers Melchsee-Frutt. Elle relie le Trübsee, l'Engstlensee, le Tannensee turquoise et le Melchsee."
+},
+{
+"nom": "Tour du Trübsee",
+"texte": "Randonnée facile qui part de l'hôtel de montagne après la montée en télécabine, avec vue sur le Titlis."
+},
+{
+"nom": "Murmeliwanderung",
+"texte": "Trübsee – Jochpass – Schaftal – Tannalp – Engstlenalp – retour par le Jochpass : le parcours dit des marmottes."
+},
+{
+"nom": "Engelberg – Untertrübsee – Trübsee",
+"texte": "Montée à pied d'Engelberg à Untertrübsee par le Stapfmattli, puis jusqu'à Obertrübsee."
+}
+]
+}
+}
+}

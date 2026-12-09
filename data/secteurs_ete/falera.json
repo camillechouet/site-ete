@@ -1,0 +1,31 @@
+{
+"Falera": {
+"titre": "Falera en été : le Parc la Mutta, le village sans voitures et les panoramas de Laax",
+"intro": "Sur sa terrasse ensoleillée des Grisons, Falera réunit un site mégalithique, des sentiers vers Laax et Curnius et la montée vers le Crap Sogn Gion. Le village est sans voitures.",
+"villages": [
+{
+"nom": "Falera",
+"texte": "Village de la terrasse ensoleillée des Grisons, où se trouve le Parc la Mutta, ensemble de menhirs qui mêle astronomie, mathématiques et culte de l'âge du bronze.",
+"pour": "Curieux d'histoire et d'astronomie, marcheurs tranquilles.",
+"activites": "Planetenweg, promenade Falera – Laax (environ 1 h), remontée de Curnius.",
+"lacs": "Le Laaxersee, à Laax, propose baignade et pêche l'été.",
+"cadre": "Plus de 30 menhirs, pierres de sacrifice et pierres à signes, jusqu'à 3 m de haut, forment rangées et triangles.",
+"acces": "Village sans voitures, parking de 200 places à l'entrée ; Postbus depuis Coire."
+}
+],
+"balades": {
+"resume": "Des sentiers faciles autour du village et une grande montée d'altitude vers le Crap Sogn Gion.",
+"paysage": "Menhirs, prairies et haute montagne de la région Flims Laax Falera.",
+"liste": [
+{
+"nom": "Falera – Laax – Falera",
+"texte": "Tronçon du chemin des planètes, depuis le Parc la Mutta, avec retour en boucle vers Falera."
+},
+{
+"nom": "Falera – Crap Sogn Gion – Crap Masegn",
+"texte": "Itinéraire exigeant en endurance. Le restaurant de montagne Tegia Miez permet une pause avant la dernière montée."
+}
+]
+}
+}
+}
