@@ -1,0 +1,34 @@
+{
+"Turini-Camp d'Argent": {
+"titre": "Turini-Camp d'Argent en été : forêts et vue sur la Méditerranée",
+"intro": "À environ une heure de Nice, Turini-Camp d'Argent est l'une des rares stations de montagne avec vue sur la Méditerranée, au cœur de forêts et de crêtes aux portes du Mercantour.",
+"villages": [
+{
+"nom": "Camp d'Argent",
+"alt": 1740,
+"texte": "Petite station familiale de l'Authion, desservie par la route du col de Turini (col à 1607 m).",
+"activites": "Circuit de Turini-Camp d'Argent (4 km, 2h30, facile, 180 m de dénivelé), boucle de l'Authion, fortifications du massif de l'Authion, tour de la Calmette.",
+"vue": "Panorama sur la partie orientale du Mercantour et sur les derniers contreforts des Alpes qui plongent vers la Méditerranée ; vue mer depuis le col.",
+"cadre": "Forêts et crêtes du Mercantour ; circuits forestiers agréables en été car en grande partie à l'ombre."
+}
+],
+"balades": {
+"resume": "Boucles forestières faciles et crêtes panoramiques entre Mercantour et Méditerranée.",
+"paysage": "Forêts, crêtes et fortifications historiques de l'Authion.",
+"liste": [
+{
+"nom": "Tour de la Calmette",
+"texte": "Balade facile au départ du col de Turini, en grande partie en forêt, avec un panorama impressionnant depuis la cime de la Calmette."
+},
+{
+"nom": "Fortifications du massif de l'Authion",
+"texte": "Jolie randonnée forestière sans difficulté, avec de beaux points de vue sur les sommets environnants."
+},
+{
+"nom": "Circuit de Turini-Camp d'Argent",
+"texte": "Boucle de 4 km au départ du parking d'arrivée de Camp d'Argent."
+}
+]
+}
+}
+}

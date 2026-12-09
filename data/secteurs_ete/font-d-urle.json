@@ -1,0 +1,29 @@
+{
+"Font d'Urle": {
+"titre": "Font d'Urle en été : alpage, falaises et panoramas sur le Vercors",
+"intro": "Plateau d'alpage classé Espace Naturel Sensible, Font d'Urle offre falaises, pelouses et belvédères à 360° sur les Hauts-Plateaux du Vercors et le Diois.",
+"villages": [
+{
+"nom": "Font d'Urle",
+"texte": "Plateau propriété du département de la Drôme depuis 1954, géré en Espace Naturel Sensible, au départ de Bouvante ; restaurant Le Cairn à la station.",
+"activites": "Belvédère de la Porte d'Urle (1,2 km, 30 min, facile), Puy de la Gagère, crêtes de la Gagère (12,96 km, 5 h, boucle), curiosités géologiques du plateau.",
+"vue": "Panorama à 360° au belvédère de la Porte d'Urle et au Puy de la Gagère : Hauts-Plateaux du Vercors, Grand Veymont, Diois, jusqu'à l'Ardèche et la vallée du Rhône.",
+"cadre": "Falaises, vastes alpages, marmottes, chamois, crocus, jonquilles et orchidées selon la saison ; pas d'espace ombragé sur le plateau."
+}
+],
+"balades": {
+"resume": "Un paysage singulier de roches sculptées par l'érosion et des belvédères faciles d'accès.",
+"paysage": "Alpage ouvert, falaises et formes karstiques.",
+"liste": [
+{
+"nom": "Belvédère de la Porte d'Urle",
+"texte": "Balade familiale de 30 minutes avec un panorama complet sur le sud du Vercors et le Diois."
+},
+{
+"nom": "Font d'Urle et les crêtes de la Gagère",
+"texte": "Boucle depuis Bouvante pour découvrir l'un des paysages les plus singuliers du Vercors ; possibilité de monter au Puy de la Gagère (10 min A/R)."
+}
+]
+}
+}
+}

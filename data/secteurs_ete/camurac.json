@@ -1,0 +1,33 @@
+{
+"Camurac": {
+"titre": "Camurac en été : crêtes pastorales face aux Pyrénées audoises",
+"intro": "Camurac offre des paysages pastoraux et des crêtes panoramiques au cœur des Pyrénées audoises, avec des vues sur la chaîne.",
+"villages": [
+{
+"nom": "Camurac",
+"texte": "Station pastorale des Pyrénées audoises.",
+"activites": "Balade vers le col du Teil, Pic de l'Estagnol, Roc de Quercourt, Coste Rouge, balcon Semeno, VTT sur les estives.",
+"vue": "Vue sur la chaîne des Pyrénées audoises depuis la Coste Rouge et les estives ; vue à 360° sur le plateau de Sault et les sommets pyrénéens depuis le Roc de Quercourt (1820 m).",
+"cadre": "Estives, crêtes et sentiers forestiers vers la forêt domaniale."
+}
+],
+"balades": {
+"resume": "Crêtes et estives aux vues dégagées sur les Pyrénées.",
+"paysage": "Estives et crêtes panoramiques des Pyrénées audoises.",
+"liste": [
+{
+"nom": "Col du Teil",
+"texte": "Balade facile pour une vue panoramique sur Camurac et les sommets pyrénéens."
+},
+{
+"nom": "Les crêtes de Camurac",
+"texte": "Sentier de crête jusqu'au Roc de Quercourt, avec une vue à 360° sur le plateau de Sault et les Pyrénées."
+},
+{
+"nom": "Coste Rouge",
+"texte": "Balade panoramique avec de beaux panoramas sur le Pyrénées depuis la Coste Rouge."
+}
+]
+}
+}
+}

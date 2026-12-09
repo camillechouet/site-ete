@@ -1,0 +1,34 @@
+{
+"Gresse-en-Vercors": {
+"titre": "Gresse-en-Vercors en été : au pied du Grand Veymont et du Mont Aiguille",
+"intro": "Au pied des falaises de l'Est du Vercors, Gresse-en-Vercors est le point de départ du Grand Veymont, plus haut sommet du massif, et de beaux balcons sur le Trièves.",
+"villages": [
+{
+"nom": "Gresse-en-Vercors",
+"alt": 1215,
+"texte": "Village du Trièves, au cœur du Parc naturel régional du Vercors.",
+"activites": "Grand Veymont par le Pas de la Ville ou le Pas du Fouillet, circuit du Pas du Serpaton et du Rocher du Cléton, boucle du Grand Brisou, VTT.",
+"vue": "Panorama sur le versant Est du Vercors, du Grand Veymont à la Moucherolle, le Mont Aiguille, le Trièves, l'Obiou et le Grand Ferrand.",
+"cadre": "Falaises de l'Est du Vercors et alpages."
+}
+],
+"balades": {
+"resume": "Du balcon familial au roi du Vercors, avec le Mont Aiguille en vedette.",
+"paysage": "Falaises, alpages et hauts plateaux du Vercors face au Trièves.",
+"liste": [
+{
+"nom": "Grand Veymont (2341 m)",
+"texte": "Point culminant du Vercors, avec un panorama à 360° ; 6 h environ pour 12,2 km, très difficile."
+},
+{
+"nom": "Circuit Pas du Serpaton - Rocher du Cléton",
+"texte": "Petite randonnée depuis le village, avec de beaux points de vue sur les falaises de l'Est du Vercors."
+},
+{
+"nom": "Boucle du Grand Brisou",
+"texte": "Petite boucle de 9 km avec une vue superbe sur le Mont Aiguille et les Petit et Grand Veymont."
+}
+]
+}
+}
+}

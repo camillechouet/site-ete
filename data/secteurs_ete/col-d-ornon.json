@@ -1,0 +1,35 @@
+{
+"Col d'Ornon": {
+"titre": "Col d'Ornon en été : nature protégée, lacs du Taillefer",
+"intro": "Dans la vallée de la Lignarre, le Col d'Ornon propose des vacances à taille humaine dans une nature protégée, au pied du massif du Taillefer.",
+"villages": [
+{
+"nom": "Station du Col d'Ornon",
+"alt": 1371,
+"texte": "Petite station familiale entre l'Oisans et le Valbonnais.",
+"activites": "Randonnée de la Palud au col d'Ornon (4h30, 600 m), lac du Vallon, lac Fourchu, balade vers Villard-Reymond par le col de Corbière.",
+"lacs": "Lac Fourchu (plateau des lacs du Taillefer, accessible depuis la Grenonière ou les chalets du Poursollet), lac du Vallon.",
+"vue": "Beau panorama sur la vallée de la Lignarre depuis les plaines ouvertes de la Palud ; Pointe de Malhaubert (3049 m) avec un panorama à 360° sur les massifs alpins.",
+"cadre": "Vallée de la Lignarre, nature préservée ; bouquetins, chamois et vautours fauves fréquentent les crêtes voisines."
+}
+],
+"balades": {
+"resume": "Lacs d'altitude et panoramas au pied du Taillefer.",
+"paysage": "Sous-bois, plaines ouvertes, plateau des lacs du Taillefer.",
+"liste": [
+{
+"nom": "Lac Fourchu",
+"texte": "Belle randonnée vers le plateau du Taillefer et son magnifique lac, une des incontournables du massif."
+},
+{
+"nom": "De la Palud au col d'Ornon",
+"texte": "Joli parcours en sous-bois traversant plusieurs hameaux de la vallée de la Lignarre."
+},
+{
+"nom": "Col d'Ornon - Villard-Reymond",
+"texte": "Balade par le col de Corbière et la Tête de Louis XVI, retour par le même chemin."
+}
+]
+}
+}
+}

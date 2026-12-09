@@ -1,0 +1,34 @@
+{
+"La Féclaz": {
+"titre": "La Féclaz en été : balcons sur le lac du Bourget et Mont Revard",
+"intro": "Station du massif des Bauges, La Féclaz relie à pied le Revard et ses belvédères, au-dessus du plus grand lac naturel de France.",
+"villages": [
+{
+"nom": "La Féclaz",
+"texte": "Station des Bauges, point de départ des Balcons du lac du Bourget.",
+"activites": "Balcons du lac du Bourget (13,5 km, environ 4h, +432 m, de mai à octobre), aller-retour La Féclaz-Le Revard (11 km, familial), accrobranche, VTT.",
+"lacs": "Lac du Bourget, le plus grand lac naturel de France, vu depuis les balcons.",
+"vue": "Au Revard : table d'orientation, passerelle panoramique et ponton de verre ; panorama sur la chaîne des Alpes, le Mont Blanc et le lac du Bourget.",
+"cadre": "Vie des alpages ; parcours ombragé et rafraîchissant en été."
+}
+],
+"balades": {
+"resume": "Un itinéraire sur les hauteurs entre lac et montagnes.",
+"paysage": "Alpages, forêts et belvédères au-dessus du lac du Bourget.",
+"liste": [
+{
+"nom": "Les Balcons du lac du Bourget",
+"texte": "Randonnée sur les hauteurs du lac avec des vues magnifiques, en boucle La Féclaz - Le Revard."
+},
+{
+"nom": "La Féclaz - Le Revard",
+"texte": "Randonnée familiale de 11 km entre deux stations du massif des Bauges."
+},
+{
+"nom": "Circuit par l'Orionde",
+"texte": "Panoramas à l'est et à l'ouest ; parcours ombragé en été."
+}
+]
+}
+}
+}

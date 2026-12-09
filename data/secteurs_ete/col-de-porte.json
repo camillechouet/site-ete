@@ -1,0 +1,30 @@
+{
+"Col de Porte": {
+"titre": "Col de Porte en été : au pied de Chamechaude, toit de la Chartreuse",
+"intro": "Départ classique vers Chamechaude, point culminant de la Chartreuse, le col de Porte fait face aux sommets de la Pinéa et du Charmant Som.",
+"villages": [
+{
+"nom": "Col de Porte",
+"alt": 1326,
+"texte": "Col de la commune de Sarcenas, accessible depuis Saint-Pierre-de-Chartreuse ou Le Sappey-en-Chartreuse par la D512, avec sa petite station de la Prairie.",
+"activites": "Ascension de Chamechaude (environ 3h45 aller-retour), randonnées vers le Charmant Som et la Pinéa.",
+"vue": "Face au col, les sommets de la Pinéa (1771 m) et du Charmant Som ; depuis Chamechaude (2082 m), panorama exceptionnel sur la Chartreuse, le Mont Blanc, le Mont Aiguille et le Vercors.",
+"cadre": "Montagne de Chartreuse ; bus N62 depuis Grenoble les week-ends, jours fériés et vacances."
+}
+],
+"balades": {
+"resume": "Le sommet de la Chartreuse à portée d'une journée.",
+"paysage": "Pelouses d'altitude, falaises calcaires et panoramas sur les Alpes.",
+"liste": [
+{
+"nom": "Chamechaude (2082 m)",
+"texte": "Point culminant du massif de la Chartreuse, très accessible depuis Grenoble, avec un panorama exceptionnel."
+},
+{
+"nom": "Chamechaude en boucle par l'Arche et la Rampe de l'Écureuil",
+"texte": "Variante en boucle, avec une splendide vue à 360° au sommet par beau temps."
+}
+]
+}
+}
+}
