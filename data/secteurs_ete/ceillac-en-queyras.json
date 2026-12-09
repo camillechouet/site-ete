@@ -1,0 +1,37 @@
+{
+"Ceillac-en-Queyras": {
+"titre": "Ceillac en été",
+"intro": "Au cœur du parc naturel régional du Queyras, Ceillac est une destination authentique pour les randonneurs, célèbre pour ses lacs Miroir et Sainte-Anne.",
+"villages": [
+{
+"nom": "Ceillac",
+"alt": 1683,
+"texte": "Village typique blotti au creux de la vallée du Mélézet, à 15 km à l'est de Guillestre. L'altitude indiquée est celle du parking de la station.",
+"pour": "Randonneurs et familles",
+"activites": "Les lacs Miroir et Sainte-Anne : la boucle reine de Ceillac, au départ du pied du Mélézet ; Tête de Jacquette, l'un des plus beaux belvédères du Queyras sur un sentier très accessible ; traversée des Alpes par le GR 5.",
+"lacs": "Lac Miroir (2 216 m), seule destination accessible uniquement à pied, après au moins deux heures de montée ; lac Sainte-Anne, lac glaciaire gardé par la Font Sancte, sous le mur de son cirque glaciaire.",
+"vue": "Depuis la chapelle Sainte-Anne, panorama à couper le souffle sur le lac et son cirque glaciaire.",
+"cadre": "Petite chapelle Sainte-Anne érigée à la fin du XVIIe siècle au bord du lac, avec un abri et de l'eau de source sur le sentier du lac Miroir.",
+"acces": "Parking des remontées mécaniques au pied du Mélézet ; parking de Chaurionde au bout de la vallée du Mélézet."
+}
+],
+"balades": {
+"resume": "Deux lacs, deux ambiances, sous les mélèzes du Queyras.",
+"paysage": "Mélèzes, lacs glaciaires et prairies alpines dominées par un cirque.",
+"liste": [
+{
+"nom": "Lacs Miroir et Sainte-Anne",
+"texte": "Boucle d'environ 900 m de dénivelé, 5 h 30, difficulté moyenne : deux lacs radicalement différents."
+},
+{
+"nom": "Lac Sainte-Anne depuis Chaurionde",
+"texte": "5,1 km aller-retour, 2 h 50, +490 m, randonnée modérée par la forêt de mélèzes du Fond de Chaurionde."
+},
+{
+"nom": "Tête de Jacquette",
+"texte": "Sentier très accessible menant à l'un des plus beaux belvédères du Queyras."
+}
+]
+}
+}
+}

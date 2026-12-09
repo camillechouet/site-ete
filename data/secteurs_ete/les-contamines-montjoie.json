@@ -1,44 +1,43 @@
 {
-"Les Contamines-Montjoie": {
-"titre": "Les Contamines-Montjoie en été",
-"intro": "Au cœur de la réserve naturelle des Contamines-Montjoie, le village ouvre sur Notre-Dame de la Gorge, la voie romaine et le Tour du Mont-Blanc.",
-"villages": [
-{
-"nom": "Les Contamines-Montjoie",
-"texte": "Village de la vallée du Bonnant, d'où une jolie balade mène à Notre-Dame de la Gorge.",
-"pour": "Randonneurs et familles",
-"activites": "Promenades « pour tous » ; Tour du Mont-Blanc ; lacs Jovet ; ascension du Mont Joly.",
-"lacs": "Lac d'Armancette, petit lac de montagne dans la combe sous les Dômes de Miage ; lacs Jovet ; lac de Roselette.",
-"vue": "Depuis le Mont Joly, magnifiques panoramas sur le massif du Mont Blanc, le Beaufortain et les vallées de Megève et des Contamines.",
-"acces": "Navette jusqu'à Notre-Dame de la Gorge ; on peut aussi y aller à pied depuis le centre du village."
-},
-{
-"nom": "Notre-Dame de la Gorge",
-"alt": 1203,
-"texte": "Site touristique emblématique avec sa chapelle, sur le Tour du Mont-Blanc, et départ de nombreux sentiers.",
-"pour": "Randonneurs et amateurs de patrimoine",
-"activites": "Montée par la voie romaine (environ 30 minutes) jusqu'au pont romain ; refuge de Tré la Tête (1 970 m), à 2 h 30 des Contamines, au pied des Dômes de Miage.",
-"vue": "Depuis le pont romain, belvédère sur la gorge du torrent et ses « tines » creusées par les tourbillons.",
-"cadre": "La voie ancienne dite romaine mène au col du Bonhomme puis à l'Italie."
-}
-],
-"balades": {
-"resume": "Voie romaine, cascades et lacs sous les Dômes de Miage.",
-"paysage": "Réserve naturelle, forêts, alpages et vue sur le Mont Blanc.",
-"liste": [
-{
-"nom": "Cascade de la Combe Noire",
-"texte": "Superbe cascade au cœur de la forêt de la Laya, dans la réserve naturelle ; itinéraire assez facile, idéal en famille."
-},
-{
-"nom": "Refuge de Tré la Tête",
-"texte": "Boucle depuis Notre-Dame de la Gorge, avec forêts, prairies et vue sur le glacier de Tré la Tête."
-},
-{
-"nom": "Colombaz et retour par les Tappes",
-"texte": "Randonnée facile sous le Mont Joly et le col du Joly, belle vue sur le Mont Blanc et les Dômes de Miage."
-}
-]
-}
-}
+ "Les Contamines-Montjoie": {
+  "titre": "Les Contamines-Montjoie en été",
+  "intro": "Au cœur de la réserve naturelle des Contamines-Montjoie, le village ouvre sur Notre-Dame de la Gorge, la voie romaine et le Tour du Mont-Blanc.",
+  "villages": [
+   {
+    "nom": "Les Contamines-Montjoie",
+    "texte": "Village de la vallée du Bonnant, d'où une jolie balade mène à Notre-Dame de la Gorge.",
+    "pour": "Randonneurs et familles",
+    "activites": "Promenades « pour tous » ; Tour du Mont-Blanc ; lacs Jovet ; ascension du Mont Joly.",
+    "lacs": "Lac d'Armancette, petit lac de montagne dans la combe sous les Dômes de Miage ; lacs Jovet ; lac de Roselette.",
+    "vue": "Depuis le Mont Joly, magnifiques panoramas sur le massif du Mont Blanc, le Beaufortain et les vallées de Megève et des Contamines.",
+    "acces": "Navette jusqu'à Notre-Dame de la Gorge ; on peut aussi y aller à pied depuis le centre du village."
+   },
+   {
+    "nom": "Notre-Dame de la Gorge",
+    "texte": "Site touristique emblématique avec sa chapelle, sur le Tour du Mont-Blanc, et départ de nombreux sentiers.",
+    "pour": "Randonneurs et amateurs de patrimoine",
+    "activites": "Montée par la voie romaine (environ 30 minutes) jusqu'au pont romain ; refuge de Tré la Tête (1 970 m), à 2 h 30 des Contamines, au pied des Dômes de Miage.",
+    "vue": "Depuis le pont romain, belvédère sur la gorge du torrent et ses « tines » creusées par les tourbillons.",
+    "cadre": "La voie ancienne dite romaine mène au col du Bonhomme puis à l'Italie."
+   }
+  ],
+  "balades": {
+   "resume": "Voie romaine, cascades et lacs sous les Dômes de Miage.",
+   "paysage": "Réserve naturelle, forêts, alpages et vue sur le Mont Blanc.",
+   "liste": [
+    {
+     "nom": "Cascade de la Combe Noire",
+     "texte": "Superbe cascade au cœur de la forêt de la Laya, dans la réserve naturelle ; itinéraire assez facile, idéal en famille."
+    },
+    {
+     "nom": "Refuge de Tré la Tête",
+     "texte": "Boucle depuis Notre-Dame de la Gorge, avec forêts, prairies et vue sur le glacier de Tré la Tête."
+    },
+    {
+     "nom": "Colombaz et retour par les Tappes",
+     "texte": "Randonnée facile sous le Mont Joly et le col du Joly, belle vue sur le Mont Blanc et les Dômes de Miage."
+    }
+   ]
+  }
+ }
 }

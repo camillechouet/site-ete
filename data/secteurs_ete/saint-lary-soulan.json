@@ -1,0 +1,41 @@
+{
+"Saint-Lary-Soulan": {
+"titre": "Saint-Lary-Soulan en été",
+"intro": "Saint-Lary-Soulan est la porte de la vallée d'Aure et de la réserve naturelle nationale du Néouvielle, avec ses lacs d'altitude faciles d'accès.",
+"villages": [
+{
+"nom": "Saint-Lary-Soulan",
+"texte": "Station-village de la vallée d'Aure, point de départ de nombreuses randonnées vers le Néouvielle et le Rioumajou.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées vers le lac de l'Oule, les lacs d'Orédon, d'Aubert et d'Aumar ; granges du Moudang ; vallée du Rioumajou jusqu'à l'hospice pastoral ; télésiège et téléphérique d'été vers le Pla d'Adet.",
+"lacs": "Lac de l'Oule, à 1 819 m dans le parc national des Pyrénées : forêts de pins sylvestres, pins à crochets, sommets qui se reflètent dans l'eau ; chalet du lac pour la pause déjeuner.",
+"vue": "Belle vue sur le Néouvielle depuis le lac de l'Oule.",
+"acces": "Depuis Saint-Lary, un télésiège permet de rejoindre les berges du lac de l'Oule ; sinon départ de la cabane de l'Artigusse (1 600 m), sur la route des lacs du Néouvielle (D929)."
+},
+{
+"nom": "Vielle-Aure",
+"texte": "Village de la vallée d'Aure, départ de randonnées à fort dénivelé au bord de la rivière.",
+"pour": "Randonneurs",
+"activites": "Randonnée vers les granges du Moudang, témoignage de l'activité pastorale passée de la région, accessible à tous les niveaux."
+}
+],
+"balades": {
+"resume": "Lacs du Néouvielle et granges d'estive.",
+"paysage": "Lacs d'altitude, pins à crochets et sommets du Néouvielle.",
+"liste": [
+{
+"nom": "Lac de l'Oule",
+"texte": "Randonnée incontournable de la vallée d'Aure, dans le parc national des Pyrénées."
+},
+{
+"nom": "Lacs d'Orédon, d'Aubert et d'Aumar",
+"texte": "Au cœur de la réserve du Néouvielle, au départ du lac d'Orédon."
+},
+{
+"nom": "Granges du Moudang",
+"texte": "Sans difficulté excessive malgré le dénivelé, sur les traces de l'activité pastorale passée."
+}
+]
+}
+}
+}

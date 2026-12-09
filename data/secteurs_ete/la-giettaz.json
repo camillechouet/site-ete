@@ -1,0 +1,30 @@
+{
+"La Giettaz": {
+"titre": "La Giettaz en été",
+"intro": "La Giettaz s'ouvre sur le massif des Aravis : le sentier du col des Aravis et l'ascension du Croisse Baulet offrent des vues imprenables.",
+"villages": [
+{
+"nom": "La Giettaz",
+"texte": "Village des Aravis, point de départ de circuits dans le secteur du Torraz, du Petit Croisse Baulet et du Croisse Baulet.",
+"pour": "Randonneurs et marcheurs",
+"activites": "Circuit des pâturages du Blanchet au départ du village ; Croix de Fer depuis le col des Aravis ; lac de Tardevant.",
+"vue": "Le circuit des pâturages du Blanchet est un réel balcon : vue panoramique sur la chaîne des Aravis et le Mont Blanc ; depuis le col des Aravis, belle vue sur le Mont Blanc et les alpages.",
+"acces": "Stationnement au centre du village, près de la fontaine."
+}
+],
+"balades": {
+"resume": "Un balcon sur les Aravis et le Mont Blanc.",
+"paysage": "Alpages, crêtes calcaires et vue sur le Mont Blanc.",
+"liste": [
+{
+"nom": "Pâturages du Blanchet",
+"texte": "Au départ du village, un balcon complètement à découvert avec vue sur la chaîne des Aravis et le Mont Blanc."
+},
+{
+"nom": "Col des Aravis, Croix de Fer",
+"texte": "Boucle de 8 km pour 340 m de dénivelé, en famille ou en une journée, pour admirer le Mont Blanc."
+}
+]
+}
+}
+}

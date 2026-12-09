@@ -1,0 +1,40 @@
+{
+"Cambre d'Aze": {
+"titre": "Cambre d'Aze en été",
+"intro": "Le Cambre d'Aze, qui culmine à 2 750 m, est un massif au relief glaciaire caractéristique qui garde l'entrée de la Cerdagne et du Capcir ; deux villages en forment les portes d'entrée, Eyne et Saint-Pierre-dels-Forcats.",
+"villages": [
+{
+"nom": "Eyne",
+"alt": 1700,
+"texte": "Village de Cerdagne, porte d'entrée de la station et de la réserve naturelle nationale de la vallée d'Eyne.",
+"pour": "Randonneurs et botanistes",
+"activites": "Ascension du Cambre d'Aze depuis Eyne 2600 : +979 m, point haut à 2 748 m ; vallée d'Eyne et pic d'Eyne ; Maison de la vallée d'Eyne à visiter ; boucle dans les bois du Cambre d'Aze.",
+"vue": "Au sommet, panorama à 360° sur la Cerdagne ; sur les pentes nord, vue sur Eyne, Font-Romeu et le Carlit en arrière-plan.",
+"cadre": "Réserve naturelle de la vallée d'Eyne : accès réglementé, chiens interdits.",
+"acces": "Parking en haut de la station, à Eyne 2600."
+},
+{
+"nom": "Saint-Pierre-dels-Forcats",
+"alt": 1600,
+"texte": "Seconde porte d'entrée du Cambre d'Aze, au cœur du Parc naturel régional des Pyrénées catalanes.",
+"pour": "Randonneurs",
+"activites": "Sommet accessible par un itinéraire alternatif ; randonnée aux bains de Saint-Thomas ; excursion autour du massif entre les deux stations."
+}
+],
+"apropos": "La période conseillée pour le sommet s'étend de juin à octobre, la neige pouvant persister tardivement sur la crête.",
+"balades": {
+"resume": "Un cirque glaciaire majestueux et un panorama sur toute la Cerdagne.",
+"paysage": "Cirque glaciaire aux parois impressionnantes, vallée d'Eyne et crêtes de Cerdagne.",
+"liste": [
+{
+"nom": "Cambre d'Aze",
+"texte": "Ascension sportive jusqu'à l'un des plus beaux panoramas de la Cerdagne ; sentier non balisé mais bien marqué."
+},
+{
+"nom": "Espace Cambre d'Aze",
+"texte": "Agréable excursion autour du massif, entre Eyne et Saint-Pierre-dels-Forcats."
+}
+]
+}
+}
+}

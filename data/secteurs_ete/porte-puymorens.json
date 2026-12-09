@@ -1,0 +1,35 @@
+{
+"Porte-Puymorens": {
+"titre": "Porté-Puymorens en été",
+"intro": "Porté-Puymorens ouvre sur le massif du Carlit (2 921 m), sommet des Pyrénées-Orientales, ses étangs et la vallée du Carol en Cerdagne.",
+"villages": [
+{
+"nom": "Porté-Puymorens",
+"texte": "Village de la vallée du Carol, point de départ du Tour du Carlit et de la boucle de l'étang de Font Vive.",
+"pour": "Randonneurs et marcheurs",
+"activites": "Tour du Carlit (GR de pays) en trois étapes ; boucle de Font Vive de 5,3 km (environ 2 h) ; sentier des Encantades (PR 30, 7 km, 3 h) ; chemin des Ingénieurs en balcon, vers les étangs du Passet et de Font Vive et le barrage du Lanoux.",
+"lacs": "Étang de Font Vive, à 1 886 m, à l'ombre du pic Carlit, avec ses sources, cascades, pins et fleurs ; lac du Passet ; boucle de 2 h depuis les parkings du Passet et du Téléphérique, accès réglementé et payant en été.",
+"vue": "Depuis l'étang de Font Vive, vue sur la vallée du Carol-Cerdagne.",
+"acces": "Boucle possible depuis la gare SNCF de Porté-Puymorens."
+}
+],
+"balades": {
+"resume": "Le Carlit et ses étangs, entre forêts de pins et sentiers en balcon.",
+"paysage": "Pins à crochets, torrents, étangs et sommets du Carlit.",
+"liste": [
+{
+"nom": "Étang de Font Vive",
+"texte": "Boucle d'environ 2 h depuis les parkings du Passet et du Téléphérique."
+},
+{
+"nom": "Tour du Carlit",
+"texte": "Trois étapes : 11,7 km jusqu'au Mas Franco, 17,2 km vers les Bouillouses, 22,1 km pour revenir à Porté-Puymorens."
+},
+{
+"nom": "Chemin des Ingénieurs",
+"texte": "Magnifique sentier en balcon, parfois taillé dans la paroi, vers le barrage du Lanoux."
+}
+]
+}
+}
+}

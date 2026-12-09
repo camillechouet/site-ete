@@ -1,0 +1,37 @@
+{
+"Auron": {
+"titre": "Auron en été",
+"intro": "Auron est la station de Saint-Étienne-de-Tinée, au cœur de la haute Tinée, aux portes du parc national du Mercantour.",
+"villages": [
+{
+"nom": "Auron",
+"texte": "Station de la commune de Saint-Étienne-de-Tinée, point de départ du circuit des Balcons d'Auron, ouvert du 15 avril au 15 octobre.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée accompagnée aux lacs de Vens au départ du parking de la Pinatelle ; parcours en hauteur, roller, balades à poney, trampoline.",
+"vue": "Les Balcons d'Auron, accessibles par la Cime de Bercha sans remontées mécaniques, ou par le télésiège de Lieuson."
+},
+{
+"nom": "Saint-Étienne-de-Tinée",
+"alt": 1140,
+"texte": "Village d'altitude de la haute Tinée, point de départ de sentiers pour explorer le parc national du Mercantour et franchir le col de la Bonette (2 715 m).",
+"pour": "Randonneurs",
+"activites": "Mont Ténibre (3 031 m) depuis Saint-Étienne-de-Tinée ; jardin d'enfants du clocher."
+}
+],
+"apropos": "Le Mercantour est classé parc national depuis 1979.",
+"balades": {
+"resume": "Balcons d'Auron, lacs de Vens et portes du Mercantour.",
+"paysage": "Vallées encaissées, sommets majestueux et lacs de montagne du massif du Mercantour.",
+"liste": [
+{
+"nom": "Les Balcons d'Auron",
+"texte": "Circuit au départ de la Cime de Bercha, praticable du 15 avril au 15 octobre."
+},
+{
+"nom": "Lacs de Vens",
+"texte": "Randonnée sur les hauteurs de Saint-Étienne-de-Tinée, proposée en sortie accompagnée au départ du parking de la Pinatelle."
+}
+]
+}
+}
+}

@@ -1,0 +1,52 @@
+{
+"Ax-3-Domaines": {
+"titre": "Ax 3 Domaines en été",
+"intro": "À deux pas de l'Andorre et du Pas de la Case, Ax-les-Thermes est la porte d'entrée de randonnées incontournables en Ariège, entre haute montagne et petite ville thermale.",
+"villages": [
+{
+"nom": "Ax-les-Thermes",
+"texte": "Petite ville thermale, refuge pour les curistes comme pour les sportifs, couples et familles.",
+"pour": "Curistes, familles et sportifs",
+"activites": "VTT de descente, pratique reine de l'été à Ax 3 Domaines ; randonnée, canyoning, rafting, escalade ; randonnées depuis la gare TER d'Ax.",
+"vue": "Panorama au col de Joux (1 702 m) sur les monts ariégeois ; point de vue à 360° depuis le Roc de l'Orri d'Ignaux ; vue à 360° depuis le pic de Canals.",
+"acces": "Itinéraires de randonnée accessibles directement depuis la gare TER d'Ax-les-Thermes."
+},
+{
+"nom": "Bonascre – Le Saquet",
+"texte": "Les hauteurs d'Ax 3 Domaines, point de départ de randonnées entre pistes, sentiers et passages boisés.",
+"pour": "Randonneurs et vététistes",
+"activites": "Descente de Bonascre vers Ax-les-Thermes avec de nombreux points de vue sur la vallée ; plateau du Saquet et refuge de Rulhe.",
+"vue": "Points de vue sur la vallée d'Ax pendant la descente."
+},
+{
+"nom": "Orlu",
+"texte": "Village de la vallée d'Orlu, proche d'Ax-les-Thermes.",
+"pour": "Familles et amateurs de nature",
+"activites": "Akrobranch d'Orlu, le plus grand parcours d'accrobranche ariégeois : 14 parcours et 215 ateliers ; randonnée de l'étang et du refuge d'En Beys, dans la vallée d'Orlu ; dent d'Orlu."
+},
+{
+"nom": "Orgeix",
+"texte": "Charmant village avec son château au bord du lac de Campauleil, accessible à pied depuis Ax-les-Thermes.",
+"pour": "Balades tranquilles"
+}
+],
+"balades": {
+"resume": "Étangs, refuges et crêtes de l'Ariège.",
+"paysage": "Étangs de Bésines, Rabassoles et d'En Beys, crêtes et vallées d'Orlu.",
+"liste": [
+{
+"nom": "Étang des Bésines et son refuge",
+"texte": "L'une des randonnées préférées des voyageurs près d'Ax-les-Thermes."
+},
+{
+"nom": "Pic de Tarbésou et étangs de Rabassoles",
+"texte": "Randonnée avec vue sur les étangs de Rabassoles."
+},
+{
+"nom": "Dent d'Orlu",
+"texte": "L'une des randonnées préférées des voyageurs près d'Ax-les-Thermes."
+}
+]
+}
+}
+}
