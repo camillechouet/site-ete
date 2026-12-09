@@ -1,0 +1,37 @@
+{
+"Flaine": {
+"titre": "Flaine en été",
+"intro": "Perchée à 1 600 m d'altitude, Flaine offre en été un décor minéral unique, avec les sommets du Grand Massif, un patrimoine géologique exceptionnel et de vastes plateaux ouverts.",
+"villages": [
+{
+"nom": "Flaine",
+"alt": 1600,
+"texte": "Station du Grand Massif face au Mont Blanc, point de départ du téléphérique des Grandes Platières et des sentiers vers le Désert de Platé.",
+"pour": "Familles et randonneurs",
+"activites": "Parcours géologique du Désert de Platé : 200 m de dénivelé pour 1 h 30 de marche, accès par le téléphérique des Grandes Platières ; sentier « L'Odyssée des fossiles » ; circuit de Gers depuis les Grandes Platières.",
+"lacs": "Lac de Flaine : promenade sympathique sans grande difficulté, avec une petite boucle par le chemin des Grottes ; lac de Gers, à rejoindre depuis les Grandes Platières.",
+"vue": "Depuis le Désert de Platé, vue à 360° sur le Mont Blanc, les Aravis, Belledonne et le Jura.",
+"cadre": "Désert de Platé : site classé et protégé depuis 1998, plus grand lapiaz d'Europe, plateau calcaire de 1 980 hectares.",
+"acces": "Parking P1 gratuit en été, au bas de la station."
+}
+],
+"balades": {
+"resume": "Le Désert de Platé et ses vues lunaires sur le Mont Blanc.",
+"paysage": "Lapiaz calcaire aux allures lunaires, plateaux suspendus et vue sur le Mont Blanc.",
+"liste": [
+{
+"nom": "Parcours géologique du Désert de Platé",
+"texte": "200 m de dénivelé pour 1 h 30 de marche, accessible par le téléphérique des Grandes Platières."
+},
+{
+"nom": "Tour du lac de Flaine",
+"texte": "Promenade sans grande difficulté qui fait découvrir la vallée de Flaine, avec le chemin des Grottes."
+},
+{
+"nom": "Circuit de Gers",
+"texte": "Au départ du sommet du téléphérique des Grandes Platières, très belle vue sur le Mont Blanc, puis descente par la combe des Foges jusqu'au lac de Gers."
+}
+]
+}
+}
+}

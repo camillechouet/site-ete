@@ -1,0 +1,43 @@
+{
+"Samoëns": {
+"titre": "Samoëns en été",
+"intro": "Samoëns allie un cœur de village préservé, un jardin botanique alpin et la proximité du cirque du Fer-à-Cheval, avec plus de 400 km de sentiers balisés.",
+"villages": [
+{
+"nom": "Samoëns",
+"texte": "Village de caractère de la vallée du Giffre, dont le centre et son jardin conservatoire méritent qu'on s'y attarde.",
+"pour": "Familles, marcheurs et amateurs de patrimoine",
+"activites": "Rafting sur le Giffre ; plus de 400 km de sentiers balisés au départ du village ; télécabine vers Samoëns 1600 ; navettes d'été vers le cirque du Fer-à-Cheval et la cascade du Rouget en juillet-août.",
+"lacs": "Base de loisirs du lac aux Dames, à 10 minutes à pied du centre ou en petit train : un vaste espace autour de deux lacs, avec une vue imprenable sur le Criou.",
+"commerces": "Marché hebdomadaire et place du village.",
+"vue": "Panorama sur le lac aux Dames et le Criou.",
+"cadre": "Jardin botanique alpin de la Jaÿsinia, en accès gratuit ; le Gros Tilleul."
+},
+{
+"nom": "Sixt-Fer-à-Cheval",
+"texte": "Commune voisine, à 15 minutes en voiture, au bout de la vallée du Giffre, avec l'abbaye fondée en 1144.",
+"pour": "Amateurs de grands paysages",
+"activites": "Cirque du Fer-à-Cheval : l'un des plus grands cirques glaciaires d'Europe, falaises jusqu'à 700 m de haut et plus de 30 cascades, entrée gratuite ; départ du sentier vers le lac d'Anterne.",
+"cadre": "Cascade du Rouget, « Reine des Alpes » : 30 minutes à pied depuis le parking, entrée gratuite."
+}
+],
+"balades": {
+"resume": "Lac aux Dames, cascade du Rouget et cirque du Fer-à-Cheval.",
+"paysage": "Vallée du Giffre, cirque glaciaire, lacs et cascades.",
+"liste": [
+{
+"nom": "Lac aux Dames",
+"texte": "Une balade familiale, depuis le village, jusqu'à la base de loisirs autour de deux lacs."
+},
+{
+"nom": "Cascade du Rouget",
+"texte": "Courte promenade de l'ordre de 30 minutes, surnommée la « Reine des Alpes »."
+},
+{
+"nom": "Lac de Gers",
+"texte": "Montée depuis Samoëns vers un joli lac turquoise niché dans les alpages."
+}
+]
+}
+}
+}

@@ -1,0 +1,49 @@
+{
+"Vallouise": {
+"titre": "Vallouise en été",
+"intro": "Vallouise-Pelvoux ouvre sur le Parc national des Écrins : du village jusqu'au Pré de Madame Carle, la vallée mène au pied du Glacier Blanc et des grands sommets.",
+"villages": [
+{
+"nom": "Vallouise",
+"texte": "Le village de la vallée, point de départ de la route qui monte par Pelvoux et Ailefroide jusqu'au Pré de Madame Carle.",
+"pour": "Randonneurs et amateurs de haute montagne",
+"activites": "Randonnées dans le Parc national des Écrins ; rafting et canyoning sur les torrents de la vallée ; montée à vélo ou à pied jusqu'au Pré de Madame Carle.",
+"acces": "À 23 km de L'Argentière-la-Bessée par la D994E."
+},
+{
+"nom": "Ailefroide",
+"texte": "Hameau au-dessus de Pelvoux, au bout de la route de la vallée, base de nombreuses courses de montagne.",
+"pour": "Randonneurs et alpinistes",
+"vue": "Depuis la Tête de la Draye, belle vue panoramique sur la vallée de la Vallouise, le Pelvoux et le Glacier Blanc : un excellent belvédère sur le Pelvoux."
+},
+{
+"nom": "Pré de Madame Carle",
+"alt": 1874,
+"texte": "Splendide plateau, porte d'entrée du Parc national des Écrins, d'où partent de nombreuses randonnées. On y observe les marmottes, avec une vue magnifique sur le Glacier Blanc.",
+"pour": "Tous les randonneurs, des balades aux courses d'alpinisme",
+"activites": "Refuge Cézanne pour se rafraîchir ou se restaurer ; Maison du Parc national des Écrins ; départ de la voie normale de la Barre des Écrins (4 102 m) et d'autres sommets comme le Pelvoux (3 946 m) ; randonnée du refuge du Glacier Blanc et du refuge Tuckett.",
+"vue": "Vue magnifique sur le Glacier Blanc.",
+"cadre": "Ancienne plaine fertile en cœur de parc national, à l'endroit où se rejoignaient le glacier Noir et le glacier Blanc.",
+"acces": "Accès en voiture possible uniquement en été ; arrêt de car au Pré de Madame Carle."
+}
+],
+"balades": {
+"resume": "Glacier Blanc, marmottes et sommets de plus de 3 000 mètres.",
+"paysage": "Haute montagne des Écrins, glaciers et torrents.",
+"liste": [
+{
+"nom": "Refuge du Glacier Blanc",
+"texte": "Au départ du Pré de Madame Carle, un itinéraire de niveau assez difficile vers le pied du Glacier Blanc."
+},
+{
+"nom": "Refuge Tuckett",
+"texte": "Depuis le Pré de Madame Carle, boucle vers le refuge Tuckett (environ 2 435 m), en passant par les passerelles sur le torrent de la Momie."
+},
+{
+"nom": "Tête de la Draye",
+"texte": "Randonnée au-dessus d'Ailefroide avec vue panoramique sur la vallée, le Pelvoux et le Glacier Blanc."
+}
+]
+}
+}
+}

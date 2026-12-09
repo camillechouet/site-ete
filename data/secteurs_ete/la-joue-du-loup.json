@@ -1,0 +1,36 @@
+{
+"La Joue du Loup": {
+"titre": "La Joue du Loup en été",
+"intro": "La Joue du Loup est la station du Dévoluy proche d'Agnières-en-Dévoluy, entre alpages, sentiers balisés et panoramas sur un massif qui culmine à 2 789 m à l'Obiou.",
+"villages": [
+{
+"nom": "La Joue du Loup",
+"texte": "Station au cœur du massif du Dévoluy, avec une base de loisirs et une piscine l'été.",
+"pour": "Familles",
+"activites": "Sentier des cairns à l'arrivée du télémix des Fontettes, jusqu'à une table d'orientation ; sentiers ludiques ; « Festoure Horizon » pour profiter du panorama à 2 200 m au départ des télésièges des Fontettes ou du Jas ; O'dycéa, les bains du Dévoluy ; piscine avec baignade surveillée, toboggan et pataugeoire ; yoga en plein air.",
+"vue": "Vue exceptionnelle sur les montagnes environnantes depuis la table d'orientation du sentier des cairns.",
+"commerces": "Marchés hebdomadaires dans le massif tout l'été."
+},
+{
+"nom": "Agnières-en-Dévoluy",
+"texte": "Village du Dévoluy situé à proximité de la station de la Joue du Loup.",
+"pour": "Familles",
+"activites": "Sentier ludique « Altaïr et la forêt musicale », avec jeux, énigmes et musique, au départ devant l'église."
+}
+],
+"balades": {
+"resume": "Sentier des cairns, alpages et lac du Sautet à proximité.",
+"paysage": "Alpages, prairies, forêts de conifères, éboulis et falaises du Dévoluy.",
+"liste": [
+{
+"nom": "Sentier des cairns",
+"texte": "Au départ de l'arrivée du télémix des Fontettes, un parcours jusqu'à une table d'orientation avec vue exceptionnelle."
+},
+{
+"nom": "Altaïr et la forêt musicale",
+"texte": "Randonnée-jeu en famille dans la forêt d'Agnières-en-Dévoluy."
+}
+]
+}
+}
+}

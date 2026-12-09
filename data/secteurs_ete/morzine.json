@@ -1,0 +1,47 @@
+{
+"Morzine": {
+"titre": "Morzine en été",
+"intro": "Nichée dans le Chablais, Morzine permet de passer du lac de Montriond aux sommets en une journée, entre cascades, alpages et panoramas sur les Portes du Soleil.",
+"villages": [
+{
+"nom": "Morzine",
+"texte": "Station des Portes du Soleil, point de départ du télécabine du Pléney et de nombreux sentiers.",
+"pour": "Familles, marcheurs et sportifs",
+"activites": "Luge d'été sur les pistes du Pléney, à quelques pas du centre ; randonnées vers la Pointe de Nyon (2 019 m) ; vallée des Mines d'Or.",
+"vue": "Du télécabine du Pléney, panorama sur toute la vallée de Morzine-Portes du Soleil ; Pointe de Nyon, sommet emblématique facile d'accès avec vue sur Morzine et les sommets voisins.",
+"lacs": "Lac des Mines d'Or, dans une vallée restée sauvage et préservée ; chalets de Fréterolle à 20 minutes du lac."
+},
+{
+"nom": "Montriond",
+"texte": "Petit village en périphérie de Morzine, accessible par la remontée d'Ardent.",
+"pour": "Baignade et balades faciles",
+"lacs": "Lac de Montriond, à 1 072 m : 3e plus grand lac de Haute-Savoie, surnommé le « Lac Vert » pour ses eaux émeraude ; sentier boisé et ombragé, avec prolongement jusqu'à la cascade d'Ardent."
+},
+{
+"nom": "Avoriaz",
+"alt": 1800,
+"texte": "Station voisine, point de départ de balades vers les crêtes de Super-Morzine, la cascade des Brochaux et le village des Lindarets.",
+"pour": "Randonneurs",
+"vue": "Depuis les crêtes de Super-Morzine, panoramas sur Avoriaz et le lac de Montriond."
+}
+],
+"balades": {
+"resume": "Lac de Montriond, cascades et crêtes face aux Portes du Soleil.",
+"paysage": "Lacs, cascades, alpages fleuris et crêtes du Chablais.",
+"liste": [
+{
+"nom": "Tour du lac de Montriond",
+"texte": "Environ 3 km, très peu de dénivelé, idéal avec des enfants, avec un panorama magnifique sur le lac."
+},
+{
+"nom": "Cascade d'Ardent",
+"texte": "Au départ du lac de Montriond, cheminement sur les berges et en forêt jusqu'à la cascade."
+},
+{
+"nom": "Pointe de Nyon",
+"texte": "Sommet à 2 019 m, facilement accessible et panoramique sur la vallée de Morzine."
+}
+]
+}
+}
+}

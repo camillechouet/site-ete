@@ -1,0 +1,41 @@
+{
+"Les Carroz": {
+"titre": "Les Carroz en été",
+"intro": "Les Carroz propose plus de 200 km de sentiers de randonnée, des panoramas sur la vallée de l'Arve et l'air pur d'une montagne préservée.",
+"villages": [
+{
+"nom": "Les Carroz-d'Arâches",
+"texte": "Station village de vacances du Grand Massif, avec de nombreux itinéraires adaptés à tous les niveaux.",
+"pour": "Familles et marcheurs",
+"activites": "Plus de 200 km de sentiers ; Aquacime, centre aquatique et spa ; la Pierre à Laya en boucle de 5,4 km.",
+"lacs": "Lac de l'Airon, accessible par une balade bucolique : calme, pêche et produits d'une ferme locale.",
+"vue": "Depuis la tête des Saix (par la télécabine), vue sur le lac de l'Airon et la chaîne du Mont Blanc ; point de vue de la Pierre à Laya, face à la Pointe d'Areu.",
+"commerces": "La Chèvrerie de la Pierre à Laya, restaurant et dégustation."
+},
+{
+"nom": "Arâches",
+"texte": "Le vieux village d'Arâches, à environ 2 km de la station, se découvre par la boucle de la Pierre à Laya.",
+"pour": "Balades en famille",
+"activites": "Boucle à faible dénivelé adaptée aux enfants : vieux village, légende de la Pierre à Laya, parcours botanique."
+}
+],
+"balades": {
+"resume": "Pierre à Laya, lac de l'Airon et alpages d'Arâches.",
+"paysage": "Alpages, forêt d'épicéas, vallée de l'Arve et chaîne du Mont Blanc.",
+"liste": [
+{
+"nom": "La Pierre à Laya",
+"texte": "Boucle de 5,4 km, 2 h 30, +160 m, avec de belles vues sur la vallée de l'Arve ; la pierre est un bloc erratique laissé par le recul des glaciers."
+},
+{
+"nom": "Tête des Saix",
+"texte": "Aller-retour par la télécabine : très belle vue sur le lac de l'Airon et la chaîne du Mont Blanc, marmottes dans les éboulis."
+},
+{
+"nom": "Les Molliets",
+"texte": "Randonnée de niveau intermédiaire dans la plaine des Molliets, forêt d'épicéas et panorama sur la Pointe Percée."
+}
+]
+}
+}
+}
