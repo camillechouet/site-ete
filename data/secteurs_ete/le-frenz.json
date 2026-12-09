@@ -1,0 +1,32 @@
+{
+"Le Frenz": {
+"titre": "Le Frenz l'été : hameau en balcon sur la vallée de la Thur",
+"intro": "Le Frenz est un petit hameau de montagne perché au-dessus de la vallée de la Thur, au bord de la réserve naturelle du massif du Ventron. Idéal pour un séjour tranquille, il donne accès à des sentiers qui montent depuis le lac de Kruth-Wildenstein ou rejoignent la ferme-auberge du Felsach.",
+"villages": [
+{
+"nom": "Le hameau du Frenz",
+"texte": "Petite station familiale du Haut-Rhin, à cheval sur les communes de Kruth et de Fellering, en balcon au-dessus de la vallée de la Thur. Elle domine le col d'Oderen.",
+"pour": "Les familles qui cherchent un cadre isolé et paisible, loin des stations très fréquentées.",
+"activites": "Tour du Frenz à pied ou en VTT, randonnée vers la ferme-auberge du Felsach.",
+"commerces": "Un hôtel-restaurant et la ferme-auberge du Felsach permettent de se restaurer sur les sentiers.",
+"vue": "Situation isolée en montagne, avec des vues panoramiques et des points de vue sur la vallée de la Thur.",
+"cadre": "Hameau de montagne situé à environ 770 m d'altitude, en bordure de la réserve naturelle du massif du Ventron.",
+"acces": "On y accède depuis le col d'Oderen, après la chapelle Saint-Nicolas ; un grand parking se trouve avant la station."
+}
+],
+"balades": {
+"resume": "Des circuits en forêt et des boucles au départ du lac de Kruth-Wildenstein, avec des points de vue sur la vallée et la chapelle Saint-Nicolas.",
+"paysage": "Forêts, vallée de la Thur et pentes du massif du Ventron.",
+"liste": [
+{
+"nom": "Le tour du Frenz",
+"texte": "Circuit en boucle près du lac de Kruth : on suit les anneaux rouges vers une route forestière, puis un chemin en triangles bleus conduit à la ferme-auberge du Felsach."
+},
+{
+"nom": "Du lac de Kruth-Wildenstein au Frenz",
+"texte": "Itinéraire qui monte à travers la forêt jusqu'à la station, avec des vues sur la vallée de la Thur et un arrêt possible à la chapelle Saint-Nicolas à la descente."
+}
+]
+}
+}
+}

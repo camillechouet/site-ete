@@ -1,0 +1,38 @@
+{
+"Le Grand Valtin": {
+"titre": "Le Grand Valtin l'été : le plus petit coin de montagne, au cœur des Hautes-Vosges",
+"intro": "Annoncée comme la plus petite station de ski d'Europe, Le Grand Valtin occupe une vaste clairière entourée de forêt de sapins, dans la vallée de la Petite Meurthe, à environ dix kilomètres de Gérardmer. L'été, elle sert de point de calme pour rayonner vers le Hohneck, les lacs et les crêtes vosgiennes.",
+"villages": [
+{
+"nom": "La clairière du Grand Valtin",
+"texte": "Station familiale installée dans une vaste clairière au milieu de la forêt de sapins, avec une vingtaine de chalets à la location. Elle se trouve sur la commune de Ban-sur-Meurthe-Clefcy, près de la source de la Petite Meurthe, entre Gérardmer, Gerbépal, Plainfaing et le Lac Blanc.",
+"pour": "Les familles et les marcheurs qui aiment les lieux authentiques et préservés.",
+"activites": "Départ de randonnées vers les crêtes et les lacs des Hautes-Vosges.",
+"cadre": "Clairière entourée de sapins, ambiance calme et familiale, hors des grandes stations."
+},
+{
+"nom": "Le Valtin et les crêtes",
+"texte": "Voisin de la station, Le Valtin est le village le plus élevé du département des Vosges. Ses environs sont tournés vers la nature : randonnée, VTT et cyclisme en été, avec des balades accessibles comme le tour du lac des Corbeaux et la luge d'été.",
+"activites": "Randonnées vers le Hohneck, le Schiessrothried et les lacs voisins, VTT, cyclisme, luge d'été."
+}
+],
+"balades": {
+"resume": "Autour de la station, forêts, lacs et crêtes offrent des sorties pour tous les niveaux, du tour de lac familial aux boucles du Hohneck.",
+"paysage": "Forêts de sapins, tourbières, lacs glaciaires et crêtes ouvertes sur les sommets des Vosges.",
+"liste": [
+{
+"nom": "Le Hohneck",
+"texte": "Un sommet aux panoramas sur les crêtes alentour et le lac du Schiessrothried, dont la flore compte parmi les plus riches des Vosges."
+},
+{
+"nom": "Les lacs autour du Hohneck",
+"texte": "Circuit qui passe notamment par les lacs du Schiessrothried, de Fischboedlé et de l'Altenweiher."
+},
+{
+"nom": "Le tour du lac des Corbeaux",
+"texte": "Une balade familiale accessible, citée parmi les sorties faciles autour du Valtin."
+}
+]
+}
+}
+}

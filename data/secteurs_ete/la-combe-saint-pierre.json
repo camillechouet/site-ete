@@ -1,0 +1,34 @@
+{
+"La Combe Saint-Pierre": {
+"titre": "La Combe Saint-Pierre l'été : station de loisirs du Haut-Doubs et belvédères sur le Jura suisse",
+"intro": "La Combe Saint-Pierre est une station de loisirs de plein air du Haut-Doubs, à Charquemont, à quelques kilomètres de la Suisse. L'été, elle propose de nombreuses activités, et des sentiers voisins mènent à des belvédères avec vue sur le plateau et la haute chaîne du Jura suisse.",
+"villages": [
+{
+"nom": "La station de loisirs de la Combe Saint-Pierre",
+"texte": "Base de loisirs multi-activités à Charquemont, pour les familles, les groupes et les sportifs. Un parking est disponible au pied de la station.",
+"pour": "Familles, amis, couples ou sportifs, avec des activités pour tous les âges.",
+"activites": "Accrobranche, déval kart, roll herbe (trottinette tout-terrain), VTT, piste de descente, tyrolienne, course d'orientation, tir à l'arc, biathlon laser, parcours aventure, via ferrata et pumptrack.",
+"vue": "Depuis les belvédères voisins, on admire le plateau et la haute chaîne du Jura suisse.",
+"cadre": "Cadre de moyenne montagne du Haut-Doubs, entre prés, bois et falaises."
+}
+],
+"balades": {
+"resume": "Des randonnées paisibles et accessibles dans un paysage de prés-bois, avec de beaux points de vue sur la vallée du Doubs et le Jura suisse.",
+"paysage": "Prés-bois, falaises, belvédères sur la vallée du Doubs et vue lointaine sur le Jura suisse.",
+"liste": [
+{
+"nom": "Le Peu et le belvédère de la Crampoulotte",
+"texte": "Randonnée paisible au départ de la Combe Saint-Pierre : un sentier en forêt mène jusqu'à la falaise et au belvédère, avec une vue sur le plateau et la haute chaîne du Jura suisse."
+},
+{
+"nom": "Les belvédères de la vallée du Doubs",
+"texte": "Belvédère sur les Roches, belvédère de la Cendrée et belvédère de la Crampoulotte : par beau temps, on aperçoit tout au fond les montagnes du Jura suisse."
+},
+{
+"nom": "Parcours Tout Doubs",
+"texte": "Beau parcours entre bois et prairies, où l'on peut observer des rapaces."
+}
+]
+}
+}
+}

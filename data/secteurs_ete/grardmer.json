@@ -1,0 +1,41 @@
+{
+"Gérardmer": {
+"titre": "Gérardmer l'été : le plus grand lac naturel des Vosges, cascades et belvédères",
+"intro": "Gérardmer est installée au bord du plus grand lac naturel des Vosges. L'été, on y fait le tour du lac à pied, on grimpe aux belvédères et aux rochers panoramiques, et on rayonne vers la vallée des lacs et les cascades voisines.",
+"villages": [
+{
+"nom": "Gérardmer et son lac",
+"texte": "La ville s'étend le long du lac de Gérardmer, entouré de forêts et de collines. Esplanade, aire de jeux et sentier de promenade en bordure d'eau y sont accessibles directement depuis le centre.",
+"pour": "Les familles, les promeneurs et les amateurs d'activités nautiques et de randonnée.",
+"activites": "Tour du lac à pied (environ 5 à 6 km, 1 h 30 à 2 h), balades jusqu'aux belvédères, randonnées vers le Saut des Cuves et la Roche du Page.",
+"lacs": "Le lac de Gérardmer est le plus grand lac naturel des Vosges, propice à de nombreuses activités en été ; la vallée des lacs voisins comprend les lacs de Longemer et de Retournemer.",
+"commerces": "Le centre-ville et l'office de tourisme se trouvent à proximité immédiate du lac.",
+"vue": "La tour de Mérelle, tour en bois d'une quinzaine de mètres de haut accessible après une randonnée, offre une vue à 360° sur le lac, la ville et les montagnes alentour.",
+"cadre": "Ville de montagne au bord de l'eau, au cœur des Hautes-Vosges.",
+"acces": "Les rives du lac proposent une balade accessible depuis l'office de tourisme, praticable en poussette et en fauteuil roulant."
+}
+],
+"balades": {
+"resume": "Du tour du lac familial aux boucles de rochers panoramiques, Gérardmer propose des sorties pour tous les niveaux, avec cascades et vues sur la vallée.",
+"paysage": "Lac, forêts, gorges, cascades et rochers qui dominent la vallée.",
+"liste": [
+{
+"nom": "Le tour du lac de Gérardmer",
+"texte": "Un sentier aménagé fait le tour complet du lac, à faire de préférence à la fraîcheur du matin."
+},
+{
+"nom": "La Tête de Mérelle et sa tour",
+"texte": "Variante du tour du lac par la Tête de Mérelle, dont le belvédère au sommet de la tour offre un magnifique point de vue sur le lac et la ville."
+},
+{
+"nom": "Tour de Gérardmer depuis le Saut des Cuves",
+"texte": "Longue boucle sportive par la Roche des Bruyères, la Roche du Corbeau, la Roche du Chien et la Roche du Page, avec les gorges des Roitelets et la chapelle Sainte-Anne à Martimpré."
+},
+{
+"nom": "Le Saut des Cuves et la vallée des lacs",
+"texte": "Petite balade familiale vers le Saut des Cuves, dans la vallée des lacs entre Gérardmer et Xonrupt-Longemer."
+}
+]
+}
+}
+}

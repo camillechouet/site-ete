@@ -1,0 +1,43 @@
+{
+"Ventron": {
+"titre": "Ventron l'été : crêtes, belvédères et forêts de hêtres du massif du Grand Ventron",
+"intro": "Ventron donne accès aux crêtes du Drumont et du Grand Ventron, deux sommets aux vues dégagées sur les Hautes-Vosges et l'Alsace. Les sentiers traversent de belles forêts, dont des hêtres centenaires, jusqu'à des belvédères et à la table d'orientation du Drumont.",
+"villages": [
+{
+"nom": "La station de Ventron-Frère Joseph",
+"texte": "Point de départ de randonnées en forêt vers le secteur de Rochelotte et la Tête des Champs, avec de nombreux abris sur le circuit.",
+"pour": "Randonneurs de tous niveaux qui aiment les forêts et les crêtes.",
+"activites": "Randonnées à la journée, circuit de Ventron, ascensions du Drumont et du Grand Ventron.",
+"vue": "La Tête des Champs offre un magnifique point de vue ; au Grand Ventron, le belvédère de la chaume ouvre sur les crêtes (Markstein, Grand Ballon) et l'Alsace.",
+"cadre": "Massif forestier, hêtres centenaires et chaumes d'altitude."
+},
+{
+"nom": "Le col d'Oderen et le lac de Kruth-Wildenstein",
+"texte": "Entre Alsace et Lorraine, le col d'Oderen donne accès au Drumont et aux deux Ventrons. Côté Haut-Rhin, le lac de Kruth-Wildenstein, d'environ 62 hectares à 540 m d'altitude, est niché dans la réserve naturelle du Grand Ventron.",
+"lacs": "Lac de Kruth-Wildenstein, 62 hectares, au cœur de la réserve naturelle du Grand Ventron."
+}
+],
+"balades": {
+"resume": "Des boucles ombragées et des itinéraires de crête qui passent par des belvédères, avec des vues sur les sommets alentour.",
+"paysage": "Forêts de hêtres, chaumes d'altitude, crêtes ouvertes sur l'Alsace et les ballons.",
+"liste": [
+{
+"nom": "Le Drumont depuis le col d'Oderen",
+"texte": "Montée assez raide au début, compensée par les panoramas de la Tête de Fellering et la table d'orientation du Drumont."
+},
+{
+"nom": "Le Drumont, une vue à 360°",
+"texte": "Le sommet offre une vue panoramique, sans difficulté particulière depuis Rammersbach."
+},
+{
+"nom": "Les deux Ventrons",
+"texte": "Randonnée ombragée dans une forêt de hêtres centenaires, avec la chaume des Vintergés et le belvédère de la chaume du Grand Ventron."
+},
+{
+"nom": "Haut du Riant, Rochelotte, Tête des Champs",
+"texte": "Belle boucle à la journée, surtout en forêt, avec le magnifique point de vue de la Tête des Champs."
+}
+]
+}
+}
+}

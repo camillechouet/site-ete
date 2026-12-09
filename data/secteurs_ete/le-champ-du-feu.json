@@ -1,0 +1,44 @@
+{
+"Le Champ du Feu": {
+"titre": "Le Champ du Feu l'été : plus haut sommet du Bas-Rhin, chaumes et panoramas",
+"intro": "Le Champ du Feu, à 1 099 m, est le point culminant du Bas-Rhin. Son sommet est couronné par une tour belvédère érigée en 1898 par le Club Vosgien, symbole du site, et offre un panorama sur les montagnes environnantes et la plaine.",
+"villages": [
+{
+"nom": "Le sommet du Champ du Feu",
+"texte": "Sommet de chaumes et de forêts où se croisent de nombreux sentiers. Une table et des bancs, ainsi qu'un abri couvert avec tables, se trouvent à proximité de la tour.",
+"pour": "Les marcheurs de tous niveaux qui aiment les belvédères, dans un cadre calme.",
+"activites": "Tour du Champ du Feu, boucles par la Chaume des Veaux, randonnées vers les cascades de la Serva et de l'Andlau.",
+"vue": "Panorama sur les montagnes environnantes et la plaine ; la boucle de la Chaume des Veaux passe par la tour, les yourtes et des points de vue sur le Climont puis sur le Val de Villé.",
+"cadre": "Chaumes, forêts et tourbières entre Bas-Rhin et Vosges."
+},
+{
+"nom": "Le Ban-de-la-Roche",
+"texte": "Territoire où le pasteur Jean-Frédéric Oberlin a exercé son ministère pendant soixante ans. On y croise villages, fermes-auberges et les ruines du château de la Roche, à Bellefosse.",
+"commerces": "Ferme-auberge du Ban-de-la-Roche, auberge de la Charbonnière au col du même nom, restaurants à La Serva.",
+"vue": "Des points de vue sur le Donon, Belmont, les pâturages de la Perheux et la vallée de Schirmeck."
+}
+],
+"balades": {
+"resume": "Des boucles faciles à moyennes qui mêlent chaumes, forêts, cascades et belvédères.",
+"paysage": "Chaumes d'altitude, forêts, tourbières et vues sur la plaine d'Alsace.",
+"liste": [
+{
+"nom": "La boucle du Champ du Feu",
+"texte": "Randonnée accessible autour du sommet, avec de beaux points de vue sur la plaine d'Alsace."
+},
+{
+"nom": "La Chaume des Veaux par le tour du Champ du Feu",
+"texte": "Randonnée facile avec la tour, les yourtes et des vues sur le Climont puis sur le Val de Villé."
+},
+{
+"nom": "Cascades de l'Andlau et de la Serva",
+"texte": "Très jolie randonnée avec deux belles cascades, un passage au Champ du Feu et à la Chaume des Veaux, praticable en toutes saisons."
+},
+{
+"nom": "Champ du Feu et col de la Perheux depuis Fouday",
+"texte": "Parcours qui traverse le Ban-de-la-Roche, avec le château de la Roche et des vues sur le Donon et la vallée de Schirmeck."
+}
+]
+}
+}
+}

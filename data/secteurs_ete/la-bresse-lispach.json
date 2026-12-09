@@ -1,0 +1,36 @@
+{
+"La Bresse Lispach": {
+"titre": "Lispach l'été : lac glaciaire, tourbières et panorama sur Longemer",
+"intro": "Le lac de Lispach occupe un bassin glaciaire à 909 m d'altitude, au pied des pistes de La Bresse-Hohneck. Entouré de tourbières, il est le point de départ de boucles faciles vers des points de vue sur les vallées voisines.",
+"villages": [
+{
+"nom": "Le lac de Lispach",
+"texte": "Un lac d'origine glaciaire d'environ 12 hectares, bordé de tourbières et de forêt, dans la vallée de Chajoux à La Bresse. Ses tourbières, d'un grand intérêt écologique, sont inscrites depuis 1995 à l'inventaire des Espaces Naturels Sensibles du département des Vosges.",
+"pour": "Les familles et les promeneurs qui cherchent un site facile et ressourçant.",
+"activites": "Tour du lac et sentier pédagogique, boucles vers la Roche des Vieux Chevaux et l'abri des Champis.",
+"lacs": "Lac de Lispach, à 909 m, bassin glaciaire entouré de tourbières.",
+"vue": "La Roche des Vieux Chevaux ouvre un panorama sur le lac de Longemer ; au-dessus de l'abri des Champis, un beau point de vue donne sur la vallée de la Vologne et sur le massif de La Bresse et du Hohneck.",
+"cadre": "Ancienne vallée glaciaire, tourbières aménagées et forêts de La Bresse.",
+"acces": "Plusieurs parkings bordent le lac ; la gare de La Bresse-Le Lispach permet d'accéder à plusieurs randonnées."
+}
+],
+"balades": {
+"resume": "Des boucles faciles, souvent ombragées, pour découvrir le lac, ses tourbières et les points de vue sur les vallées voisines.",
+"paysage": "Lac glaciaire, tourbières, forêts et prairies fleuries sur la crête en été.",
+"liste": [
+{
+"nom": "Le tour du lac de Lispach et la Ténine",
+"texte": "Sentier pédagogique facile pour découvrir les tourbières du Lispach et de la Ténine."
+},
+{
+"nom": "La Roche des Vieux Chevaux",
+"texte": "Boucle qui monte au rocher, avec un panorama sur le lac de Longemer."
+},
+{
+"nom": "Circuit par l'abri des Champis",
+"texte": "Parcours en forêt, avec un départ le long du lac, jusqu'à un beau point de vue sur la vallée de la Vologne ; en été, une prairie fleurie sur la crête."
+}
+]
+}
+}
+}
