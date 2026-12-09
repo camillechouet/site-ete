@@ -16,7 +16,7 @@
 "alt": "jusqu'à environ 1 200 m",
 "texte": "Dix hameaux authentiques, autour de la mairie et de l'église baroque Saint-Maurice.",
 "pour": "Qui cherche le calme et l'authenticité",
-"activites": "Visite du télégraphe Chappe du Plan de l'Ours.",
+"activites": "Télégraphe Chappe du Plan de l'Ours à visiter.",
 "cadre": "Village de caractère, riche d'un passé rural."
 }
 ],
@@ -26,12 +26,12 @@
 "paysage": "Vallée de la Maurienne, versant adret très ensoleillé, hameaux et chapelles.",
 "liste": [
 {
-"nom": "Tour des hameaux",
-"texte": "Promenade de hameau en hameau, jusqu'au télégraphe Chappe du Plan de l'Ours."
+"nom": "Plan de l'Ours et télégraphe Chappe",
+"texte": "Visite du télégraphe Chappe du Plan de l'Ours, au-dessus du village."
 },
 {
-"nom": "Sentiers vers Valloire et le Thabor",
-"texte": "Randonnées d'altitude vers le lac de Curtales et le GR du mont Thabor, pour randonneurs confirmés."
+"nom": "Randonnée et vélo de route",
+"texte": "Orelle est un point de départ pour la randonnée et le vélo de route en Maurienne."
 }
 ]
 }
