@@ -1,0 +1,55 @@
+{
+ "Saint-Gervais": {
+  "titre": "Saint-Gervais Mont-Blanc en été",
+  "intro": "Au pied du Mont-Blanc, Saint-Gervais compte 4 bourgs, environ 215 km d'itinéraires balisés pour la randonnée et le Tramway du Mont-Blanc, le train à crémaillère le plus haut de France.",
+  "villages": [
+   {
+    "nom": "Le Fayet",
+    "alt": 580,
+    "texte": "Le bourg du bas, départ du Tramway du Mont-Blanc.",
+    "pour": "Voyageurs sans voiture",
+    "activites": "Le Tramway du Mont-Blanc part de la gare du Fayet et monte jusqu'au Nid d'Aigle (12,4 km).",
+    "acces": "Une télécabine relie directement la station-village de Saint-Gervais à la gare SNCF du Fayet."
+   },
+   {
+    "nom": "Saint-Gervais",
+    "texte": "Le cœur de la station-village, au carrefour de plusieurs itinéraires.",
+    "pour": "Randonneurs et familles",
+    "activites": "14 fiches d'itinéraires de randonnée proposées par l'Office de tourisme pour découvrir la commune et ses 4 bourgs ; Tour du Val Montjoie entre Saint-Gervais et Les Contamines.",
+    "vue": "Randonnée du Prarion (1 969 m) avec une vue à 360° sur le massif du Mont-Blanc, les Aiguilles Rouges et les Aravis."
+   },
+   {
+    "nom": "Le Bettex",
+    "alt": 1400,
+    "texte": "Quartier d'altitude de Saint-Gervais, relié au village par la télécabine.",
+    "pour": "Randonneurs",
+    "activites": "Départs vers le Mont d'Arbois (1 824 m) et les crêtes ; randonnée de Colombaz.",
+    "vue": "Belle vue sur le Mont-Blanc et les Dômes de Miage depuis Colombaz."
+   },
+   {
+    "nom": "Saint-Nicolas-de-Véroce",
+    "alt": 1150,
+    "texte": "Quatrième bourg de Saint-Gervais.",
+    "pour": "Balades tranquilles"
+   }
+  ],
+  "balades": {
+   "resume": "Nid d'Aigle, glacier de Bionnassay et crêtes du Prarion.",
+   "paysage": "Vue sur le Mont-Blanc, les Dômes de Miage et les Aravis.",
+   "liste": [
+    {
+     "nom": "Nid d'Aigle",
+     "texte": "Terminus du Tramway du Mont-Blanc à 2 372 m, départ de la voie royale vers le Mont-Blanc ; le glacier de Bionnassay est accessible en une heure de marche aller-retour."
+    },
+    {
+     "nom": "Le Prarion",
+     "texte": "Sommet à 1 969 m avec une vue à 360° et un détour possible à la passerelle du glacier de Bionnassay."
+    },
+    {
+     "nom": "Tour du Val Montjoie",
+     "texte": "Trek entre Saint-Gervais et Les Contamines, avec départ en Tramway du Mont-Blanc."
+    }
+   ]
+  }
+ }
+}

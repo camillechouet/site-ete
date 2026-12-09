@@ -1,0 +1,48 @@
+{
+"Luchon-Superbagnères": {
+"titre": "Luchon-Superbagnères en été",
+"intro": "Luchon, surnommée la Reine des Pyrénées, est une ville thermale de style Belle Époque ; la télécabine mène en 8 minutes à Superbagnères, balcon des Pyrénées face aux sommets de plus de 3 000 m et à l'Aneto.",
+"villages": [
+{
+"nom": "Bagnères-de-Luchon",
+"texte": "Ville thermale de style Belle Époque, camp de base vers les vallées voisines (Pique, Oueil, Lys).",
+"pour": "Curistes, marcheurs et cyclistes",
+"activites": "Thermes ; randonnées vers le lac d'Oô et la vallée du Lys ; cols mythiques du Tour de France au départ de la ville.",
+"commerces": "Allées animées et architecture Belle Époque.",
+"acces": "La télécabine relie le centre de Luchon à Superbagnères en 8 minutes environ."
+},
+{
+"nom": "Superbagnères",
+"texte": "Plateau qui domine Luchon, véritable balcon des Pyrénées.",
+"pour": "Marcheurs",
+"activites": "Randonnée Superbagnères – lac d'Oô – Granges d'Astau, facilement accessible sans voiture avec la télécabine ; GR10 par le Céciré.",
+"vue": "Panorama sur les sommets de plus de 3 000 m des Pyrénées et l'Aneto."
+},
+{
+"nom": "Vallée du Lys",
+"texte": "Vallée au cœur du cirque du Lys, face à la cascade d'Enfer.",
+"pour": "Randonneurs",
+"activites": "Montée au Lac Vert, havre de paix aux eaux émeraude ; Hospice de France et Port de Vénasque.",
+"lacs": "Lac Vert, aux eaux vertes, avec de belles cascades et un panorama sur le Luchonnais."
+}
+],
+"balades": {
+"resume": "Lacs d'altitude et vallées de Luchon.",
+"paysage": "Cirque du Lys, cascade d'Enfer et lacs de la vallée d'Astau.",
+"liste": [
+{
+"nom": "Lac d'Oô",
+"texte": "À 1 504 m, l'un des plus beaux lacs d'altitude des Pyrénées centrales, avec sa cascade de 274 m ; environ 1 h 30 depuis les Granges d'Astau."
+},
+{
+"nom": "Lacs d'Espingo, du Portillon et Saussat",
+"texte": "Lacs qui s'enchaînent entre 1 883 m et 2 571 m dans la vallée d'Oô."
+},
+{
+"nom": "Lac Vert",
+"texte": "Randonnée avec de belles cascades et les eaux vertes du lac ; elle demande un bon entraînement."
+}
+]
+}
+}
+}

@@ -1,0 +1,41 @@
+{
+"Avoriaz": {
+"titre": "Avoriaz en été",
+"intro": "Station des Portes du Soleil à environ 1 800 m, Avoriaz propose des balades jusqu'à son lac et au Pas de Chavanette, avec vue sur les Dents du Midi, le Chablais et le Mont-Blanc.",
+"villages": [
+{
+"nom": "Avoriaz",
+"alt": 1800,
+"texte": "Station d'altitude des Portes du Soleil, point de départ d'un guide de balades d'été.",
+"pour": "Familles et randonneurs",
+"activites": "Lac d'Avoriaz et Pas de Chavanette ; alpage de Morzinette ; Lac Vert par Mossettes ; crêtes de Super-Morzine ; mines de la Lappiaz, Lil'Stash et ferme de Seraussaix ; Multi Pass piéton Portes du Soleil.",
+"lacs": "Lac d'Avoriaz ; lac de Chavanette ; lac de Montriond.",
+"vue": "Belle vue sur la station et la Suisse ; au sommet de Chavanette, vue à 180° sur les Dents du Midi."
+},
+{
+"nom": "Les Lindarets",
+"texte": "Hameau sur le versant de Montriond, étape de balades depuis Avoriaz.",
+"activites": "Cascade des Brochaux et les Lindarets ; tête des Lindarets (10 km).",
+"vue": "Depuis la tête des Lindarets : le lac de Montriond, le Chablais, le Mont de Grange, les Dents-Blanches, les Hauts-Forts, Avoriaz et le Mont-Blanc."
+}
+],
+"balades": {
+"resume": "Lacs, crêtes et escapades vers la Suisse.",
+"paysage": "Hauts-Forts, point culminant du Chablais, Dents du Midi et Chablais.",
+"liste": [
+{
+"nom": "Lac d'Avoriaz et Pas de Chavanette",
+"texte": "Première partie facile ; variante plus raide recommandée aux grands enfants, avec de belles vues sur la station et la Suisse."
+},
+{
+"nom": "Tête des Lindarets",
+"texte": "Belle balade pour admirer le lac de Montriond et le Chablais."
+},
+{
+"nom": "Avoriaz et pointe de Chavanette",
+"texte": "Boucle champêtre autour d'Avoriaz, avec en ligne de mire les Hauts-Forts."
+}
+]
+}
+}
+}

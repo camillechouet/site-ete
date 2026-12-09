@@ -1,0 +1,42 @@
+{
+"Chamrousse": {
+"titre": "Chamrousse en été",
+"intro": "Au cœur de Belledonne, Chamrousse propose en été la Croix de Chamrousse et ses lacs Robert, avec un panorama à 360° sur le Vercors, la Chartreuse, l'Oisans et Belledonne.",
+"villages": [
+{
+"nom": "Chamrousse 1650 – Recoin",
+"alt": 1650,
+"texte": "Quartier de départ de la télécabine de la Croix.",
+"pour": "Randonneurs et familles",
+"activites": "Télécabine de la Croix jusqu'à 2 250 m ; départ vers les lacs Robert ; passerelle himalayenne et tyrolienne géante ; GR738, Haute traversée de Belledonne.",
+"acces": "Bus T87 depuis Grenoble jusqu'à l'arrêt Chamrousse 1650."
+},
+{
+"nom": "Chamrousse 1750 – Roche Béranger",
+"alt": 1750,
+"texte": "Quartier voisin, point de départ de belvédères.",
+"pour": "Balades",
+"activites": "Lac des Vallons ; randonnée vers la Croix de Chamrousse.",
+"vue": "Belvédère à 10 minutes à pied de l'Office de tourisme."
+}
+],
+"balades": {
+"resume": "Lacs Robert, Croix de Chamrousse et lacs de Belledonne.",
+"paysage": "Paysage minéral, lacs d'altitude et vue sur la vallée grenobloise.",
+"liste": [
+{
+"nom": "Boucle des lacs Robert",
+"texte": "Depuis l'arrivée de la télécabine à 2 250 m, environ 45 min de descente et 1 h 15 de montée ; lacs enchâssés dans un écrin minéral."
+},
+{
+"nom": "Croix de Chamrousse",
+"texte": "À 2 253 m, une vue à 360° sur le Vercors, la Chartreuse, l'Oisans et Belledonne."
+},
+{
+"nom": "Refuge de la Pra",
+"texte": "Étape du GR738 pour découvrir les lacs d'altitude et la haute montagne de Belledonne."
+}
+]
+}
+}
+}

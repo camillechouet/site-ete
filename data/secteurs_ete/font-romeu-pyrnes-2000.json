@@ -1,0 +1,48 @@
+{
+"Font-Romeu-Pyrénées 2000": {
+"titre": "Font-Romeu Pyrénées 2000 en été",
+"intro": "Station ensoleillée perchée à 1 800 m, à 10 km de l'Espagne, Font-Romeu est l'un des meilleurs points de départ vers le lac des Bouillouses et abrite le four solaire d'Odeillo.",
+"villages": [
+{
+"nom": "Font-Romeu",
+"alt": 1800,
+"texte": "Station de Cerdagne, entourée de villages catalans authentiques.",
+"pour": "Randonneurs, familles et sportifs",
+"activites": "Roc de la Calma ; lac des Bouillouses par le Roc de la Calma ou le Coll del Pam ; Tour de Cerdagne (GRP).",
+"vue": "Depuis le Coll del Pam, point de vue sur les montagnes, du Carlit au Canigou.",
+"commerces": "Centre-ville de Font-Romeu."
+},
+{
+"nom": "Pyrénées 2000",
+"texte": "Quartier d'altitude de la station, avec le Centre national d'entraînement en altitude.",
+"pour": "Sportifs et familles",
+"activites": "Télésiège de la Calme vers le lac des Pradeilles et les Bouillouses ; télésiège Belvédère.",
+"lacs": "Lac des Pradeilles, à proximité immédiate de l'arrivée du télésiège de la Calme Nord ; lac des Bouillouses à environ 30 minutes de marche de là."
+},
+{
+"nom": "Odeillo",
+"texte": "Village en contrebas de Font-Romeu, où se trouve le four solaire construit en 1968 par le CNRS.",
+"pour": "Curieux et familles",
+"activites": "Four solaire d'Odeillo et centre d'information Héliodyssée, maquettes et histoire de la recherche solaire."
+}
+],
+"balades": {
+"resume": "Lacs des Bouillouses et de Pradeilles.",
+"paysage": "Forêt, lacs d'altitude et vue du Carlit au Canigou.",
+"liste": [
+{
+"nom": "Lac des Bouillouses",
+"texte": "L'un des plus hauts lacs d'Europe, site de moyenne montagne le plus fréquenté des Pyrénées ; départ du pic Carlit (2 921 m) et de la randonnée des 12 lacs."
+},
+{
+"nom": "Lac des Pradeilles",
+"texte": "Moins connu que les Bouillouses, un havre de paix idéal pour une journée en famille."
+},
+{
+"nom": "Roc de la Calma",
+"texte": "Petite randonnée d'été au-dessus de Font-Romeu."
+}
+]
+}
+}
+}

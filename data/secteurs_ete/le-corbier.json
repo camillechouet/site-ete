@@ -1,0 +1,37 @@
+{
+"Le Corbier": {
+"titre": "Le Corbier en été",
+"intro": "Station des Sybelles à 1 550 m, Le Corbier offre de nombreux sentiers à travers alpages, forêts fraîches et hameaux, avec de superbes vues sur les Aiguilles d'Arves.",
+"villages": [
+{
+"nom": "Le Corbier",
+"alt": 1550,
+"texte": "Station des Sybelles au pied des Aiguilles d'Arves.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée de la Croix de Coin Cavour via le télésiège ; descente du Mont Corbier (4,85 km, environ 1 h 30) ; boucle Le Corbier – Villarembert par le lac de l'Œillette ; navette entre Le Corbier et La Toussuire.",
+"vue": "Depuis le télésiège Sybelles Express : vue à 360° sur la Vanoise, les Aiguilles d'Arves, les Écrins, la Meije, le glacier de l'Étendard, Belledonne et le Mont-Blanc."
+},
+{
+"nom": "Villarembert",
+"alt": 1300,
+"texte": "Village voisin du Corbier, sur le pays des Aiguilles d'Arves.",
+"pour": "Balades",
+"activites": "Boucle Le Corbier – Villarembert par le lac de l'Œillette."
+}
+],
+"balades": {
+"resume": "Crêtes de l'Ouillon et alpages des Sybelles.",
+"paysage": "Alpages, forêts fraîches et vue sur les Aiguilles d'Arves.",
+"liste": [
+{
+"nom": "Croix de Coin Cavour",
+"texte": "Randonnée avec montée au télésiège Sybelles Express et vue à 360° sur de grands sommets."
+},
+{
+"nom": "Crêtes vers l'Ouillon",
+"texte": "Traversée du plateau du Plan de la Guerre jusqu'à l'Ouillon, point central des Sybelles (2 431 m), avec vue sur le glacier de Saint-Sorlin-d'Arves, les Écrins et les sommets de la Vanoise."
+}
+]
+}
+}
+}

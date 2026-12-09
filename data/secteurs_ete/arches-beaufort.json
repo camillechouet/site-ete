@@ -1,0 +1,58 @@
+{
+"Arêches-Beaufort": {
+"titre": "Arêches-Beaufort en été",
+"intro": "Au cœur du Beaufortain, Arêches-Beaufort donne accès à plus de 500 km de sentiers, aux lacs de barrage de Saint-Guérin et de Roselend et à la Pierra Menta.",
+"villages": [
+{
+"nom": "Arêches",
+"texte": "Village-station de Savoie, dans le Beaufortain, avec ses ruelles, son architecture traditionnelle de chalets et l'église Saint-Jean-Baptiste.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées autour du Grand-Mont, de Piapolay, de Saint-Guérin et du Cormet de Roselend ; montée au lac Brassa ; via ferrata du Roc du Vent.",
+"acces": "Navettes nature gratuites tout l'été entre les points de départ de randonnée, le lac de Saint-Guérin, Arêches et Beaufort."
+},
+{
+"nom": "Beaufort",
+"texte": "Village du Beaufortain, berceau du fromage du même nom.",
+"pour": "Gourmands et amateurs de produits locaux",
+"activites": "Coopérative du Beaufort et sa visite sensorielle.",
+"commerces": "Magasin de la coopérative : fromage et produits régionaux."
+},
+{
+"nom": "Lac de Saint-Guérin",
+"alt": 1557,
+"texte": "Plan d'eau de 50 hectares retenu par un barrage en voûte mince de 250 m, entouré d'alpages ; il doit son nom à saint Guérin, protecteur des troupeaux.",
+"pour": "Familles",
+"activites": "Tour du lac, accessible à tous, avec la passerelle himalayenne de 83 m qui surplombe le lac à plus de 20 m de haut ; jeux de piste pour enfants.",
+"lacs": "Lac de Saint-Guérin ; lac de Roselend à proximité."
+},
+{
+"nom": "Marcôt",
+"texte": "Base de loisirs d'Arêches-Beaufort.",
+"pour": "Familles",
+"activites": "Activités, plages et terrasses ensoleillées."
+}
+],
+"balades": {
+"resume": "Lacs de barrage, crêtes et alpages du Beaufortain.",
+"paysage": "Vues sur le Mont-Blanc, les lacs de Saint-Guérin et de Roselend et la Pierra Menta.",
+"liste": [
+{
+"nom": "Tour du lac de Saint-Guérin",
+"texte": "Balade familiale avec la passerelle himalayenne."
+},
+{
+"nom": "Grand Mont et lacs de la Tempête",
+"texte": "Randonnée d'environ 6 h 30 depuis le barrage de Saint-Guérin."
+},
+{
+"nom": "Mont des Acrays",
+"texte": "Boucle en crête avec des vues dégagées sur le Mont-Blanc, deux grands lacs de barrage et les alpages du Beaufortain."
+},
+{
+"nom": "Col du Pré",
+"texte": "Point de vue spectaculaire sur le lac de Roselend."
+}
+]
+}
+}
+}
