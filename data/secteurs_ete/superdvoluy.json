@@ -1,0 +1,44 @@
+{
+"Superdévoluy": {
+"titre": "Superdévoluy en été",
+"intro": "Superdévoluy est une station d'hiver et d'été créée dans les années 1960, au cœur du massif du Dévoluy, qui culmine à 2 789 m à l'Obiou.",
+"villages": [
+{
+"nom": "Superdévoluy",
+"texte": "Point d'entrée du massif du Dévoluy, qui compte aussi quatre villages authentiques : Saint-Étienne-en-Dévoluy, Agnières-en-Dévoluy, Saint-Disdier et La Cluse.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, VTT, vélo, via ferrata, escalade ; centre sportif de la station ; Tour de l'Obiou traversé par les GR 93 et 94 ; 306 km de sentiers VTT labellisés.",
+"lacs": "Base nautique du lac du Sautet à proximité : location de canoës, kayaks et pédalos, baignade surveillée en été.",
+"commerces": "Marchés hebdomadaires à Superdévoluy et à Saint-Étienne-en-Dévoluy tout l'été.",
+"vue": "Depuis le col de l'Aup, vue sur le lac du Sautet et la tête de l'Obiou.",
+"cadre": "Paysages d'alpages, prairies, forêts de conifères, éboulis et falaises."
+},
+{
+"nom": "Saint-Étienne-en-Dévoluy",
+"texte": "Village au pied de la station Superdévoluy et du col du Noyer.",
+"pour": "Séjours de village",
+"commerces": "Marché hebdomadaire tout l'été."
+},
+{
+"nom": "Saint-Disdier",
+"texte": "Village abritant Mère-Église, chapelle romane du XIe siècle, l'un des plus anciens monuments des Hautes-Alpes.",
+"pour": "Amateurs de patrimoine"
+}
+],
+"apropos": "Plus de la moitié du massif est inscrite en zone Natura 2000.",
+"balades": {
+"resume": "Le Tour de l'Obiou et le lac du Sautet, entre falaises et alpages.",
+"paysage": "Défilé de la Souloise, mélèzes et prairies, grands alpages et falaises du Dévoluy.",
+"liste": [
+{
+"nom": "Tour de l'Obiou",
+"texte": "Itinéraire traversé par les GR 93 et 94."
+},
+{
+"nom": "Grande Tête de l'Obiou",
+"texte": "Randonnée sans grande difficulté avec vue imprenable sur la chaîne du Dévoluy."
+}
+]
+}
+}
+}

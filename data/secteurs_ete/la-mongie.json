@@ -1,0 +1,35 @@
+{
+"La Mongie": {
+"titre": "La Mongie en été",
+"intro": "La Mongie est la porte d'entrée du Pic du Midi de Bigorre, dont le sommet est accessible toute l'année en téléphérique depuis la station.",
+"villages": [
+{
+"nom": "La Mongie",
+"texte": "Station proche du col du Tourmalet, animée l'hiver comme l'été, au pied du Pic du Midi de Bigorre.",
+"pour": "Randonneurs, cyclistes et amateurs de panoramas",
+"activites": "Montée au Pic du Midi en téléphérique ou à pied depuis le col du Tourmalet (l'itinéraire le plus facile) ; col du Tourmalet, passage du Tour de France.",
+"lacs": "Lac d'Oncet à 2 254 m ; lac Bleu de Lesponne, le plus profond des Pyrénées, dans la vallée voisine.",
+"vue": "Au sommet du Pic du Midi de Bigorre (2 877 m), un panorama de toute beauté ; chemin facile au-dessus de la station avec superbes points de vue sur la chaîne des Hautes-Pyrénées.",
+"acces": "Via Bagnères-de-Bigorre, puis le col du Tourmalet à quelques kilomètres."
+}
+],
+"balades": {
+"resume": "Sentiers faciles au-dessus de la station et ascension du Pic du Midi.",
+"paysage": "Pâturages, troupeaux, chaîne des Pyrénées et Pic du Midi de Bigorre en toile de fond.",
+"liste": [
+{
+"nom": "Du Tourmalet au Taoulet",
+"texte": "Cheminement assez facile au-dessus de La Mongie, avec de superbes points de vue sur la chaîne des Hautes-Pyrénées."
+},
+{
+"nom": "Lac d'Oncet",
+"texte": "6,5 km, 2 h 30, 310 m de dénivelé, jusqu'à 2 254 m au pied du Pic du Midi."
+},
+{
+"nom": "Pic du Midi de Bigorre",
+"texte": "Depuis le col du Tourmalet, l'itinéraire le plus facile pour monter au sommet à 2 877 m."
+}
+]
+}
+}
+}

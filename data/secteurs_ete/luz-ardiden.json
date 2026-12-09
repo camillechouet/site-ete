@@ -1,0 +1,37 @@
+{
+"Luz-Ardiden": {
+"titre": "Luz-Ardiden en été",
+"intro": "Luz-Ardiden domine la vallée de Luz-Saint-Sauveur, au centre des grands massifs des Hautes-Pyrénées, avec les lacs d'Ardiden pour horizon de randonnée.",
+"villages": [
+{
+"nom": "Luz-Saint-Sauveur",
+"texte": "Village thermal animé de la vallée, point de départ de nombreuses activités de montagne.",
+"pour": "Séjours actifs et thermaux",
+"activites": "Via ferrata du pont Napoléon en plein centre-ville ; circuit Napoléon-Eugénie ; accès à Barèges, Gavarnie ou Cauterets.",
+"vue": "Depuis le belvédère de Grust, panorama sur Luz-Saint-Sauveur et sur l'ensemble des Pyrénées centrales.",
+"cadre": "Pont Napoléon construit entre 1859 et 1863, à 65 m au-dessus du gave."
+},
+{
+"nom": "Grust",
+"texte": "Village sur la route de la station, point de passage vers le plateau de Bernazaou.",
+"pour": "Randonneurs",
+"vue": "Belvédère aménagé avec vue sur Luz-Saint-Sauveur, à la confluence de trois vallées.",
+"acces": "Route de Luz-Ardiden (D 12) ; après Grust, route pastorale vers Bernazaou."
+}
+],
+"balades": {
+"resume": "Lacs d'Ardiden et belvédères sur la vallée de Luz.",
+"paysage": "Chapelet de lacs d'altitude dominé par le pic d'Ardiden (2 988 m).",
+"liste": [
+{
+"nom": "Lacs d'Ardiden",
+"texte": "Depuis le plateau de Bernazaou, plusieurs superbes lacs, dont le Grand lac d'Ardiden à 2 437 m ; environ 5 h de randonnée."
+},
+{
+"nom": "Pic de Bergons",
+"texte": "Parcours court menant à un panorama sur les cirques d'Estaubé et de Gavarnie, le pic de Cestrède et les massifs d'Ardiden et du Pic du Midi."
+}
+]
+}
+}
+}

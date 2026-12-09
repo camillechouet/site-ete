@@ -1,0 +1,65 @@
+{
+"Valmorel": {
+"titre": "Valmorel et ses vallées en été",
+"intro": "Valmorel est une destination qui regroupe plusieurs villages habités à l'année, répartis sur les vallées du Morel, de Celliers et de Nâves : Valmorel, Doucy, La Léchère-les-Bains, Celliers et Nâves.",
+"villages": [
+{
+"nom": "Valmorel",
+"texte": "Le village-station, point de départ des remontées d'été et de nombreuses boucles balisées.",
+"pour": "Familles et randonneurs",
+"activites": "Plus de 300 km de randonnées et 26 boucles balisées et sécurisées sur 4 secteurs ; 10 itinéraires VTT et une trentaine de voies d'escalade sur le territoire.",
+"vue": "Depuis le plateau du Biard (1 565 m), sur les Balcons du Morel, le plus beau panorama de la boucle donne sur le Mont Blanc.",
+"acces": "Télécabines de Planchamp et de Pierrafort et télésiège des Lanchettes ouverts l'été."
+},
+{
+"nom": "Doucy",
+"texte": "Un village présenté par l'office de tourisme comme le côté nature : ambiance bucolique, vaches en alpage et parapentes au-dessus du lac du Bozon.",
+"pour": "Amoureux de nature et de calme",
+"activites": "Aire de décollage de parapente au niveau du lac du Bozon ; boucle du Villaret par Doucy, avec retour à travers les prairies.",
+"lacs": "Lac du Bozon.",
+"vue": "Point de vue panoramique depuis la station de Doucy.",
+"acces": "Télésiège de Combelouvière ouvert l'été."
+},
+{
+"nom": "Celliers",
+"texte": "Village traditionnel niché dans le massif de la Lauzière, chaîne classée Natura 2000, dans une vallée aux espaces préservés.",
+"pour": "Randonneurs en quête de nature préservée",
+"activites": "Boucle de l'Arpettaz (B18) : 5,5 km, +360 m, point haut à 2 115 m, au départ du refuge du Logis des Fées ; sentier des paravalanches pour comprendre comment le village s'est bâti autour des avalanches ; observation des étoiles.",
+"lacs": "Lacs sur la boucle de l'Arpettaz, dont le lac de l'Arpettaz et le lac Branlay.",
+"vue": "Panoramas et faune sauvage sur la boucle de l'Arpettaz.",
+"acces": "Télécabine de Celliers ouverte l'été."
+},
+{
+"nom": "Nâves",
+"alt": 1316,
+"texte": "Village adossé au massif du Beaufortain, terrain de jeu estival pour des randonnées décrites comme à couper le souffle.",
+"pour": "Randonneurs"
+},
+{
+"nom": "La Léchère-les-Bains",
+"texte": "Station thermale de la vallée, à proximité des cascades du Morel.",
+"pour": "Curistes et balades en forêt",
+"activites": "Environnement forestier, observation de la faune, cascades du Morel."
+}
+],
+"apropos": "La destination se situe à 1 h de Chambéry, 1 h du lac d'Annecy et 30 min du Parc national de la Vanoise.",
+"balades": {
+"resume": "Plus de 300 km de sentiers entre Lauzière, Beaufortain et vallée de l'Eau Rousse.",
+"paysage": "Massif de la Lauzière, vallée de l'Eau Rousse, prairies d'alpage et vues sur le Mont Blanc.",
+"liste": [
+{
+"nom": "Boucle de l'Arpettaz (B18)",
+"texte": "5,5 km, +360 m, point haut à 2 115 m : lacs, faune sauvage et panoramas, au départ de Celliers."
+},
+{
+"nom": "Balcons du Morel",
+"texte": "Au départ de Valmorel, par le plateau du Biard (1 565 m) avec sa vue sur le Mont Blanc ; retour par Doucy."
+},
+{
+"nom": "Cascade du Morel",
+"texte": "Belle randonnée familiale avec panorama sur le massif de la Lauzière et le Mont Blanc."
+}
+]
+}
+}
+}

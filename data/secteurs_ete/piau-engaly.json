@@ -1,0 +1,36 @@
+{
+"Piau-Engaly": {
+"titre": "Piau-Engaly en été",
+"intro": "À 1 850 m, Piau-Engaly est la plus haute station des Pyrénées françaises, point de départ de nombreuses randonnées entre Parc national des Pyrénées et réserve naturelle du Néouvielle.",
+"villages": [
+{
+"nom": "Piau-Engaly",
+"alt": 1850,
+"texte": "Station de la commune d'Aragnouet, point de départ de randonnées et d'activités de pleine nature des deux côtés de la frontière.",
+"pour": "Randonneurs, traileurs et familles",
+"activites": "Circuits de randonnée balisés au départ de la station avec grand panneau d'orientation ; trail ; lac du Badet, adorable balade familiale.",
+"lacs": "Lac du Badet ; lacs d'Orédon, d'Aubert, d'Aumar et de Cap-de-Long dans la réserve du Néouvielle ; lac de Barroude.",
+"vue": "Muraille et lac de Barroude, col de Barroude à 2 536 m ; lever de soleil sur la station.",
+"acces": "Le site d'Orédon est accessible par la route depuis Piau-Engaly ou Saint-Lary-Soulan ; Cap-de-Long en voiture l'été."
+}
+],
+"balades": {
+"resume": "Lacs du Néouvielle et vallées sauvages à portée de la station.",
+"paysage": "Sommets de plus de 3 000 mètres, cascades, forêt luxuriante et lacs cristallins.",
+"liste": [
+{
+"nom": "Lac du Badet",
+"texte": "Arrivée au lac du Badet, une adorable balade familiale au départ de la station."
+},
+{
+"nom": "Lacs d'Aumar et d'Aubert",
+"texte": "Lacs du Néouvielle au départ du lac d'Orédon, accessible en voiture."
+},
+{
+"nom": "Lac de Cap-de-Long",
+"texte": "Lac de barrage de 110 hectares, 2e plus grande retenue d'eau des Pyrénées françaises, porte d'entrée de la réserve du Néouvielle."
+}
+]
+}
+}
+}

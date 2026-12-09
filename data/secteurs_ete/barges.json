@@ -1,0 +1,35 @@
+{
+"Barèges": {
+"titre": "Barèges en été",
+"intro": "Barèges ouvre sur la vallée de Barèges, le col du Tourmalet et l'accès à la réserve naturelle du Néouvielle, au cœur des Hautes-Pyrénées.",
+"villages": [
+{
+"nom": "Barèges",
+"texte": "Village de départ de nombreuses randonnées vers le Néouvielle et le Tourmalet.",
+"pour": "Randonneurs et cyclistes",
+"activites": "GR 10 vers le lac de l'Oule ; vallée de la Glère le long des torrents ; col du Tourmalet, très fréquenté par les cyclotouristes de juin à octobre ; Pic du Midi de Bigorre accessible en téléphérique.",
+"lacs": "Lac de l'Oule, lac Dets Coubous (45 minutes de montée depuis le pont de la Gaubie), lac Bleu de Maniportet, lac Blanc dans le Néouvielle.",
+"vue": "Depuis l'oratoire Saint-Justin, vue magnifique sur la vallée de Luz-Saint-Sauveur et vers le Tourmalet.",
+"acces": "Une soixantaine de kilomètres au sud de Tarbes ; accès par Luz-Saint-Sauveur, ou par Bagnères-de-Bigorre via le col du Tourmalet quand il est ouvert."
+}
+],
+"balades": {
+"resume": "Néouvielle, Tourmalet et vue sur le Pic du Midi de Bigorre.",
+"paysage": "Lacs de montagne du Néouvielle, torrents de la Glère, vue sur le Pic du Midi de Bigorre.",
+"liste": [
+{
+"nom": "Oratoire Saint-Justin",
+"texte": "Petite randonnée agréable entre Barèges et Saint-Justin, en forêt et balisée (GR 10), avec un beau point de vue."
+},
+{
+"nom": "Lac Dets Coubous",
+"texte": "Randonnée classique, facile, depuis le pont de la Gaubie : environ 45 minutes de montée."
+},
+{
+"nom": "Lac d'Oncet",
+"texte": "À 2 254 m, au pied du Pic du Midi : 6,5 km, 2 h 30, 310 m de dénivelé."
+}
+]
+}
+}
+}

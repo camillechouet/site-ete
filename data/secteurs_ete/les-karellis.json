@@ -1,0 +1,42 @@
+{
+"Les Karellis": {
+"titre": "Les Karellis en été",
+"intro": "De 1 600 à 2 520 mètres, la station des Karellis, en Maurienne, propose de (re)découvrir la montagne en famille, entre amis, en couple ou seul.",
+"villages": [
+{
+"nom": "Les Karellis",
+"alt": 1600,
+"texte": "Station familiale de Maurienne : l'été, le Classic Pass activités est compris dans l'hébergement sur la station.",
+"pour": "Familles",
+"activites": "Sentier des Marmottes, randonnée familiale facile ; randonnées guidées avec le Club Montagne ; topo-guide des randonnées en vente à l'office de tourisme.",
+"lacs": "Lac de Pramol : randonnée facile de 5,5 km pour +181 m de dénivelé, avec aire de pique-nique.",
+"vue": "Vue sur la vallée de la Maurienne depuis les itinéraires ; depuis le télésiège du Vinouve, vue vers l'horizon.",
+"cadre": "Forêt de mélèzes et hectares d'exploration autour du lac de Pramol."
+},
+{
+"nom": "Montricher-Albanne",
+"texte": "Village de la vallée, avec un écomusée au cœur du village, une église néoclassique et un four à pain.",
+"pour": "Balades culturelles",
+"acces": "À 5 km des Karellis par la route, ou à pied par les randonnées bleues 20 et 21."
+}
+],
+"balades": {
+"resume": "Forêt de mélèzes, lac de Pramol et belvédères sur la Maurienne.",
+"paysage": "Mélèzes, ruisseaux, alpages et vue sur la Maurienne.",
+"liste": [
+{
+"nom": "Lac de Pramol",
+"texte": "5,5 km, +181 m, aire de pique-nique : une balade facile à la découverte du lac."
+},
+{
+"nom": "Crêt de Talière",
+"texte": "Alpages tranquilles et belles vues sur la station, la vallée, l'Italie et le Pain de Sucre, en s'aidant du télésiège."
+},
+{
+"nom": "Descente du lac (itinéraire 04)",
+"texte": "6,7 km et 530 m de dénivelé, environ 2 h 30, sentier balisé au départ des Karellis."
+}
+]
+}
+}
+}
