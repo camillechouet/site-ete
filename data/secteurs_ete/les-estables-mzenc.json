@@ -1,0 +1,34 @@
+{
+"Les Estables-Mézenc": {
+"titre": "Les Estables en été : le Mont Mézenc et ses vues sur l'Ardèche",
+"intro": "Village de caractère du massif du Mézenc, Les Estables est le point de départ d'ascensions vers le Mont Mézenc, avec une vue à 360° sur l'Ardèche et la Haute-Loire.",
+"villages": [
+{
+"nom": "Les Estables",
+"texte": "Village au pied du Mézenc, avec un grand parking à l'office de tourisme (1346 m) ; auberges et fermes locales.",
+"activites": "Ascension du Mont Mézenc, Mont d'Alambre, Mont Chaulet, Croix des Boutières, Mont Tourte, tour du massif du Mézenc.",
+"commerces": "Plusieurs auberges au village, dont celle des fermiers du Mézenc.",
+"vue": "Sommet du Mont Mézenc (1753 m, point culminant de la Haute-Loire) : vue à 360° sur l'Ardèche et la Haute-Loire, et sur les Alpes par temps clair ; point de vue sur le cirque des Boutières depuis la Croix des Boutières.",
+"cadre": "Hauts plateaux du Mézenc ; espaces sensibles au Mont Mézenc, pas de hors-piste."
+}
+],
+"balades": {
+"resume": "Deux volcans vellaves et un panorama sur l'Ardèche.",
+"paysage": "Hauts plateaux, volcans et crêtes du Mézenc.",
+"liste": [
+{
+"nom": "Mont Mézenc et Mont d'Alambre",
+"texte": "Au départ des Estables, ascension du Mézenc, passage par la Croix des Boutières et retour par le Mont d'Alambre."
+},
+{
+"nom": "Mont Mézenc et Chaulet",
+"texte": "Ascension des deux sommets, avec une superbe vue panoramique à 360°."
+},
+{
+"nom": "Cirque des Boutières",
+"texte": "Détour depuis le Mézenc pour admirer ce cirque."
+}
+]
+}
+}
+}

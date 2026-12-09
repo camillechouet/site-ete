@@ -1,0 +1,34 @@
+{
+"Lus-la-Jarjatte": {
+"titre": "Lus-la-Jarjatte en été : le vallon de la Jarjatte, aux airs de Dolomites",
+"intro": "Au pied du Dévoluy, Lus-la-Jarjatte ouvre sur le vallon de la Jarjatte, site classé du Parc naturel régional du Vercors, au caractère préservé.",
+"villages": [
+{
+"nom": "La Jarjatte",
+"texte": "Station au fond du vallon de la Jarjatte, zone de haute montagne du Parc naturel régional du Vercors, à la croisée de la Drôme, de l'Isère et des Hautes-Alpes.",
+"activites": "La Jarjatine, pré de la Lèbre, lac du Lauzon, Tête des Vautes, Pointe Feuillette.",
+"lacs": "Lac du Lauzon.",
+"vue": "Vue spectaculaire depuis la station sur le vallon ; panorama depuis la Pointe Feuillette sur Lus-la-Croix-Haute, les montagnes du Diois, le col de Grimone, le Jocou, le Mont Aiguille et l'est du Vercors ; belle vue sur la vallée de la Jarjatte depuis la Tête des Vautes.",
+"cadre": "Deuxième site classé du Pays Diois après le Claps de Luc-en-Diois ; Lus est la commune la plus boisée de la Drôme (3500 ha de forêts)."
+}
+],
+"balades": {
+"resume": "Un vallon sauvage et des belvédères sur le Vercors et le Diois.",
+"paysage": "Forêts, falaises et haute montagne du vallon de la Jarjatte.",
+"liste": [
+{
+"nom": "La Jarjatine",
+"texte": "Randonnée par de jolies traces dans le fond du vallon de la Jarjatte."
+},
+{
+"nom": "Le pré de la Lèbre",
+"texte": "Joli petit parcours depuis la station, essentiellement en forêt."
+},
+{
+"nom": "Lac du Lauzon",
+"texte": "Randonnée depuis la station vers le lac, très bien notée par les randonneurs."
+}
+]
+}
+}
+}

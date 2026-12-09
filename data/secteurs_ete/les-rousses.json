@@ -1,0 +1,35 @@
+{
+"Les Rousses": {
+"titre": "Les Rousses en été : lacs du Haut-Jura et panorama de la Dôle",
+"intro": "Au cœur du Haut-Jura, la station des Rousses réunit lacs, forêts et combes, avec la Dôle (1677 m) pour belvédère sur le Léman, Genève et le Mont-Blanc.",
+"villages": [
+{
+"nom": "Les Rousses",
+"texte": "Principale commune de la station, qui réunit Les Rousses, Bois-d'Amont, Lamoura et Prémanon, à la frontière suisse.",
+"activites": "La Dôle (boucle difficile depuis Les Dappes), Rocher du Lac (9 km, 3 h, facile), tour du lac des Rousses, activités nautiques, vélo, roller, golf.",
+"lacs": "Lac des Rousses (environ 1000 m), avec base de loisirs (voile, pédalo, canoë, paddle) et tourbière labellisée Ramsar ; lac de Lamoura, l'un des plus hauts du massif du Jura.",
+"commerces": "Cave à Comté du Fort des Rousses, artisanat et golf.",
+"vue": "Sommet de la Dôle (1677 m) : vue plongeante sur le lac Léman, Genève, les Alpes et le Mont-Blanc ; panorama sur la Dôle depuis l'ancienne redoute de 1815 au Rocher du Lac.",
+"cadre": "Montagne, combes et grandes forêts du Haut-Jura."
+}
+],
+"balades": {
+"resume": "Lacs, tourbières et un sommet face au Mont-Blanc.",
+"paysage": "Forêts d'épicéas, pâturages, combes et lacs du Haut-Jura.",
+"liste": [
+{
+"nom": "La Dôle",
+"texte": "Crêt suisse dressé comme une sentinelle entre Les Rousses et le Léman, avec une vue sur l'arc jurassien et l'arc alpin."
+},
+{
+"nom": "Le Rocher du Lac",
+"texte": "Randonnée paisible et facile jusqu'au lac des Rousses et sa tourbière, avec vue sur la Dôle."
+},
+{
+"nom": "Le lac des Rousses",
+"texte": "Promenade douce de 1,9 km autour du lac."
+}
+]
+}
+}
+}

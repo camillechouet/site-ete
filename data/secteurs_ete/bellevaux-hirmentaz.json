@@ -1,0 +1,40 @@
+{
+"Bellevaux-Hirmentaz": {
+"titre": "Bellevaux-Hirmentaz en été : Léman, crêtes et lac de Vallon",
+"intro": "Entre lac et montagne, Bellevaux-Hirmentaz offre des crêtes face au Léman et au Mont-Blanc, le lac de Vallon du Géoparc du Chablais et le Mont Billiat.",
+"villages": [
+{
+"nom": "Hirmentaz",
+"alt": 1200,
+"texte": "Station de Bellevaux ; les télésièges sont ouverts aux piétons en été.",
+"activites": "Crêtes d'Hirmentaz (environ 3 h, 6,8 km, 410 m de dénivelé), tour de la montagne d'Hirmentaz, Mont Billiat, Mont Forchat.",
+"vue": "Vue sur le lac Léman et le Mont-Blanc depuis les crêtes d'Hirmentaz, grand classique des Alpes du Léman par ciel dégagé ; panorama à 360° au Mont Billiat (environ 1900 m) sur le Léman et le Jura, le Chablais, les Dents du Midi et le massif du Mont-Blanc.",
+"cadre": "Alpage avec tables de pique-nique."
+},
+{
+"nom": "Bellevaux",
+"texte": "Village de la « belle vallée », dont la Maison de la Belle Vallée raconte l'histoire du lac de Vallon.",
+"activites": "Tour du lac de Vallon (boucle de 4,5 km, 223 m de dénivelé), cascade de la Diomaz, Pointe de la Gay.",
+"lacs": "Lac de Vallon, site remarquable du Géoparc du Chablais, propriété de la commune."
+}
+],
+"balades": {
+"resume": "Crêtes face au Léman, cascade et lac du Géoparc du Chablais.",
+"paysage": "Alpages, crêtes et lac de Vallon face au Léman.",
+"liste": [
+{
+"nom": "Crêtes d'Hirmentaz",
+"texte": "Grand classique entre lac et montagne, avec un panorama sur le Léman et le Mont-Blanc."
+},
+{
+"nom": "Tour du lac de Vallon",
+"texte": "Belle boucle de 4,5 km, le plus facile des circuits du secteur."
+},
+{
+"nom": "Mont Billiat",
+"texte": "Sommet isolé avec un splendide panorama à 360°, et une vue étendue sur le Léman pendant toute l'ascension."
+}
+]
+}
+}
+}

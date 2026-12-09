@@ -1,0 +1,40 @@
+{
+"Lélex-Crozet": {
+"titre": "Lélex-Crozet en été : le toit du Jura et vues sur le Mont-Blanc",
+"intro": "Station de la Haute Chaîne du Jura, Lélex-Crozet donne accès au Crêt de la Neige, point culminant du Jura, avec des vues spectaculaires sur le Mont-Blanc.",
+"villages": [
+{
+"nom": "Lélex",
+"texte": "Village au pied de la Haute Chaîne, point de départ de la randonnée vers le Crêt de la Neige ; télécabine de la Catheline.",
+"activites": "Crêt de la Neige par le refuge de la Loge, Grand Crêt, VTT de descente (télécabines de Lélex et de Crozet).",
+"commerces": "Commerces autour de l'office de tourisme ; restaurants, crêperie et pizzeria.",
+"vue": "Depuis le Crêt de la Neige (1720 m), panorama sur le Mont-Blanc, le Léman et les Alpes ; vue imprenable sur le Léman et la chaîne des Alpes depuis le Grand Crêt (1702 m).",
+"cadre": "Réserve naturelle nationale de la Haute Chaîne du Jura ; gentiane jaune sur les crêtes ; zone de quiétude de la faune sauvage."
+},
+{
+"nom": "Crozet",
+"texte": "Porte d'accès du domaine Monts Jura et de la Réserve naturelle de la Haute Chaîne du Jura, avec la télécabine du Fierney.",
+"activites": "Col de Crozet depuis la télécabine du Fierney, Crêt de la Neige par la Calame.",
+"vue": "Jolie vue sur le Chablais, le massif du Mont-Blanc et le Léman depuis le col de Crozet."
+}
+],
+"balades": {
+"resume": "Crêtes du Jura et vues lointaines sur les Alpes.",
+"paysage": "Forêts, combes et crêtes de la Haute Chaîne du Jura.",
+"liste": [
+{
+"nom": "Crêt de la Neige",
+"texte": "Point culminant du Jura (1720 m) : randonnée sportive d'abord en forêt, puis en crête, avec un panorama exceptionnel."
+},
+{
+"nom": "Col de Crozet",
+"texte": "Randonnée familiale sans difficulté depuis la télécabine du Fierney, avec une jolie vue sur le Chablais et le Mont-Blanc."
+},
+{
+"nom": "Grand Crêt",
+"texte": "Randonnée avec une vue imprenable sur le lac Léman et la chaîne des Alpes."
+}
+]
+}
+}
+}

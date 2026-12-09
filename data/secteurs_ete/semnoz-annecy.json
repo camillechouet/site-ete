@@ -1,0 +1,35 @@
+{
+"Semnoz - Annecy": {
+"titre": "Le Semnoz en été : le balcon d'Annecy à 360°",
+"intro": "À une quinzaine de minutes d'Annecy, le plateau du Semnoz offre alpages, tables d'orientation et un panorama à 360° sur les Alpes, avec le Mont-Blanc en toile de fond.",
+"villages": [
+{
+"nom": "Plateau du Semnoz",
+"texte": "Massif au-dessus du lac d'Annecy, ouvert toute l'année, avec des alpages où les troupeaux paissent l'été.",
+"activites": "Circuit des trois lacs (facile, peu de dénivelé), tour du plateau, balade familiale vers le Crêt de l'Aigle, VTT.",
+"lacs": "Panoramas sur le lac d'Annecy, et par temps clair sur les lacs du Bourget et Léman.",
+"commerces": "Fermes et restaurants à proximité, dont le Chalet de l'Abbaye (fromages de chèvre et de vache) et le restaurant Le Châtillon, à Viuz-la-Chiésaz.",
+"vue": "Crêt de Châtillon (point culminant, environ 1700 m) : table d'orientation et panorama à 360° sur les Alpes françaises, les Aravis, les Bornes et le Mont-Blanc ; le lac d'Annecy se dévoile mieux depuis un point un peu plus bas sur les pentes.",
+"cadre": "Alpages d'estive ; sentier forestier ombragé en plein été."
+}
+],
+"balades": {
+"resume": "Un belvédère facile d'accès sur les Alpes et le lac d'Annecy.",
+"paysage": "Alpages, crêtes herbeuses et forêts au-dessus d'Annecy.",
+"liste": [
+{
+"nom": "Crêt de Châtillon",
+"texte": "Sommet du Semnoz, avec deux tables d'orientation et un tour d'horizon à 360°."
+},
+{
+"nom": "Circuit des trois lacs",
+"texte": "L'une des balades incontournables autour du lac d'Annecy : facile d'accès, peu de dénivelé, panorama exceptionnel à 360°."
+},
+{
+"nom": "Crêt de l'Aigle",
+"texte": "Balade familiale à la découverte des alpages, avec un superbe panorama à 360°."
+}
+]
+}
+}
+}
