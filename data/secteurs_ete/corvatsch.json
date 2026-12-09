@@ -1,0 +1,45 @@
+{
+"Corvatsch": {
+"titre": "Corvatsch l'été : Piz Corvatsch à 3 303 m, lacs de Haute-Engadine et Val Fex",
+"intro": "Le Corvatsch domine la région des lacs de Haute-Engadine. L'été, le téléphérique mène à 3 303 m face aux glaciers du Bernina, tandis que Furtschellas ouvre l'accès au Val Fex et à un sentier des lacs.",
+"villages": [
+{
+"nom": "Silvaplana-Surlej",
+"alt": 1815,
+"texte": "Station de Haute-Engadine au bord du lac de Silvaplana, au croisement de l'Inn et du col du Julier. Le Piz Corvatsch, montagne locale, est accessible en téléphérique depuis Surlej.",
+"pour": "Les amateurs de lacs, de panoramas et de sports de vent.",
+"activites": "Randonnée, parapente, planche à voile et kitesurf grâce au vent de Maloja qui se lève l'après-midi sur le lac.",
+"lacs": "Le lac de Silvaplana, au milieu des trois lacs de Haute-Engadine, avec Surlej et le château Crap da Sass au bord de l'eau.",
+"cadre": "Haute-Engadine, entre lacs et grands sommets."
+},
+{
+"nom": "Sils et Furtschellas",
+"texte": "Depuis Sils, entre le lac de Sils et le lac de Silvaplana, la télécabine de Furtschellas monte à une station intermédiaire à 2 312 m, point de départ du sentier des lacs et de la randonnée vers le Val Fex.",
+"vue": "Du Corvatsch, vue sur les lacs de Sils et de Silvaplana et, selon les conditions, sur le « serpent de Maloja », un brouillard qui serpente dans la vallée ; le banc Edelweiss est facile d'accès à pied depuis Furtschellas.",
+"cadre": "Val Fex, une vallée décrite comme un paradis de randonnée paisible."
+}
+],
+"balades": {
+"resume": "Des sentiers panoramiques au-dessus des lacs, des boucles faciles depuis Furtschellas et des itinéraires vers Sils.",
+"paysage": "Lacs, glaciers du Bernina, Val Fex et pentes d'alpage.",
+"liste": [
+{
+"nom": "Sentier des lacs du Corvatsch",
+"texte": "Boucle de 4 km et environ 2 h, de niveau moyen, avec 260 m de dénivelé, au départ de la station intermédiaire de Furtschellas à 2 312 m."
+},
+{
+"nom": "Murtèl – Prugnieu – Alp Prasüra – Sils",
+"texte": "Sentier de montagne bien praticable de 8 km et environ 3 h, qui longe le flanc au-dessus du lac de Silvaplana avant de descendre vers Sils."
+},
+{
+"nom": "Corvatsch – lac Hahnensee – Saint-Moritz",
+"texte": "Sentier apprécié des randonneurs depuis toujours, qui relie le Corvatsch à Saint-Moritz par le lac Hahnensee."
+},
+{
+"nom": "Banc Edelweiss à Furtschellas",
+"texte": "Promenade facile depuis la station de Furtschellas jusqu'à un point de vue sur les lacs de Haute-Engadine."
+}
+]
+}
+}
+}

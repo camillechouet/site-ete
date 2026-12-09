@@ -1,0 +1,43 @@
+{
+"Nendaz": {
+"titre": "Nendaz l'été : le pays des bisses, des mélèzes et du lac de Cleuson",
+"intro": "Nendaz, aux portes des 4 Vallées, est le pays des bisses : sur huit canaux d'irrigation traditionnels, six conduisent encore l'eau. L'été, on y marche au fil de l'eau sous les arbres, avant de monter vers les alpages, les mélèzes de Balavaux et le barrage de Cleuson.",
+"villages": [
+{
+"nom": "Haute-Nendaz",
+"texte": "Station principale de Nendaz, traversée par le bisse du Milieu, qui irrigue la région du Bleusy et ses cultures de fraises et de framboises.",
+"pour": "Les marcheurs qui aiment les chemins ombragés et peu pentus, les familles et les amateurs de patrimoine.",
+"activites": "Balades le long des bisses, randonnées accompagnées sur le thème des bisses, télécabine de Tracouet vers les alpages.",
+"cadre": "Forêts, alpages et canaux d'irrigation sur les pentes au-dessus de la vallée du Rhône."
+},
+{
+"nom": "Siviez et Tortin",
+"texte": "Hameau de départ de nombreuses randonnées de haute altitude et alpage de Tortin, point de passage du tour du Mont Gond.",
+"activites": "Randonnée du lac de Cleuson depuis le télésiège de Combatseline, tour du Mont Gond.",
+"lacs": "Le lac de retenue de Cleuson, à l'eau turquoise, dominé par un imposant barrage."
+}
+],
+"balades": {
+"resume": "Des chemins d'eau presque plats, des bisses ombragés et des itinéraires d'altitude vers les mélèzes, les Dents Rousses et le lac de Cleuson.",
+"paysage": "Murs de pierre sèche, mélèzes, alpages et lac turquoise.",
+"liste": [
+{
+"nom": "Les bisses de Nendaz",
+"texte": "Un réseau d'environ 98 km de balades au fil des huit bisses, sur de petits chemins sans voiture, ombragés et très peu pentus ; un parcours facile relie quatre bisses (Vex, d'En Bas, du Milieu, Vieux) avec 200 m de dénivelé."
+},
+{
+"nom": "Lac de retenue de Cleuson",
+"texte": "Randonnée de 11,6 km et environ 3 h 10, niveau moyen, depuis le télésiège de Combatseline à Siviez le long de l'ancien bisse de Chervé et de ses murs en pierre sèche, avec une vue de plus en plus belle sur le lac turquoise et le barrage."
+},
+{
+"nom": "Autour du Mont Gond",
+"texte": "Boucle de niveau moyen de Tracouet à Siviez par les mélèzes de Balavaux, les Dents Rousses (plus de 2 570 m), le Jardin japonais et Tortin."
+},
+{
+"nom": "Lac du Grand Désert",
+"texte": "Randonnée vers un lac niché dans un paysage alpin spectaculaire, avec, si la chance est là, des bouquetins en vue."
+}
+]
+}
+}
+}

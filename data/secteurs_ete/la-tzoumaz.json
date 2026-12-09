@@ -1,0 +1,42 @@
+{
+"La Tzoumaz": {
+"titre": "La Tzoumaz l'été : station familiale, Sentier des Sens et lac des Vaux",
+"intro": "La Tzoumaz, anciennement Mayens-de-Riddes, domine la plaine du Rhône sur le versant nord de Verbier. Village familial, il offre des sentiers pour tous les âges, une télécabine vers Savoleyres et l'accès au lac des Vaux.",
+"villages": [
+{
+"nom": "La Tzoumaz",
+"texte": "Ancienne Mayens-de-Riddes, installée sur les hauteurs de la rive gauche du Rhône, où le bétail passait l'été avant que le lieu ne devienne station de vacances.",
+"pour": "Les familles, les promeneurs et les amateurs de lacs d'altitude.",
+"activites": "Randonnée, trottinette de montagne, VTT et e-bike ; sorties accompagnées avec une accompagnatrice de montagne ; télécabine vers Savoleyres.",
+"lacs": "Le lac des Vaux, à environ 2 540 m, entouré de deux autres petits lacs.",
+"vue": "Depuis Savoleyres (2 354 m), vue dans toutes les directions : vallée du Rhône, Verbier, Val de Bagnes, Grand Combin et Mont Blanc.",
+"cadre": "Village de montagne au pied de forêts, sur les hauts de la plaine du Rhône."
+},
+{
+"nom": "Maison de la Forêt",
+"alt": 1682,
+"texte": "Maison forestière au-dessus du village, point de départ du Sentier des Sens et de l'Espace Nature de La Tzoumaz.",
+"activites": "Sentier des Sens, jeux autour des cinq sens, pique-nique au Marteau.",
+"acces": "Parking à proximité de la Maison de la Forêt."
+}
+],
+"balades": {
+"resume": "Un sentier facile pour les enfants, une boucle vers le lac des Vaux et le long d'un ancien bisse, et des panoramas depuis Savoleyres.",
+"paysage": "Mélèzes, vallon de Chassoure, lacs d'altitude et grands massifs.",
+"liste": [
+{
+"nom": "Sentier des Sens",
+"texte": "Aller-retour facile de 5,5 km en 1 h 30 environ, avec un livret-jeu des cinq sens ; une aire de pique-nique équipée de tables et d'un foyer se trouve au Marteau, à environ 1 km du départ."
+},
+{
+"nom": "De Savoleyres au lac des Vaux",
+"texte": "Randonnée variée de 13,9 km et environ 4 h 25 : montée en télécabine à Savoleyres, lac des Vaux et ses deux petits lacs voisins, vallon de Chassoure, puis descente le long de la Suone de Saxon jusqu'à La Tzoumaz. Niveau moyen."
+},
+{
+"nom": "Autour du lac des Vaux depuis Verbier",
+"texte": "Variante de 8,8 km et environ 3 h entre Savoleyres et Les Ruinettes, par la Croix de Cœur et le col des Mines, avec un panorama sur le Rhône, le Val de Bagnes, le Combin et le Mont Blanc."
+}
+]
+}
+}
+}

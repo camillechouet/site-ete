@@ -1,0 +1,41 @@
+{
+"Thyon": {
+"titre": "Thyon l'été : balcon de randonnée entre Thyon 2000 et Les Collons",
+"intro": "Thyon, station des 4 Vallées, se transforme l'été en terrain de randonnée et de VTT sur de verts alpages. Entre Thyon 2000 et Les Collons, les sentiers mènent aux Chottes, aux gouilles d'Essertze et au Mont-Rouge, avec la Dent Blanche en toile de fond.",
+"villages": [
+{
+"nom": "Thyon 2000",
+"texte": "Complexe de vacances construit dans les années 1970, sur un plateau idéal pour les familles, à proximité des gares supérieures des télécabines de l'Ours et des Mayens de Veysonnaz.",
+"pour": "Les familles et les amateurs de grands espaces à deux pas des remontées.",
+"activites": "Randonnée, VTT, boucle Thyon – Mont-Rouge, balade vers les gouilles d'Essertze.",
+"lacs": "Les gouilles d'Essertze, à environ 3,5 km de marche de Thyon 2000, un lieu de pique-nique apprécié.",
+"vue": "Vue sur la Dent Blanche et, au loin, sur le Cervin.",
+"cadre": "Alpages boisés et plateau ouvert sur la haute montagne."
+},
+{
+"nom": "Les Collons",
+"alt": 1800,
+"texte": "Village de chalets à environ 1 800 m, avec l'office du tourisme de Thyon, point de départ de nombreuses boucles.",
+"vue": "Depuis les sentiers de Thyon – Les Collons, vue sur la Pointe de Vouasson (3 489 m) et sur le Mont Blanc de Cheilon (3 869 m)."
+}
+],
+"balades": {
+"resume": "Des boucles au milieu des pâturages et des forêts, accessibles depuis Thyon 2000 ou Les Collons.",
+"paysage": "Alpages verdoyants, mélèzes et sommets des Alpes valaisannes.",
+"liste": [
+{
+"nom": "Les Chottes et le Mont-Rouge",
+"texte": "Randonnée d'environ 13 km (534 m de montée) par les Chottes, au son des cloches des vaches, avec la montée du Mont-Rouge."
+},
+{
+"nom": "Gouilles d'Essertze",
+"texte": "Marche de 3,5 km depuis Thyon 2000 jusqu'à ces petits lacs, idéale pour un pique-nique entre amis ou en famille."
+},
+{
+"nom": "Boucle Thyon – Mont-Rouge",
+"texte": "Circuit balisé qui s'ajoute aux nombreuses randonnées au départ de Thyon, dont la visite de la cabane d'Essertze."
+}
+]
+}
+}
+}

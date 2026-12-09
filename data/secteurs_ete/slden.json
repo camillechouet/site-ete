@@ -1,0 +1,49 @@
+{
+"Sölden": {
+"titre": "Sölden l'été : randonnées en altitude au Gaislachkogl et alpages de l'Ötztal",
+"intro": "Sölden est au cœur de l'Ötztal, le plus long vallon latéral des Alpes orientales. L'été, la télécabine du Gaislachkogl ouvre l'accès à des sentiers d'altitude et à un lac à plus de 2 700 m, tandis que les alpages offrent des balades plus tranquilles depuis le village.",
+"villages": [
+{
+"nom": "Sölden et le Gaislachkogl",
+"texte": "Village de l'Ötztal, point de départ de la Gaislachkoglbahn. La télécabine monte à la station intermédiaire, d'où partent des randonnées balisées vers le sommet, le lac et les alpages.",
+"pour": "Les randonneurs qui veulent marcher en haute altitude sans longue montée, grâce aux remontées mécaniques.",
+"activites": "Randonnées assistées par remontées mécaniques, sentier thématique du Gaislacher See, balades vers les alpages, ascension du Söldenkogel pour les randonneurs expérimentés.",
+"lacs": "Le Gaislacher See, lac d'altitude accessible depuis la station sommitale du Gaislachkogl (point le plus haut de la balade vers 3 000 m, point le plus bas vers 2 700 m).",
+"vue": "Le Söldenkogel, montagne locale de Sölden, est présenté comme l'un des plus beaux sommets panoramiques de la station, avec une vue sur Sölden et sur les sommets des Alpes de l'Ötztal.",
+"cadre": "Haute vallée de l'Ötztal, entre forêts, alpages et sommets de plus de 3 000 m.",
+"acces": "Parkings gratuits la journée à proximité des remontées ; la gare d'Ötztal est reliée par le train."
+},
+{
+"nom": "Innerwald et la Gaislachalm",
+"texte": "Hameau au-dessus du village, desservi par le sentier qui passe devant l'église ou par le Zentrum Shuttle de Sölden, et point de départ de la balade vers la Gaislachalm.",
+"activites": "Boucle Sölden – Gaislachalm – Sölden d'environ 5,1 km et 2 h."
+}
+],
+"balades": {
+"resume": "Des balades pour tous les niveaux, de la boucle d'alpage depuis le village aux itinéraires d'altitude desservis par la télécabine.",
+"paysage": "Alpages, lac d'altitude, pistes d'été et sommets de l'Ötztal.",
+"liste": [
+{
+"nom": "Randonnée en télécabine : Gaislachkogl",
+"texte": "Montée à la station intermédiaire par la Gaislachkoglbahn, puis marche sur un large chemin de gravier jusqu'à la station sommitale et retour vers Sölden : 2,7 km, environ 1 h 30, niveau moyen."
+},
+{
+"nom": "Sentier thématique du Gaislacher See",
+"texte": "Court parcours d'environ 1 km au départ du Gaislachkogl, en 1 h 20 environ, autour du lac d'altitude."
+},
+{
+"nom": "Gaislachkogl – Gaislachsee – Gaislach Almen – Sölden",
+"texte": "Itinéraire exigeant de 9,6 km et environ 4 h 10, avec 1 700 m de descente, depuis la station sommitale jusqu'à Sölden."
+},
+{
+"nom": "Sölden – Gaislachalm – Sölden",
+"texte": "Balade d'alpage de 5,1 km et environ 2 h, avec un départ possible en navette ou à pied par l'église et le hameau d'Innerwald."
+},
+{
+"nom": "Söldenkogel",
+"texte": "Ascension difficile (T4) vers un sommet panoramique à la vue étendue sur Sölden et les Alpes de l'Ötztal ; bonne condition physique et expérience de la montagne requises."
+}
+]
+}
+}
+}

@@ -1,0 +1,45 @@
+{
+"Verbier": {
+"titre": "Verbier l'été : Mont Fort, lac des Vaux et panoramas sur le Combin",
+"intro": "Verbier est l'une des grandes stations des 4 Vallées, qui devient l'été un vaste terrain de randonnée entre lacs d'altitude, bisses et sommets. Le téléphérique du Mont Fort et les sentiers de Savoleyres ouvrent de grands panoramas sur le Combin et le Mont Blanc.",
+"villages": [
+{
+"nom": "Verbier",
+"texte": "Station du Val de Bagnes, point de départ de nombreuses randonnées en altitude et de remontées mécaniques ouvertes l'été.",
+"pour": "Les randonneurs, les amateurs de panoramas et de lacs d'altitude.",
+"activites": "Randonnée, VTT, accès au Mont Fort par téléphérique, sentiers vers les lacs et les cabanes.",
+"lacs": "Lac des Vaux (environ 2 540 m), lac de Crête Sèche (2 450 m), lac de Louvie et lac du Petit Mont-Fort.",
+"vue": "Panorama sur la vallée du Rhône, le Val de Bagnes, le Combin et le Mont Blanc depuis les crêtes de Savoleyres et de la Croix de Cœur.",
+"cadre": "Haute montagne, glaciers et alpages du Val de Bagnes."
+},
+{
+"nom": "Mont Fort",
+"alt": 3330,
+"texte": "Sommet emblématique à 3 330 m, plus haut sommet de la région accessible en téléphérique, par Les Ruinettes, Chaux et le col des Gentianes.",
+"vue": "Vue panoramique exceptionnelle, notamment au lever du soleil."
+}
+],
+"balades": {
+"resume": "Des randonnées spectaculaires autour du lac des Vaux, des promenades le long des bisses et des itinéraires vers les glaciers et les barrages.",
+"paysage": "Lacs miroirs, cols, glaciers et grands massifs des Alpes valaisannes.",
+"liste": [
+{
+"nom": "Le lac des Vaux depuis Savoleyres",
+"texte": "Randonnée de niveau moyen de 8,8 km et environ 3 h, par la Croix de Cœur et le col des Mines : le lac et ses reflets s'ouvrent devant vous, avec le tour du Mont Rogneux et la descente jusqu'aux Ruinettes."
+},
+{
+"nom": "Fontanet – lac des Vaux",
+"texte": "Parcours de 7,5 km avec 500 m de dénivelé, dont la montée au col se termine par un sentier sinueux, récompensé par la vue sur le lac et le panorama alentour ; descente ensuite vers Les Ruinettes."
+},
+{
+"nom": "Le bisse du Levron",
+"texte": "Balade panoramique à quelques minutes de l'arrivée des cabines, avec les Combins et le massif du Mont Blanc en vue."
+},
+{
+"nom": "Rencontre avec un glacier",
+"texte": "Sentier thématique depuis environ 2 800 m jusqu'au glacier de Tortin, jalonné de repères datés montrant l'ancienne extension du glacier."
+}
+]
+}
+}
+}

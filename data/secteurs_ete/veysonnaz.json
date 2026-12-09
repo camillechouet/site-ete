@@ -1,0 +1,39 @@
+{
+"Veysonnaz": {
+"titre": "Veysonnaz l'été : le Grand Bisse de Vex et les chemins de l'eau",
+"intro": "Veysonnaz est le départ idéal pour marcher au fil du Grand Bisse de Vex, un canal d'irrigation ombragé qui traverse mélèzes et épicéas. L'été, les randonnées relient aussi Thyon, Nendaz et les alpages du Mont-Rouge.",
+"villages": [
+{
+"nom": "Veysonnaz",
+"texte": "Village du Valais central, d'où partent de nombreuses randonnées : bisse de Vex, Thyon, Mont-Rouge, cabane d'Essertze et Les Gouilly.",
+"pour": "Les promeneurs et les familles qui préfèrent l'ombre des forêts aux grandes ascensions.",
+"activites": "Randonnée le long des bisses, boucles vers Thyon et les Mayens de Sion, balades dans les alpages.",
+"cadre": "Forêts de mélèzes et d'épicéas, alpages et canaux d'irrigation.",
+"acces": "Parking à environ 50 m de l'office du tourisme, le long de la route de l'Ours."
+},
+{
+"nom": "Mayens-de-Sion",
+"texte": "Début d'un chemin sans obstacles qui suit le Grand Bisse de Vex dans la forêt.",
+"cadre": "Densité de mélèzes et d'épicéas, avec une vue sur la vallée."
+}
+],
+"balades": {
+"resume": "Des balades faciles le long d'un bisse bien aménagé, avec la fraîcheur des forêts même par forte chaleur.",
+"paysage": "Forêts de mélèzes, canaux d'irrigation et vues sur la vallée.",
+"liste": [
+{
+"nom": "Le Grand Bisse de Vex",
+"texte": "Le tronçon entre Veysonnaz et les Mayens-de-Sion est un parcours agréable très apprécié des promeneurs ; même en période de canicule, l'air y reste frais à l'abri des arbres, et les aiguilles de mélèze forment un tapis doux sous les pieds."
+},
+{
+"nom": "Chemin du Grand Bisse de Vex",
+"texte": "Sentier confortable en forêt, qui accompagne le bisse sur tout son parcours et traverse une région magnifique au-dessus de la vallée, accessible sans obstacles depuis les Mayens-de-Sion."
+},
+{
+"nom": "Autres randonnées au départ de Veysonnaz",
+"texte": "L'office du tourisme propose notamment Thyon – Veysonnaz, le tour du Mont-Rouge par les crêtes, la cabane d'Essertze et les Gouilly."
+}
+]
+}
+}
+}
