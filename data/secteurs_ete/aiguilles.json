@@ -1,34 +1,33 @@
 {
-"Aiguilles": {
-"titre": "Aiguilles en été : hameaux d'adret et balcons sur le Queyras",
-"intro": "Village du Queyras, Aiguilles offre des hameaux d'adret, une Maison du Queyras et des balcons ouvrant sur les sommets et les lacs du Parc naturel régional.",
-"villages": [
-{
-"nom": "Aiguilles",
-"texte": "Village du Queyras, avec la Maison du Queyras (office de tourisme), des fontaines et une exposition sur l'histoire des hameaux.",
-"activites": "Boucle des hameaux de l'adret (Chalvet, le Lombard, les Eygliers, la Pause), jeu de piste ludique (environ 45 min), Pic du Malrif.",
-"lacs": "Pic du Malrif, au lac de montagne.",
-"vue": "Panorama à 360° sur les Écrins, le bas Guil et la vallée de l'Aigue Blanche depuis le Sommet Bûcher.",
-"cadre": "Hameaux d'adret en balcon sur la vallée."
-}
-],
-"balades": {
-"resume": "Un village-étape du Queyras, au cœur des hameaux et des balcons.",
-"paysage": "Hameaux d'adret, mélézins et sommets du Queyras.",
-"liste": [
-{
-"nom": "Hameaux de l'adret d'Aiguilles",
-"texte": "Boucle depuis le parking du Lombard par Chalvet, le Lombard, les Eygliers et la Pause."
-},
-{
-"nom": "Pic de Château Renard (2989 m)",
-"texte": "Dans le Queyras, panorama à 360° sur le Viso, les Écrins et le Mont-Blanc."
-},
-{
-"nom": "Sommet Bûcher",
-"texte": "Panorama à 360° sur les Écrins, le bas Guil et la vallée de l'Aigue Blanche."
-}
-]
-}
-}
+ "Aiguilles": {
+  "titre": "Aiguilles en été : hameaux d'adret et balcons sur le Queyras",
+  "intro": "Village du Queyras, Aiguilles offre des hameaux d'adret, une Maison du Queyras et des balcons ouvrant sur les sommets et les lacs du Parc naturel régional.",
+  "villages": [
+   {
+    "nom": "Aiguilles",
+    "texte": "Village du Queyras, avec la Maison du Queyras (office de tourisme), des fontaines et une exposition sur l'histoire des hameaux.",
+    "activites": "Boucle des hameaux de l'adret (Chalvet, le Lombard, les Eygliers, la Pause), jeu de piste ludique (environ 45 min depuis la mairie).",
+    "vue": "Panorama à 360° sur les Écrins, le bas Guil et la vallée de l'Aigue Blanche depuis le Sommet Bûcher.",
+    "cadre": "Hameaux d'adret en balcon sur la vallée."
+   }
+  ],
+  "balades": {
+   "resume": "Un village-étape du Queyras, au cœur des hameaux et des balcons.",
+   "paysage": "Hameaux d'adret, mélézins et sommets du Queyras.",
+   "liste": [
+    {
+     "nom": "Hameaux de l'adret d'Aiguilles",
+     "texte": "Boucle depuis le parking du Lombard par Chalvet, le Lombard, les Eygliers et la Pause."
+    },
+    {
+     "nom": "Pic de Château Renard (2989 m)",
+     "texte": "Dans le Queyras, panorama à 360° sur le Viso, les Écrins et le Mont-Blanc."
+    },
+    {
+     "nom": "Sommet Bûcher",
+     "texte": "Panorama à 360° sur les Écrins, le bas Guil et la vallée de l'Aigue Blanche."
+    }
+   ]
+  }
+ }
 }
