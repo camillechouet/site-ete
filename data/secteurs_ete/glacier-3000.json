@@ -1,0 +1,46 @@
+{
+"Glacier 3000": {
+"titre": "Glacier 3000 en été : passerelle à 3 000 m, Glacier Walk et vues sur Mont Blanc et Cervin",
+"intro": "Depuis le Col du Pillon, entre Les Diablerets et Gstaad, la télécabine monte au sommet des Alpes vaudoises. Là-haut, le Peak Walk by Tissot offre un panorama de Mont Blanc au Cervin et à l'Eiger-Mönch-Jungfrau, et un sentier balisé conduit sur le glacier.",
+"villages": [
+{
+"nom": "Col du Pillon",
+"texte": "Point de départ de la télécabine de Glacier 3000, entre Les Diablerets et Gstaad.",
+"pour": "Visiteurs qui veulent atteindre 3 000 m sans longue marche.",
+"activites": "Randonnée de col depuis Gsteig vers Les Diablerets (12,6 km, environ 4 h).",
+"acces": "Bus postal entre Les Diablerets et Gstaad par le Col du Pillon, puis télécabine ; parking au col."
+},
+{
+"nom": "Scex Rouge – Peak Walk",
+"texte": "À côté de la station d'arrivée de la télécabine, le Peak Walk by Tissot est présenté comme le seul pont suspendu au monde reliant deux sommets : 107 m de long, vers 3 000 m.",
+"pour": "Amateurs de panorama et de sensations d'altitude.",
+"activites": "Traversée du Peak Walk (15 à 30 minutes), télésiège Ice Express, Glacier Walk.",
+"vue": "Vue sur le Cervin, le Mont Blanc, l'Eiger, le Mönch et la Jungfrau.",
+"cadre": "Point culminant des Alpes vaudoises ; le Refuge de l'Espace, à la Quille du Diable, accueille pour une pause."
+},
+{
+"nom": "Les Diablerets",
+"texte": "Station des Alpes vaudoises à environ 1 200 m, qui a gardé le charme d'une station familiale.",
+"pour": "Familles qui veulent un village comme base."
+}
+],
+"balades": {
+"resume": "Au sommet, le Glacier Walk et le Peak Walk offrent des sorties accessibles ; en bas, le Col du Pillon ouvre sur des chemins d'herbe et de col.",
+"paysage": "Glacier, crêtes à 3 000 m et ruisseaux du Pillon.",
+"liste": [
+{
+"nom": "Peak Walk by Tissot",
+"texte": "Pont suspendu de 107 m entre deux sommets, avec vue sur les 4 000 m des Alpes bernoises et valaisannes."
+},
+{
+"nom": "Glacier Walk",
+"texte": "Sentier balisé depuis la station du Scex Rouge jusqu'à la Quille du Diable, environ une heure, avec le Refuge de l'Espace au bout."
+},
+{
+"nom": "Col du Pillon – Les Diablerets (depuis Gsteig)",
+"texte": "Randonnée de col de 12,6 km, environ 4 h, sur des sentiers hors de la route, entre ruisseaux et paysages escarpés."
+}
+]
+}
+}
+}

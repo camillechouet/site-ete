@@ -1,0 +1,55 @@
+{
+"Mürren": {
+"titre": "Mürren en été : village sans voitures face à l'Eiger, Mönch et Jungfrau",
+"intro": "Perché au pied du Schilthorn, Mürren est l'un des villages de montagne réputés les plus beaux de Suisse. Vue sur l'Eiger, le Mönch et la Jungfrau, chutes d'eau et sentiers fleuris autour de l'Allmendhubel.",
+"villages": [
+{
+"nom": "Mürren",
+"alt": 1638,
+"texte": "Village sans voitures de l'Oberland bernois, parmi les neuf localités sans voitures de Suisse.",
+"pour": "Randonneurs, familles et amateurs de panoramas.",
+"activites": "Randonnées panoramiques, via ferrata Mürren – Gimmelwald avec pont népalais, parapente dans la vallée de Lauterbrunnen.",
+"vue": "Eiger, Mönch et Jungfrau ; au-dessus du village, le Schilthorn (Piz Gloria, 2 970 m).",
+"cadre": "Cascade de Sprutz, que l'on peut traverser par-derrière en été.",
+"acces": "Téléphérique du Schilthorn ou train via Grütschalp ; funiculaire pour l'Allmendhubel."
+},
+{
+"nom": "Allmendhubel",
+"alt": 1907,
+"texte": "Montagne de Mürren, départ de randonnées panoramiques.",
+"pour": "Familles : le Flower Trail est un sentier large, adapté aux poussettes.",
+"activites": "Flower Trail de 20 minutes, jusqu'à 150 fleurs de montagne observables l'été ; Flower Park pour les enfants.",
+"vue": "Panorama sur la vallée de Lauterbrunnen et les sommets bernois."
+},
+{
+"nom": "Gimmelwald",
+"alt": 1363,
+"texte": "Hameau en contrebas de Mürren, relié par des sentiers vers Stechelberg et le Sefinental.",
+"pour": "Marcheurs tranquilles qui préfèrent les alpages.",
+"activites": "Sentier Mürren – Gimmelwald – Stechelberg (environ 1 h 30)."
+}
+],
+"balades": {
+"resume": "Des sentiers faciles autour de l'Allmendhubel aux liaisons Mürren – Gimmelwald – Stechelberg, avec cascades et panoramas.",
+"paysage": "Chutes d'eau, alpages et grandes faces nord de l'Oberland bernois.",
+"liste": [
+{
+"nom": "Allmendhubel – Gimmelwald (derrière la cascade)",
+"texte": "6,4 km, environ 2 h 10, difficulté moyenne mais condition facile, avec un grand panorama."
+},
+{
+"nom": "Flower Trail",
+"texte": "Rond facile de 20 minutes autour de l'Allmendhubel, jusqu'à 150 espèces de fleurs de montagne en été."
+},
+{
+"nom": "Mürren – Winteregg – Grütschalp",
+"texte": "Environ 1 h 30, avec vue sur la vallée, Mürren et les Alpes depuis Chänelegg."
+},
+{
+"nom": "Mürren – Gimmelwald – Stechelberg",
+"texte": "Environ 1 h 30 sur un chemin bien aménagé le long du ruisseau Sefinen."
+}
+]
+}
+}
+}

@@ -1,0 +1,37 @@
+{
+"Pejo 3000": {
+"titre": "Pejo en été : Parc national du Stelvio, lacs d'altitude et eaux thermales",
+"intro": "Au pied du Cevedale (3 764 m), la Val di Peio est une petite vallée du cœur du Parc national du Stelvio. Randonnées faciles, lacs et thermes en font la plus ancienne station touristique de la Val di Sole.",
+"villages": [
+{
+"nom": "Peio",
+"alt": 1173,
+"texte": "Vallée du Stelvio entourée de grands sommets : Cevedale, Palon de la Mare, Vioz, San Matteo.",
+"pour": "Randonneurs de tous niveaux, marcheurs lents comme alpinistes.",
+"activites": "Randonnées vers les lacs du Cevedale, le Lago di Covel ou le Lago di Pian Palù ; navettes Stelviobus du parc.",
+"lacs": "Lago di Covel, petit joyau entouré de pâturages (un peu plus de 1 800 m) ; tour du lac du Pian Palù, facile, environ 1 h 30.",
+"cadre": "Terme di Pejo, à Peio Fonti, au pied du Monte Vioz : trois sources, Antica Fonte, Nuova Fonte et Fonte Alpina ; eaux thermales connues depuis 1650.",
+"commerces": "Fromage de chèvre de la Malga Covel en été.",
+"acces": "Villages de Celentino, Comasine, Celledizzo, Cogolo, Peio Fonti et Peio Paese le long de la vallée."
+}
+],
+"balades": {
+"resume": "Un parc national traversé de sentiers variés, du tour des lacs à la montée vers le refuge Larcher.",
+"paysage": "Pâturages, cascades, lacs d'altitude et glaciers de l'Ortles-Cevedale.",
+"liste": [
+{
+"nom": "Lago di Covel",
+"texte": "Itinéraire plaisant, peu exigeant, entre masi de montagne, bois et pâturages ; la cascade Rio Vioz est à quelques pas du lac."
+},
+{
+"nom": "Tour du lac du Pian Palù",
+"texte": "Boucle facile d'environ 1 h 30, au départ de l'arrêt Fontanino."
+},
+{
+"nom": "Malga Mare – Rifugio Larcher al Cevedale",
+"texte": "Excursion en boucle par la Val Venezia, sur le versant sud du Monte Cevedale."
+}
+]
+}
+}
+}

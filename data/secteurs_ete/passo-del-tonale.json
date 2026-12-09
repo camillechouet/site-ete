@@ -1,0 +1,37 @@
+{
+"Passo del Tonale": {
+"titre": "Passo del Tonale en été : glacier Presena, lacs d'altitude et sentiers de la Grande Guerre",
+"intro": "À 1 883 m, entre Trentin et Lombardie, le Passo del Tonale sépare la Presanella de l'Ortles-Cevedale. L'été, la télécabine mène au glacier Presena à 3 000 m, et des sentiers montent aux lacs de l'alveo Presena.",
+"villages": [
+{
+"nom": "Passo del Tonale",
+"alt": 1883,
+"texte": "Station au pied du glacier Presena, point de départ de promenades et de randonnées dans le Parc national du Stelvio et les groupes Adamello-Presanella et Ortles-Cevedale.",
+"pour": "Randonneurs, familles et cyclistes de montagne.",
+"activites": "Trekking vers les laghetti de l'alveo Presena, la Capanna Presena et le Passo Paradiso ; Bike Park Ponte di Legno – Tonale, premier bike park familial du Trentin ; Villaggio delle Marmotte pour les enfants.",
+"lacs": "Lago del Monticello, bassin glaciaire aux eaux turquoise entre les cimes du Presena et du Tonale ; Lago Scuro.",
+"vue": "Depuis le glacier Presena à 3 000 m, cimes enneigées ; en été le glacier est en grande partie couvert de bâches blanches.",
+"cadre": "Sacrario militare construit en 1936 pour les soldats tombés pendant la guerre ; traces de la Grande Guerre le long des sentiers.",
+"acces": "Télécabine en deux tronçons jusqu'au glacier Presena, le seul moyen de rejoindre le sommet ; bus de Trentino Trasporti."
+}
+],
+"balades": {
+"resume": "Du sentier SAT 281 à la montée vers le Passo Paradiso et le glacier, avec des lacs glaciaires et des vestiges de la Grande Guerre.",
+"paysage": "Glaciers de la Presanella, lacs glaciaires et cimes de l'Adamello.",
+"liste": [
+{
+"nom": "Capanna Presena – Lago del Monticello",
+"texte": "Courte descente depuis la Capanna Presena (2 753 m) jusqu'au Lago del Monticello, entre paysages modelés par les glaciers et témoignages de la Grande Guerre."
+},
+{
+"nom": "Tonale – Passo Paradiso – refuge Mandron",
+"texte": "Itinéraire difficile : Sacrario militare, sentier SAT 281 Alveo Presena jusqu'au Passo Paradiso (2 590 m), puis télécabine jusqu'au Passo Presena et descente par le sentier 209 vers le refuge Mandron (2 442 m)."
+},
+{
+"nom": "Lac de Valbiolo",
+"texte": "Chemin de terre depuis le parking du télésiège jusqu'au lac à environ 2 050 m, avec vue sur la Presanella."
+}
+]
+}
+}
+}

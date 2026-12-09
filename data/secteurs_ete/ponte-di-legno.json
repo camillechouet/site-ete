@@ -1,0 +1,36 @@
+{
+"Ponte di Legno": {
+"titre": "Ponte di Legno en été : Valle delle Messi et Parc national du Stelvio",
+"intro": "Station de montagne historiquement réputée pour l'été, Ponte di Legno ouvre sur la Valle delle Messi, vallée sauvage du Parc national du Stelvio, et sur la route du Passo di Gavia.",
+"villages": [
+{
+"nom": "Ponte di Legno",
+"texte": "Station du Haut Val Camonica, au croisement des parcs de l'Adamello et du Stelvio.",
+"pour": "Randonneurs et familles qui veulent un village comme base.",
+"activites": "Randonnée, VTT, golf, piste cyclable et espace bien-être en plein air indiqués sur le plan d'été.",
+"cadre": "Nature protégée par le Parc de l'Adamello et le Parc national du Stelvio."
+},
+{
+"nom": "Valle delle Messi",
+"texte": "Vallée latérale sauvage qui quitte la route du Gavia juste au-dessus de Ponte di Legno, dans le Parc national du Stelvio.",
+"pour": "Marcheurs qui préfèrent un chemin de terre tranquille jusqu'à un refuge.",
+"activites": "Promenade sur chemin de terre balisé CAI n° 158 jusqu'au Rifugio Valmalza.",
+"commerces": "Cuisine de produits locaux au Rifugio Valmalza."
+}
+],
+"balades": {
+"resume": "Des chemins faciles dans la Valle delle Messi et des excursions vers les anciens sites de la Grande Guerre autour du Passo di Gavia.",
+"paysage": "Vallée sauvage, pâturages et hautes cimes de l'Adamello.",
+"liste": [
+{
+"nom": "Valle delle Messi – Rifugio Valmalza",
+"texte": "Agréable promenade sur chemin de terre, balisage CAI n° 158."
+},
+{
+"nom": "Passo di Gavia",
+"texte": "Plaines sauvages du Passo di Gavia (2 652 m) : tranchées, constructions militaires et sentiers faciles sur les traces de la Grande Guerre."
+}
+]
+}
+}
+}

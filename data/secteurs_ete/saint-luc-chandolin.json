@@ -1,0 +1,51 @@
+{
+"Saint-Luc / Chandolin": {
+"titre": "Saint-Luc et Chandolin en été : chemin des planètes, panoramas sur les 4 000 m et villages d'altitude",
+"intro": "Dans le Val d'Anniviers, deux villages ensoleillés reliés par un chemin panoramique. Le chemin des planètes mène à l'hôtel Weisshorn avec vue sur les 4 000 m du Valais.",
+"villages": [
+{
+"nom": "Saint-Luc",
+"alt": 1979,
+"texte": "Village du Val d'Anniviers, départ du funiculaire pour Tignousa et de l'observatoire François-Xavier Bagnoud.",
+"pour": "Familles et randonneurs qui aiment les sentiers thématiques.",
+"activites": "Chemin des planètes, observatoire astronomique, trail Saint-Luc / Chandolin.",
+"vue": "Vue sur la vallée et sur les 4 000 m du Val d'Anniviers depuis le chemin des planètes.",
+"cadre": "Chemin des planètes : un mètre représente un million de kilomètres ; soleil et planètes figurés par des œuvres d'art.",
+"acces": "Funiculaire Saint-Luc – Tignousa ; accès au sentier lui-même gratuit."
+},
+{
+"nom": "Chandolin",
+"alt": 1956,
+"texte": "Village exposé plein sud, l'un des villages habités à l'année les plus hauts d'Europe.",
+"pour": "Promeneurs en quête d'un village de caractère.",
+"activites": "Planétarium, moulins à eau historiques, sentier thématique Chemin du Pain consacré au pain de seigle.",
+"vue": "Sentier panoramique vers Saint-Luc, avec vue sur la vallée."
+},
+{
+"nom": "Hôtel Weisshorn",
+"texte": "Hôtel historique, perle du Val d'Anniviers, accessible en été à pied ou en VTT.",
+"pour": "Marcheurs qui visent une pause sur terrasse panoramique.",
+"commerces": "Terrasse panoramique ; tarte aux myrtilles réputée.",
+"acces": "Chemin plat depuis Tignousa le long du chemin des planètes, environ 1 h 40 à l'aller."
+}
+],
+"balades": {
+"resume": "Un chemin des planètes facile et deux sentiers panoramiques entre Saint-Luc, Chandolin et l'hôtel Weisshorn.",
+"paysage": "Mélèzes et pins, alpages et 4 000 m du Valais.",
+"liste": [
+{
+"nom": "Chemin des planètes : Tignousa – Hôtel Weisshorn",
+"texte": "Sentier plat qui part de l'observatoire, avec vue sur la vallée et les 4 000 m ; compter environ 1 h 40 à l'aller."
+},
+{
+"nom": "Pontis – Chandolin – Saint-Luc (étape 1 du Tour du Val d'Anniviers)",
+"texte": "9,3 km, environ 4 h, difficulté moyenne, randonnée panoramique entre Chandolin et Saint-Luc."
+},
+{
+"nom": "Trail Saint-Luc / Chandolin",
+"texte": "Parcours qui traverse villages, forêts et alpages, longe la Couronne Impériale et le chemin des planètes jusqu'à l'hôtel Weisshorn, puis redescend par Les Girettes."
+}
+]
+}
+}
+}

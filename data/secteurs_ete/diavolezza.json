@@ -1,0 +1,40 @@
+{
+"Diavolezza": {
+"titre": "Diavolezza en été : lac glaciaire turquoise et panorama sur le Bernina",
+"intro": "Dans un décor surnommé la salle des fêtes des Alpes par Engadin Tourismus, la Diavolezza offre un lac glaciaire bleu, le massif du Piz Palü et de Bernina et le glacier de Morteratsch.",
+"villages": [
+{
+"nom": "Diavolezza",
+"texte": "Station de montagne du Berghaus Diavolezza, à la lisière du massif du Bernina, avec une terrasse panoramique et la possibilité de dormir sur place.",
+"pour": "Randonneurs et contemplatifs qui cherchent un grand panorama glaciaire.",
+"activites": "Randonnée, lever de soleil depuis le Munt Pers (départ à la lampe frontale), sentiers du Bernina-Tour.",
+"lacs": "Lej da Diavolezza, lac glaciaire turquoise ; Lej d'Arlas et Lago Bianco sur l'étape depuis le col de la Bernina.",
+"vue": "Piz Palü, Piz Bellavista, Piz Bernina et le glacier de Morteratsch ; Vadret Pers au pied du Piz Palü.",
+"cadre": "Légende de la Diavolezza, la belle diablesse, rattachée au Munt Pers.",
+"acces": "Arrêt de train Diavolezza ; parking à la station de vallée."
+}
+],
+"balades": {
+"resume": "De la promenade facile jusqu'au lac glaciaire aux étapes du Bernina-Tour, avec le panorama sur les glaciers pour toile de fond.",
+"paysage": "Lacs de montagne, glaciers du Bernina et crêtes rocheuses.",
+"liste": [
+{
+"nom": "Diavolezza – Lej da Diavolezza – Berghaus Diavolezza",
+"texte": "Sentier qui longe un torrent jusqu'au lac glaciaire, puis sur large piste de gravier jusqu'à la terrasse du Berghaus."
+},
+{
+"nom": "Bernina-Tour, étape 2 : col de la Bernina – Diavolezza",
+"texte": "8,7 km, environ 4 h, difficulté moyenne : d'abord le long du Lago Bianco, puis par le Lej d'Arlas et le Lej da Diavolezza, point culminant à 3 002 m."
+},
+{
+"nom": "Diavolezza-Sommerweg et Sass Queder (3 066 m)",
+"texte": "7,4 km, environ 2 h 35, de difficulté moyenne, de la Berghaus Diavolezza à la station de vallée : un sommet de 3 000 m en passant, dans l'amphithéâtre alpin du Bernina."
+},
+{
+"nom": "Diavolezza – Munt Pers",
+"texte": "Aller-retour par le même chemin ; le départ avant l'aube permet de voir le massif du Bernina s'éveiller."
+}
+]
+}
+}
+}
