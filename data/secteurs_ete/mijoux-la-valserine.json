@@ -1,0 +1,40 @@
+{
+"Mijoux-La Valserine": {
+"titre": "Mijoux, entre Valserine sauvage et crêtes du Haut-Jura",
+"intro": "Mijoux ouvre sur la vallée de la Valserine, classée rivière sauvage, et sur les crêtes du Jura d'où l'on découvre le lac Léman, les Alpes et le Mont-Blanc.",
+"villages": [
+{
+"nom": "Mijoux",
+"texte": "Village du Haut-Jura où le GR 9 entre dans l'Ain avant de suivre les crêtes jusqu'au Crêt de la Neige, point culminant du massif.",
+"activites": "Balade familiale très facile dans la station, sentier vers le col de la Faucille, promenade le long de la Valserine.",
+"vue": "Belle vue de tous les côtés depuis la station, selon les randonneurs.",
+"cadre": "Cadre de pleine nature, invitation au ressourcement."
+},
+{
+"nom": "Col de la Faucille",
+"alt": 1323,
+"texte": "Col routier au panorama à 360° sur les Alpes et la vallée de la Valserine.",
+"activites": "Départ de la boucle La Faucille – Les Deux Montronds, accessible en randonnée du 1er avril au 30 novembre.",
+"vue": "La montée en sous-bois offre vite de belles vues sur la Valserine, puis le panorama s'ouvre sur le lac Léman, les Alpes et le Mont-Blanc."
+}
+],
+"balades": {
+"resume": "Du sentier familial à la traversée des crêtes, la Valserine et les belvédères du Jura se découvrent à tous les niveaux.",
+"paysage": "Sous-bois, alpages, crêtes jurassiennes et vue sur le lac Léman et les Alpes.",
+"liste": [
+{
+"nom": "La Faucille – Les Deux Montronds",
+"texte": "Boucle entre sous-bois et alpages, avec flore variée et panorama grandiose, décrite comme accessible à la plupart des randonneurs."
+},
+{
+"nom": "Crêt de la Neige",
+"texte": "Plus haut sommet du massif du Jura, avec vue sur le lac Léman et les Alpes d'un côté et sur tout le massif de l'autre."
+},
+{
+"nom": "Balade le long de la Valserine",
+"texte": "Promenade au bord de la rivière sauvage, au départ de Mijoux."
+}
+]
+}
+}
+}

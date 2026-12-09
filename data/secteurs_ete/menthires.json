@@ -1,0 +1,39 @@
+{
+"Menthières": {
+"titre": "Menthières, alpages du Haut-Bugey et lac Genin",
+"intro": "Menthières donne accès aux crêtes de la Valserine, aux alpages et au lac Genin, surnommé le « petit Canada du Haut-Bugey », avec de grandes vues sur les Alpes.",
+"villages": [
+{
+"nom": "Menthières",
+"alt": 1066,
+"texte": "Village-station du Haut-Bugey, au pied de la réserve naturelle nationale de la Haute Chaîne du Jura ; les chiens et le camping y sont interdits.",
+"activites": "Boucle Menthières – Chalet du Sac – Crêt des Frasses (11,7 km, 589 m de dénivelé), parc accrobranche au départ du sentier du col de Menthières.",
+"lacs": "Le lac Genin, à environ 830 m dans une clairière entourée de sapins, se rejoint en environ 4 h depuis le parking de la Charnaz.",
+"vue": "Depuis le Crêt de la Goutte et la Poutouille, le panorama s'ouvre sur les Alpes de Belledonne au Chablais et sur les courbes du Jura.",
+"cadre": "Alpages et grands espaces, l'une des étapes du Grand Tour de la Valserine."
+}
+],
+"balades": {
+"resume": "Des alpages aux crêtes, trois grands classiques au départ de la station.",
+"paysage": "Alpages, forêts, crêtes jurassiennes et vues sur le Mont-Blanc.",
+"liste": [
+{
+"nom": "Lac Genin",
+"texte": "Randonnée d'environ 4 h depuis le parking de la Charnaz jusqu'à un petit lac de montagne en clairière."
+},
+{
+"nom": "Crêt de la Goutte et la Poutouille",
+"texte": "Boucle facile sans difficulté notable, avec un panorama très ouvert sur les Alpes ; éviter en cas de brouillard."
+},
+{
+"nom": "Chalet du Sac et Crêt des Frasses",
+"texte": "Boucle de 4 h 30 environ à travers alpages et paysages du Parc naturel régional du Haut-Jura."
+},
+{
+"nom": "Refuge de la Poutouille",
+"texte": "Refuge non gardé qui offre une halte avec panorama sur le Mont-Blanc."
+}
+]
+}
+}
+}

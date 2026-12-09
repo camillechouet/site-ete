@@ -1,0 +1,40 @@
+{
+"Laguiole": {
+"titre": "Laguiole, pâturages et burons de l'Aubrac",
+"intro": "Entre village de lauzes et grands pâturages, Laguiole est une porte d'entrée sur le plateau de l'Aubrac, ses burons, ses vaches Aubrac et ses panoramas.",
+"villages": [
+{
+"nom": "Le village de Laguiole",
+"texte": "Village aux maisons de lauzes aux murs épais, connu pour ses couteliers et sa fromagerie.",
+"activites": "Boucle des Abiouradous, cascade des Oules, tour de Laguiole, randonnée par Beauregard et les coutelleries.",
+"vue": "Depuis l'église, au fort, un panorama à 360° s'ouvre sur les toits de lauzes et le plateau.",
+"commerces": "Nombreux couteliers et fromagerie à visiter dans le village.",
+"cadre": "Murets de pierres sèches, burons et vaches Aubrac aux yeux maquillés."
+},
+{
+"nom": "Domaine de Laguiole",
+"texte": "À environ 15 minutes du village, la station propose des sentiers accessibles à toute la famille dans le Parc naturel régional de l'Aubrac.",
+"activites": "Sentier botanique pour découvrir la flore de l'Aubrac, petite boucle en bordure des plateaux.",
+"vue": "Beaux points de vue sur les plateaux de l'Aubrac depuis le point culminant de la boucle."
+}
+],
+"balades": {
+"resume": "Des balades pour tous les niveaux entre pâturages, forêts de hêtres et burons.",
+"paysage": "Plateau volcanique de l'Aubrac, pâturages, burons et vue sur les monts du Cantal.",
+"liste": [
+{
+"nom": "Les Abiouradous",
+"texte": "Boucle au départ de la place du Taureau, avec de beaux points de vue sur Laguiole et les pâturages, un passage en forêt de hêtres et des burons le long du chemin."
+},
+{
+"nom": "Cascade des Oules",
+"texte": "Randonnée au départ de Laguiole, citée parmi les balades de la commune."
+},
+{
+"nom": "Oratoire de Montpeyroux et château du Bousquet",
+"texte": "Boucle au milieu des pâturages des vaches Aubrac, avec un oratoire au vaste panorama puis un château de conte de fées."
+}
+]
+}
+}
+}

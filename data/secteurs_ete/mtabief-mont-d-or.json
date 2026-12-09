@@ -1,0 +1,40 @@
+{
+"Métabief Mont d'Or": {
+"titre": "Métabief, crêtes du Mont d'Or et lac de Saint-Point",
+"intro": "Métabief marie les crêtes du Mont d'Or, avec leurs vues sur les Alpes et le Mont-Blanc, et les rives du lac de Saint-Point, l'un des plus grands lacs naturels de France.",
+"villages": [
+{
+"nom": "Métabief et le Mont d'Or",
+"texte": "La station se situe au pied du Mont d'Or ; les crêtes sont accessibles par le télésiège du Morond ou depuis le parking du Mont d'Or.",
+"activites": "Tour du Mont d'Or (environ 14,4 km), randonnée sur et sous le Mont d'Or, balade au Mont Ramey.",
+"vue": "Les crêtes offrent une succession de points de vue : Belvédère du Chamois, puis le Mont d'Or et son panorama sur les Alpes et le Mont-Blanc par temps clair.",
+"lacs": "Le lac du Morond se trouve en haut des pistes.",
+"cadre": "Pâturages, forêts et falaises du Haut-Doubs."
+},
+{
+"nom": "Lac de Saint-Point et Malbuisson",
+"texte": "Le lac de Saint-Point est l'un des plus grands lacs naturels de France ; ses rives alternent plages, prairies et villages.",
+"lacs": "Tour du lac d'environ 21 km sur de bons chemins, lac de Remoray voisin, Source Bleue entre Malbuisson et Montperreux.",
+"commerces": "Hôtels et restaurants à Malbuisson, village situé au bord du lac."
+}
+],
+"balades": {
+"resume": "Crêtes aériennes d'un côté, rives paisibles de l'autre.",
+"paysage": "Falaises, alpages, lac de Saint-Point et Alpes à l'horizon.",
+"liste": [
+{
+"nom": "Autour du Morond et du Mont d'Or par les crêtes",
+"texte": "Itinéraire en crête avec belvédères, jusqu'au Mont d'Or et son panorama."
+},
+{
+"nom": "Sur et sous le Mont d'Or",
+"texte": "Randonnée physique avec de magnifiques points de vue, le lac du Morond et le Mont-Blanc en toile de fond, puis retour au pied des falaises."
+},
+{
+"nom": "Tour du lac de Saint-Point",
+"texte": "Boucle d'environ 21 km sur de bons chemins, proposée avec baignade dans le circuit « Vélo et baignade au lac de Saint-Point »."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Haut Asco": {
+"titre": "Haut-Asco, porte du Monte Cinto et du GR20",
+"intro": "À 1 422 m, Haut-Asco est le point de départ du Monte Cinto, toit de la Corse, et d'une étape majeure du GR20, au cœur d'une haute montagne minérale et préservée.",
+"villages": [
+{
+"nom": "Haut-Asco (Ascu Stagnu)",
+"alt": 1422,
+"texte": "Station de haute montagne corse, nature sauvage et secteur peu urbanisé ; grand parking gratuit au départ des randonnées.",
+"activites": "Ascension du Monte Cinto (2 706 m), étape 4 du GR20 vers Tighjettu, gorges de l'Asco et vasques naturelles.",
+"vue": "Panorama à 360° depuis le Monte Cinto par temps clair.",
+"commerces": "Hôtel, auberges, refuge du GR20 et quelques restaurants dans la vallée et à Haut-Asco.",
+"cadre": "Pins laricio, forêts de montagne et ambiance de haute montagne."
+}
+],
+"balades": {
+"resume": "Un terrain pour randonneurs expérimentés, avec aussi des sites plus accessibles dans la vallée.",
+"paysage": "Sommets rocheux, pierriers, pins laricio et gorges.",
+"liste": [
+{
+"nom": "Monte Cinto",
+"texte": "Plus haut sommet de Corse, atteint depuis Haut-Asco par un parcours difficile : environ 11,8 km aller-retour et 1 520 m de dénivelé."
+},
+{
+"nom": "GR20 étape 4, Asco – Tighjettu",
+"texte": "Étape exigeante de la célèbre traversée de la Corse, vers le refuge de Tighjettu."
+},
+{
+"nom": "Gorges de l'Asco",
+"texte": "Randonnée dans les gorges avec piscines naturelles et ponts génois."
+}
+]
+}
+}
+}

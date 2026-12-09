@@ -1,0 +1,37 @@
+{
+"La Croix de Bauzon": {
+"titre": "La Croix de Bauzon, crêtes du Tanargue et vue sur l'Ardèche",
+"intro": "Au cœur du Parc naturel régional des Monts d'Ardèche, la Croix de Bauzon offre forêts de hêtres et de résineux, crêtes ouvertes et belvédères sur le Ventoux et le Mézenc.",
+"villages": [
+{
+"nom": "La station de la Croix de Bauzon",
+"texte": "Station familiale du massif du Tanargue, point de départ de nombreuses randonnées depuis son parking.",
+"activites": "Boucle forêt et village des Chambons, circuit vers le Col du Pendu, ascension du Rocher d'Abraham.",
+"vue": "Du Rocher d'Abraham, un chemin en balcon offre une vue sur le Ventoux et les 3 Becs d'un côté, le Gerbier de Jonc et le Mézenc de l'autre.",
+"cadre": "Forêts de résineux et hêtraie, landes et prairies."
+}
+],
+"balades": {
+"resume": "Des balades en forêt aux crêtes du Tanargue, avec de beaux points de vue.",
+"paysage": "Landes, prairies d'altitude et crêtes sauvages.",
+"liste": [
+{
+"nom": "Rocher d'Abraham",
+"texte": "Montée par le Col de la Croix de Bauzon jusqu'à un sommet couronné d'une statue métallique, avec un très beau panorama."
+},
+{
+"nom": "Suc de Bauzon",
+"texte": "Boucle ombragée l'été, avec de magnifiques points de vue au sommet du Suc (1 464 m)."
+},
+{
+"nom": "Rocher des Taillades",
+"texte": "Un des sommets du Serre de la Croix de Bauzon, à plus de 1 400 m, avec une vue unique sur la haute vallée de l'Ardèche."
+},
+{
+"nom": "Chemin de crête du Tanargue",
+"texte": "Itinéraire aux vues panoramiques sur presque tout le parcours."
+}
+]
+}
+}
+}
