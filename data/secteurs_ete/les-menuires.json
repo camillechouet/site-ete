@@ -1,0 +1,56 @@
+{
+"Les Menuires": {
+"titre": "Les secteurs des Menuires en été",
+"intro": "Les Menuires s'étirent en plusieurs quartiers au cœur de la vallée des Belleville : La Croisette, Les Bruyères, Reberty, Preyerand et Les Fontanettes. L'été, le plan d'eau des Bruyères et le lac du Lou en sont les deux rendez-vous naturels.",
+"villages": [
+{
+"nom": "Les Bruyères",
+"alt": "environ 1 760 m",
+"texte": "Le quartier du plan d'eau, point de départ de plusieurs randonnées vers les lacs et les crêtes.",
+"pour": "Familles et marcheurs qui veulent partir à pied depuis un plan d'eau",
+"activites": "Départ du sentier du lac du Lou, du col de la Vallée Étroite et de la Pointe de la Masse depuis le plan d'eau.",
+"lacs": "Plan de l'Eau des Bruyères (environ 1 760 m), très facile ; tour du plan d'eau en 1 h environ.",
+"acces": "Navette gratuite depuis La Croisette en saison."
+},
+{
+"nom": "La Croisette",
+"texte": "Le centre de la station, relié par navette gratuite au plan d'eau des Bruyères.",
+"pour": "Ceux qui veulent les services au plus près",
+"activites": "Liaison à pied avec Val Thorens : environ 2 h 30 depuis La Croisette.",
+"acces": "Navette gratuite vers le plan d'eau des Bruyères."
+},
+{
+"nom": "Preyerand",
+"texte": "Quartier desservi par un téléphérique, qui sert de départ à la boucle de Saint-Marcel et à la découverte des villages.",
+"activites": "Circuit du Doron (rive droite) et découverte des villages de la vallée à pied."
+},
+{
+"nom": "Grand Reberty",
+"texte": "Quartier de la station, lieu de départ de la boucle des Bruyères et du sommet des Bruyères."
+}
+],
+"apropos": "Les Menuires proposent des sentiers balisés de tous niveaux, du tour du plan d'eau en 1 h aux itinéraires de haute montagne. Vérifier la météo et les horaires des remontées avant de partir.",
+"balades": {
+"resume": "Un plan d'eau accessible à tous et un lac d'altitude à moins de 2 h 30 de marche.",
+"paysage": "Lacs d'altitude, zones humides préservées autour du plan d'eau, torrents et alpages de la vallée des Belleville.",
+"liste": [
+{
+"nom": "Lac du Lou et tour du lac",
+"texte": "Facile à modéré, environ 2 h 15, +370 m ; départ du plan d'eau des Bruyères, lac à 2 036 m avec refuge."
+},
+{
+"nom": "Tour du plan d'eau",
+"texte": "Facile, environ 1 h, +30 m ; adapté aux enfants."
+},
+{
+"nom": "Lac des Échauds",
+"texte": "Environ 2 232 m, accès par la télécabine Roc 1 puis environ 1 h 15 de marche, niveau modéré."
+},
+{
+"nom": "Pointe de la Masse",
+"texte": "Itinéraire difficile, environ 6 h 30 et +1 050 m depuis le plan d'eau."
+}
+]
+}
+}
+}

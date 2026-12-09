@@ -1,0 +1,36 @@
+{
+"Molines-en-Queyras": {
+"titre": "Molines-en-Queyras en été",
+"intro": "Village traditionnel du parc naturel régional du Queyras, Molines est le point de départ de balades vers Saint-Véran, plus haute commune habitée d'Europe, à travers alpages et mélèzes.",
+"villages": [
+{
+"nom": "Molines-en-Queyras",
+"texte": "Village de maisons en bois et de granges, au calme loin de la sur-fréquentation des grandes stations.",
+"pour": "Marcheurs qui cherchent le patrimoine et la tranquillité",
+"activites": "Randonnée vers Saint-Véran le long de l'Aigue Blanche, itinéraire en gravel de 38,1 km vers le village le plus haut d'Europe.",
+"lacs": "Lacs Blanchet inférieur et supérieur ; lac de Souliers, accessible par une randonnée facile.",
+"vue": "Depuis le lac Blanchet supérieur, belle vue sur la Tête des Toillies (3 175 m).",
+"cadre": "Parc naturel régional du Queyras ; hameau de Costeroux perché à 2 100 m, aujourd'hui inhabité."
+}
+],
+"apropos": "Molines forme avec Saint-Véran le plus vaste domaine skiable du Queyras ; l'été, les sentiers relient les deux villages.",
+"balades": {
+"resume": "Des balades familiales et des lacs d'altitude autour de l'Aigue Blanche.",
+"paysage": "Alpages, forêts de mélèzes préservées, vues sur les sommets du haut Queyras.",
+"liste": [
+{
+"nom": "Le long des Aigues",
+"texte": "Balade agréable et familiale qui remonte de Molines à Saint-Véran le long du torrent de l'Aigue Blanche."
+},
+{
+"nom": "Entre Molines et Saint-Véran",
+"texte": "Petit circuit depuis le hameau de Pierre Grosse, plutôt facile, entre pâturages et forêt, avec arrivée par le haut de Saint-Véran."
+},
+{
+"nom": "Lacs Blanchet",
+"texte": "Deux lacs, dont le supérieur offre une vue sur la Tête des Toillies."
+}
+]
+}
+}
+}

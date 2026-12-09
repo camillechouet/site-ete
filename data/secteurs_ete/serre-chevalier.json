@@ -1,0 +1,51 @@
+{
+"Serre Chevalier": {
+"titre": "Les secteurs de Serre Chevalier en été",
+"intro": "Serre Chevalier Vallée Briançon réunit Briançon, Chantemerle, Villeneuve et Le Monêtier-les-Bains le long de la vallée de la Guisane, sur 27,7 km, avec un point de départ de randonnée dans chaque village.",
+"villages": [
+{
+"nom": "Briançon",
+"texte": "Ville d'art et d'histoire dont les fortifications Vauban sont inscrites à l'Unesco.",
+"commerces": "Marché le mercredi et le dimanche matin, place du Champ de Mars.",
+"cadre": "Cité fortifiée classée au patrimoine mondial."
+},
+{
+"nom": "Chantemerle (Saint-Chaffrey)",
+"alt": "1 350 m",
+"texte": "Village historique au pied des pistes, avec la télécabine Ratier pour accéder à la haute altitude.",
+"lacs": "Baignade au Biotope de Chantemerle.",
+"activites": "Sentier du Lutin, chemin des Clos, lac de l'Oule."
+},
+{
+"nom": "Villeneuve (La Salle-les-Alpes)",
+"alt": "1 420 m",
+"texte": "Centre de la vallée, qui mêle tradition et modernité.",
+"commerces": "Marché le jeudi matin en saison.",
+"lacs": "Piscine municipale de La Salle-les-Alpes."
+},
+{
+"nom": "Le Monêtier-les-Bains",
+"alt": "1 500 m",
+"texte": "Village aux eaux thermales déjà connues des Romains, avec Les Grands Bains du Monêtier.",
+"lacs": "Lac du Casset, lac naturel de baignade, avec barbecues.",
+"commerces": "Marché le vendredi matin, place de l'Église.",
+"activites": "Lac de la Douche (7 km aller-retour depuis Le Casset) ; chapelle Sainte-Anne au Puy Chevalier."
+}
+],
+"apropos": "La vallée offre des activités d'eaux vives, de l'escalade, des via ferrata et un bike park de 200 km.",
+"balades": {
+"resume": "Forts, lacs et mélèzes dans la vallée de la Guisane.",
+"paysage": "Forêt de mélèzes, lacs, fortifications Vauban et sommets des Écrins.",
+"liste": [
+{
+"nom": "Grand Lac du Pont de l'Alpe",
+"texte": "Point de départ de nombreux itinéraires de randonnée de la vallée."
+},
+{
+"nom": "Forts de Briançon",
+"texte": "Randonnée facile sur les forts des Salettes et Dauphin et le passage couvert des Trois Têtes."
+}
+]
+}
+}
+}

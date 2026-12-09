@@ -1,0 +1,41 @@
+{
+"Montgenèvre": {
+"titre": "Les secteurs de Montgenèvre en été",
+"intro": "Aux portes de l'Italie, Montgenèvre est une destination historique de plein air, entre le sommet du Chenaillet, le col de Bousson et le lac Gignoux.",
+"villages": [
+{
+"nom": "Montgenèvre",
+"texte": "Station frontalière qui ouvre en été les remontées jusqu'aux crêtes et aux lacs.",
+"pour": "Familles et marcheurs qui aiment la frontière et les panoramas",
+"activites": "Lac Gignoux par le télémix des Chalmettes et le télésiège des Gondrans ; sentier géologique du Chenaillet ; Fort de l'Infernet, avec vue sur les vallées briançonnaises.",
+"lacs": "Lac Gignoux, lac d'altitude à 2 334 m, au cœur des paysages ouverts du massif du Chenaillet ; lac des Anges.",
+"vue": "Vue sur la vallée de la Petite Durance et sur Briançon depuis le Chaberton.",
+"acces": "Départ du télémix des Chalmettes à 1 860 m, à côté de Durancia."
+},
+{
+"nom": "Clavière (Italie)",
+"texte": "Village italien atteint par une balade ombragée à travers bois, au départ de Montgenèvre.",
+"activites": "Balade facile, sans difficulté particulière, adaptée aux familles ; gorges de San Gervasio."
+}
+],
+"apropos": "Les remontées ouvertes en été permettent des promenades très aisées avec vue sur les vallées briançonnaises.",
+"balades": {
+"resume": "Lacs, forts et crêtes frontières, avec des balades faciles côté Clavière.",
+"paysage": "Massif du Chenaillet, forêts, lacs d'altitude et panoramas sur les vallées briançonnaises.",
+"liste": [
+{
+"nom": "Lac Gignoux",
+"texte": "Par le télémix des Chalmettes puis le télésiège des Gondrans ; lac à 2 334 m."
+},
+{
+"nom": "Balade transfrontalière vers Clavière",
+"texte": "Facile et ombragée, jusqu'au village italien de Clavière."
+},
+{
+"nom": "Mont Chaberton",
+"texte": "Sommet qui domine Montgenèvre et la vallée de la Petite Durance ; ancien fort à huit tourelles."
+}
+]
+}
+}
+}

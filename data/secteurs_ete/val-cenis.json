@@ -1,0 +1,49 @@
+{
+"Val Cenis": {
+"titre": "Les secteurs de Val Cenis en été",
+"intro": "Val Cenis réunit cinq villages de Haute-Maurienne Vanoise : Lanslebourg, Lanslevillard, Termignon, Bramans et Sollières-Sardières, entre le lac du Mont-Cenis et le parc national de la Vanoise.",
+"villages": [
+{
+"nom": "Lanslebourg-Mont-Cenis",
+"texte": "Village au pied du col du Mont-Cenis, à environ six kilomètres de la frontière italienne.",
+"lacs": "Sentier en bordure du lac du Mont-Cenis : 7,8 km, 2 h 30, 280 m de dénivelé.",
+"cadre": "Église récemment restaurée, aux retables richement décorés."
+},
+{
+"nom": "Lanslevillard",
+"texte": "Village de départ du sentier balcon vers Lanslebourg et de randonnées sur l'ubac.",
+"activites": "Chemin du Petit Bonheur, Pierre des Saints, petit lac de l'Arcelle.",
+"cadre": "Église récemment restaurée."
+},
+{
+"nom": "Termignon",
+"texte": "Village porte de la Vanoise, point de départ vers Bellecombe et le refuge du Plan du Lac.",
+"activites": "Randonnée à Bellecombe et au refuge du Plan du Lac depuis le parking du Coêtet."
+},
+{
+"nom": "Bramans",
+"texte": "Village ancien, appelé jadis « Bramovicum, metropolis », point de départ vers le lac de Savine et le col du Clapier.",
+"activites": "Randonnée du lac de Savine au col du Clapier."
+}
+],
+"apropos": "Un réseau de navettes gratuites relie les villages de la station.",
+"balades": {
+"resume": "Lac du Mont-Cenis, forts et alpages sur le passage d'Hannibal supposé.",
+"paysage": "Lac du Mont-Cenis aux eaux d'un bleu éclatant, alpages, forts et sommets de la Vanoise.",
+"liste": [
+{
+"nom": "Tour du lac du Mont-Cenis",
+"texte": "Sentier de 7,8 km, 2 h 30, 280 m de dénivelé ; familial."
+},
+{
+"nom": "Pas de la Beccia",
+"texte": "Boucle de 5 h, difficile, par l'ancien fort de la Turra, avec vue sur le lac et son barrage."
+},
+{
+"nom": "Lac Clair",
+"texte": "Du lac du Mont-Cenis au lac Clair, au pied du glacier du Lamet."
+}
+]
+}
+}
+}

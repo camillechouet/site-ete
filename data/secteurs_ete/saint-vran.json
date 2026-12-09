@@ -1,0 +1,32 @@
+{
+"Saint-Véran": {
+"titre": "Saint-Véran en été",
+"intro": "Saint-Véran, plus haute commune habitée d'Europe, est un village du parc naturel régional du Queyras surnommé « le village où les coqs picorent les étoiles ».",
+"villages": [
+{
+"nom": "Saint-Véran",
+"texte": "Village accroché à flanc de montagne, qui devient en hiver la plus grande station du Queyras en liaison avec Molines.",
+"pour": "Marcheurs et curieux d'astronomie et de patrimoine",
+"activites": "Randonnées vers les sommets, observatoire astronomique du Pic de Château Renard à 2 930 m, le plus haut de France, qui organise régulièrement des événements ouverts à tous.",
+"lacs": "Lac de la Blanche, en fond de vallée.",
+"vue": "Depuis la croix de Curlet, belle vue sur Saint-Véran et tout le haut Queyras, du col d'Izoard au col Agnel.",
+"acces": "En été, la piste vers la chapelle de Clausis est fermée à la circulation ; une navette payante part du village."
+}
+],
+"apropos": "La navette d'été permet de rejoindre le fond de vallée et de commencer les randonnées sans allonger l'approche.",
+"balades": {
+"resume": "Panoramas sur le haut Queyras et sentiers vers la chapelle de Clausis et la Blanche.",
+"paysage": "Mélèzes, alpages et sommets du haut Queyras.",
+"liste": [
+{
+"nom": "Pic de Château Renard",
+"texte": "Belle montée jusqu'à l'observatoire à 2 930 m, avec vue magnifique ; itinéraire de haute montagne."
+},
+{
+"nom": "Boucle depuis Molines-en-Queyras",
+"texte": "Environ 8,6 km, 2 h 38 et 290 m de dénivelé, niveau modéré."
+}
+]
+}
+}
+}

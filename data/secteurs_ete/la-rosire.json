@@ -1,0 +1,45 @@
+{
+"La Rosière": {
+"titre": "Les secteurs de La Rosière en été",
+"intro": "Perchée à 1 850 m, La Rosière offre en été chemins d'alpage, lacs d'altitude, vieux villages et vue sur le massif du Mont-Blanc, avec le col du Petit-Saint-Bernard à quelques kilomètres.",
+"villages": [
+{
+"nom": "La Rosière",
+"alt": "1 850 m",
+"texte": "Station de Haute-Tarentaise, reliée à La Thuile en Italie par l'Espace San Bernardo.",
+"pour": "Marcheurs, familles et amateurs de panoramas",
+"activites": "Plus de 27 km de sentiers de randonnée, trail, golf d'altitude, parapente.",
+"vue": "Vue imprenable sur le massif du Mont-Blanc depuis le lac Sans Fond.",
+"acces": "Navette estivale reliant Bourg-Saint-Maurice au col du Petit-Saint-Bernard."
+},
+{
+"nom": "Les Eucherts",
+"alt": "1 850 m",
+"texte": "Vieux village de la station, après lequel se trouve l'espace de loisirs du Plan de l'Arc.",
+"lacs": "Plan d'eau du Plan de l'Arc, espace de loisirs."
+},
+{
+"nom": "Col du Petit-Saint-Bernard",
+"alt": "2 188 m",
+"texte": "Col alpin, passage stratégique entre la Haute-Tarentaise et la vallée d'Aoste depuis l'Antiquité, à 8 km de La Rosière.",
+"lacs": "Lac Sans Fond, lac d'altitude à rejoindre en boucle de 2 h 30 environ depuis l'hospice.",
+"cadre": "Troupeaux, marmottes et rapaces."
+}
+],
+"apropos": "La route du col ferme en hiver ; en été, elle est ouverte et sert de départ à de nombreuses randonnées.",
+"balades": {
+"resume": "Du lac Sans Fond aux hameaux, une randonnée avec vue sur le Mont-Blanc.",
+"paysage": "Lacs d'altitude, alpages, hameaux et vue sur le massif du Mont-Blanc.",
+"liste": [
+{
+"nom": "Lac Sans Fond",
+"texte": "Boucle depuis le col du Petit-Saint-Bernard, environ 2 h 30 et 303 m de dénivelé ; coup de cœur avec vue sur le Mont-Blanc."
+},
+{
+"nom": "Hameau de Saint-Germain",
+"texte": "Aller-retour d'environ 2 h, 383 m de dénivelé."
+}
+]
+}
+}
+}
