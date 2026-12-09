@@ -9,10 +9,13 @@ Camille ne code pas et travaille depuis son téléphone : tout est poussé direc
    `gh api repos/camillechouet/snowfinder/contents/secteurs.json -H "Accept: application/vnd.github.raw" > /tmp/hiver.json`
    (le ski est à REFORMULER pour l'été ; ne rien copier de « pistes » ou « ski aux pieds »).
 3. Rechercher sur le web (WebSearch mode « extended », sites officiels des offices de tourisme en priorité) : villages/secteurs, altitudes, ambiance, accès, puis pour l'été : randonnées, VTT/bike park, lacs et baignade, sorties famille, remontées ouvertes l'été, pour ceux qui ne pratiquent pas le sport.
-4. Écrire `/tmp/lot.json` : `{"Nom exact de la station": {"titre", "intro", "villages":[{"nom","alt","texte","pour","activites","cadre","acces"}], "apropos", "balades":{"resume","paysage","liste":[{"nom","texte"}]}}}`.
+4. Écrire `/tmp/lot.json` : `{"Nom exact de la station": {"titre", "intro", "villages":[{"nom","alt","texte","pour","activites","lacs","commerces","vue","cadre","acces"}], "apropos", "balades":{"resume","paysage","liste":[{"nom","texte"}]}}}`.
    - Station sans vrais secteurs distincts : un seul village et un titre du genre « Vivre à X en été », mais toujours des balades.
 5. `python3 scripts/secteurs_lot.py add /tmp/lot.json`, puis `python3 scripts/build.py --check` (doit rester OK).
 6. `git add -A && git commit && git pull --rebase origin main && git push origin main`.
+
+## Ce que Camille veut savoir (été uniquement, JAMAIS de ski ni de « ski aux pieds »)
+Pour chaque village/secteur, quand une source le dit : randonnées au départ (niveaux, durées), proximité d'un lac ou d'une baignade (`lacs`), proximité des commerces, marché, restaurants, navettes (`commerces`), vues et panoramas, orientation du secteur (soleil du soir, plein sud, face aux sommets) (`vue`), calme ou animation, accès aux remontées ouvertes l'été, hébergements proches des sentiers ou du lac. L'objectif est d'aider à choisir où réserver son logement et d'aider ceux qui ne font pas de sport.
 
 ## Règles de fond
 - Uniquement des faits trouvés dans une source. Pas de chiffre inventé. En cas de doute, ne pas écrire.

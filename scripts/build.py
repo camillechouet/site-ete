@@ -810,7 +810,7 @@ def secteurs_ete_html(it: dict) -> str:
     for v in d.get("villages", []):
         alt = f' <span class="notice">· {esc(v["alt"])}</span>' if v.get("alt") else ""
         out.append(f'<h3>{esc(v["nom"])}{alt}</h3><p>{esc(v.get("texte", ""))}</p>')
-        lignes = [("Pour qui", v.get("pour")), ("Activités", v.get("activites")), ("Cadre", v.get("cadre")), ("Accès", v.get("acces"))]
+        lignes = [("Pour qui", v.get("pour")), ("Randonnées et activités", v.get("activites")), ("Lac et eau", v.get("lacs")), ("Commerces et services", v.get("commerces")), ("Vue et orientation", v.get("vue")), ("Cadre", v.get("cadre")), ("Accès", v.get("acces"))]
         lis = "".join(f"<li><b>{esc(k)}</b> : {esc(x)}</li>" for k, x in lignes if x)
         if lis:
             out.append(f'<ul class="pts">{lis}</ul>')
