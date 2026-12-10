@@ -1,0 +1,36 @@
+{
+"Bürchen-Moosalp": {
+"titre": "Bürchen-Moosalp en été : plateau de Moosalp, suones et panoramas",
+"intro": "Bürchen, « village du bouleau », se trouve sur une terrasse ensoleillée au-dessus de la vallée du Rhône. Moosalp, au-dessus, offre une vue sur douze quatre-mille et sur le Haut-Valais.",
+"villages": [
+{
+"nom": "Bürchen",
+"texte": "Village traditionnel du Valais, avec ses maisons traditionnelles et ses suones.",
+"pour": "Familles, randonneurs, amateurs de bisses.",
+"activites": "Randonnée (220 km de sentiers), VTT (70 km d'itinéraires), bisses (suones).",
+"cadre": "Bürchen, Unterbäch et Eischoll sont sur une terrasse ensoleillée au-dessus de la vallée du Rhône.",
+"acces": "À environ 15 minutes de Visp."
+},
+{
+"nom": "Moosalp",
+"texte": "Haut plateau avec un restaurant de montagne, une balançoire « Swing the World » et de grands panoramas sur la vallée du Rhône.",
+"pour": "Familles, amateurs de panoramas.",
+"activites": "Balades familiales, pique-nique, randonnées vers les lacs.",
+"lacs": "Lac de Breitmatten et lac de Gibidum.",
+"commerces": "Restaurant de montagne Dorbia Moosalp, idéal pour des randonnées faciles en famille.",
+"vue": "Du point le plus haut du plateau, vue sur les montagnes environnantes et la vallée du Rhône, jusqu'à douze quatre-mille.",
+"acces": "Télésiège jusqu'à Moosalp."
+}
+],
+"balades": {
+"resume": "Une boucle facile autour du lac de Breitmatten et de grands panoramas sur les quatre-mille.",
+"paysage": "Plateau, lacs, panoramas sur les quatre-mille.",
+"liste": [
+{
+"nom": "Point de vue de Stand – lac de Breitmatten",
+"texte": "Boucle facile de 6,1 km au départ de Moosalp."
+}
+]
+}
+}
+}

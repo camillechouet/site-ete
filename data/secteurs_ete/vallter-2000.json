@@ -1,0 +1,35 @@
+{
+"Vallter 2000": {
+"titre": "Vallter 2000 en été : source du Ter, Pic de la Dona et Bastiments",
+"intro": "Vallter 2000 est une station du Ripollès, à environ 2 000 m, dans un cirque d'origine glaciaire, à l'est des Pyrénées. En été, des sentiers familiaux et des ascensions mènent à la source du Ter et aux sommets du parc naturel des sources du Ter et du Freser.",
+"villages": [
+{
+"nom": "Vallter 2000",
+"texte": "Station située dans un cirque d'origine glaciaire (Morens – Ull de Ter), sur la commune de Setcases.",
+"pour": "Familles, randonneurs, marcheurs de haute montagne.",
+"activites": "Randonnée familiale, ascension du Pic de la Dona et du Pic de Bastiments, itinéraire vers la source du Ter et le refuge d'Ull de Ter.",
+"vue": "Depuis les hauteurs, vue sur la source du Ter et sur le « balcon de la Costa Brava ».",
+"cadre": "Parc naturel des Capçaleres del Ter i del Freser.",
+"acces": "Parking à 2 155 m."
+}
+],
+"balades": {
+"resume": "Des promenades vers la source du Ter, et des ascensions pour randonneurs entraînés.",
+"paysage": "Cirque glaciaire, sommets de plus de 2 700 m, source du Ter.",
+"liste": [
+{
+"nom": "Source du Ter",
+"texte": "Le télésiège de la station rapproche de la source du Ter : il ne reste que 100 m à marcher."
+},
+{
+"nom": "Pic de la Dona et Bastiments",
+"texte": "Itinéraires de randonnée vers les pics de la Dona (2 702 m) et de Bastiments, au départ de la station."
+},
+{
+"nom": "Refuge d'Ull de Ter",
+"texte": "Refuge atteint depuis le sommet du télésiège panoramique."
+}
+]
+}
+}
+}

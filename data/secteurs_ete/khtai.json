@@ -1,0 +1,37 @@
+{
+"Kühtai": {
+"titre": "Kühtai en été : lacs, Speicher Finstertal et Dortmunder Hütte",
+"intro": "Kühtai, à 2 017 m dans le Sellraintal, est un village d'altitude des Alpes de Stubai. L'été, ses sentiers mènent à plusieurs lacs et au turquoise Speicher Finstertal, à 2 300 m.",
+"villages": [
+{
+"nom": "Kühtai",
+"alt": 2017,
+"texte": "Village des Alpes de Stubai, point de départ des randonnées vers les lacs et les refuges.",
+"pour": "Randonneurs, familles, amateurs de lacs d'altitude.",
+"activites": "Randonnée familiale au Speicher Finstertal, tour des trois lacs, tour des cinq lacs, ascension du Neunerkogel.",
+"lacs": "Speicher Finstertal (réservoir à environ 2 300 m), Hirschebensee, lacs de la Drei-Seen-Hütte.",
+"commerces": "Dortmunder Hütte, Drei-Seen-Hütte, Loisl's Schirmbar.",
+"vue": "Du Neunerkogel (2 640 m), vue sur Kühtai et le Speicher Finstertal.",
+"cadre": "Large haut vallon en direction du Finstertal."
+}
+],
+"balades": {
+"resume": "Des sentiers familiaux vers le Speicher Finstertal et des itinéraires de haute montagne vers les refuges voisins.",
+"paysage": "Lacs d'altitude, hauts vallons, sommets des Alpes de Stubai.",
+"liste": [
+{
+"nom": "Speicher Finstertal",
+"texte": "Randonnée familiale à travers un vaste haut vallon jusqu'à un réservoir impressionnant."
+},
+{
+"nom": "Tour des trois lacs",
+"texte": "Randonnée d'environ 2 h passant par la Drei-Seen-Hütte."
+},
+{
+"nom": "Dortmunder Hütte – Schweinfurter Hütte",
+"texte": "Itinéraire de 9,9 km (environ 4 h, difficulté moyenne), point haut à 2 778 m."
+}
+]
+}
+}
+}

@@ -1,0 +1,37 @@
+{
+"Watles": {
+"titre": "Watles en été : montagne d'aventure, Pfaffensee et panorama sur l'Ortler",
+"intro": "Le Watles, au-dessus de Burgeis et Malles, dans le Haut-Vinschgau, est une montagne d'aventure : prairies d'alpage, lac de jeux et vue sur le massif de l'Ortler, le Sesvenna, les Alpes de l'Ötztal et tout le bassin du Vinschgau.",
+"villages": [
+{
+"nom": "Plantapatsch",
+"alt": 2150,
+"texte": "Secteur de la station haute du télésiège, avec la Plantapatschhütte, et son aire de jeux pour enfants.",
+"pour": "Familles, randonneurs.",
+"activites": "Spielesee (lac de jeux), tubing, mountain-carts, balades familiales.",
+"lacs": "Grand Pfaffensee, à environ 30 minutes de marche au-delà de la cabane, où l'on peut se baigner en été.",
+"commerces": "Plantapatschhütte, restaurant au sommet du télésiège ; Höfer Alm sous la station haute.",
+"vue": "Vue sur les glaciers du massif de l'Ortler.",
+"acces": "Télésiège jusqu'à la Plantapatschhütte ; depuis la gare de Mals, bus 277 vers Prämajur / Watles."
+}
+],
+"balades": {
+"resume": "Des promenades faciles vers le Pfaffensee et le sommet du Watles, avec un panorama exceptionnel.",
+"paysage": "Alpages, sommets du Vinschgau, lac de montagne.",
+"liste": [
+{
+"nom": "Watleskreuz et Pfaffensee",
+"texte": "Itinéraire d'environ 3 h (7 km, 417 m de dénivelé) jusqu'au sommet de la croix du Watles (2 555 m) puis retour par le Pfaffensee."
+},
+{
+"nom": "Balade familiale au Watles",
+"texte": "Itinéraire tranquille depuis la Plantapatschhütte (2 150 m) à travers les forêts du Watles, par le sentier 8A."
+},
+{
+"nom": "Burgeis – Plantapatschhütte",
+"texte": "Montée à pied depuis Burgeis (1 216 m) par un chemin forestier (environ 2 h 15)."
+}
+]
+}
+}
+}

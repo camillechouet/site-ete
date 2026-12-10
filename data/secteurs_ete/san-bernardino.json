@@ -1,0 +1,32 @@
+{
+"San Bernardino": {
+"titre": "San Bernardino en été : col, lac Moesola et Lagh Doss",
+"intro": "San Bernardino, à 1 626 m, est la perle du Moesano, au pied du col du même nom. L'été, sa pinède, ses marais et sa flore en font un refuge de tranquillité.",
+"villages": [
+{
+"nom": "San Bernardino",
+"alt": 1626,
+"texte": "Village au pied du col de San Bernardino, entouré d'une pinède, de marais et d'une flore unique.",
+"pour": "Randonneurs, familles, amateurs de lacs.",
+"activites": "Randonnée au col, au lac Moesola et au Lagh Doss, kayak sur le Lagh Doss.",
+"lacs": "Lagh Doss, petit lac alpin à 1 600 m, accessible en moins d'une heure depuis le village, où l'on peut se baigner en été, dans un bassin tourbeux ; lac Moesola, à 2 063 m, source de la Moesa.",
+"vue": "Depuis le lac Moesola, la vue s'étend à 360 degrés.",
+"cadre": "Le Pizzo Uccello est la montagne emblème de San Bernardino."
+}
+],
+"balades": {
+"resume": "Une boucle jusqu'au col et au lac Moesola, et un lac de baignade tout près du village.",
+"paysage": "Reliefs arrondis par les glaciers, lacs, marais et pinèdes.",
+"liste": [
+{
+"nom": "Col de San Bernardino et lac Moesola",
+"texte": "Boucle de 11,6 km (environ 4 h, 608 m de montée, difficulté moyenne) au départ du village : source minérale, ancienne voie pavée romaine, sommet du col à 2 065 m, lac Moesola ."
+},
+{
+"nom": "Lagh Doss",
+"texte": "Petit lac alpin au sud du village ; la zone voisine est classée haut-marais d'importance nationale."
+}
+]
+}
+}
+}

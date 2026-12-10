@@ -1,0 +1,37 @@
+{
+"Rosswald": {
+"titre": "Rosswald en été : village sans voiture, Simplon Höhenweg et vue sur le Rhône",
+"intro": "Rosswald, à 1 819 m, est un village sans voiture sur une terrasse ensoleillée en bordure du Simplon, accessible en télécabine depuis Ried-Brig. L'été, il devient un paradis de la randonnée, avec une vue sur le Rhône et le Valais central.",
+"villages": [
+{
+"nom": "Rosswald",
+"alt": 1819,
+"texte": "Village sans voiture sur un haut plateau au-dessus de la vallée du Rhône, avec une vue sur le Valais central.",
+"pour": "Randonneurs, familles, amateurs de panoramas.",
+"activites": "Randonnée, Simplon Höhenweg, balades vers la Wasenalp et la Bortelhütte.",
+"lacs": "Lac artificiel au-dessus de Rosswald, apprécié en été.",
+"commerces": "Épicerie Magusii au village ; sur les sentiers : Rossalp, Bortelhütte CAS, Berggasthaus Wasenalp.",
+"vue": "Vue sur la vallée du Rhône et le Valais central.",
+"acces": "Télécabine depuis Ried-Brig (environ 3 km de route de Brig)."
+}
+],
+"balades": {
+"resume": "Un sentier d'altitude vers le Simplon et des cols qui offrent un premier regard sur les quatre-mille valaisans.",
+"paysage": "Plateau ensoleillé, Rhône en contrebas, alpages.",
+"liste": [
+{
+"nom": "Simplon Höhenweg : Rosswald – Rothwald",
+"texte": "Itinéraire de 15 km (environ 6 h), point haut à 2 113 m."
+},
+{
+"nom": "Bortelhütte – col du Simplon",
+"texte": "Itinéraire de 21,6 km (environ 7 h 55, T2) jusqu'au col du Simplon, avec la Bortelhütte CAS en chemin."
+},
+{
+"nom": "Col de Saflisch",
+"texte": "Randonnée au col de Saflisch, premier regard sur les quatre-mille du Valais."
+}
+]
+}
+}
+}

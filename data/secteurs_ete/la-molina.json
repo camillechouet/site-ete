@@ -1,0 +1,30 @@
+{
+"La Molina": {
+"titre": "La Molina en été : Puigllançada, Cadí-Moixeró et fraîcheur d'altitude",
+"intro": "En été, La Molina est une destination pour échapper à la chaleur : des montagnes vertes, un air frais et des activités pour toute la famille. Le télésiège de Cap de Comella donne accès à des itinéraires de randonnée, dont le classique du Puigllançada.",
+"villages": [
+{
+"nom": "La Molina",
+"texte": "Station de Cerdagne, dans le parc naturel du Cadí-Moixeró.",
+"pour": "Familles, randonneurs débutants en moyenne montagne, vététistes.",
+"activites": "Randonnée, bike park, itinéraires du parc naturel du Cadí-Moixeró.",
+"vue": "Le Puigllançada (2 409 m) est un belvédère sur le Ripollès, le Berguedà et la Cerdagne ; le Pedraforca et la serra del Cadí se dessinent au loin.",
+"cadre": "Températures fraîches en été, montagnes vertes."
+}
+],
+"balades": {
+"resume": "Un itinéraire classique modéré pour s'initier à la randonnée de haute montagne.",
+"paysage": "Montagnes vertes, panorama sur la Cerdagne, le Berguedà et le Ripollès.",
+"liste": [
+{
+"nom": "Puigllançada (2 409 m)",
+"texte": "Itinéraire modéré, idéal pour une première randonnée de haute montagne, accessible par le télésiège de Cap de Comella."
+},
+{
+"nom": "Parc naturel du Cadí-Moixeró",
+"texte": "La station est entourée par le parc naturel du Cadí-Moixeró."
+}
+]
+}
+}
+}

@@ -1,0 +1,31 @@
+{
+"Masella": {
+"titre": "Masella en été : Tosa d'Alp et lacs de la Cerdagne",
+"intro": "Masella est en Cerdagne, où l'été invite à marcher vers les crêtes de la Tosa d'Alp ou vers les lacs de la Cerdagne.",
+"villages": [
+{
+"nom": "Masella",
+"texte": "Station de la Cerdagne, sur la crête qui sépare le Berguedà de la Cerdagne.",
+"pour": "Randonneurs, familles.",
+"activites": "Randonnée vers la Tosa d'Alp.",
+"lacs": "En Cerdagne : lacs de la Pera, de Malniu et de Lanós.",
+"vue": "Depuis le sommet de la station, panorama sur la Cerdagne, le Berguedà et le Ripollès.",
+"cadre": "Tosa d'Alp (2 536 m), sur la crête qui sépare le Berguedà de la Cerdagne."
+}
+],
+"balades": {
+"resume": "Un sommet panoramique et des lacs voisins en Cerdagne.",
+"paysage": "Crêtes, panoramas sur trois comarques, lacs de montagne.",
+"liste": [
+{
+"nom": "Tosa d'Alp",
+"texte": "Sommet de 2 536 m sur la crête qui sépare le Berguedà de la Cerdagne."
+},
+{
+"nom": "Lacs de la Pera",
+"texte": "Les lacs de la Pera font partie des lacs de la Cerdagne."
+}
+]
+}
+}
+}
