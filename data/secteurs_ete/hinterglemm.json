@@ -1,0 +1,37 @@
+{
+"Hinterglemm": {
+"titre": "Hinterglemm, belvédère sur le Glemmtal et les Hohe Tauern",
+"intro": "Le réseau de randonnée de Saalbach et du Glemmtal compte 400 km de sentiers balisés, selon ich-geh-wandern. Les cabanes d'alpage sont ouvertes de juin à octobre, d'après Wanderdörfer.",
+"villages": [
+{
+"nom": "Hinterglemm",
+"texte": "Hinterglemm est le village du fond du Glemmtal. Le Zwölferkogel le domine.",
+"vue": "Le Heimat-Rundweg autour du sommet du Zwölferkogel comprend des panneaux panoramiques et un télescope avec le nom des sommets.",
+"activites": "Le Heimat-Rundweg (0,8 km) comporte un terrain de jeux au sommet. À Hinterglemm, le Mega Flying Fox propose six tyroliennes sur 2,5 km.",
+"acces": "La Zwölferkogelbahn mène à la station supérieure du Zwölferkogel."
+}
+],
+"balades": {
+"resume": "Autour du Zwölferkogel, les itinéraires vont de la promenade familiale au grand Panoramaweg.",
+"paysage": "Vue sur le Glemmtal, les Hohe Tauern et les Alpes de Kitzbühel.",
+"liste": [
+{
+"nom": "Panoramatour 2 sommets et 1 lac",
+"texte": "Boucle de 5,9 km, environ 2 h 10, depuis le Zwölferkogel. Le point culminant est à 2 111 m ; la Hohe Penhab offre un panorama à 360°."
+},
+{
+"nom": "Panoramaweg Saalbach Hinterglemm",
+"texte": "Itinéraire de 17,5 km, environ 7 h, avec un panorama continu sur les Hohe Tauern."
+},
+{
+"nom": "Zwölferkogel-Runde",
+"texte": "Boucle d'environ 10 km où un banc fait face à un petit lac de montagne."
+},
+{
+"nom": "Seven Summits, Pinzgauer Spaziergang, Home of Lässig Walk",
+"texte": "Les trois itinéraires longue distance de la région totalisent environ 64 km."
+}
+]
+}
+}
+}

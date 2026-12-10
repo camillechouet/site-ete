@@ -1,0 +1,33 @@
+{
+"Saalbach": {
+"titre": "Saalbach, panoramas sur les Hohe Tauern et les Alpes de Kitzbühel",
+"intro": "Saalbach et le Glemmtal offrent 400 km de sentiers balisés et plusieurs itinéraires longue distance, d'après ich-geh-wandern et l'office du tourisme.",
+"villages": [
+{
+"nom": "Saalbach",
+"texte": "Saalbach est l'un des deux villages de la région Saalbach Hinterglemm, dans le Glemmtal.",
+"vue": "La Panorama Alm, à 1 650 m dans le secteur du Kohlmais, ouvre une vue sur tout le Glemmtal et sur les Hohe Tauern.",
+"activites": "Selon l'office du tourisme, des randonnées guidées sont proposées chaque jour.",
+"acces": "La Panorama Alm se rejoint à pied depuis Saalbach ou en télécabine depuis le Kohlmais."
+}
+],
+"balades": {
+"resume": "Les randonnées de Saalbach alternent promenades d'alpage et traversées de crêtes jusqu'au Schattberg.",
+"paysage": "Hohe Tauern, Alpes de Kitzbühel et Glemmtal.",
+"liste": [
+{
+"nom": "Panoramaweg du Zwölferkogel au Schattberg",
+"texte": "L'office du tourisme décrit une vue unique sur les trois-mille mètres des Hohe Tauern et les sommets des Alpes de Kitzbühel."
+},
+{
+"nom": "Pinzgauer Spaziergang (Panorama Trail)",
+"texte": "Itinéraire longue distance d'environ 17,7 km, avec 430 m de dénivelé selon komoot."
+},
+{
+"nom": "Seven Summits",
+"texte": "Sept sommets au-dessus de Saalbach Hinterglemm, en une journée, pour randonneurs endurants."
+}
+]
+}
+}
+}

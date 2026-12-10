@@ -1,0 +1,35 @@
+{
+"Lermoos": {
+"titre": "Lermoos, face à la Zugspitze dans la Tiroler Zugspitz Arena",
+"intro": "Lermoos, à 1 004 m, est présentée par l'ADAC comme un point de départ idéal pour les excursions dans la Tiroler Zugspitz Arena. Le village, sur la Via Claudia Augusta, offre une vue sur la Zugspitze, avec les Alpes de Lechtal et d'Ammergau et le massif du Wetterstein.",
+"villages": [
+{
+"nom": "Lermoos",
+"alt": 1004,
+"texte": "Lermoos est un village de la Tiroler Zugspitz Arena, bien placé pour rayonner à pied ou à vélo.",
+"vue": "Le Panoramaweg Ehrwald–Lermoos offre la vue sur la Zugspitze. Une plateforme panoramique se trouve à la Tuftl Alm.",
+"lacs": "Le Blindsee et le Mittersee, dans la Zugspitz Arena, sont des lacs de baignade naturels, comme le Heiterwanger See. Le Plansee, deuxième plus grand lac du Tyrol après l'Achensee, se contourne à pied.",
+"activites": "Le Panoramabad Lermoos, avec vue sur la Zugspitze, garde une eau à 26 °C en été. Des sentiers ludiques pour enfants, comme Moosle's Forscherpfad, existent aussi.",
+"acces": "Le train s'arrête à la gare de Lermoos, l'une des six de la Zugspitz Arena."
+}
+],
+"balades": {
+"resume": "Autour de Lermoos, sentiers faciles, crêtes et lacs se combinent, avec la Zugspitze pour fil conducteur.",
+"paysage": "Vue sur la Zugspitze, le Wetterstein et les lacs de la Zugspitz Arena.",
+"liste": [
+{
+"nom": "Panoramaweg Ehrwald–Lermoos",
+"texte": "Parcours facile avec vue sur la Zugspitze, d'après komoot."
+},
+{
+"nom": "Lac Seebensee et Drachensee",
+"texte": "Deux lacs bleu turquoise sous la Zugspitze, cités par Austria.info."
+},
+{
+"nom": "Tour du Plansee",
+"texte": "Le Plansee peut être contourné par un chemin de randonnée. L'été, on s'y baigne, on y fait de la voile, du vélo et de la randonnée."
+}
+]
+}
+}
+}

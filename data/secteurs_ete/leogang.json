@@ -1,0 +1,33 @@
+{
+"Leogang": {
+"titre": "Leogang, l'Asitz et les Leoganger Steinberge",
+"intro": "L'Asitz, la « montagne des sens », se rejoint par la télécabine d'Asitz, l'une des 14 remontées d'été du Salzburger Land. Les Leoganger Steinberge et la Steinernes Meer s'y offrent en panorama.",
+"villages": [
+{
+"nom": "Leogang",
+"texte": "Leogang est une commune de la région Saalfelden Leogang. La télécabine d'Asitz est à 4 km du village, en direction de Hochfilzen.",
+"vue": "Au Sonnkogel, hamacs, chaises longues et bancs permettent de contempler les Leoganger Steinberge. Depuis le sommet du Grand Asitz, la vue s'étend sur les Steinberge, les Alpes de Kitzbühel et les Hohe Tauern.",
+"activites": "Le sentier d'art, le sentier ludique de Leo et le Sentier des sens partent de l'Asitz.",
+"acces": "L'arrêt de bus « Leogang Asitzbahnen » est à distance de marche de la télécabine."
+}
+],
+"balades": {
+"resume": "Depuis la station supérieure de l'Asitz, les randonnées sont presque toutes panoramiques et peu exigeantes.",
+"paysage": "Leoganger Steinberge, Steinernes Meer et Hohe Tauern.",
+"liste": [
+{
+"nom": "Grand Asitz (1 914 m)",
+"texte": "Boucle de 5 km, environ 1 h 30, par le Kleiner Asitz et le lac de retenue jusqu'à la croix sommitale."
+},
+{
+"nom": "Leos Spielewanderweg",
+"texte": "Sentier familial d'environ 5 km, environ 2 h, avec un panorama à son extrémité ; l'Alte Schmiede, à la station supérieure, permet de déjeuner."
+},
+{
+"nom": "Saalachtaler Höhenweg",
+"texte": "Itinéraire en altitude de l'Asitz de Leogang au Biberg de Saalfelden, avec vue sur de nombreuses montagnes."
+}
+]
+}
+}
+}

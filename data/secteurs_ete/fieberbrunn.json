@@ -1,0 +1,33 @@
+{
+"Fieberbrunn": {
+"titre": "Fieberbrunn, le Wildseeloder et son lac de montagne",
+"intro": "Le Wildseeloder (2 118 m) est la montagne locale de Fieberbrunn, dans le Pillerseetal. Selon l'office du tourisme, l'excursion y figure sur la liste de chaque visiteur du Pillerseetal.",
+"villages": [
+{
+"nom": "Fieberbrunn",
+"texte": "Fieberbrunn est le village du Pillerseetal au pied du Wildseeloder.",
+"vue": "Du sommet du Wildseeloder, la vue est décrite comme sans limites.",
+"lacs": "Le Wildseelodersee, lac de montagne légendaire, se trouve à 1 845 m, avec une cabane, le Wildseeloderhaus.",
+"activites": "La Wildalm propose une fromagerie de démonstration et un cinéma, le plus petit de la région. Le sentier interactif « Museum goes wild » part de la station intermédiaire."
+}
+],
+"balades": {
+"resume": "Les sentiers vont des alpages de la Wildalm au lac et au sommet du Wildseeloder.",
+"paysage": "Lac de montagne, alpages et vue sur les Wilder Kaiser.",
+"liste": [
+{
+"nom": "Wildseeloderhaus – sommet du Wildseeloder",
+"texte": "Boucle de 6 km, environ 3 h 40, de difficulté moyenne. Au-delà des Wildalmen, le sentier se fait plus étroit et plus raide."
+},
+{
+"nom": "WaiWi, étape 4",
+"texte": "Du Wildseelodersee au sommet puis à Fieberbrunn : 11,2 km, environ 4 h. Une halte au Berggasthof Wildalpgatterl est recommandée."
+},
+{
+"nom": "Trois sommets d'un coup",
+"texte": "Boucle du Wildseeloder à la Henne, via la Seenieder, avec vue sur les Wilder Kaiser."
+}
+]
+}
+}
+}

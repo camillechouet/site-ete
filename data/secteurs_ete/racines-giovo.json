@@ -1,0 +1,36 @@
+{
+"Racines-Giovo": {
+"titre": "Racines-Giovo, alpages et sentiers du Val Racines",
+"intro": "Racines comprend le Val Ridanna, le Val Racines, le Val Giovo et le col du Giovo. Les parties habitées vont de 980 m à 1 620 m, et les randonnées montent jusqu'à 3 507 m, selon Alto Adige.",
+"villages": [
+{
+"nom": "Racines (Ratschings)",
+"texte": "L'été, quand les alpages du secteur Racines-Giovo sont dégagés de la neige depuis longtemps, de superbes sentiers s'étendent jusqu'au col du Giovo, à 2 094 m.",
+"activites": "À la station supérieure de la télécabine Racines-Giovo commence le parcours circulaire familial « MondoAvventura Montagna ».",
+"acces": "La télécabine part de Colle (Bichl). Le bus 319 relie Vipiteno à Racines."
+}
+],
+"balades": {
+"resume": "Du sommet de la télécabine, des chemins d'alpages mènent aux cabanes et aux sommets autour de la vallée.",
+"paysage": "Alpages, cabanes et sommets du Val Racines.",
+"liste": [
+{
+"nom": "Ratschinger Almenweg",
+"texte": "Itinéraire des alpages, facile en une journée et idéal pour les familles, qui peut se commencer à la station supérieure de la télécabine."
+},
+{
+"nom": "Cabane Rinneralm",
+"texte": "La télécabine mène à l'itinéraire d'alpage vers la Rinneralm."
+},
+{
+"nom": "Wasserfalleralm",
+"texte": "Marche presque plane de 1,9 km, environ 37 min, depuis la station supérieure."
+},
+{
+"nom": "Fleckner (2 331 m)",
+"texte": "Itinéraire de 8,2 km, environ 3 h 26, qui passe par la Rinner Scharte et l'arête, depuis la station supérieure."
+}
+]
+}
+}
+}

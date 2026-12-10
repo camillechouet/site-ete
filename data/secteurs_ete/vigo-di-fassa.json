@@ -1,0 +1,33 @@
+{
+"Vigo di Fassa": {
+"titre": "Vigo di Fassa, le Catinaccio depuis le Ciampedie",
+"intro": "Le Catinaccio-Rosengarten, patrimoine mondial de l'UNESCO, est l'un des groupes montagneux les plus fascinants des Alpes. L'été, c'est un monde de prairies, de roche et de légendes, selon l'office du tourisme.",
+"villages": [
+{
+"nom": "Vigo di Fassa",
+"texte": "Vigo di Fassa se trouve au centre du Val di Fassa. Le Ciampedie en domine le village.",
+"vue": "Au Ciampedie, le panorama sur les Dolomites et la vallée de Fassa est jugé spectaculaire par Fassa.com.",
+"activites": "Sentiers faciles, même avec poussette, randonnées longues, treks de plusieurs jours, vias ferratas et sentiers thématiques sont proposés au Ciampedie.",
+"acces": "La télécabine du Catinaccio monte de Vigo au Ciampedie, à environ 2 000 m."
+}
+],
+"balades": {
+"resume": "Du Ciampedie, les itinéraires vont de la promenade familiale à des randonnées plus longues sous les sommets du Catinaccio.",
+"paysage": "Prairies, parois du Catinaccio et panorama sur les Dolomites.",
+"liste": [
+{
+"nom": "Sous les sommets du Catinaccio",
+"texte": "Itinéraire de 5,7 km, environ 2 h 10, du Ciampedie au refuge Paolina, par le sentier 545 et le refuge Negritella. L'aigle de bronze du col de Costalunga, en mémoire de Theodor Christomannos, y est visible."
+},
+{
+"nom": "Sentier du Corbeau bleu",
+"texte": "Promenade autour de la cuvette plane du Ciampedie, pour les familles."
+},
+{
+"nom": "Refuge Ciampedie",
+"texte": "Refuge historique de 1912, première étape vers le Catinaccio et la Roda di Vael."
+}
+]
+}
+}
+}

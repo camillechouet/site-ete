@@ -1,0 +1,34 @@
+{
+"Monte Bondone": {
+"titre": "Monte Bondone, l'Alpe de Trente et son jardin botanique",
+"intro": "Le Monte Bondone, surnommé l'« Alpe de Trente », s'élève juste au-dessus de Trente. Il dépasse 2 000 m et son profil à trois sommets le rend reconnaissable, selon Visit Trentino.",
+"villages": [
+{
+"nom": "Viote",
+"alt": 1540,
+"texte": "La cuvette des Viote est l'un des espaces les plus reconnaissables du Monte Bondone et un point de départ pratique pour des randonnées vers les sommets, aux dénivelés modérés.",
+"vue": "Du sommet du Monte Bondone, le regard parcourt les sommets du Trentin, des Dolomites de Brenta à l'Adamello.",
+"activites": "Le Jardin botanique alpin des Viote compte environ 2 000 espèces de plantes d'altitude. Un parc de jeux se trouve aux Viote.",
+"cadre": "Autour du sommet, 185 hectares forment une réserve naturelle intégrale."
+}
+],
+"balades": {
+"resume": "Le Bondone est la « montagne de la maison » des habitants de Trente, avec de beaux tapis de fleurs en début d'été.",
+"paysage": "Prairies fleuries, trois sommets et vue sur le Trentin.",
+"liste": [
+{
+"nom": "Trois sommets du Bondone",
+"texte": "Début d'été, la petite aire protégée se couvre de millions de fleurs alpines, d'après Trentino.com."
+},
+{
+"nom": "Sopramonte",
+"texte": "Excursion adaptée à tous, au cœur de la nature."
+},
+{
+"nom": "Jardin botanique alpin des Viote",
+"texte": "Section détachée du musée MUSE, l'un des plus anciens et grands jardins botaniques des Alpes."
+}
+]
+}
+}
+}
