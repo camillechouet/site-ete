@@ -1,0 +1,36 @@
+{
+"Dorfgastein": {
+"titre": "Dorfgastein en été : le Fulseck, montagne d'aventure",
+"intro": "Le Fulseck (2 033 m), montagne de Dorfgastein, offre un beau panorama face aux sommets glaciaires de 3 000 m des Hohe Tauern. C'est aussi une montagne pensée pour les familles.",
+"villages": [
+{
+"nom": "Dorfgastein",
+"texte": "Commune de la vallée de Gastein, dans le Land de Salzbourg, avec le Fulseck pour montagne de référence. La Gipfelbahn Fulseck y mène en été.",
+"pour": "Familles, randonneurs, parapentistes, vététistes",
+"activites": "Randonnée, VTT, mountain cart, parapente, balançoires panoramiques, chemins à thème (Pilzlehrpfad, Malerwinkelsteig), parcours à billes, aires de jeux",
+"lacs": "Le Spiegelsee, retenue à 1 800 m au-dessus de la vallée de Gastein",
+"vue": "Panorama sur les sommets glaciaires de 3 000 m des Hohe Tauern",
+"cadre": "Gasteinertal, Salzburger Land",
+"acces": "Gipfelbahn Fulseck depuis le village"
+}
+],
+"balades": {
+"resume": "Boucles familiales autour du Spiegelsee et chemins à thème sur le Fulseck.",
+"paysage": "Alpages, Spiegelsee et Hohe Tauern en toile de fond.",
+"liste": [
+{
+"nom": "Tour familial du Fulseck",
+"texte": "Boucle de 6 km d'environ 1 h 35 de difficulté moyenne, avec montée en Gipfelbahn jusqu'à la station intermédiaire, puis marche jusqu'à la station supérieure."
+},
+{
+"nom": "Spiegelsee",
+"texte": "Lac-réservoir à 1 800 m, au panorama saisissant, considéré comme l'un des plus beaux points de vue de Dorfgastein."
+},
+{
+"nom": "Chemins à thème",
+"texte": "Pilzlehrpfad (sentier des champignons), Malerwinkelsteig et petite randonnée au sommet, présentés comme instructifs et ludiques."
+}
+]
+}
+}
+}

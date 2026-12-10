@@ -1,0 +1,35 @@
+{
+"Damüls": {
+"titre": "Damüls en été : alpages, Mittagspitze et grands panoramas",
+"intro": "Village walser du Bregenzerwald, Damüls offre l'été des sentiers d'alpages au pied de la Damülser Mittagspitze (2 095 m). Le télésiège Uga-Express emmène directement dans les hauteurs.",
+"villages": [
+{
+"nom": "Damüls",
+"texte": "Village walser du Bregenzerwald, entre le Bregenzerwald et le Grand Walsertal. Le télésiège Uga-Express monte en quelques minutes sur les Damülser Berge, point de départ de nombreuses randonnées.",
+"pour": "Randonneurs, familles, vététistes",
+"activites": "Randonnée, VTT, trail, chemins thématiques pour enfants et parcours de fitness",
+"vue": "Depuis l'Alpe Uga, panorama jusqu'au Säntis et au lac de Constance",
+"cadre": "Alpages du pied de la Mittagspitze, Hohes Licht voisin",
+"acces": "Télésiège Uga-Express depuis le village"
+}
+],
+"balades": {
+"resume": "De courtes boucles autour de l'Alpe Uga aux grandes traversées d'alpages, le tout au départ de la station supérieure d'Uga-Express.",
+"paysage": "Alpages, crêtes de la chaîne des Damülser Berge et sommet de la Mittagspitze.",
+"liste": [
+{
+"nom": "Damülser Mittagspitze (2 095 m)",
+"texte": "Au départ de la station supérieure d'Uga-Express, un large chemin mène à l'Alpe Uga, au pied du sommet. Les parcours vers la Mittagspitze sont classés de moyens à difficiles par l'office de tourisme."
+},
+{
+"nom": "Mittelargenalpe",
+"texte": "Itinéraire classé facile : on prend le télésiège Uga, puis on passe par l'Ugaalpe jusqu'à la Mittelargenalpe, avec un beau panorama."
+},
+{
+"nom": "Rund um die Klippern",
+"texte": "Circuit d'environ 13,5 km autour des Klippern, qui passe par la Damülser Mittagspitze et plusieurs alpages en activité."
+}
+]
+}
+}
+}

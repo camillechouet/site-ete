@@ -1,0 +1,36 @@
+{
+"Garmisch-Partenkirchen": {
+"titre": "Garmisch-Partenkirchen en été : Zugspitze, gorges et lacs",
+"intro": "Au pied de la Zugspitze (2 962 m), plus haut sommet d'Allemagne, Garmisch-Partenkirchen réunit gorges, lac d'Eibsee et belvédères. Trois massifs forment le bassin de la vallée.",
+"villages": [
+{
+"nom": "Garmisch-Partenkirchen",
+"texte": "Ville du Werdenfelser Land formée de deux anciens bourgs, Garmisch et Partenkirchen. Le bassin de la vallée est dessiné par l'Ammergebirge, l'Estergebirge et le massif du Wetterstein. Façades historiques et maisons peintes marquent l'ambiance du centre.",
+"pour": "Randonneurs, familles, amateurs de nature",
+"activites": "Randonnée, gorges de la Partnachklamm et de la Höllentalklamm, baignade et paddle sur l'Eibsee, vélo vers le Geroldsee",
+"lacs": "Eibsee, avec baignade, location de barques et paddle en été ; Geroldsee, lac plus discret accessible à vélo",
+"vue": "Zugspitze et Wetterstein depuis le Wank",
+"cadre": "Ludwigstraße historique de Partenkirchen et Michael-Ende-Kurpark",
+"acces": "Gare de Garmisch-Partenkirchen, bus 314 vers l'Eibsee"
+}
+],
+"balades": {
+"resume": "Gorges, tour de lac et belvédères, avec le massif de la Zugspitze en toile de fond.",
+"paysage": "Zugspitze, Wetterstein, forêts et gorges.",
+"liste": [
+{
+"nom": "Partnachklamm",
+"texte": "Gorge sauvage où tombe le torrent Partnach. La boucle facile de 6,29 km passe par la Partnachalm et revient au stade olympique de ski."
+},
+{
+"nom": "Tour de l'Eibsee",
+"texte": "Tour d'environ 7 km avec vue sur le Wettersteingebirge et la Zugspitze."
+},
+{
+"nom": "Wank (1 780 m)",
+"texte": "Montagne de Garmisch, offrant une belle vue sur la Zugspitze et le Wetterstein. La remontée en cabine part de l'entrée nord de Partenkirchen ; on peut aussi y monter à pied par une boucle facile d'environ 6 h 30."
+}
+]
+}
+}
+}

@@ -1,0 +1,40 @@
+{
+"Großarl": {
+"titre": "Großarl en été : au cœur de la vallée des alpages",
+"intro": "Le Großarltal, long de 30 km, se glisse entre les Hohe Tauern et les Niedere Tauern. Surnommé vallée des alpages, il compte environ 40 alpages exploités et près de 400 km de sentiers balisés.",
+"villages": [
+{
+"nom": "Großarl",
+"texte": "Village du Großarltal, dans le Salzburger Land. Le Großarltal est connu pour ses nombreux alpages exploités, qui lui valent le surnom de « Tal der Almen ».",
+"pour": "Randonneurs, vététistes, familles",
+"activites": "Randonnée (environ 400 km de sentiers balisés), VTT, single trails, mountain cart, aire de jeux d'aventure pour enfants",
+"lacs": "Lacs de montagne limpides aux alentours, dont le Tappenkarsee et le Spiegelsee",
+"vue": "Panorama depuis le Kreuzkogel (2 027 m), accessible par la Panoramabahn",
+"cadre": "Vallée des alpages entre Hohe et Niedere Tauern",
+"acces": "Panoramabahn jusqu'à la montagne d'aventure"
+}
+],
+"balades": {
+"resume": "Alpages, sommets herbeux et lacs de montagne, avec la Panoramabahn pour monter sans effort.",
+"paysage": "Alpages, pentes herbeuses, quelques massifs calcaires comme le Schuhflicker et le Draugstein.",
+"liste": [
+{
+"nom": "Kreuzkogel (2 027 m)",
+"texte": "La Panoramabahn permet de monter confortablement, puis quelques minutes de marche mènent à la croix sommitale du Kreuzkogel. Depuis la montagne d'aventure, un parcours ludique part jusqu'au Spiegelsee."
+},
+{
+"nom": "Salzburger Almenweg",
+"texte": "Itinéraire de 31 étapes journalières avec nuits en cabane, dont 4 traversent le Großarltal."
+},
+{
+"nom": "Gründegg et Draugstein",
+"texte": "Le Gründegg, sommet panoramique accessible, réunit cabanes d'alpage et nature ; non loin, le Draugstein (2 359 m) impose sa masse."
+},
+{
+"nom": "Großarler Sinnesweg",
+"texte": "Parcours sensoriel à la Gehwolfalm, pour une promenade ludique."
+}
+]
+}
+}
+}

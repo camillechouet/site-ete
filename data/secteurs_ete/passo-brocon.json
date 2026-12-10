@@ -1,0 +1,39 @@
+{
+"Passo Brocon": {
+"titre": "Passo Brocon en été : Lagorai, fleurs et panoramas",
+"intro": "Le Passo Brocon relie le plateau du Tesino à la vallée du Vanoi, dans le sud du Lagorai. L'été, on y trouve un panorama à 360° et un sentier botanique réputé.",
+"villages": [
+{
+"nom": "Passo Brocon",
+"texte": "Col du Lagorai méridional qui relie Castello Tesino à Canal San Bovo et à la vallée du Vanoi. Les Funivie Lagorai se trouvent à Passo Brocon-Marande, au-dessus de la cuvette du Tesino.",
+"pour": "Familles, marcheurs, amateurs de flore",
+"activites": "Promenades, randonnées, sentier botanique, refuges et malghe",
+"vue": "Panorama à 360° depuis le col, Cima d'Asta à l'horizon",
+"cadre": "Prairies, forêts et pâturages du Lagorai",
+"acces": "Route depuis Castello Tesino (par Strigno ou Grigno) ou depuis Canal San Bovo"
+}
+],
+"balades": {
+"resume": "Un sentier botanique, des boucles faciles en forêt et des sommets du Lagorai.",
+"paysage": "Forêts, prairies, malghe et sommets du Lagorai.",
+"liste": [
+{
+"nom": "Trodo dei Fiori",
+"texte": "Parcours botanique et naturaliste présentant plus de 300 espèces de fleurs, d'après l'office de tourisme du Trentin."
+},
+{
+"nom": "I mille volti del bosco",
+"texte": "Promenade en boucle depuis les installations des Funivie Lagorai, à environ 1 600 m, d'une durée de deux heures environ et avec un dénivelé minimal."
+},
+{
+"nom": "Monte Agaro (2 062 m)",
+"texte": "Depuis la Casa Saronnese, environ 3 h 30 aller-retour (10 km, 450 m de dénivelé)."
+},
+{
+"nom": "Monte Coppolo",
+"texte": "Longue crête herbeuse vers le Coppolo, massif calcaire isolé, avec des vues vers le col et le Lagorai."
+}
+]
+}
+}
+}

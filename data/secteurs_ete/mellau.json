@@ -1,0 +1,35 @@
+{
+"Mellau": {
+"titre": "Mellau en été : au pied de la Kanisfluh",
+"intro": "Mellau se tient à 700 m au pied du massif de la Kanisfluh, dans le Bregenzerwald. De la Roßstelle, des chemins d'alpages relient le village à Damüls.",
+"villages": [
+{
+"nom": "Mellau",
+"alt": 700,
+"texte": "Village d'environ 1 300 habitants, au pied du massif de la Kanisfluh. La Mellaubahn mène à la Roßstelle, départ de nombreuses randonnées.",
+"pour": "Randonneurs, familles",
+"activites": "Randonnée entre alpages, sommets et remontées mécaniques",
+"cadre": "Au pied de la Kanisfluh, Bregenzerwald",
+"acces": "Mellaubahn jusqu'à la Roßstelle"
+}
+],
+"balades": {
+"resume": "Alpages et traversées jusqu'à Damüls, au départ de la Roßstelle.",
+"paysage": "Alpages et pentes de la Kanisfluh.",
+"liste": [
+{
+"nom": "Damüls – Mellau par les alpages",
+"texte": "Traversée d'un sens de l'Ugaalpe, à Damüls, à la Roßstelle au-dessus de Mellau, en passant par plusieurs alpages exploités."
+},
+{
+"nom": "Alpe Mösle et Mellental",
+"texte": "Itinéraire de Mellau par l'Alpe Mösle (via la Roßstelle) jusqu'au Mellental ; l'Alpe Wildgunten (1 613 m) vaut une halte pour son fromage de chèvre."
+},
+{
+"nom": "Sünser Spitze",
+"texte": "Grande étape de Damüls à Mellau par le haut, classée difficile (22 km, environ 6 h), qui redescend par le Mellental, resté naturel."
+}
+]
+}
+}
+}
