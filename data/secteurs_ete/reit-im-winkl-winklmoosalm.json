@@ -1,0 +1,30 @@
+{
+"Reit im Winkl – Winklmoosalm": {
+"titre": "Winklmoosalm en été : alpage célèbre et grand panorama sur les Alpes du Chiemgau",
+"intro": "La Winklmoosalm, rattachée à Reit im Winkl, est présentée comme l'alpage peut-être le plus célèbre d'Allemagne. En été, chevaux et vaches y paissent sur un vaste domaine d'alpage, idéal pour marcher, rouler et faire halte dans de nombreuses auberges.",
+"villages": [
+{
+"nom": "Winklmoosalm",
+"texte": "Alpage à environ 10 km à l'est de Reit im Winkl. L'été, on y accède par la route à péage depuis Seegatterl, en bus, en bus de randonnée depuis Reit im Winkl, à pied ou à vélo ; la télécabine ne fonctionne pas en été.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, VTT, promenades, haltes dans les auberges, observation des étoiles (zone de ciel étoilé).",
+"vue": "Un grand panorama de montagne.",
+"cadre": "Chevaux et vaches en pâture l'été, nombreuses cabanes et auberges de montagne."
+}
+],
+"balades": {
+"resume": "Boucles panoramiques sur l'alpage et montées depuis Seegatterl.",
+"paysage": "Chiemgauer Alpen, Wilder Kaiser.",
+"liste": [
+{
+"nom": "Panorama-Rundwanderung Winklmoosalm",
+"texte": "Boucle de 6,5 km (2 h 15), 150 m de dénivelé."
+},
+{
+"nom": "Weg zur Winklmoosalm",
+"texte": "Montée de 9,4 km (3 h) depuis Seegatterl, 528 m de dénivelé."
+}
+]
+}
+}
+}

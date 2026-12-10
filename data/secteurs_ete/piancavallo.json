@@ -1,0 +1,34 @@
+{
+"Piancavallo": {
+"titre": "Piancavallo en été : Dolomites frioulanes, malghe et vues jusqu'à l'Adriatique",
+"intro": "Piancavallo est un vaste plateau ensoleillé au nord de Pordenone, au pied du massif du Monte Cavallo. L'été, les sentiers y parcourent les malghe et ouvrent des vues sur la plaine frioulane et jusqu'à l'Adriatique.",
+"villages": [
+{
+"nom": "Piancavallo",
+"texte": "Hameau de montagne de la commune d'Aviano, dans la province de Pordenone. Le massif du Monte Cavallo domine toute la Pedemontana de Pordenone, jusqu'à 2 251 m à la Cima Manera.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées, anneau des malghe, Piancavallo Alpine Coaster, Fun Park, randonnées guidées en soirée.",
+"lacs": "Les lacs autour de Piancavallo permettent le canoë, la planche à voile et la voile en été, d'après le portail national italia.it.",
+"vue": "Du sommet, vue sur la plaine du Frioul, l'Adriatique, le Tagliamento et le Carso, jusqu'aux lagunes de Caorle, Grado et Venise."
+}
+],
+"balades": {
+"resume": "Un anneau facile des malghe et des sentiers qui montent vers des belvédères.",
+"paysage": "Monte Cavallo, plaine frioulane, Adriatique.",
+"liste": [
+{
+"nom": "Anello delle malghe",
+"texte": "Boucle de promenade à travers les alpages (malghe) de Piancavallo."
+},
+{
+"nom": "Cristo del Monte Tremol et Forcella Palantina",
+"texte": "Excursion jusqu'au Cristo du Monte Tremol et à la Forcella Palantina."
+},
+{
+"nom": "Sauc Shack loop",
+"texte": "Boucle sur l'ancien chemin muletier, dans le massif du Monte Cavallo."
+}
+]
+}
+}
+}

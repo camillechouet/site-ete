@@ -1,0 +1,33 @@
+{
+"Werfenweng": {
+"titre": "Werfenweng en été : Bischling, Wengsee et paysages du Tennengebirge",
+"intro": "Werfenweng, village de mobilité douce du Salzburger Land, se présente comme le « meilleur cinéma de sommet des Alpes ». L'été, on y randonne, on y fait du vélo et on s'y baigne dans le Wengsee, entre le Tennengebirge et le Bischling.",
+"villages": [
+{
+"nom": "Werfenweng",
+"alt": 900,
+"texte": "Village d'environ 1 100 habitants, entre le Tennengebirge et le Hagengebirge, avec 99 km de sentiers de randonnée.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées, Ikarus-Höhenrundweg, vélo, trekking avec lamas ou alpagas, parapente, Salzburger Almenweg.",
+"lacs": "Le Wengsee, lac de baignade du village.",
+"vue": "Depuis le Bischling (environ 1 850 m) : panorama à 360° sur la vallée de la Salzach et plus de 40 sommets.",
+"cadre": "Village de mobilité douce, entre Tennengebirge et Hagengebirge.",
+"acces": "Télécabine Ikarus-Bahn vers la Bischlinghöhe."
+}
+],
+"balades": {
+"resume": "Un chemin sans obstacle au sommet et des tours de crête autour du Bischling.",
+"paysage": "Tennengebirge, Hagengebirge, vallée de la Salzach.",
+"liste": [
+{
+"nom": "Ikarus-Höhenrundweg",
+"texte": "Boucle d'environ 1 km à la Bischlinghöhe, accessible aux fauteuils roulants et poussettes."
+},
+{
+"nom": "Panoramaroute Brandlbergköpfe",
+"texte": "Itinéraire panoramique dont le départ est à la Bischlinghöhe."
+}
+]
+}
+}
+}

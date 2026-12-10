@@ -1,0 +1,35 @@
+{
+"Sampeyre": {
+"titre": "Sampeyre en été : au pied du Viso, entre bois de l'Alevé et belvédères",
+"intro": "Sampeyre est un petit bourg de la haute vallée Varaita, au pied du Mont Viso, près de la frontière française. Ses hameaux, ses bois de hêtres, de châtaigniers et de mélèzes et ses belvédères font de la vallée une terre de randonnée.",
+"villages": [
+{
+"nom": "Sampeyre",
+"texte": "Commune de montagne de la haute Valle Varaita, au pied du Mont Viso, près de la frontière française, d'environ 1 100 habitants.",
+"pour": "Randonneurs et cyclistes",
+"activites": "Randonnées vers le Lago di Luca, le Monte Nebin et la Cima delle Lobbie, VTT (Giro di Balma Fourn), balades dans le bois de l'Alevé.",
+"lacs": "Le Lago di Luca, but d'excursion depuis Sampeyre.",
+"vue": "Du Monte Nebin, vue panoramique entre les vallées Varaita et Maira.",
+"cadre": "Hameaux, bois et alpages."
+}
+],
+"balades": {
+"resume": "Des promenades faciles autour des hameaux et des belvédères sur les deux vallées.",
+"paysage": "Mont Viso, Valle Varaita, Valle Maira, bois de l'Alevé.",
+"liste": [
+{
+"nom": "Monte Nebin",
+"texte": "Sommet panoramique entre les vallées Varaita et Maira."
+},
+{
+"nom": "Cima di Crosa",
+"texte": "Boucle de 10,4 km, 960 m de dénivelé."
+},
+{
+"nom": "Giro di Balma Fourn",
+"texte": "Tour à vélo organisé par le CAI, à travers hameaux et alpages."
+}
+]
+}
+}
+}

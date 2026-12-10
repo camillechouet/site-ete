@@ -1,0 +1,35 @@
+{
+"Montecampione": {
+"titre": "Montecampione en été : plateau des Préalpes de Brescia au-dessus du lac d'Iseo",
+"intro": "Montecampione est un village alpin des Préalpes de Brescia, en basse Val Camonica, sur un plateau entre 1 200 et 1 800 m. En été, on y trouve randonnées, VTT, promenades à cheval et vues sur la Val Camonica.",
+"villages": [
+{
+"nom": "Montecampione",
+"texte": "Station de la basse Val Camonica, à environ 70 km de Brescia. Le village compte restaurants, commerces et un petit lac où l'on pêche en été.",
+"pour": "Familles",
+"activites": "Randonnées, VTT, promenades à poney, trekking guidé Montecampione Outdoor.",
+"lacs": "Le petit lac du village, où l'on pêche en été.",
+"vue": "Depuis la crête au-dessus de la station : du Monte Muffetto aux Orobie, avec la face sud de la Presolana et, en bas, les lacs d'Iseo et de Garde.",
+"commerces": "Restaurants et commerces au cœur du village."
+}
+],
+"balades": {
+"resume": "Promenades dans les bois et sur la crête, avec des vues sur la Val Camonica.",
+"paysage": "Val Camonica, Orobie, lac d'Iseo.",
+"liste": [
+{
+"nom": "Val Palot",
+"texte": "Vallée étroite de la commune de Pisogne, avec une aire de pique-nique équipée à environ une heure et demie de marche de Montecampione."
+},
+{
+"nom": "Rifugio Almici",
+"texte": "Excursion d'environ 4 h par la Val Palot, avec une halte au refuge."
+},
+{
+"nom": "Crête du sentier 3V",
+"texte": "Crête parcourue par le sentier 3V, au-dessus de Montecampione."
+}
+]
+}
+}
+}

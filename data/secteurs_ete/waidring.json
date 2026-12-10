@@ -1,0 +1,34 @@
+{
+"Waidring": {
+"titre": "Waidring en été : Steinplatte, Triassic Park et panoramas du Dreiländereck",
+"intro": "Au départ de Waidring, la Steinplatte est un haut plateau à la frontière entre Tyrol, Salzbourg et Bavière. L'été, on y trouve des sentiers variés, des vues sur le Pillerseetal et le Triassic Park, parc dédié aux dinosaures.",
+"villages": [
+{
+"nom": "Waidring",
+"texte": "Village du Pillerseetal, au pied de la Steinplatte, que dessert la télécabine.",
+"pour": "Familles et randonneurs",
+"activites": "Triassic Park avec grande plateforme d'observation, Triassic Trail, Sagenweg pour enfants, randonnées.",
+"vue": "Depuis la Steinplatte (1 869 m) : Alpes du Chiemgau, Loferer et Leoganger Steinberge.",
+"cadre": "Nombreuses cabanes d'alpage dont la Möseralm et la Stallenalm."
+}
+],
+"balades": {
+"resume": "Une montée facile au sommet de la Steinplatte et des chemins thématiques pour les enfants.",
+"paysage": "Pillerseetal, Chiemgauer Alpen, Loferer et Leoganger Steinberge.",
+"liste": [
+{
+"nom": "Steinplatte (1 869 m)",
+"texte": "Sentier facile de 4 km vers le sommet, avec la plateforme panoramique du Triassic Park."
+},
+{
+"nom": "Triassic Trail",
+"texte": "Sentier thématique pour enfants sur la Steinplatte, autour des dinosaures."
+},
+{
+"nom": "Boucle de la Steinplatte par le Wieslochsteig",
+"texte": "Randonnée de 9 km (3 h), 481 m de dénivelé, par la Stallenalm et un sentier sécurisé ; elle exige un pied sûr."
+}
+]
+}
+}
+}

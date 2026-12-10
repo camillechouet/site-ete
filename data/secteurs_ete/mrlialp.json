@@ -1,0 +1,32 @@
+{
+"Mörlialp": {
+"titre": "Mörlialp en été : alpage au-dessus du Sarnersee et Bärgmandlipfad",
+"intro": "La Mörlialp se situe sur la route panoramique entre Giswil et Sörenberg, haut au-dessus du Sarnersee, dans le canton d'Obwald. En été, un sentier de légendes en boucle y fait découvrir la géologie, la flore et la faune.",
+"villages": [
+{
+"nom": "Mörlialp",
+"texte": "Alpage de la commune de Giswil, avec le Bergrestaurant Mörlialp, sur la route panoramique Giswil – Sörenberg.",
+"pour": "Familles et randonneurs",
+"activites": "Bärgmandlipfad, promenade vers la Hackerenhütte, la Iwi-Kapelle et le Merliseeli.",
+"lacs": "Le Merliseeli, sur la boucle de la Mörlialp.",
+"vue": "Alpage haut au-dessus du Sarnersee et du Sarneraatal.",
+"cadre": "Alpages : l'Egghütte accueille en été les vaches et génisses de Giswil.",
+"acces": "Route panoramique depuis Giswil ; car postal 362 de Giswil à la Mörlialp."
+}
+],
+"balades": {
+"resume": "Un grand sentier à légendes autour du Giswilerstock et de courtes balades près du restaurant.",
+"paysage": "Sarneraatal, Sarnersee, Giswilerstock.",
+"liste": [
+{
+"nom": "Bärgmandlipfad",
+"texte": "Boucle de 14 km (5 h, 950 m de dénivelé) qui raconte légendes, géologie, flore et faune locales, au départ de la prairie de la Mörlialp."
+},
+{
+"nom": "Merliseeli – Mörliwald – Iwi-Kapelle",
+"texte": "Promenade autour du Merliseeli et du Mörliwald, avec la chapelle Iwi."
+}
+]
+}
+}
+}

@@ -1,0 +1,37 @@
+{
+"Flattnitz – Hirnkopf": {
+"titre": "Flattnitz en été : plateau des Gurktaler Alpen, Hirnkopf et Almenwasserweg",
+"intro": "La Flattnitz est un haut plateau des Gurktaler Alpen, à la frontière entre la Carinthie et la Styrie, vers 1 400 m. De là, on gagne l'Haidnerhöhe et le Hirnkopf, avec des vues sur les Gurktaler Alpen jusqu'à la Slovénie.",
+"villages": [
+{
+"nom": "Flattnitz",
+"alt": 1400,
+"texte": "Station d'altitude sur le plateau de la Flattnitz, dont le col relie la Carinthie et la Styrie.",
+"pour": "Randonneurs et familles",
+"activites": "Almenwasserweg (sept stations), Kneippweg, télésiège nostalgique vers le Hirnkopf, boucles de randonnée.",
+"lacs": "Le Flattnitzer See, avec un slow trail de 4 km.",
+"vue": "Du Hirnkopf et de l'Haidnerhöhe, panorama sur les Gurktaler Alpen jusqu'en Slovénie.",
+"cadre": "Alpages ; l'Almrose fleurit en juin-juillet.",
+"acces": "Bus de randonnée le mercredi en été."
+}
+],
+"balades": {
+"resume": "Une boucle d'alpage vers deux crêtes et des itinéraires thématiques autour de l'eau.",
+"paysage": "Gurktaler Alpen, Mittelkärnten.",
+"liste": [
+{
+"nom": "Haidnerhöhe et Hirnkopf",
+"texte": "Randonnée d'environ 7,5 km (2 h 45), 490 m de dénivelé, entre l'Haidnerhöhe (1 799 m) et le Hirnkopf, avec sa croix sommitale."
+},
+{
+"nom": "Kneipp-Wanderweg Flattnitz",
+"texte": "Parcours de 9,8 km."
+},
+{
+"nom": "Slow Trail Flattnitzer See",
+"texte": "Promenade de 4 km (1 h 20) autour du lac."
+}
+]
+}
+}
+}
