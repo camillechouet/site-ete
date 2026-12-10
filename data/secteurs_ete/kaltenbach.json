@@ -1,0 +1,40 @@
+{
+"Kaltenbach": {
+"titre": "Kaltenbach en été : Zillertaler Höhenstraße et balades le long du Ziller",
+"intro": "Kaltenbach, au centre du Zillertal, est une base idéale pour de nombreuses activités. L'été, la Zillertaler Höhenstraße mène au domaine de randonnée du Hochzillertal.",
+"villages": [
+{
+"nom": "Kaltenbach",
+"alt": 558,
+"texte": "Village du Zillertal, point de départ vers le domaine de randonnée du Hochzillertal.",
+"pour": "Familles, marcheurs.",
+"activites": "Randonnée, parc d'aventure et accrobranche (Abenteuerpark Zillertal).",
+"vue": "La Zillertaler Höhenstraße, considérée comme l'une des plus belles routes alpines d'Autriche, mène au Hochzillertal.",
+"cadre": "Zillerpromenade le long de la rivière.",
+"commerces": "Des dizaines de restaurants et de bars ainsi que quelques magasins de sport."
+}
+],
+"balades": {
+"resume": "Des balades faciles le long du Ziller et vers la cascade, et le grand domaine de randonnée du Hochzillertal.",
+"paysage": "Zillertal, Tuxer Alpen.",
+"liste": [
+{
+"nom": "Cascade de Kaltenbach",
+"texte": "Balade de 2,1 km (45 min) depuis la gare, jusqu'à la cascade de Kaltenbach."
+},
+{
+"nom": "Kaltenbach – Aschau – Stumm",
+"texte": "Boucle facile de 5,6 km (1 h 30) le long du Ziller, avec une halte possible au café du Bochra See."
+},
+{
+"nom": "Kaltenbach – Ried – Uderns",
+"texte": "Boucle facile de 9,2 km (2 h 15) le long du Ziller, adaptée aux familles et aux poussettes."
+},
+{
+"nom": "Wöscherweg",
+"texte": "Promenade facile de 2,4 km (1 h)."
+}
+]
+}
+}
+}

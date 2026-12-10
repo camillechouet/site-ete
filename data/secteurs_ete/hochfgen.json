@@ -1,0 +1,35 @@
+{
+"Hochfügen": {
+"titre": "Hochfügen en été : Almtal, 4-Almen-Marsch et Tuxer Alpen",
+"intro": "Hochfügen, tout au début du Zillertal, s'ouvre sur les sommets des Tuxer Alpen. Plus de 1 000 km de sentiers de randonnée et de VTT et de nombreuses haltes en cabane l'été.",
+"villages": [
+{
+"nom": "Hochfügen",
+"alt": 1500,
+"texte": "Station dans l'Almtal, vallée d'alpages décrite comme une oasis de calme ; une route de montagne monte depuis Fügen.",
+"pour": "Familles, randonneurs, cyclistes.",
+"activites": "Randonnée, VTT, 4-Almen-Marsch, aire de jeux et chapelle près du parking.",
+"vue": "Vues vers l'est sur les sommets des Tuxer Alpen.",
+"cadre": "Almtal, vallée d'alpages parcourue par le Finsingbach."
+}
+],
+"balades": {
+"resume": "Des randonnées d'alpage en alpage, avec de nombreuses haltes en cabane.",
+"paysage": "Tuxer Alpen, alpages du Zillertal.",
+"liste": [
+{
+"nom": "4-Almen-Marsch",
+"texte": "Classique de Hochfügen : boucle de 7,3 km (328 m de dénivelé, point culminant à 1 712 m), avec un départ raide et une belle vue."
+},
+{
+"nom": "Spieljoch – Hochfügen",
+"texte": "Randonnée de difficulté moyenne de 12,2 km (4 h) de la station haute de la Spieljochbahn à Hochfügen."
+},
+{
+"nom": "Fügen – Hochfügen par le Finsingbach",
+"texte": "Montée douce et continue le long du Finsingbach et à travers la forêt ; retour possible en bus."
+}
+]
+}
+}
+}

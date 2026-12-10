@@ -1,0 +1,35 @@
+{
+"Obereggen": {
+"titre": "Obereggen en été : Latemar, sentiers panoramiques et Dolomites",
+"intro": "Obereggen, dans l'Eggental, se trouve au pied du Latemar, le groupe le plus occidental des Dolomites. Des remontées permettent de gagner confortablement les sentiers thématiques et les points de vue.",
+"villages": [
+{
+"nom": "Obereggen",
+"texte": "Station de l'Eggental (commune de Deutschnofen), au pied du Latemar, desservie en été par des remontées côté Haut-Adige et côté Trentin.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, VTT, sentier de pleine conscience Mindful.Latemar.",
+"vue": "La plate-forme Latemar.360° offre un panorama à 360° sur les Dolomites, du Latemar au Rosengarten, au Schlern et aux Alpes du Zillertal.",
+"cadre": "Prairies d'alpage fleuries, dans un paysage ensoleillé.",
+"acces": "Télésiège panoramique d'Oberholz depuis Obereggen."
+}
+],
+"balades": {
+"resume": "Des sentiers thématiques sous le Latemar, du plus facile à la randonnée de refuge.",
+"paysage": "Latemar, Rosengarten, Dolomites.",
+"liste": [
+{
+"nom": "Latemar.Panorama",
+"texte": "Sentier thématique au pied du Latemar (environ 8 km), vers de superbes points de vue ; des espaces de repos aménagés permettent de s'attarder. Idéal en famille."
+},
+{
+"nom": "Passo Feudo",
+"texte": "Autre point de vue remarquable, juste sous les parois abruptes du Latemar, atteint depuis le Latemar.Panorama."
+},
+{
+"nom": "Epircher Laner Alm",
+"texte": "Boucle de 11,4 km pour 540 m de montée, avec un panorama sur les sommets du massif du Latemar."
+}
+]
+}
+}
+}

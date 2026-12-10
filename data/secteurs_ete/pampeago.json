@@ -1,0 +1,31 @@
+{
+"Pampeago": {
+"titre": "Pampeago en été : Latemarium, alpages et art en plein air",
+"intro": "L'Alpe di Pampeago, sous la chaîne rocheuse du Latemar, relie la Val di Fiemme à la Val d'Ega. Les sentiers thématiques du Latemarium traversent pâturages et chalets d'alpage.",
+"villages": [
+{
+"nom": "Pampeago",
+"texte": "Hameau de la Val di Fiemme près de Tesero, entouré des sommets des Dolomites, classés au patrimoine de l'UNESCO.",
+"pour": "Familles, marcheurs.",
+"activites": "Sentiers thématiques du Latemarium, parc d'art RespirArt, promenades avec poussette.",
+"vue": "Sous les tours du Latemar, un massif unique dans les Dolomites par ses tours bizarres.",
+"cadre": "Pâturages et chalets d'alpage de l'Alpe di Pampeago.",
+"acces": "Accès en voiture jusqu'à Pampeago, avec des parkings près des remontées."
+}
+],
+"balades": {
+"resume": "Des promenades faciles à travers les alpages, avec des haltes dans des chalets de montagne.",
+"paysage": "Latemar, pâturages et alpages de la Val di Fiemme.",
+"liste": [
+{
+"nom": "Latemar.Alp",
+"texte": "Sentier thématique consacré aux pâturages et aux alpages de la Val di Fiemme et de la Val d'Ega ; boucle d'environ 3 h pour 300 m de dénivelé, adaptée aux poussettes, avec trois points de restauration (Zischgalm, Epircher Laner Alm, Maryl Alm)."
+},
+{
+"nom": "RespirArt",
+"texte": "Parc d'art sur l'Alpe di Pampeago, avec des stations de jeu interactives qui initient les enfants à l'art et à la nature."
+}
+]
+}
+}
+}

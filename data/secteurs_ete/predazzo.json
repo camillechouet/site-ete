@@ -1,0 +1,40 @@
+{
+"Predazzo": {
+"titre": "Predazzo en été : géologie, cascade et Passo Feudo",
+"intro": "Predazzo, au cœur de la Val di Fiemme, se présente comme le jardin géologique des Alpes. Autour du village : biolac, pont suspendu, cascade, forêt et sentiers vers le Latemar.",
+"villages": [
+{
+"nom": "Predazzo",
+"texte": "Bourg de la haute Val di Fiemme, à la confluence du Travignolo et de l'Avisio, qui compte la plus forte concentration de variétés géologiques au monde.",
+"pour": "Familles, cyclistes, randonneurs.",
+"activites": "Randonnée, VTT, cyclisme, musée géologique, sentier géologique du Dos Capèl au Passo Feudo.",
+"lacs": "Biolac de Predazzo, lac de baignade public ouvert en été.",
+"vue": "Le Latemar, unique dans les Dolomites pour ses tours bizarres, se découvre depuis le Passo Feudo.",
+"cadre": "« Bosco che suona », forêt dont les épicéas ont été « baptisés » par des musiciens, accessible depuis le village par la Valmaggiore.",
+"acces": "Télécabine de Predazzo à Gardonè, puis télésiège jusqu'au Passo Feudo."
+}
+],
+"balades": {
+"resume": "De courtes balades autour du village et des randonnées vers le Latemar et les lacs.",
+"paysage": "Latemar, Val Venegia.",
+"liste": [
+{
+"nom": "Cascade de Predazzo",
+"texte": "Balade d'environ 2 km (une demi-heure l'aller) depuis le centre, avec 230 m de dénivelé."
+},
+{
+"nom": "Passo Feudo et Rifugio Torre di Pisa",
+"texte": "Itinéraire en boucle de difficulté moyenne, facilité par les remontées, vers le Latemar et ses tours bizarres."
+},
+{
+"nom": "Cristo Pensante",
+"texte": "Randonnée de niveau moyen de 9,2 km (428 m de montée), au départ de Predazzo."
+},
+{
+"nom": "Val Venegia",
+"texte": "Randonnée de niveau moyen au pied des Pale di San Martino."
+}
+]
+}
+}
+}

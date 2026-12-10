@@ -1,0 +1,36 @@
+{
+"Vercorin": {
+"titre": "Vercorin en été : bisses, Crêt du Midi et vue sur le Val d'Anniviers",
+"intro": "Vercorin se trouve sur un plateau ensoleillé au-dessus du Rhône, avec de belles vues sur la vallée. Le village artistique à l'entrée du Val d'Anniviers est un point de départ pour des sentiers longeant les bisses.",
+"villages": [
+{
+"nom": "Vercorin",
+"texte": "Village artistique de la limite du vallon de Réchy et du Val d'Anniviers, avec galeries d'art, musées et musique.",
+"pour": "Randonneurs, familles.",
+"activites": "Randonnée, bisses, activités d'aventure.",
+"vue": "Belle vue en amont et en aval de la vallée du Rhône ; le Tour du Mont offre des vues sur l'Illhorn et la Bella Tola.",
+"cadre": "Plateau ensoleillé au-dessus du Rhône.",
+"commerces": "Une supérette au village.",
+"acces": "Télécabine du Crêt du Midi ; téléphérique depuis Chalais ; car postal depuis Sierre."
+}
+],
+"balades": {
+"resume": "Des balades le long des bisses, une crête panoramique et des liaisons vers Grimentz.",
+"paysage": "Val d'Anniviers, vallon de Réchy.",
+"liste": [
+{
+"nom": "Tour du Mont",
+"texte": "Boucle facile de 3 km (1 h 15), avec plusieurs points de vue sur les sommets de la vallée du Rhône et de l'entrée du Val d'Anniviers."
+},
+{
+"nom": "La Brinta depuis le Crêt du Midi",
+"texte": "Sentier de crête avec un panorama sur les sommets de plus de 4 000 m du Val d'Anniviers ; retour par le vallon de Réchy, sa cascade et le bisse jusqu'au village."
+},
+{
+"nom": "Grimentz – Vercorin",
+"texte": "Randonnée panoramique de niveau moyen (12,9 km, 4 h 30) sur le versant ouest du Val d'Anniviers, entre deux des plus beaux villages de la vallée."
+}
+]
+}
+}
+}

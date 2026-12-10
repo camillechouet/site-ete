@@ -1,0 +1,35 @@
+{
+"Tschiertschen": {
+"titre": "Tschiertschen en été : village walser et sentiers du Schanfigg",
+"intro": "Tschiertschen est un village walser sur un plateau du bas Schanfigg, à environ 30 minutes de bus de Coire. L'été, c'est un paradis de randonnée et de VTT, avec une vue panoramique depuis le restaurant de montagne à 1 970 m.",
+"villages": [
+{
+"nom": "Tschiertschen",
+"texte": "Ancienne colonie romanche devenue walser, qui a conservé son caractère de village, avec de belles maisons en bois.",
+"pour": "Randonneurs, cyclistes, familles.",
+"activites": "Randonnée, VTT, balade dans le village.",
+"vue": "Vues sur le Schanfigg et sur les montagnes, notamment depuis le restaurant de montagne à 1 970 m d'altitude.",
+"cadre": "Village de montagne authentique du canton des Grisons, sur un haut plateau du côté gauche de la vallée.",
+"acces": "Environ 30 minutes de bus depuis Coire."
+}
+],
+"balades": {
+"resume": "Des balades au village, et deux étapes du Schanfigger Höhenweg.",
+"paysage": "Schanfigg, alpages éparpillés et prairies d'altitude.",
+"liste": [
+{
+"nom": "Chur – Tschiertschen (Schanfigger Höhenweg, étape 1)",
+"texte": "Étape de 13 km (4 h 45) par des sentiers étroits dans des ravins et des forêts, avec une large vue sur le Schanfigg et ses alpages en arrivant sur le plateau."
+},
+{
+"nom": "Tschiertschen – Arosa (étape 2)",
+"texte": "Deuxième étape du Schanfigger Höhenweg, qui relie Tschiertschen à Arosa."
+},
+{
+"nom": "Promenade au village",
+"texte": "Balade tranquille dans les rues bordées de maisons en bois, avec des vues sur la vallée."
+}
+]
+}
+}
+}

@@ -1,0 +1,36 @@
+{
+"Schöneben – Haideralm": {
+"titre": "Schöneben – Haideralm en été : Panoramaweg, lacs du Reschen et Ortler",
+"intro": "Sur le col du Reschen, le domaine de randonnée Schöneben–Haideralm offre 200 km de sentiers balisés. Le Panoramaweg relie les deux alpages avec des vues sur le Reschensee, le Haidersee et le massif de l'Ortler.",
+"villages": [
+{
+"nom": "Schöneben",
+"texte": "Alpage et station de départ du Panoramaweg, au-dessus du Reschensee, dans le Val Venosta.",
+"pour": "Familles, débutants, randonneurs.",
+"activites": "Randonnée, VTT (50 km de pistes), tour de la Seebodenspitze.",
+"lacs": "Vue sur le Reschensee et le Haidersee depuis le Panoramaweg.",
+"vue": "Panorama sur l'Ortler, la Weißkugel, le Reschensee, le Haidersee et la vallée de Langtaufers.",
+"cadre": "Zone de randonnée entre 1 400 et 2 600 m d'altitude, dans le Dreiländereck.",
+"acces": "La télécabine depuis le parking de Schöneben, à l'ouest de Reschen, raccourcit la montée."
+}
+],
+"balades": {
+"resume": "Un chemin d'altitude facile entre Schöneben et la Haideralm, et un sommet pour les plus sportifs.",
+"paysage": "Reschensee, Haidersee, Ortler, Weißkugel.",
+"liste": [
+{
+"nom": "Panoramaweg Schöneben – Haideralm",
+"texte": "Chemin d'altitude facile d'environ 6 km, bien balisé, qui longe la limite de la forêt ; praticable aussi par les familles et les enfants."
+},
+{
+"nom": "Seebodenspitze (2 859 m)",
+"texte": "Tour au départ de la Haideralm, plus exigeante, pour les randonneurs en quête de sommet."
+},
+{
+"nom": "Retour par la télécabine",
+"texte": "À la station haute de la Haideralm, la télécabine ramène à la vallée ; un bus rejoint ensuite le parking de Schöneben."
+}
+]
+}
+}
+}
