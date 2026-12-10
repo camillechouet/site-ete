@@ -1,0 +1,35 @@
+{
+"Ramsau am Dachstein – Rittisberg": {
+"titre": "Rittisberg en été : montagne des familles au pied du Dachstein",
+"intro": "Le Rittisberg, à Ramsau am Dachstein, propose en été aventure, détente et sentiers thématiques pour toute la famille, avec un grand panorama de montagne.",
+"villages": [
+{
+"nom": "Ramsau am Dachstein",
+"alt": 1137,
+"texte": "Village du plateau de Ramsau. La télécabine du Rittisberg y monte ; une aire de jeux « I love Rittisberg » se trouve à la station haute. Des bus relient Ramsau à Schladming.",
+"pour": "Familles",
+"activites": "Sentiers thématiques (Märchenweg, Themenweg Auerhuhn, Barfußweg), Flyline Rittisberg.",
+"vue": "Autour du sommet du Rittisberg, panoramas sur les parois sud du Dachstein, les Schladminger Tauern et le plateau de Ramsau.",
+"cadre": "Alpages comme la Sonnenalm, sur le Rittisberg Rundweg."
+}
+],
+"balades": {
+"resume": "Des sentiers courts pour les enfants et des boucles d'alpage plus longues.",
+"paysage": "Dachstein, Schladminger Tauern, plateau de Ramsau.",
+"liste": [
+{
+"nom": "Themenweg Auerhuhn Rittisberg",
+"texte": "Sentier thématique familial facile de 2,5 km (50 min)."
+},
+{
+"nom": "Rittisberg Rundweg",
+"texte": "Boucle par le Halserberg, avec le Sonnenalm Naturweg."
+},
+{
+"nom": "Ochsenpfadrunde",
+"texte": "Randonnée familiale de difficulté moyenne, 13 km."
+}
+]
+}
+}
+}

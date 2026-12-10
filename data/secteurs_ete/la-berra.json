@@ -1,0 +1,34 @@
+{
+"La Berra": {
+"titre": "La Berra en été : panorama sur le lac de la Gruyère et les Préalpes fribourgeoises",
+"intro": "La Berra, au-dessus de La Roche dans le canton de Fribourg, est l'un des sommets préférés des Fribourgeois. Du sommet, le panorama s'étend sur le lac de la Gruyère et sur les Préalpes.",
+"villages": [
+{
+"nom": "La Roche",
+"texte": "Village au pied de La Berra, d'où part le télémixte. Le Chalet de La Berra accueille les excursionnistes.",
+"pour": "Familles, randonneurs et vététistes",
+"activites": "Randonnée, Berra Bike Park (deux itinéraires).",
+"lacs": "Le lac de la Gruyère (673 m) : location de kayaks, canoës et paddles à La Roche ; baignade, pêche et location de bateaux à Corbières.",
+"vue": "Magnifique panorama sur le lac de la Gruyère et les Préalpes depuis le sommet."
+}
+],
+"balades": {
+"resume": "Une boucle de sommets au départ du Brand et une traversée de deux jours depuis Charmey.",
+"paysage": "Lac de la Gruyère, Préalpes fribourgeoises, Cousimbert.",
+"liste": [
+{
+"nom": "Le Brand – La Berra – Cousimbert",
+"texte": "Boucle de 4 h, assez facile (722 m de dénivelé), entre La Berra et le Cousimbert."
+},
+{
+"nom": "Hauta Chia – La Berra – La Roche",
+"texte": "Randonnée facile de 10,6 km (3 h 25)."
+},
+{
+"nom": "Trekking La Berra – Charmey",
+"texte": "Itinéraire de deux jours (25 km, 7 h 30), panoramique, adapté aux familles."
+}
+]
+}
+}
+}

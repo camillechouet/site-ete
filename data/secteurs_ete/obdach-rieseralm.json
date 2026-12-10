@@ -1,0 +1,27 @@
+{
+"Obdach – Rieseralm": {
+"titre": "Rieseralm en été : alpages de pins cembro et Zirbitzkogel",
+"intro": "La Rieseralm, près d'Obdach, est un secteur de randonnée et de ski familial sur le Zirbitzkogel, dans les Seetaler Alpen. Il se trouve dans le Zirbenland, consacré au pin cembro.",
+"villages": [
+{
+"nom": "Rieseralm",
+"texte": "Secteur de randonnée et de ski familial sur le Zirbitzkogel, dans des forêts de pins cembro.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées vers le Zirbitzkogel, tours dans les Seetaler Alpen.",
+"lacs": "Le Wildsee, au pied de la montée vers le Zirbitzkogel.",
+"vue": "Le Zirbitzkogel (2 396 m) est le « roi du Zirbenland ».",
+"cadre": "Obdach, Judenburg et Weißkirchen forment le Zirbenland, entièrement dévoué au pin cembro."
+}
+],
+"balades": {
+"resume": "La grande randonnée classique vers le Zirbitzkogel, autour du Wildsee.",
+"paysage": "Seetaler Alpen, Zirbenland.",
+"liste": [
+{
+"nom": "De la Waldheimhütte au Zirbitzkogel",
+"texte": "Boucle de 14,3 km (5 h, 830 m de dénivelé), exigeante, autour du Wildsee, par le sentier 320 jusqu'au Zirbitzkogel (2 396 m)."
+}
+]
+}
+}
+}

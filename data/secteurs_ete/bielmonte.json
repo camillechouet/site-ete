@@ -1,0 +1,31 @@
+{
+"Bielmonte": {
+"titre": "Bielmonte en été : balcon naturel de l'Oasi Zegna sur la plaine du Pô et les Alpes",
+"intro": "Bielmonte, au cœur de l'Oasi Zegna dans le Biellese, est un balcon naturel à 1 500 m avec des vues sur la plaine du Pô et sur les Alpes. L'été, on y marche, on y pédale et on y monte à cheval.",
+"villages": [
+{
+"nom": "Bielmonte",
+"alt": 1500,
+"texte": "Point le plus haut de la Panoramica Zegna, route de 26 km (SP 232) qui atteint 1 500 m. L'Oasi Zegna, fondée en 1993, est en accès libre.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées panoramiques, marche nordique, sentiers de VTT, promenades à cheval, mur d'escalade.",
+"vue": "Le Monte Rosa est visible depuis le départ de l'itinéraire de vélo ; vues sur la plaine du Pô et sur les Alpes depuis le balcon naturel.",
+"cadre": "Bois de conifères ; l'Oasi est connue pour ses rhododendrons."
+}
+],
+"balades": {
+"resume": "Des sentiers dans l'Oasi Zegna et une route panoramique célèbre.",
+"paysage": "Oasi Zegna, Alpi Biellesi, plaine du Pô.",
+"liste": [
+{
+"nom": "Panoramica Zegna",
+"texte": "Route panoramique de 26 km, dont Bielmonte est le point culminant."
+},
+{
+"nom": "Sentiers de l'Oasi Zegna",
+"texte": "Itinéraires pédestres et cyclables à travers des bois de conifères."
+}
+]
+}
+}
+}

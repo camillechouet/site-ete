@@ -1,0 +1,34 @@
+{
+"Charmey": {
+"titre": "Charmey en été : Vounetz, alpages gruériens et panoramas sur les Préalpes",
+"intro": "Charmey, au cœur de la Gruyère, est entouré de points de vue exceptionnels, dont celui de Vounetz, atteint par la télécabine ou à pied. L'histoire du village est étroitement liée à la production et à l'affinage du Gruyère AOP.",
+"villages": [
+{
+"nom": "Charmey",
+"texte": "Bourg de la Gruyère. La télécabine de Charmey conduit à Vounetz, point de départ de nombreuses randonnées.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, VTT, visite du chalet d'alpage de Vounetz (fabrication du Gruyère d'alpage AOP et du Vacherin d'alpage AOP, à réserver auprès de l'office du tourisme).",
+"lacs": "Le tour du lac de Montsalvens (2 h 45) ; le lac apparaît aussi depuis Vounetz, en contrebas dans la vallée.",
+"vue": "De Vounetz, vue sur les Dents Vertes et même le Mont Blanc ; le lac de Montsalvens scintille dans la vallée."
+}
+],
+"balades": {
+"resume": "Plusieurs montées à Vounetz, de la balade facile à la boucle de 5 heures.",
+"paysage": "Dents Vertes, Vanil Noir, vallée de la Jogne.",
+"liste": [
+{
+"nom": "Charmey – Vounetz",
+"texte": "Plusieurs randonnées de 2 à 3 h mènent à Vounetz, par exemple par le Drotzu."
+},
+{
+"nom": "Panorama de Vounetz",
+"texte": "Petite boucle d'une heure au plus, sans difficulté, depuis l'arrivée des télécabines."
+},
+{
+"nom": "Charmey – Col de la Balisa – Lac Noir",
+"texte": "Randonnée d'environ 4 h vers le Schwarzsee."
+}
+]
+}
+}
+}

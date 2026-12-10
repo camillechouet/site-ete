@@ -1,0 +1,36 @@
+{
+"Mitterbach – Gemeindealpe": {
+"titre": "Gemeindealpe en été : sommet de 1 626 m dans le parc naturel d'Ötscher-Tormäuer",
+"intro": "La Gemeindealpe (1 626 m) domine l'Erlaufsee et les Ötschergräben, dans le parc naturel d'Ötscher-Tormäuer, en Basse-Autriche. Deux télésièges fonctionnent aussi en été, et l'on peut venir en train par la Mariazellerbahn.",
+"villages": [
+{
+"nom": "Mitterbach am Erlaufsee",
+"alt": 800,
+"texte": "Village de Basse-Autriche, relié par la Mariazellerbahn (de Sankt Pölten) : la gare est à quelques minutes à pied de la station basse de la Gemeindealpe.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, parapente et deltaplane, Montaincart (la plus grande flotte du monde, plus de 175 véhicules).",
+"lacs": "L'Erlaufsee, que la Gemeindealpe domine.",
+"vue": "Panorama depuis la Gemeindealpe, au-dessus des Ötschergräben.",
+"cadre": "Les grottes karstiques Mückenschaft et Gamsluck'n se trouvent dans la région."
+}
+],
+"balades": {
+"resume": "Une traversée classique vers les gorges d'Ötscher et des étapes d'un grand tour.",
+"paysage": "Ötschergräben, Ötscher, Erlaufsee.",
+"liste": [
+{
+"nom": "Gemeindealpe – Vorderötscher – Ötschergräben – Wienerbruck",
+"texte": "Randonnée panoramique du sommet de la Gemeindealpe aux Ötschergräben puis à Wienerbruck ; retour avec la Mariazellerbahn."
+},
+{
+"nom": "Par l'alpage Auf der Brach",
+"texte": "Montée à la Gemeindealpe par l'alpage « Auf der Brach » (1 468 m) et l'Eiserner Herrgott."
+},
+{
+"nom": "Ötscher-Rundwanderweg, étape 4",
+"texte": "De la Gemeindealpe à Mariazell, environ 3 h 45."
+}
+]
+}
+}
+}

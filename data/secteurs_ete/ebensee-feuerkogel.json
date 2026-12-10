@@ -1,0 +1,34 @@
+{
+"Ebensee – Feuerkogel": {
+"titre": "Feuerkogel en été : plateau panoramique au-dessus du Traunsee",
+"intro": "Le plateau du Feuerkogel, à environ 1 600 m sur la rive sud du Traunsee, près d'Ebensee, est présenté comme l'un des plus beaux belvédères du Salzkammergut. La télécabine y mène directement depuis Ebensee.",
+"villages": [
+{
+"nom": "Feuerkogel",
+"texte": "Village de montagne d'aventure sur le plateau, accessible par la télécabine d'Ebensee. Quatre auberges de montagne et la chapelle Saint-Christophe s'y trouvent.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, parapente et deltaplane, labyrinthe de pins mugo (Latschen-Labyrinth), sentier découverte du karst et des dolines (Karst- & Dolinen Erlebnisweg), village de cabanes pour familles.",
+"vue": "Les deux belvédères Alberfeldkogel (avec la Europakreuz) et Helmeskogel dominent le Traunsee, le Langbathsee et les montagnes du Salzkammergut.",
+"cadre": "Vers le Großer Höllkogel s'étend une zone préservée."
+}
+],
+"balades": {
+"resume": "Des promenades sur le plateau, des belvédères et la montée à pied depuis Ebensee.",
+"paysage": "Traunsee, Langbathsee, Salzkammergut.",
+"liste": [
+{
+"nom": "Alberfeldkogel",
+"texte": "Traversée du plateau jusqu'au sommet de l'Alberfeldkogel, sa Europakreuz et la vue sur le Traunsee."
+},
+{
+"nom": "Feuerkogelaufstieg von Ebensee",
+"texte": "Montée à pied depuis Ebensee : environ 6 km, 3 h et 960 m de dénivelé."
+},
+{
+"nom": "Kaiserweg vers la Kranabethhütte",
+"texte": "Itinéraire en terrain rocheux comportant une courte section sécurisée."
+}
+]
+}
+}
+}

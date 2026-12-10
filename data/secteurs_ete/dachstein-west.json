@@ -1,0 +1,43 @@
+{
+"Dachstein West": {
+"titre": "Dachstein West en été : alpages et panorama sur le Gosaukamm et le glacier du Dachstein",
+"intro": "À l'ouest du Dachstein, autour de Gosau, Russbach et Annaberg, des paysages d'alpage rencontrent le grand panorama du Dachstein. Les remontées des trois villages mènent à une région de randonnée adaptée aux familles.",
+"villages": [
+{
+"nom": "Gosau",
+"texte": "Village de Haute-Autriche, dans la région de randonnée du Dachstein West. Gablonzerhütte offre une terrasse ensoleillée avec vue sur le glacier du Dachstein.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, Gosausee, Zwieselalm, Adamekhütte.",
+"lacs": "Le Gosausee.",
+"vue": "Vue sur le Gosaukamm et le glacier du Dachstein."
+},
+{
+"nom": "Annaberg",
+"texte": "Village de la région Dachstein West ; la Donnerkogelbahn à 8 places y monte.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, Loseggalm.",
+"vue": "Vue sur le Dachstein et le Gosaukamm depuis la région de la Donnerkogelbahn."
+},
+{
+"nom": "Russbach",
+"texte": "Village de la région Dachstein West, doté de remontées mécaniques utilisées aussi pour la randonnée.",
+"pour": "Familles",
+"activites": "Randonnée en famille."
+}
+],
+"balades": {
+"resume": "Des sentiers adaptés aux poussettes jusqu'aux tours de plusieurs jours.",
+"paysage": "Dachstein, Gosaukamm, Tennengebirge.",
+"liste": [
+{
+"nom": "Austriasteig",
+"texte": "Itinéraire le long du Gosaukamm, au départ du Riedlkar."
+},
+{
+"nom": "Randonnée en taxi",
+"texte": "Un taxi de randonnée facilite les tours d'un village à l'autre."
+}
+]
+}
+}
+}
