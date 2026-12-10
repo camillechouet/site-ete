@@ -1,0 +1,35 @@
+{
+"Torgon": {
+"titre": "Torgon en été : sentier des alpages, lac de Tanay et vues sur le Léman",
+"intro": "Torgon, village à un peu plus de 1 000 m dans le Chablais valaisan, séduit par sa vue sur le lac Léman et les Dents du Midi. Il se trouve dans le secteur des Portes du Soleil.",
+"villages": [
+{
+"nom": "Torgon",
+"texte": "Village du Chablais valaisan, à un peu plus de 1 000 m d'altitude.",
+"pour": "Randonneurs, familles.",
+"activites": "Randonnée, sentier des alpages.",
+"lacs": "Lac de Tanay, petit lac de montagne à environ 1 400 m, dans une réserve naturelle.",
+"vue": "Vue fantastique sur le lac Léman et les Dents du Midi.",
+"cadre": "Chablais valaisan, avec vue sur la vallée du Rhône."
+}
+],
+"balades": {
+"resume": "Une boucle d'alpage en alpage et des balades vers le lac de Tanay.",
+"paysage": "Chablais valaisan, Léman, Dents du Midi.",
+"liste": [
+{
+"nom": "Sentier des alpages de Vionnaz",
+"texte": "Randonnée circulaire d'alpage en alpage, d'environ 4 h 30, depuis Torgon, aux paysages variés."
+},
+{
+"nom": "Lac de Tanay",
+"texte": "Petit lac de montagne dont on peut faire le tour en moins d'1 h 30 ; la randonnée peut se poursuivre jusqu'au Grammont (2 172 m)."
+},
+{
+"nom": "Torgon – Dravers",
+"texte": "Randonnée facile qui part du village de Torgon."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Gargellen": {
+"titre": "Gargellen en été : Schafberg, Gargellner Köpfe et sentiers vers la Suisse",
+"intro": "Gargellen, au fond du Montafon, offre des randonnées transfrontalières vers la Suisse dans un décor alpin authentique. Les sentiers du Schafberg, accessibles par la télécabine, et la via ferrata des Gargellner Köpfe attirent les amateurs de vues.",
+"villages": [
+{
+"nom": "Gargellen",
+"texte": "Village de montagne au fond de la vallée du Montafon.",
+"pour": "Familles, randonneurs, grimpeurs.",
+"activites": "Randonnée, via ferrata VAUDE aux Gargellner Köpfe, sentiers du Schafberg avec récits, Muntafuner Gaglaweg pour les familles.",
+"vue": "La via ferrata atteint le sommet des Gargellner Köpfe à 2 482 m, avec de belles vues sur les montagnes environnantes.",
+"cadre": "Randonnées transfrontalières vers la Suisse, dans une ambiance alpine authentique.",
+"acces": "Remontée Schafbergbahn jusqu'à la station de montagne."
+}
+],
+"balades": {
+"resume": "Des sentiers à thème sur le Schafberg et des itinéraires vers la frontière suisse.",
+"paysage": "Rätikon, Montafon.",
+"liste": [
+{
+"nom": "Sentiers du Schafberg",
+"texte": "Sentiers thématiques où des personnages racontent des histoires d'autrefois."
+},
+{
+"nom": "Gargellner Köpfe jusqu'au Gafierjoch",
+"texte": "Sentier le long des Gargellner Köpfe qui atteint, après une demi-heure environ, le Gafierjoch (2 415 m) et la frontière suisse."
+},
+{
+"nom": "Randonnées vers la Suisse",
+"texte": "Itinéraires qui traversent la frontière, avec d'anciens postes de douane encore visibles sur le parcours."
+}
+]
+}
+}
+}

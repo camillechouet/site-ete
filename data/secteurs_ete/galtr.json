@@ -1,0 +1,36 @@
+{
+"Galtür": {
+"titre": "Galtür en été : Silvretta, Bielerhöhe et grand lac d'altitude",
+"intro": "Galtür, village du Paznaun, est le point de départ vers la Bielerhöhe, à 2 032 m, et le lac de retenue de la Silvretta. De là, le Piz Buin (3 312 m) domine le panorama.",
+"villages": [
+{
+"nom": "Galtür",
+"alt": 1580,
+"texte": "Village du Paznaun, au pied de la Silvretta.",
+"pour": "Randonneurs, familles.",
+"activites": "Randonnée, VTT, trail running.",
+"lacs": "Lac de retenue de la Silvretta, à la Bielerhöhe, l'un des lacs artificiels les plus impressionnants des Alpes tyroliennes.",
+"vue": "Vue sur le Piz Buin (3 312 m) depuis le tour du lac.",
+"acces": "Route à péage et bus d'été depuis le Paznaun jusqu'à la Bielerhöhe."
+}
+],
+"balades": {
+"resume": "Un tour facile du lac de la Silvretta et des randonnées plus longues depuis la vallée.",
+"paysage": "Silvretta, Piz Buin, lac de retenue.",
+"liste": [
+{
+"nom": "Tour du lac de la Silvretta",
+"texte": "Balade facile d'environ 6,4 km (1 h 45), accessible aux poussettes, autour du lac depuis la Bielerhöhe."
+},
+{
+"nom": "De Wirl à la Bielerhöhe",
+"texte": "Randonnée de niveau moyen de 15,2 km (environ 4 h) qui monte jusqu'à la Bielerhöhe et au tour du lac."
+},
+{
+"nom": "Bielerhöhe – Saarbrücker Hütte",
+"texte": "Randonnée qui monte depuis le lac jusqu'à la cabane, à 2 540 m."
+}
+]
+}
+}
+}

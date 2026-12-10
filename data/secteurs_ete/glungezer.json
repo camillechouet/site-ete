@@ -1,0 +1,35 @@
+{
+"Glungezer": {
+"titre": "Glungezer en été : Zirbenweg, sommets panoramiques et vue sur l'Inntal",
+"intro": "Le Glungezer, au-dessus de Tulfes près d'Innsbruck, est un belvédère des Tuxer Alpen. La télécabine donne accès au Zirbenweg, sentier d'altitude à travers la plus grande forêt continue de pins cembro des Alpes, et à des sommets au panorama très étendu.",
+"villages": [
+{
+"nom": "Tulfes / Glungezer",
+"texte": "Montagne des Tuxer Alpen, accessible depuis Tulfes, près d'Innsbruck.",
+"pour": "Randonneurs, familles.",
+"activites": "Randonnée, Zirbenweg, tour du Glungezer, Zirbensee et chapelle de Tulfein (balade familiale).",
+"vue": "Du sommet du Glungezer, panorama du Karwendel aux Alpes de Zillertal et aux Hohe Tauern ; le Zirbenweg offre des vues sur l'Inntal.",
+"cadre": "Le Zirbenweg traverse la plus grande forêt continue de pins cembro des Alpes.",
+"acces": "Au départ de Tulfes par la télécabine du Glungezer ; le Zirbenweg relie aussi le Patscherkofel."
+}
+],
+"balades": {
+"resume": "Un sentier d'altitude de plus de 2 000 m et deux sommets accessibles depuis la station de montagne.",
+"paysage": "Tuxer Alpen, Inntal, Karwendel, Zillertal.",
+"liste": [
+{
+"nom": "Zirbenweg",
+"texte": "Sentier d'altitude facile reliant la station du Patscherkofel à Tulfein, au Glungezer, à travers la forêt de pins cembro."
+},
+{
+"nom": "Tour du Glungezer",
+"texte": "Boucle de 11,4 km (environ 4 h), de difficulté moyenne, qui combine le Zirbenweg et le Inntaler Höhenweg et passe par deux sommets : la Sonnenspitze et le Glungezer."
+},
+{
+"nom": "Du Tulfeinalm au sommet du Glungezer",
+"texte": "Montée de 8,7 km au sommet, avec un panorama sur environ 500 sommets, cols et crêtes."
+}
+]
+}
+}
+}

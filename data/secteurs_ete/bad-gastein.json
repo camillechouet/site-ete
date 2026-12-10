@@ -1,0 +1,34 @@
+{
+"Bad Gastein": {
+"titre": "Bad Gastein en été : cascade au cœur du village et sentiers en balcon",
+"intro": "Bad Gastein, dans le parc national des Hohe Tauern, est traversée par une cascade en trois étages et par ses promenades historiques. Les sentiers en balcon relient la ville à Bad Hofgastein.",
+"villages": [
+{
+"nom": "Bad Gastein",
+"texte": "Ville thermale du Gasteinertal, au cœur de laquelle tombe la cascade de Gastein.",
+"pour": "Promeneurs, randonneurs, amateurs de patrimoine.",
+"activites": "Randonnée, promenades historiques (Kaiser-Wilhelm-Promenade), Wasserfallweg, Gasteiner Höhenweg.",
+"cadre": "La cascade de Gastein, haute d'environ 340 m en trois étages, traverse le centre de la ville ; belles demeures de la Belle Époque.",
+"acces": "Gare de Bad Gastein à côté de la station inférieure de la Stubnerkogelbahn."
+}
+],
+"balades": {
+"resume": "Des promenades au bord de la cascade et un chemin en balcon jusqu'à Bad Hofgastein.",
+"paysage": "Cascade de Gastein, vallée de la Gasteiner Ache.",
+"liste": [
+{
+"nom": "Wasserfallweg",
+"texte": "Boucle d'environ 9,5 km (3 h 30) qui longe la Gasteiner Ache et passe devant la cascade de Gastein."
+},
+{
+"nom": "Gasteiner Höhenweg",
+"texte": "Chemin de promenade qui relie Bad Gastein à Bad Hofgastein au-dessus de la vallée, sans fort dénivelé."
+},
+{
+"nom": "Kaiser-Wilhelm-Promenade",
+"texte": "Promenade qui rejoint le centre de Bad Gastein, juste après la cascade."
+}
+]
+}
+}
+}

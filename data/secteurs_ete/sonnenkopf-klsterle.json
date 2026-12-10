@@ -1,0 +1,30 @@
+{
+"Sonnenkopf (Klösterle)": {
+"titre": "Sonnenkopf en été : plateau à 1 850 m, Bärenland et sentiers sur l'Arlberg",
+"intro": "Le Sonnenkopf, au-dessus de Klösterle am Arlberg, est un terrain de jeu pour les familles. Le plateau, à 1 850 m, sert de départ à des randonnées et à un parc de jeux, le Bärenland.",
+"villages": [
+{
+"nom": "Klösterle am Arlberg",
+"texte": "Commune du Klostertal, au pied de l'Arlberg.",
+"pour": "Familles avec enfants, randonneurs.",
+"activites": "Randonnée, Bärenland, sentiers à thème (sentier pieds nus, sentier botanique), chemin du Nenzigasttal.",
+"cadre": "Prairies de montagne ; le Klostertal compte cascades et lacs de montagne.",
+"acces": "Télécabine du Sonnenkopf, accessible facilement depuis la route express de l'Arlberg (S16)."
+}
+],
+"balades": {
+"resume": "Des sentiers d'altitude au départ du plateau du Sonnenkopf et des itinéraires depuis le village.",
+"paysage": "Klostertal, Arlberg.",
+"liste": [
+{
+"nom": "Nenzigasttal – Sonnenkopf",
+"texte": "Itinéraire d'altitude qui part du centre du village, passe par l'Alpe Nenzigast et la Thüringer Schafalpe, puis rejoint la station supérieure de la télécabine."
+},
+{
+"nom": "Descente de la station supérieure à la station inférieure",
+"texte": "Chemin qui part de la station supérieure, suit d'abord une route forestière puis un sentier, avec une halte possible au restaurant de montagne et au Bärenland."
+}
+]
+}
+}
+}

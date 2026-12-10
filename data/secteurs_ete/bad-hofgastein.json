@@ -1,0 +1,35 @@
+{
+"Bad Hofgastein": {
+"titre": "Bad Hofgastein en été : Schlossalm, lac et sentiers panoramiques",
+"intro": "Bad Hofgastein, au point le plus large de la vallée de Gastein, accueille la Schlossalm, montagne familiale et d'aventure reliée par télécabine. Elle propose six circuits de randonnée au départ de la station de montagne et des vues vers le Grossglockner.",
+"villages": [
+{
+"nom": "Bad Hofgastein",
+"texte": "Station du Gasteinertal, au pied de la Schlossalm.",
+"pour": "Familles, randonneurs, grimpeurs.",
+"activites": "Randonnée, via ferrata, parcours de motricité, slackline.",
+"lacs": "Circuits de randonnée autour du Schlossalmsee.",
+"vue": "Depuis les hauteurs de la Schlossalm, vues vers le Grossglockner ; la Türchlwand culmine à 2 577 m.",
+"acces": "Schlossalmbahn, télécabine qui monte à environ 2 000 m."
+}
+],
+"balades": {
+"resume": "Six circuits familiaux à la Schlossalm et des itinéraires plus longs.",
+"paysage": "Goldberggruppe, Hohe Tauern.",
+"liste": [
+{
+"nom": "Circuits autour de la Schlossalm",
+"texte": "Six sentiers circulaires qui démarrent et reviennent à la station de montagne de la Schlossalmbahn."
+},
+{
+"nom": "Descente à pied vers Bad Hofgastein",
+"texte": "Sentier d'environ 3 h au départ de la station de montagne, à travers forêts et prairies, jusqu'à Bad Hofgastein."
+},
+{
+"nom": "Gasteiner Höhenweg",
+"texte": "Promenade d'altitude qui relie Bad Hofgastein à Bad Gastein."
+}
+]
+}
+}
+}

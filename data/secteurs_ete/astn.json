@@ -1,0 +1,35 @@
+{
+"Astún": {
+"titre": "Astún en été : ibones, Canal Roya et vues sur les Pyrénées aragonaises",
+"intro": "Astún, dans la vallée d'Aragon, ouvre l'été son télésiège Los Lagos, qui mène en moins d'un quart d'heure à plus de 2 000 m, à la Ruta de los Ibones. La terrasse Ibones y offre une vue panoramique sur les Pyrénées aragonaises.",
+"villages": [
+{
+"nom": "Astún",
+"texte": "Station de la vallée d'Aragon, voisine de Candanchú.",
+"pour": "Familles, randonneurs, adeptes du trail.",
+"activites": "Randonnée, trail running, circuits autour des ibones, pêche à la truite dans les ibones de Truchas.",
+"lacs": "Circuits autour des ibones de Truchas, du petit ibón d'Astún et de l'ibón de Escalar.",
+"vue": "Depuis la Terraza Ibones, à plus de 2 000 m, vue panoramique sur les Pyrénées aragonaises ; depuis la Punta Malacara (2 261 m), vue sur la Canal Roya et l'Anayet.",
+"acces": "Télésiège Los Lagos, environ 15 minutes de trajet."
+}
+],
+"balades": {
+"resume": "La Ruta de los Ibones et des circuits plus sportifs vers la Canal Roya.",
+"paysage": "Ibones, Canal Roya, crêtes frontalières.",
+"liste": [
+{
+"nom": "Ruta de los Ibones",
+"texte": "Itinéraire qui part de l'arrivée du télésiège, à plus de 2 000 m, vers les lacs d'altitude d'Astún."
+},
+{
+"nom": "Punta Malacara",
+"texte": "Sommet à 2 261 m, accessible depuis le col d'Astún, avec des vues sur la Canal Roya et le pic d'Anayet."
+},
+{
+"nom": "Circuit Astún – Canal Roya – La Raca",
+"texte": "Parcours qui traverse la vallée de la Canal Roya jusqu'à la cime de La Raca, prisé des coureurs de trail."
+}
+]
+}
+}
+}
