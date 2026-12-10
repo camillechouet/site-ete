@@ -1,0 +1,31 @@
+{
+"L'Abbaye": {
+"titre": "L'Abbaye en été : lac de l'Abbaye et vallée de Joux",
+"intro": "L'Abbaye est un village de la vallée de Joux, dans le Jura vaudois, au bord du lac de Joux. Un sentier fait le tour du lac de l'Abbaye, et le lac de Joux offre des promenades au bord de l'eau.",
+"villages": [
+{
+"nom": "L'Abbaye",
+"texte": "Village au bord du lac de Joux, avec une gare à proximité du lac.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, tour du lac de l'Abbaye, promenade au bord du lac de Joux.",
+"lacs": "Le lac de Joux, long de 9 km pour 1 km de large, est le plus grand plan d'eau du massif jurassien ; le lac Brenet est plus petit.",
+"vue": "Le belvédère du Moulin offre un panorama sur le lac, encadré par les deux versants de la vallée.",
+"acces": "Gare de L'Abbaye à côté du lac de Joux."
+}
+],
+"balades": {
+"resume": "Un tour de lac et des itinéraires entre lac de Joux et lac Brenet.",
+"paysage": "Lac de Joux, vallée de Joux, Jura.",
+"liste": [
+{
+"nom": "Tour du lac de l'Abbaye",
+"texte": "Itinéraire officiel du Parc naturel régional du Haut-Jura : 9,3 km, environ 3 h 30, de niveau moyen, avec le belvédère du Moulin."
+},
+{
+"nom": "Lacs de Joux et de Brenet",
+"texte": "Randonnée au départ du parking de la gare de L'Abbaye, qui permet de découvrir deux lacs."
+}
+]
+}
+}
+}

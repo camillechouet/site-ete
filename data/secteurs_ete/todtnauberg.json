@@ -1,0 +1,34 @@
+{
+"Todtnauberg": {
+"titre": "Todtnauberg en été : cascade, prairies et sentiers du Schwarzwald",
+"intro": "Todtnauberg est un village de montagne du Hochschwarzwald, près de la cascade de Todtnau, haute de 97 m. L'été, le Wasserfallsteig le rejoint à pied, et les prairies de la haute vallée ouvrent la vue.",
+"villages": [
+{
+"nom": "Todtnauberg",
+"texte": "Luftkurort du Hochschwarzwald, où se termine le Wasserfallsteig, à l'hôtel Sternen (arrêt de bus). La cascade se trouve entre Todtnauberg et Aftersteg.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, Wasserfallsteig, bains aux piscines de plein air de Todtnau et Todtnauberg.",
+"vue": "Depuis le Hasenhorn, vue sur Todtnau, Aftersteg, Todtnauberg, Muggenbrunn et Schlechtnau.",
+"cadre": "Haute vallée de prairies où coule le Stübenbach, qui forme la cascade."
+}
+],
+"balades": {
+"resume": "Une promenade vers la cascade et des tours plus longs en forêt.",
+"paysage": "Hochschwarzwald, vallée du Stübenbach.",
+"liste": [
+{
+"nom": "Todtnauer Wasserfall",
+"texte": "Promenade facile jusqu'à l'une des plus hautes cascades naturelles du Bade-Wurtemberg, haute de 97 m ; la brume est une fraîcheur bienvenue en été."
+},
+{
+"nom": "Wasserfallsteig",
+"texte": "Premium-Wanderweg d'environ 10 km selon la variante, qui passe par la cascade et se termine à Todtnauberg ; deux lignes de bus l'accompagnent."
+},
+{
+"nom": "Knöpflesbrunnen",
+"texte": "Boucle de 15,7 km (5 h 30) par Muggenbrunn, le Knöpflesbrunnen et la cascade."
+}
+]
+}
+}
+}

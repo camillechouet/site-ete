@@ -1,0 +1,39 @@
+{
+"Mönichkirchen – Mariensee": {
+"titre": "Mönichkirchen et Mariensee en été : village de randonnée et alpages du Wechsel",
+"intro": "Mönichkirchen est un village de randonnée certifié, au pied du Wechsel, avec un réseau dense de sentiers. Les Schwaigen, alpages de la région, accueillent les randonneurs dans leurs cabanes.",
+"villages": [
+{
+"nom": "Mönichkirchen",
+"alt": 967,
+"texte": "Village de randonnée certifié aux nombreux sentiers balisés. L'Anton-Wildgans-Themenweg rappelle le séjour du poète, qui y écrivit une partie de son œuvre.",
+"pour": "Randonneurs",
+"activites": "Randonnée d'alpage, sentiers à thème, ascension du Hochwechsel, trottinette depuis la Schwaig jusqu'à la station de vallée du télésiège.",
+"cadre": "Randonnée sur les Schwaigen du Wechsel, avec des cabanes d'alpage où faire halte."
+},
+{
+"nom": "Mariensee",
+"texte": "Village du Wechsel, point de départ du Wild Water Path Mariensee et d'une montée vers le Hochwechsel par la Marienseer Schwaig.",
+"activites": "Randonnée, Wild Water Path."
+}
+],
+"balades": {
+"resume": "Des itinéraires d'alpage jusqu'au Hochwechsel.",
+"paysage": "Wechsel, Wiener Alpen.",
+"liste": [
+{
+"nom": "Hochwechsel par la Marienseer Schwaig",
+"texte": "Montée de 7,7 km (2 h 30, 731 m de dénivelé) de Mariensee jusqu'au Hochwechsel (1 735 m) et au Wetterkoglerhaus."
+},
+{
+"nom": "Alpannonia Genuss-Strecke",
+"texte": "Descente de 10,6 km (environ 2 h 45) du Hochwechsel vers Mönichkirchen, avec le Themenweg « Lebenswasser » et son parc aquatique."
+},
+{
+"nom": "Wild Water Path Mariensee",
+"texte": "Itinéraire entre 982 et 1 476 m d'altitude, au départ du biotope de Mariensee."
+}
+]
+}
+}
+}

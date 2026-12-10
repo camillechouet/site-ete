@@ -1,0 +1,31 @@
+{
+"Les Pléiades": {
+"titre": "Les Pléiades en été : belvédère sur le Léman et réserve des Tenasses",
+"intro": "Les Pléiades marquent le début des Préalpes, avec une vue sur le Léman et la Riviera vaudoise. On y monte en train à crémaillère depuis Vevey, et le sommet offre un panorama jusqu'au Mont-Blanc par beau temps.",
+"villages": [
+{
+"nom": "Les Pléiades",
+"texte": "Gare terminus de la ligne à crémaillère Vevey – Blonay – Les Pléiades. Le sommet de la Châ culmine à 1 397 m.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, sentier d'astronomie AstroPléiades, narcisses au printemps.",
+"vue": "Du sommet, vue sur le Léman, le Moléson et le Jura ; par beau temps, jusqu'aux cols enneigés du Mont-Blanc.",
+"cadre": "Haut-marais des Tenasses, avec plantes carnivores.",
+"acces": "Train à crémaillère depuis Vevey (41 min)."
+}
+],
+"balades": {
+"resume": "Une boucle courte vers les Tenasses et des promenades aux narcisses.",
+"paysage": "Riviera vaudoise, Léman, Préalpes.",
+"liste": [
+{
+"nom": "Parcours des Tenasses",
+"texte": "Boucle de 3 km (1 h 15, 110 m de dénivelé) au départ du parking des Motalles, avec une brève montée jusqu'au sommet."
+},
+{
+"nom": "Les Pléiades – Les Tenasses – Lally",
+"texte": "Balade à travers le haut-marais des Tenasses et ses plantes carnivores, jusqu'à la gare de Lally."
+}
+]
+}
+}
+}

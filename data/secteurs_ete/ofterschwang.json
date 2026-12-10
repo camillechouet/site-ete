@@ -1,0 +1,36 @@
+{
+"Ofterschwang": {
+"titre": "Ofterschwang en été : Hörnerdörfer et panoramas de l'Allgäu",
+"intro": "Ofterschwang est l'un des cinq Hörnerdörfer de l'Allgäu, sous les Hörner. Une remontée mène sur le Ofterschwanger Horn, d'où partent des sentiers panoramiques familiaux.",
+"villages": [
+{
+"nom": "Ofterschwang",
+"alt": 864,
+"texte": "Village du haut Illertal, à environ 4 km de Sonthofen, sous la chaîne des Hörner.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, Hörner-Panoramatour.",
+"vue": "La Hörner-Panoramatour est un classique avec vue sur les montagnes de l'Allgäu.",
+"cadre": "Prairies d'altitude, Alpe Eck.",
+"acces": "Arrêt de bus à Ofterschwang ; la gare de Fischen est la gare voisine."
+}
+],
+"balades": {
+"resume": "Boucles faciles autour du Ofterschwanger Horn et traversée des Hörner.",
+"paysage": "Hörner, Allgäu.",
+"liste": [
+{
+"nom": "Bergwiesen-Rundwanderweg",
+"texte": "Boucle dans les prairies d'altitude, avec étape à l'Alpe Eck."
+},
+{
+"nom": "Hörner Panoramatour",
+"texte": "Classique de la région : 17,3 km, de niveau moyen, avec des dénivelés modestes, adapté aux familles peu expérimentées."
+},
+{
+"nom": "Gunzesried – Ofterschwanger Horn",
+"texte": "Boucle de 10,9 km (3 h 40) par le Ostertaltobel, familiale, avec des haltes."
+}
+]
+}
+}
+}

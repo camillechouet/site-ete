@@ -1,0 +1,34 @@
+{
+"Veitsch – Brunnalm": {
+"titre": "Brunnalm en été : au pied de la Hohe Veitsch",
+"intro": "La Brunnalm est un alpage au pied de la Hohe Veitsch, dans les Mürzsteger Alpen. L'été, de nombreux sentiers partent du grand parking vers le sommet, les alpages et les belvédères.",
+"villages": [
+{
+"nom": "Brunnalm",
+"texte": "Alpage et petite station au sud de la Hohe Veitsch, au nord de la vallée de la Mürz. Le parking de randonnée, gratuit, sert de départ à la plupart des sorties ; l'Alpengasthof Scheikl se trouve à proximité.",
+"pour": "Randonneurs",
+"activites": "Randonnée d'alpage, ascension de la Hohe Veitsch.",
+"vue": "Le Panoramaweg Brunnalm passe sous les parois de la Hohe Veitsch et rejoint des points de vue panoramiques.",
+"cadre": "Alpages avec bétail, dont la Rotsohlalm, atteinte par un chemin facile."
+}
+],
+"balades": {
+"resume": "Du Panoramaweg facile à l'ascension de la Hohe Veitsch.",
+"paysage": "Mürzsteger Alpen, Hohe Veitsch.",
+"liste": [
+{
+"nom": "Panoramaweg Brunnalm",
+"texte": "Boucle de 6,2 km (3 h 30) sous les parois de la Hohe Veitsch, de niveau moyen."
+},
+{
+"nom": "Rotsohlalm",
+"texte": "Randonnée facile et tranquille vers l'alpage de la Rotsohlalm."
+},
+{
+"nom": "Hohe Veitsch",
+"texte": "Montée de 6,7 km (3 h 30) par le Graf-Meran-Haus jusqu'au sommet (1 981 m)."
+}
+]
+}
+}
+}

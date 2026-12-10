@@ -1,0 +1,30 @@
+{
+"Lackenhof – Ötscher": {
+"titre": "Lackenhof en été : village de l'Ötscher et son panorama",
+"intro": "Lackenhof est le village au pied de l'Ötscher (1 893 m), dans les Ybbstaler Alpen, en Basse-Autriche. L'été, des sentiers balisés partent du village, et le sommet offre un panorama sur les Alpes de la Styrie et de la Basse-Autriche.",
+"villages": [
+{
+"nom": "Lackenhof",
+"texte": "Village à l'ouest de l'Ötscher, desservi par des bus. Des sentiers balisés partent du centre.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée, VTT, ascension de l'Ötscher.",
+"vue": "Du sommet de l'Ötscher, vue sur la montagne de Styrie et de Basse-Autriche ; par temps clair, le panorama porte jusqu'à la Donau.",
+"cadre": "Environ 150 km de sentiers dans la région de randonnée de Lackenhof."
+}
+],
+"balades": {
+"resume": "Du Kleiner Ötscher à l'ascension du sommet.",
+"paysage": "Ybbstaler Alpen, Ötscher.",
+"liste": [
+{
+"nom": "Kleiner Ötscher",
+"texte": "Les familles atteignent le sommet en environ 2 h 30 par un chemin forestier confortable depuis le centre de Lackenhof."
+},
+{
+"nom": "Lackenhof – Ötscher",
+"texte": "Ascension de l'Ötscher (1 893 m) par le Riffelsattel et le Ötscherschutzhaus : 13,3 km, environ 6 h 25, de niveau moyen."
+}
+]
+}
+}
+}
