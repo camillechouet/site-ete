@@ -1,0 +1,34 @@
+{
+"La Forclaz (VS)": {
+"titre": "La Forclaz, village de raccards au pied de la Dent Blanche",
+"intro": "La Forclaz est un village du Val d'Hérens, en Valais central. Selon Valais/Wallis Promotion, ses raccards se dressent au pied de la Dent Blanche, et le village offre des expériences aussi bien en été qu'en hiver.",
+"villages": [
+{
+"nom": "La Forclaz",
+"texte": "Le village est décrit comme pittoresque par Valais/Wallis Promotion. Sur le Tour du Val d'Hérens, La Forclaz et La Sage sont des villages aménagés en terrasses, à quelques centaines de mètres au-dessus du fond de la vallée.",
+"vue": "Les raccards du village se détachent au pied de la Dent Blanche.",
+"cadre": "Village traditionnel du Val d'Hérens, vallée qui a conservé ses anciennes traditions valaisannes.",
+"activites": "Randonnée : étape du Tour du Val d'Hérens entre Les Haudères et Evolène, avec la possibilité d'un détour vers des lacs de montagne."
+}
+],
+"apropos": "La Forclaz fait partie de l'Espace Dent-Blanche, qui relie Evolène, Arolla et La Forclaz.",
+"balades": {
+"resume": "Depuis La Forclaz, les randonnées s'ouvrent sur le Val d'Hérens : étape du Tour du Val d'Hérens, route vers Ferpècle et, plus bas dans la vallée, les pyramides d'Euseigne.",
+"paysage": "Villages en terrasses, raccards et haute montagne autour de la Dent Blanche.",
+"liste": [
+{
+"nom": "Tour du Val d'Hérens, étape Arolla – Evolène",
+"texte": "Troisième étape du tour : elle relie les villages historiques de la vallée, passe par La Forclaz et La Sage, puis redescend vers Evolène. Valais/Wallis Promotion la classe en difficulté moyenne."
+},
+{
+"nom": "La Forclaz – Ferpècle",
+"texte": "Ferpècle se rejoint depuis La Forclaz par une petite route de montagne, sans difficulté particulière pour la conduite."
+},
+{
+"nom": "Les pyramides d'Euseigne",
+"texte": "Porte d'entrée du Val d'Hérens, ces colonnes de moraine coiffées d'un rocher, hautes d'environ 15 m, sont protégées. Un sentier des pyramides, noté facile, permet de les découvrir."
+}
+]
+}
+}
+}

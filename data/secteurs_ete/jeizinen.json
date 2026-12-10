@@ -1,0 +1,29 @@
+{
+"Jeizinen": {
+"titre": "Jeizinen, balcon ensoleillé face aux 4 000 du Valais",
+"intro": "Jeizinen est un village de montagne du Valais, à environ 1 500 m, accessible en télécabine depuis Gampel. MySwitzerland le décrit sur une pente exposée au sud, avec une vue unique sur les 4 000 m des Alpes valaisannes.",
+"villages": [
+{
+"nom": "Jeizinen",
+"texte": "Le village est situé sur une pente exposée au sud, au-dessus de la vallée du Rhône.",
+"vue": "Vue unique sur les sommets de 4 000 m des Alpes valaisannes, depuis une pente exposée au sud.",
+"activites": "Randonnée panoramique et VTT (Jeizibärg Bike, Jeizi Enduro).",
+"acces": "La télécabine relie Gampel à Jeizinen en 10 minutes. Le parking de Gampel est gratuit pour les usagers de la télécabine."
+}
+],
+"balades": {
+"resume": "Les randonnées de Jeizinen suivent les pentes ensoleillées du sud de la vallée du Rhône, avec la vue sur les 4 000 du Valais.",
+"paysage": "Pentes exposées au sud, panorama sur les 4 000 du Valais.",
+"liste": [
+{
+"nom": "Leuker Sonnenberge",
+"texte": "Randonnée panoramique qui part de Jeizinen et longe les versants ensoleillés de la vallée du Rhône jusqu'à Loèche, à travers le parc naturel de Pfyn-Finges."
+},
+{
+"nom": "Lötschentaler Höhenweg vers Jeizinen",
+"texte": "Le Höhenweg de la Lauchernalp se prolonge jusqu'à Jeizinen."
+}
+]
+}
+}
+}

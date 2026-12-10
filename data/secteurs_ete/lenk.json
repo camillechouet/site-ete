@@ -1,0 +1,33 @@
+{
+"Lenk": {
+"titre": "Lenk, cascades du Simmental et Wildstrubel",
+"intro": "À Lenk, dans le Simmental, l'eau est la grande vedette de l'été : les chutes d'Iffig et les Simmenfälle dominent les randonnées de la vallée, au pied du Wildstrubel, présenté comme l'emblème de Lenk.",
+"villages": [
+{
+"nom": "Lenk",
+"texte": "Lenk est le point de départ des randonnées vers les Simmenfälle et l'Iffigenalp, au pied du massif du Wildstrubel.",
+"activites": "Randonnée entre cascades, alpages et sommets. Des restaurants jalonnent les parcours : à l'hôtel-restaurant des Simmenfälle, à Siebenbrunnen et sur l'Iffigenalp.",
+"acces": "En train jusqu'à Lenk, puis en bus local jusqu'aux Simmenfälle (terminus) ou jusqu'à l'Iffigenalp."
+}
+],
+"apropos": "L'Iffigfall, avec plus de 100 m de chute, compte parmi les plus belles cascades de l'Oberland bernois selon Lenk-Simmental Tourisme.",
+"balades": {
+"resume": "Les randonnées de Lenk relient cascades, alpages et points de vue. Les bus locaux permettent de faire des itinéraires linéaires entre l'Iffigenalp et les Simmenfälle.",
+"paysage": "Cascades, sources de la Simme, alpages et vue sur le massif du Wildstrubel.",
+"liste": [
+{
+"nom": "Iffigenalp – Simmenfälle",
+"texte": "Une journée de marche pour découvrir trois monuments naturels : l'Iffigfall, la source de la Simme et « Bi de Sibe Brünne », ainsi que le fromage d'alpage AOC. Parcours d'environ 9,6 km selon le profil de Wegwandern."
+},
+{
+"nom": "Les Simmenfälle par la Langermatte",
+"texte": "L'itinéraire monte le long des Simmenfälle jusqu'au pont Sainte-Barbe, où plusieurs cascades noient les alentours dans un nuage d'eau. Il passe ensuite par la Langermatte et l'Oberlaubhorn, un point de vue à 1 999 m, jusqu'à l'Iffigenalp. C'est l'une des randonnées les plus appréciées de Lenk."
+},
+{
+"nom": "Siebenbrunnen",
+"texte": "Les sept sources de la Simme : en été, jusqu'à 2 800 litres par seconde s'y écoulent, selon Lenk-Simmental Tourisme."
+}
+]
+}
+}
+}

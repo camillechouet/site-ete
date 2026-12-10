@@ -1,0 +1,39 @@
+{
+"Champex-Lac": {
+"titre": "Champex-Lac, lac alpin et jardin botanique au pied du Mont-Blanc",
+"intro": "Champex-Lac est un village de montagne valaisan blotti autour d'un lac alpin aux eaux turquoise, entre le Val Ferret et le Val d'Arpette. C'est aussi une étape du Tour du Mont-Blanc.",
+"villages": [
+{
+"nom": "Champex-Lac",
+"texte": "Selon MySwitzerland, le village est perché sur un plateau alpin entre le Val Ferret et le Val d'Arpette. La moraine du glacier d'Arpette a formé le lac de Champex.",
+"lacs": "Le lac de Champex est un lac alpin aux eaux bleu turquoise. On peut s'y promener, louer des pédalos, pêcher ou faire du stand up paddle.",
+"vue": "Vue sur le lac de Champex et sur les sommets du massif des Combins.",
+"activites": "Randonnées le long du bisse, visite du jardin botanique alpin Flore-Alpe et du fort d'artillerie. Pour les enfants, un sentier didactique sur les champignons.",
+"cadre": "Village connu pour son emplacement calme, son lac et ses nombreuses possibilités de randonnée au pied du massif du Mont-Blanc."
+}
+],
+"apropos": "Le jardin botanique alpin Flore-Alpe réunit plus de 4 000 espèces de plantes, des fleurs alpines aux plantes rares de montagne.",
+"balades": {
+"resume": "Depuis Champex-Lac, les randonnées mènent au val d'Arpette, à la Breya et au belvédère, avec le Mont-Blanc comme toile de fond.",
+"paysage": "Lac alpin, forêts, Val d'Arpette et massif des Combins.",
+"liste": [
+{
+"nom": "Bisse de Champex",
+"texte": "Promenade facile entre la station du télésiège de Champex-Lac et le Relais d'Arpette, à 1 630 m."
+},
+{
+"nom": "Belvédère de Champex",
+"texte": "Boucle au départ du lac, d'environ 7,3 km pour 400 m de dénivelé, à compter pour 2 h 30 à 3 h avec la pause au sommet."
+},
+{
+"nom": "Val d'Arpette",
+"texte": "Descente à travers un vallon préservé, variante très appréciée des randonneurs sur le Tour du Mont-Blanc."
+},
+{
+"nom": "La Breya",
+"texte": "Point de vue cité par l'office du tourisme parmi les randonnées au départ de Champex-Lac. On y monte à pied par le chemin des Trappeurs, puis on peut redescendre vers le val d'Arpette."
+}
+]
+}
+}
+}

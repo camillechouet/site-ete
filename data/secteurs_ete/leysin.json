@@ -1,0 +1,34 @@
+{
+"Leysin": {
+"titre": "Leysin, les trois tours et le panorama de la Berneuse",
+"intro": "Leysin est dominée par les silhouettes jumelles de la Tour d'Aï et de la Tour de Mayen. En été, la Berneuse offre un panorama qui s'étend sur le Mont-Blanc, le Léman et le Jura.",
+"villages": [
+{
+"nom": "Leysin",
+"texte": "Le village est le point de départ de nombreuses randonnées panoramiques : tours d'Aï et de Mayen, lacs d'Aï et de Mayen, Berneuse.",
+"vue": "Depuis la Berneuse, le panorama s'étend sur le Mont-Blanc, le Léman, la Riviera vaudoise, la chaîne du Jura et les tours d'Aï et de Mayen. Le restaurant tournant Kuklos fait un tour sur lui-même en une heure et demie.",
+"activites": "Randonnée, escalade (le Sphinx, au-dessus du lac d'Aï, est une paroi d'escalade réputée) et via ferrata de la Tour d'Aï.",
+"lacs": "Le lac d'Aï, dominé par la falaise du Sphinx, et le lac de Mayen sont deux étapes appréciées des randonneurs.",
+"acces": "La télécabine relie Leysin à la Berneuse."
+}
+],
+"balades": {
+"resume": "Les randonnées de Leysin s'organisent autour de la Berneuse et des tours d'Aï et de Mayen, avec des lacs de montagne sur le parcours.",
+"paysage": "Vue sur le Mont-Blanc, les Dents du Midi, le Chablais, les Diablerets et le Léman.",
+"liste": [
+{
+"nom": "Sentier des trois tours",
+"texte": "Boucle panoramique qui passe par la Tour d'Aï, la Tour de Mayen et la Tour de Famelon. Depuis la Berneuse, comptez environ 9 km et 2 h 45. Le départ descend d'abord vers le lac d'Aï, bon cadre de pique-nique selon MySwitzerland."
+},
+{
+"nom": "Tour d'Aï",
+"texte": "Plus haute des deux tours jumelles, elle se gravit en 2 h 30 à 3 h de marche selon Visorando. La vue depuis le sommet est très dégagée sur le Léman, le Chablais, les Dents du Midi et le massif du Mont-Blanc."
+},
+{
+"nom": "Tour de Mayen",
+"texte": "Sommet jumeau de la Tour d'Aï, avec une vue sur le Léman, les Diablerets, le Chablais, les Dents du Midi et le Mont-Blanc. Le lac de Mayen et le lac Segray se trouvent sur l'itinéraire."
+}
+]
+}
+}
+}

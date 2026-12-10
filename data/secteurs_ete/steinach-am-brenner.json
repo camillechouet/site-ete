@@ -1,0 +1,29 @@
+{
+"Steinach am Brenner": {
+"titre": "Steinach am Brenner, la Bergeralm au cœur du Wipptal",
+"intro": "Steinach am Brenner se trouve au centre du Wipptal. Bergfex le présente comme un lieu à la situation centrale, avec la seule remontée mécanique de la région, la Bergeralm, zone de randonnée appréciée en été.",
+"villages": [
+{
+"nom": "Steinach am Brenner",
+"texte": "Le village, au débouché du Gschnitztal, est une des principales localités du Wipptal. Son église paroissiale baroque, à façade à deux tours, vaut le coup d'œil.",
+"activites": "La Bergeralm est un secteur de randonnée apprécié en été. Le village compte aussi une piscine en plein air, des installations de football et de tennis et un stand de tir.",
+"vue": "Depuis le Nösslachjoch, la vue porte sur les glaciers des Alpes du Stubai et du Zillertal.",
+"acces": "Depuis Innsbruck, on rejoint Steinach en S-Bahn (ligne Innsbruck – Brenner), puis à pied ou en bus jusqu'à la station de la Bergeralm."
+}
+],
+"balades": {
+"resume": "La plupart des randonnées partent de la Bergeralm, accessible depuis Steinach, avec des vues sur les Alpes du Stubai et du Zillertal.",
+"paysage": "Alpages, forêts de mélèzes et sommets des Alpes du Stubai.",
+"liste": [
+{
+"nom": "Bergeralm – Nösslachjoch",
+"texte": "Boucle qui monte de la Bergeralm à la Vallmeritzalm, puis au Nösslachjoch. Les vues sur les Alpes du Stubai sont qualifiées de superbes, et la télécabine Kombibahn Hoher Turm relie les deux stations."
+},
+{
+"nom": "Bergwerksweg Nößlach",
+"texte": "Chemin à thème qui passe par la Bergeralm. Le Nösslachjoch, accessible en option, offre une vue sur les glaciers des Alpes du Stubai et du Zillertal."
+}
+]
+}
+}
+}

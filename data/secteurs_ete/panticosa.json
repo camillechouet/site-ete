@@ -1,0 +1,44 @@
+{
+"Panticosa": {
+"titre": "Panticosa, thermes historiques et ibones du Valle de Tena",
+"intro": "Panticosa est entourée de certains des plus hauts sommets des Pyrénées. Sa renommée vient de son balneario historique, l'un des plus anciens d'Europe selon Turismo de Aragón, et l'été ouvre l'accès aux lacs glaciaires, les ibones.",
+"villages": [
+{
+"nom": "Panticosa",
+"texte": "La commune compte trois noyaux : Panticosa, Baños de Panticosa et El Pueyo de Jaca. En été, la télécabine part du village.",
+"activites": "En été, la télécabine de Panticosa monte jusqu'à 1 900 m et ouvre plusieurs chemins de randonnée très confortables. Les passerelles de Panticosa forment une boucle de 2,3 km, soit environ 55 minutes.",
+"lacs": "Depuis l'arrivée de la télécabine, la promenade conduit aux ibones, les lacs glaciaires des Pyrénées.",
+"vue": "Depuis le haut de la station, on voit le village et toute la vallée de Tena."
+},
+{
+"nom": "Baños de Panticosa (Balneario)",
+"alt": 1636,
+"texte": "Le balneario se trouve au cœur du Valle de Tena, entouré de montagnes parmi les plus spectaculaires des Pyrénées aragonaises selon iLoveSki. Les eaux thermales étaient déjà prisées des Romains, et le site est devenu un grand établissement thermal entre la fin du XIXe et le début du XXe siècle.",
+"activites": "Du balneario partent deux itinéraires de niveau moyen vers les ibones de las Ranas et de Lumiacha. Le sentier GR-11 démarre au refuge Casa de Piedra, à l'extrémité du site, et mène aux ibones de Bachimaña.",
+"lacs": "L'ibón de Baños se trouve à environ 2 minutes du balneario, selon Turismo de Aragón."
+}
+],
+"balades": {
+"resume": "L'été, Panticosa propose des randonnées jusqu'aux ibones, depuis la télécabine ou depuis le balneario, au pied des cimes du Valle de Tena.",
+"paysage": "Pinèdes de pin noir, prairies de montagne, lacs glaciaires et panorama sur la Peña Telera (2 761 m), emblème du sud-ouest du Valle de Tena.",
+"liste": [
+{
+"nom": "Ibones de las Ranas et de Lumiacha",
+"texte": "Deux itinéraires de niveau moyen au départ du Balneario de Panticosa."
+},
+{
+"nom": "Ibones de Bachimaña",
+"texte": "Le sentier GR-11 démarre au refuge Casa de Piedra, à la fin de l'enceinte du balneario, et conduit aux ibones de Bachimaña."
+},
+{
+"nom": "Passerelles de Panticosa",
+"texte": "Boucle de 2,3 km au départ de Panticosa, environ 55 minutes."
+},
+{
+"nom": "Mirador de Hoz de Jaca",
+"texte": "Le village voisin de Hoz de Jaca offre un point de vue sur le réservoir et la vallée de Tena."
+}
+]
+}
+}
+}

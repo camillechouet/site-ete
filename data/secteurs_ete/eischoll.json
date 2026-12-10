@@ -1,0 +1,19 @@
+{
+"Eischoll": {
+"titre": "Eischoll, village valaisan sur sa terrasse au-dessus du Rhône",
+"intro": "Eischoll est un village typique du Valais, installé sur une terrasse de la rive gauche du Rhône, sur le versant sud de la vallée.",
+"villages": [
+{
+"nom": "Eischoll",
+"alt": 1220,
+"texte": "Selon Bergfex, le village typique possède un beau centre ancien. Il est aussi présenté comme la patrie d'une fleur très rare, la Lichtblume.",
+"cadre": "Village de montagne valaisan sur une terrasse de la rive gauche du Rhône.",
+"acces": "Depuis 1946, une télécabine relie Raron à Eischoll toute l'année. On peut aussi y monter en voiture par Turtmann ou par Viège."
+}
+],
+"balades": {
+"resume": "Eischoll est perché à 1 220 m sur une terrasse de la rive gauche du Rhône, sur le versant sud de la vallée.",
+"paysage": "Terrasse de montagne au-dessus de la vallée du Rhône."
+}
+}
+}
