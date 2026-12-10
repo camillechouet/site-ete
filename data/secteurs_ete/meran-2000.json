@@ -1,0 +1,37 @@
+{
+"Meran 2000": {
+"titre": "Meran 2000 en été : plateau ensoleillé, cabanes d'alpage et panorama sur les Dolomites",
+"intro": "Meran 2000 est un haut plateau ensoleillé au-dessus de Merano, apprécié l'été pour ses randonnées familiales. Le téléphérique depuis Merano monte à près de 2 000 m en sept minutes.",
+"villages": [
+{
+"nom": "Piffing (Meran 2000)",
+"alt": 2000,
+"texte": "Station haute du téléphérique de Meran 2000, point de départ des randonnées entre cabanes d'alpage.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, VTT, luge d'été Alpin Bob, Outdoor Kids Camp.",
+"lacs": "Circuit vers le lac de San Pancrazio, depuis Falzeben ou Piffing.",
+"vue": "Depuis la Kuhleitenhütte, panorama à 360° sur les Alpes du Zillertal et de l'Ötztal, le groupe de la Texel, l'Ortler et les Dolomites.",
+"cadre": "Haut plateau doucement vallonné entre Kuhleiten, Kesselberg, Mittager et Passo della Croce.",
+"acces": "Téléphérique de Meran 2000 depuis Merano, ou télécabine depuis Falzeben (Hafling)."
+}
+],
+"balades": {
+"resume": "Des promenades de cabane en cabane et des sommets faciles.",
+"paysage": "Sarntaler Alpen, Ifinger, Dolomites.",
+"liste": [
+{
+"nom": "Randonnée de cabane en cabane",
+"texte": "Chemin facile, praticable avec une poussette de trekking, de Piffing à la Rotwandhütte, puis retour à Piffing ou descente à Falzeben par la Zuegghütte."
+},
+{
+"nom": "Kuhleitenhütte (environ 2 360 m)",
+"texte": "Montée en terrain ouvert avec des panoramas constants sur Meran 2000 et l'Ifinger, jusqu'à une cabane au pied de l'Ifinger."
+},
+{
+"nom": "Mittagerhütte",
+"texte": "Sentier panoramique, facile mais spectaculaire, depuis la station haute, avec de larges vues sur les Dolomites."
+}
+]
+}
+}
+}

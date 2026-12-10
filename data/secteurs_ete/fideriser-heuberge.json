@@ -1,0 +1,36 @@
+{
+"Fideriser Heuberge": {
+"titre": "Fideriser Heuberge en été : fleurs d'altitude, Bluamäwäg et vue sur le Rätikon",
+"intro": "Les Fideriser Heuberge forment un petit plateau à 2 000 m, au cœur du Prättigau. Les prairies d'alpage sont connues pour leur flore très riche et leur parfum de fleurs de foin.",
+"villages": [
+{
+"nom": "Fideriser Heuberge",
+"alt": 2000,
+"texte": "Haute vallée d'alpages au-dessus de Fideris, avec des maisons de montagne et le restaurant Berghaus Arflina.",
+"pour": "Randonneurs, familles, cyclistes.",
+"activites": "Randonnée, VTT (une borne de recharge pour vélos électriques), sentier botanique Bluamäwäg.",
+"vue": "Belle vue sur le Prättigau et le Rätikon.",
+"cadre": "Flore alpine très riche (alpenrose, gentiane, anémone velue, primevère farineuse) ; cerfs et chamois que l'on peut parfois observer."
+},
+{
+"nom": "Fideris",
+"texte": "Village du Prättigau, point de départ vers les Heuberge, où l'on trouve des promenades dans les forêts ombragées.",
+"commerces": "Au centre du village : un magasin avec bureau de poste et une boulangerie."
+}
+],
+"balades": {
+"resume": "Un sentier botanique facile en altitude et des crêtes herbeuses.",
+"paysage": "Prairies d'alpage, Prättigau, Rätikon.",
+"liste": [
+{
+"nom": "Bluamäwäg",
+"texte": "Randonnée facile, bien balisée, avec plus de 80 panneaux consacrés à la flore des Fideriser Heuberge ; départ conseillé au restaurant Arflina."
+},
+{
+"nom": "Crêtes au-dessus des Heuberge",
+"texte": "Les montagnes herbeuses au-dessus des Heuberge conviennent aux randonnées en crête, par exemple du Glattwang au Chistenstein par l'Arflinafurgga."
+}
+]
+}
+}
+}

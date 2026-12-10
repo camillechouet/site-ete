@@ -1,0 +1,35 @@
+{
+"Engstligenalp": {
+"titre": "Engstligenalp en été : haut plateau, chutes d'eau et sentiers faciles",
+"intro": "L'Engstligenalp, au-dessus d'Adelboden, est l'un des plus grands plateaux des Alpes suisses et fait partie des paysages d'importance nationale. Chutes, sentiers faciles et escalade s'y rejoignent.",
+"villages": [
+{
+"nom": "Engstligenalp",
+"texte": "Grande plaine d'altitude au sud d'Adelboden, accessible par téléphérique depuis Unter dem Birg.",
+"pour": "Familles, randonneurs, grimpeurs.",
+"activites": "Randonnée, via ferrata Chäligang, bloc ; le VTT est interdit pour protéger la nature.",
+"vue": "Depuis la cabine du téléphérique, les chutes d'eau se voient d'en haut toute l'année.",
+"cadre": "Plateau classé parmi les paysages et zones alluviales d'importance nationale.",
+"acces": "Téléphérique depuis Unter dem Birg, ou à pied depuis Adelboden (environ 7,5 km, 730 m de montée)."
+}
+],
+"balades": {
+"resume": "Des chutes d'eau à portée de marche et un tour du plateau accessible à tous.",
+"paysage": "Plateau d'altitude, chutes d'eau, Wildstrubel.",
+"liste": [
+{
+"nom": "Chutes d'Engstligen",
+"texte": "Parmi les plus hautes chutes de Suisse ; on les atteint depuis le village d'Adelboden en environ 1 h 30 ou en bus, et la station Unter dem Birg est à une dizaine de minutes à pied."
+},
+{
+"nom": "Läger Rundwanderweg",
+"texte": "Tour de 4,4 km sur le plateau, praticable avec une poussette ou un fauteuil roulant."
+},
+{
+"nom": "Adelboden – Engstligenalp",
+"texte": "Chemin muletier qui longe les chutes d'Entschligefäll, emprunté par environ 500 vaches lors de la montée à l'alpage."
+}
+]
+}
+}
+}

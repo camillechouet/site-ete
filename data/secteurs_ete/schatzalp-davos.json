@@ -1,0 +1,36 @@
+{
+"Schatzalp (Davos)": {
+"titre": "Schatzalp en été : Alpinum, Zauberberg et vue sur Davos",
+"intro": "La Schatzalp, la « montagne magique » au-dessus de Davos, est une terrasse sans voiture que l'on atteint en quatre minutes par le funiculaire. Un jardin alpin, un panorama et un chemin vers le Gotschnagrat en font une sortie facile.",
+"villages": [
+{
+"nom": "Schatzalp",
+"alt": 1800,
+"texte": "Ancien sanatorium transformé en hôtel, au-dessus de Davos, sans circulation automobile.",
+"pour": "Familles, promeneurs, amateurs de botanique.",
+"activites": "Promenade au jardin alpin Alpinum, luge d'été, Panoramaweg.",
+"vue": "Depuis le banc Edelweiss, vue sur la large vallée du Landwasser et ses vallées latérales ; on domine tout Davos depuis plus de 1 800 m.",
+"cadre": "Alpinum Schatzalp, jardin botanique alpin de quelque 5 000 espèces et variétés de toutes les montagnes du monde, avec la plus grande collection d'edelweiss du monde (environ 60 espèces).",
+"acces": "Funiculaire de la Schatzalpbahn depuis Davos Platz (4 minutes)."
+}
+],
+"balades": {
+"resume": "Une boucle depuis Davos et un chemin panoramique vers le Gotschnagrat.",
+"paysage": "Landwassertal, montagnes de Davos.",
+"liste": [
+{
+"nom": "Davos – Schatzalp – Davos",
+"texte": "Boucle à partir de Davos qui monte de 300 m jusqu'à la Schatzalp et revient par une belle route forestière."
+},
+{
+"nom": "Panoramaweg Gotschnagrat – Schatzalp",
+"texte": "Chemin à large vue sur les montagnes environnantes."
+},
+{
+"nom": "Alpinum",
+"texte": "Promenade dans un jardin alpin d'environ 5 000 espèces et variétés, accessible gratuitement du côté sud de l'hôtel."
+}
+]
+}
+}
+}

@@ -1,0 +1,36 @@
+{
+"Saas-Almagell": {
+"titre": "Saas-Almagell en été : lac de Mattmark, Almagellertal et quatre-mille",
+"intro": "Saas-Almagell (1 672 m) est le village le plus au sud du Saastal. Il offre des sentiers vers le lac de Mattmark et le Almagellertal, face aux quatre-mille.",
+"villages": [
+{
+"nom": "Saas-Almagell",
+"alt": 1672,
+"texte": "Village fleuri, le plus méridional de la région de Saas-Fee / Saastal.",
+"pour": "Randonneurs, familles.",
+"activites": "Randonnée, Almageller Höhenweg, cabanes de montagne.",
+"lacs": "Lac de Mattmark, retenue turquoise à plus de 2 000 m, au fond de la vallée de Saas.",
+"vue": "Le chemin vers l'Almagellerhütte offre de nombreuses occasions d'admirer les quatre-mille voisins.",
+"acces": "Car postal jusqu'au barrage de Mattmark depuis Saas-Fee, Saas-Grund et Saas-Almagell."
+}
+],
+"balades": {
+"resume": "De la promenade facile autour du lac à la montée vers la cabane.",
+"paysage": "Almagellertal, Mattmark, Weissmies.",
+"liste": [
+{
+"nom": "Tour du lac de Mattmark",
+"texte": "Boucle d'environ 8 à 10 km autour du lac, avec une vue sur la retenue turquoise."
+},
+{
+"nom": "Almagellerhütte (2 894 m)",
+"texte": "Montée de 7,1 km (environ 3 h 30) par l'Almagelleralp, dans le Almagellertal, jusqu'à la cabane située sur le flanc ensoleillé du Weissmies."
+},
+{
+"nom": "Chemin forestier Saas-Fee – Saas-Almagell",
+"texte": "Depuis la station basse de Saas-Fee, large chemin forestier d'environ 45 minutes jusqu'à Saas-Almagell."
+}
+]
+}
+}
+}

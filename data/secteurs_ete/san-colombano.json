@@ -1,0 +1,35 @@
+{
+"San Colombano": {
+"titre": "San Colombano en été : alpages, chapelle d'altitude et crête du Dosso delle Pone",
+"intro": "San Colombano, entre Valdisotto et Valdidentro, se trouve en Haute-Valteline, près de Bormio. L'été, des chemins mènent à la Malga San Colombano, à la chapelle d'altitude et aux crêtes qui séparent les deux vallées.",
+"villages": [
+{
+"nom": "San Colombano",
+"texte": "Secteur d'alpages de la Haute-Valteline, entre Valdisotto et Valdidentro.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, étape du trekking Bormio 360.",
+"vue": "La Malga San Colombano est décrite comme un point panoramique.",
+"cadre": "Chapelle de San Colombano, reconstruite en 1665, sur la crête frontière entre Valdisotto et Valdidentro, à 2 500 m ; une source (« Fonti di San Carlo ») se trouve sur le chemin qui y mène.",
+"acces": "Chemin depuis le Forte di Oga (Valdisotto) ; sentier du Conte depuis Arnoga (Valdidentro)."
+}
+],
+"balades": {
+"resume": "Des chemins d'alpage reliant la Malga, la chapelle et les crêtes entre les deux vallées.",
+"paysage": "Alpages, crête entre Valdisotto et Valdidentro.",
+"liste": [
+{
+"nom": "Dosso delle Pone",
+"texte": "Belle randonnée sur la crête qui sépare Valdisotto de Valdidentro, au départ du chemin de terre vers la Malga San Colombano."
+},
+{
+"nom": "Malga San Colombano – chapelle – Alpe Boron",
+"texte": "Itinéraire de niveau moyen de 5,6 km (2 à 3 h), qui passe par la chapelle de San Colombano et Prei jusqu'au point de restauration de l'Alpe Boron."
+},
+{
+"nom": "Sentiero del Conte",
+"texte": "Étape longue et réservée aux marcheurs entraînés, qui monte d'Arnoga à la Malga San Colombano."
+}
+]
+}
+}
+}

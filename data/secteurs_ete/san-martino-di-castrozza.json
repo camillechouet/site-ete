@@ -1,0 +1,35 @@
+{
+"San Martino di Castrozza": {
+"titre": "San Martino di Castrozza en été : Pale di San Martino, plateau lunaire et Val Venegia",
+"intro": "San Martino di Castrozza est au cœur du parc naturel Paneveggio – Pale di San Martino. Les Pale, plus vaste massif des Dolomites, se découvrent par des remontées qui mènent au pied des parois et sur le plateau.",
+"villages": [
+{
+"nom": "San Martino di Castrozza",
+"texte": "Porte d'accès principale aux Pale di San Martino du côté du Trentin, à l'intérieur du parc naturel Paneveggio – Pale di San Martino.",
+"pour": "Familles, randonneurs, cyclistes.",
+"activites": "Randonnée, VTT d'altitude, piste cyclable Primiero – San Martino, Parc des marmottes.",
+"vue": "Depuis le Cristo Pensante, sur le Monte Castellazzo près du Passo Rolle, vue sublime sur les Pale.",
+"cadre": "Pale di San Martino, plus vaste massif des Dolomites (240 km²), entre le Trentin et la province de Belluno.",
+"acces": "Télécabine Colverde au pied des Pale, puis téléphérique Rosetta vers le plateau ; on peut aussi partir à pied depuis le village."
+}
+],
+"balades": {
+"resume": "Du plateau des Pale aux prairies de la Val Venegia, des randonnées pour tous les niveaux.",
+"paysage": "Pale di San Martino, plateau rocheux, forêts.",
+"liste": [
+{
+"nom": "Altopiano delle Pale",
+"texte": "Vaste étendue rocheuse entre 2 500 et 2 700 m, accessible par le téléphérique, à explorer en boucles entre refuges et paysages lunaires ; le Rifugio Pedrotti alla Rosetta est le point de départ de nombreuses randonnées."
+},
+{
+"nom": "Baita Segantini et Val Venegia",
+"texte": "Étape incontournable à San Martino di Castrozza et dans le Trentin."
+},
+{
+"nom": "Glacier de la Fradusta",
+"texte": "Randonnée alpine facile à travers le massif des Pale jusqu'aux restes du glacier et à son petit lac glaciaire."
+}
+]
+}
+}
+}

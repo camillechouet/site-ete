@@ -1,0 +1,35 @@
+{
+"Valmalenco": {
+"titre": "Valmalenco en été : Alpe Palù, Alta Via et vue sur le Bernina",
+"intro": "Chiesa in Valmalenco, principale station de la vallée, devient l'été un paradis de trekking, d'alpinisme et de balades à vélo électrique. Un réseau de sentiers mène à des panoramas sur le massif du Bernina.",
+"villages": [
+{
+"nom": "Chiesa in Valmalenco",
+"texte": "Bourg principal de la Valmalenco, noyau habité le plus ancien et le plus important de la vallée.",
+"pour": "Randonneurs, familles.",
+"activites": "Trekking, alpinisme, e-bike, Alta Via della Valmalenco, parc des marmottes et parc géologique à Chiareggio.",
+"lacs": "Lac Palù, but de randonnée en été.",
+"vue": "La télécabine Snow Eagle monte à l'Alpe Palù avec vue sur le massif du Bernina.",
+"cadre": "Sentier des Contrade, qui redécouvre les anciens hameaux de Chiesa."
+}
+],
+"balades": {
+"resume": "Des balades autour du lac Palù, des hameaux et une haute route à la frontière avec l'Engadine.",
+"paysage": "Massif du Bernina, alpages.",
+"liste": [
+{
+"nom": "Lac Palù",
+"texte": "Randonnée estivale depuis l'Alpe Palù, atteinte par la télécabine Snow Eagle."
+},
+{
+"nom": "Alta Via della Valmalenco",
+"texte": "Itinéraire en boucle à la frontière entre la Lombardie et l'Engadine."
+},
+{
+"nom": "Sentier des Contrade",
+"texte": "Promenade qui relie les contrade, les anciens hameaux de Chiesa."
+}
+]
+}
+}
+}
