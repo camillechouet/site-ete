@@ -1,0 +1,32 @@
+{
+"Jakobshorn (Davos)": {
+"titre": "Jakobshorn (Davos) en été : terrasse panoramique, Jatzhütte et Stadlersee",
+"intro": "Le Jakobshorn est la montagne centrale du côté est de Davos. L'été, il sert de porte d'entrée sur les trois-mille-mètres des environs, avec des balades vers la Jatzhütte et le Stadlersee.",
+"villages": [
+{
+"nom": "Jakobshorn",
+"texte": "Montagne centrale de l'est de Davos, avec une terrasse panoramique à la station haute du téléphérique.",
+"pour": "Randonneurs, familles, amateurs de panoramas.",
+"activites": "Randonnée vers la Jatzhütte, le Stadlersee et l'Ischalp, itinéraire de crête Davos Klosters Ridges.",
+"lacs": "Stadlersee, lac avec une belle vue et un coin barbecue avec bancs.",
+"commerces": "Jatzhütte ; restaurant Sun Peak.",
+"vue": "Depuis la terrasse panoramique, on voit Davos et ses deux vallées latérales, le Dischma et le Sertig.",
+"cadre": "Prairies de montagne fleuries entre la Jatzhütte et la station intermédiaire Ischalp."
+}
+],
+"balades": {
+"resume": "Des balades faciles au Stadlersee jusqu'à une grande boucle de crête.",
+"paysage": "Crêtes, prairies fleuries, panorama sur Davos.",
+"liste": [
+{
+"nom": "Jakobshorn – Stadlersee – Ischalp",
+"texte": "Sentier qui passe la Jatzhütte vers le Sertig jusqu'au Stadlersee ; retour par le même chemin, ou prolongement jusqu'à la station intermédiaire d'Ischalp par un chemin large à travers des prairies fleuries."
+},
+{
+"nom": "Davos Klosters Ridges – Jakobshorn",
+"texte": "Itinéraire de crête depuis la station haute par la Tällifurgga, le Jatzhorn et le Witihüreli, jusqu'à la Jatzhütte ; la variante courte fait 10 km et 400 m de dénivelé."
+}
+]
+}
+}
+}

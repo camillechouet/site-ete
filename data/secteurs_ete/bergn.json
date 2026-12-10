@@ -1,0 +1,36 @@
+{
+"Bergün": {
+"titre": "Bergün en été : chemin du rail, Lai da Palpuogna et Parc Ela",
+"intro": "Bergün se trouve sur la ligne de l'Albula, classée à l'UNESCO. L'été, on y marche le long des viaducs et des tunnels hélicoïdaux de la ligne ou vers le lac cristallin de Palpuogna, dans le Parc Ela.",
+"villages": [
+{
+"nom": "Bergün",
+"alt": 1373,
+"texte": "Village de l'Albula, connu pour ses maisons engadinoises typiques ; le musée du chemin de fer de l'Albula est situé directement à la gare.",
+"pour": "Familles, amateurs de trains, randonneurs.",
+"activites": "Bahnerlebnisweg (chemin du rail), Panoramaweg Darlux, randonnée des quatre viaducs, musée du chemin de fer de l'Albula.",
+"lacs": "Lai da Palpuogna, à 1 918 m, lac cristallin dans une forêt de mélèzes, avec des foyers de feu.",
+"cadre": "Parc Ela : on peut y découvrir des orchidées ou aller voir les tétras-lyres en parade.",
+"acces": "Ligne de l'Albula de la Rhätische Bahn (UNESCO) ; la station de vallée de la chaise Darlux est à environ 1,2 km (20 minutes à pied) de la gare."
+}
+],
+"balades": {
+"resume": "Un sentier le long de la ligne ferroviaire et un lac cristallin au pied du col de l'Albula.",
+"paysage": "Viaducs, forêt de mélèzes, Parc Ela.",
+"liste": [
+{
+"nom": "Bahnerlebnisweg Preda – Bergün",
+"texte": "Étape d'environ 7 km (environ 2 h 30) qui longe la ligne de l'Albula, de Preda (1 789 m) à Bergün (1 373 m) ; idéale pour les familles et riche en explications sur l'histoire de la Rhätische Bahn."
+},
+{
+"nom": "Lai da Palpuogna",
+"texte": "Boucle de 4,9 km (environ 1 h 30, 212 m de dénivelé) au départ de Preda, autour d'un lac dans un décor de mélèzes ; l'un des plus beaux lacs des Grisons."
+},
+{
+"nom": "Panoramaweg Darlux",
+"texte": "Chemin d'altitude ouvert sur le paysage, au départ de Bergün."
+}
+]
+}
+}
+}

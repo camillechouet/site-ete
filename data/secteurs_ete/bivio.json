@@ -1,0 +1,36 @@
+{
+"Bivio": {
+"titre": "Bivio en été : Septimerpass, Via Sett et triple ligne de partage des eaux",
+"intro": "Bivio, au pied des cols du Julier et du Septimer, est le plus haut village de Surses. Ses chemins historiques sont ceux des Romains, qui y transportaient déjà leurs marchandises.",
+"villages": [
+{
+"nom": "Bivio",
+"alt": 1769,
+"texte": "Village de Surses surnommé « la perle du Julier », au pied des cols du Julier et du Septimer.",
+"pour": "Randonneurs, amateurs d'histoire, familles.",
+"activites": "Randonnée vers le Septimerpass par la Via Sett, boucle sur le Lunghinpass.",
+"vue": "Panoramas alpins et couleurs des prairies fleuries en été.",
+"cadre": "Chemins historiques par où passaient les Romains.",
+"acces": "Départ des randonnées depuis le parking ou l'arrêt de car postal."
+}
+],
+"balades": {
+"resume": "Du Septimerpass romain au Lunghinpass, entre histoire et grandes vues.",
+"paysage": "Alpages, marmottes, cols historiques.",
+"liste": [
+{
+"nom": "Bivio – Septimerpass – Bivio",
+"texte": "Itinéraire adapté aux poussettes, de 13,9 km (environ 5 h, 545 m de dénivelé, difficulté moyenne) par la Via Sett, jusqu'à l'un des principaux cols alpins de l'époque romaine ; on passe devant des vaches au pâturage."
+},
+{
+"nom": "Septimerpass et Lunghinpass",
+"texte": "Itinéraire de 14,3 km (environ 5 h, 923 m de montée) de Bivio à Maloja, avec la seule triple ligne de partage des eaux d'Europe au Lunghinpass (2 645 m)."
+},
+{
+"nom": "Via Sett, étape 5 : Bivio – Vicosoprano",
+"texte": "Étape de 19,8 km (environ 5 h 40) par le Septimerpass (2 310 m) jusqu'au Bergell, sur les traces des Romains."
+}
+]
+}
+}
+}

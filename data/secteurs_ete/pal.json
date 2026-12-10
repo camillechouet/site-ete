@@ -1,0 +1,30 @@
+{
+"Pal": {
+"titre": "Pal en été : forêt des Menairons et sentiers de La Massana",
+"intro": "Pal fait partie de la station de Pal Arinsal, ouverte toute l'année. La paroisse de La Massana compte plus de quatre-vingts chemins de montagne, et les sentiers de la station passent par le secteur de Pal.",
+"villages": [
+{
+"nom": "Pal",
+"texte": "Village de la paroisse de La Massana, accessible par la route de Pal (CG-4) ou par la télécabine qui part du centre de La Massana.",
+"pour": "Familles avec enfants, randonneurs, vététistes.",
+"activites": "Randonnée familiale dans la forêt des Menairons, sentiers communaux de La Massana, bike park.",
+"cadre": "Forêt des Menairons : premier itinéraire du projet Macarulla, conçu pour rendre la randonnée plus accessible et plus agréable aux enfants.",
+"acces": "Route CG-4 ou télécabine depuis le centre de La Massana."
+}
+],
+"balades": {
+"resume": "Une balade ludique pour les enfants et un réseau de sentiers dans la paroisse de La Massana.",
+"paysage": "Forêt de Pal, sentiers de La Massana.",
+"liste": [
+{
+"nom": "Forêt des Menairons",
+"texte": "Balade pour les enfants dans la forêt proche de Pal, à la rencontre de minuscules êtres magiques, avec jeux et activités en chemin."
+},
+{
+"nom": "Sentiers communaux de La Massana",
+"texte": "Tous les itinéraires de la station passent par le secteur de Pal, et certains rejoignent la paroisse de La Massana."
+}
+]
+}
+}
+}

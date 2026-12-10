@@ -1,0 +1,42 @@
+{
+"Avers": {
+"titre": "Avers en été : Juf, plus haut village d'Europe, et héritage walser",
+"intro": "L'Avers est une vallée de haute montagne des Grisons. Elle abrite Juf, le plus haut village d'Europe habité toute l'année, colonisé par les Walser au XIIIe siècle.",
+"villages": [
+{
+"nom": "Juf",
+"alt": 2126,
+"texte": "Plus haut village d'Europe habité toute l'année ; la route goudronnée s'arrête à 2 126 m, seuls des sentiers de randonnée mènent ensuite aux vallées voisines.",
+"pour": "Randonneurs, amateurs d'histoire et de culture walser, familles.",
+"activites": "Randonnée sur le Walserweg, balade facile entre Juppa et Juf.",
+"cadre": "Maisons de bois brunies par le soleil dans le style walser, habitat dispersé et dialecte walser, hérités de la colonisation du XIIIe siècle.",
+"acces": "Car postal jusqu'à Juf."
+},
+{
+"nom": "Juppa",
+"texte": "Hameau de départ d'une balade facile jusqu'à Juf.",
+"pour": "Marcheurs tranquilles.",
+"activites": "Randonnée de Juppa à Juf (2,7 km, environ 45 min, 138 m de montée), par le Podestatsch Hus.",
+"acces": "Desservi par le car postal."
+}
+],
+"balades": {
+"resume": "Des promenades faciles entre villages walser et des étapes de grande randonnée jusqu'à Juf.",
+"paysage": "Haute vallée, maisons walser, lacs de montagne, Rhin postérieur.",
+"liste": [
+{
+"nom": "Juppa – Juf",
+"texte": "Balade facile jusqu'à Juf, la plus haute localité d'Europe habitée à l'année, par le Podestatsch Hus."
+},
+{
+"nom": "Walserweg, étape 9 : Innerferrera – Juf",
+"texte": "Étape de 19 km (environ 6 h) d'un parcours qui suit les traces des Walser à travers les hautes vallées des Grisons."
+},
+{
+"nom": "Bergalgatal",
+"texte": "Vallée où la densité de marmottes serait la plus élevée de Suisse ; on les croise à chaque pas en été."
+}
+]
+}
+}
+}

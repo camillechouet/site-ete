@@ -1,0 +1,36 @@
+{
+"Arinsal": {
+"titre": "Arinsal en été : Comapedrosa, refuge et lacs du parc naturel",
+"intro": "Arinsal, dans la paroisse de La Massana, est le point de départ vers le parc naturel des vallées du Comapedrosa et vers le pic de Comapedrosa (2 953 m), point culminant de la principauté d'Andorre.",
+"villages": [
+{
+"nom": "Arinsal",
+"alt": 1467,
+"texte": "Village de la paroisse de La Massana ; le départ des sentiers du Comapedrosa se trouve après le tunnel d'Arinsal.",
+"pour": "Randonneurs de montagne, amateurs de lacs.",
+"activites": "Randonnée vers le refuge de Coma Pedrosa, boucle des Estanys Forcats, ascension du pic de Comapedrosa.",
+"lacs": "Estany Negre, Estanys Forcats ; le refuge de Coma Pedrosa est au bord d'un lac.",
+"vue": "Le refuge se dresse au bord d'une falaise, avec une vue magnifique sur la vallée.",
+"cadre": "Parc naturel communal des vallées du Comapedrosa."
+}
+],
+"balades": {
+"resume": "Un refuge et des lacs d'altitude, et l'ascension du plus haut sommet d'Andorre pour les marcheurs expérimentés.",
+"paysage": "Vallée du Comapedrosa, lacs de montagne, haute montagne andorrane.",
+"liste": [
+{
+"nom": "Refuge de Coma Pedrosa",
+"texte": "Refuge très fréquenté, gardé en été, avec restaurant."
+},
+{
+"nom": "Pic de Comapedrosa",
+"texte": "Itinéraire difficile (environ 13 km, 1 373 m de montée selon l'une des descriptions) jusqu'au point culminant d'Andorre, à 2 953 m."
+},
+{
+"nom": "Pla de l'Estany – Estanys Forcats",
+"texte": "Boucle difficile d'environ 11 km au départ d'Arinsal, par le Pla de l'Estany et les lacs Forcats."
+}
+]
+}
+}
+}

@@ -1,0 +1,39 @@
+{
+"Bellwald": {
+"titre": "Bellwald en été : balcon sur le Goms, Gletscherblick et pont du Goms",
+"intro": "Bellwald, le plus haut village du Goms, est à l'entrée du Fieschertal, sur un promontoire avec vue sur deux vallées : le Goms et la vallée de Fiesch. Son centre est sans voiture.",
+"villages": [
+{
+"nom": "Bellwald",
+"texte": "Village sans voiture dans son centre, avec ses maisons et granges brunies par le soleil et son église baroque, et un charme historique.",
+"pour": "Familles, randonneurs, amateurs de panoramas.",
+"activites": "Randonnée au Gletscherblick, Märchenweg Hasenliebe, Gommer Höhenweg, pont du Goms.",
+"vue": "Vue sur le Goms (haute vallée du Rhône) et la vallée de Fiesch ; le Gletscherblick offre une vue sur le deuxième plus long glacier des Alpes et sur les quatre-mille valaisans.",
+"cadre": "Village ensoleillé, comme en témoignent les maisons de bois tannées par le soleil typiques du Goms.",
+"acces": "Télésiège jusqu'à Richenen, à environ 2 075 m."
+}
+],
+"balades": {
+"resume": "Des balades en altitude avec vue sur le glacier et le Goms, et un pont suspendu entre deux régions.",
+"paysage": "Goms, Fieschertal, glacier de Fiesch.",
+"liste": [
+{
+"nom": "Randonnée au Gletscherblick",
+"texte": "Randonnée alpine de difficulté moyenne depuis Richenen (2 076 m), 439 m de montée, point haut à 2 430 m, avec vue sur le glacier, le Goms et les quatre-mille valaisans."
+},
+{
+"nom": "Märchenweg Hasenliebe",
+"texte": "Sentier à conte de 6,1 km qui commence à la station haute du télésiège de Richinen."
+},
+{
+"nom": "Pont du Goms (Goms Bridge)",
+"texte": "Pont suspendu qui relie Bellwald et Fieschertal, avec une vue spectaculaire en son milieu ; il relie aussi la région d'Aletsch à celle du Goms."
+},
+{
+"nom": "Bellwald – chapelle Sainte-Anne – Fiesch",
+"texte": "Chemin dont la chapelle à mi-parcours est dédiée à sainte Anne."
+}
+]
+}
+}
+}

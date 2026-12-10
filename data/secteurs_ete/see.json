@@ -1,0 +1,35 @@
+{
+"See": {
+"titre": "See en été : sentiers du Paznaun, Medrigalm et Zeinisbahn",
+"intro": "See, dans le Paznaun tyrolien, met l'accent sur la famille : l'été, le village propose un vaste réseau de sentiers et la Sommerbergbahn pour monter vers les alpages.",
+"villages": [
+{
+"nom": "See",
+"texte": "Village du Paznaun, l'une des quatre communes de la vallée avec Galtür, Ischgl et Kappl.",
+"pour": "Familles, randonneurs, adeptes du Bike & Hike.",
+"activites": "Randonnée, Bike & Hike (vélo et marche combinés), parc de jeux, de sport et d'eau, Seebis Bärenwelt à 1 800 m.",
+"vue": "Depuis la Medrigalm et la station haute de la Zeinisbahn, des sentiers mènent à des alpages et à des points de vue.",
+"cadre": "Un réseau de 180 km de sentiers, des chemins familiaux tranquilles aux courses de montagne exigeantes.",
+"acces": "La Sommerbergbahn permet de rejoindre la Medrigalm, point de départ de randonnées."
+}
+],
+"balades": {
+"resume": "Un vaste réseau de sentiers, des promenades familiales aux ascensions de grande montagne.",
+"paysage": "Alpages, chemins de refuge et points de vue du Paznaun.",
+"liste": [
+{
+"nom": "Medrigalm",
+"texte": "Point de départ de randonnées, accessible par la Sommerbergbahn."
+},
+{
+"nom": "Ascherhütte",
+"texte": "Randonnée proposée au départ de See."
+},
+{
+"nom": "Furgler (3 004 m)",
+"texte": "Ascension de 3 004 m proposée au départ de See."
+}
+]
+}
+}
+}
