@@ -1,0 +1,36 @@
+{
+"Patscherkofel": {
+"titre": "Patscherkofel en été : Zirbenweg, pins cembro et vue sur Innsbruck",
+"intro": "Le Patscherkofel, au-dessus d'Igls et d'Innsbruck, est une montagne-belvédère d'où l'on embrasse la vallée de l'Inn et plus de 400 sommets. Le Zirbenweg y traverse un des plus grands peuplements de pins cembro d'Europe.",
+"villages": [
+{
+"nom": "Igls",
+"alt": 870,
+"texte": "Quartier d'Innsbruck au pied du Patscherkofel, d'où part le téléphérique du Patscherkofel.",
+"pour": "Marcheurs et familles",
+"activites": "Zirbenweg, jardin alpin botanique, randonnées à la limite de la forêt, sentiers vers les alpages de Lans et de Boscheben.",
+"vue": "Depuis la station haute (1 964 m) : Innsbruck, la vallée de l'Inn et la Nordkette.",
+"cadre": "Alpages avec restauration : Schutzhaus Patscherkofel, Alpengasthof Boscheben, Lanser Alm.",
+"acces": "Téléphérique du Patscherkofel depuis Igls ; bus J depuis Innsbruck."
+}
+],
+"balades": {
+"resume": "Promenade d'altitude facile sur le Zirbenweg et boucles vers l'alpage de Boscheben et le sommet.",
+"paysage": "Innsbruck, Inntal, Karwendel, Tuxer Alpen.",
+"liste": [
+{
+"nom": "Zirbenweg",
+"texte": "Itinéraire facile d'environ 7 km, à environ 2 000 m d'altitude, par un des plus grands peuplements de pins cembro d'Europe, d'Igls (Patscherkofel) à Tulfes (Glungezer), avec l'alpage de Boscheben pour une pause. À faire aussi dans l'autre sens."
+},
+{
+"nom": "Rundtour Patscherkofel par Boscheben",
+"texte": "Boucle qui associe le Zirbenweg à la montée au sommet du Patscherkofel (2 248 m), avec la Gipfelstube au sommet et sa vue sur Innsbruck et l'Inntal."
+},
+{
+"nom": "Lanser Alm et Hochmahdalm",
+"texte": "Boucle par la Lanser Alm (1 735 m, ouverte de mai à octobre), puis la Hochmahdalm (1 907 m), avec panorama et restauration."
+}
+]
+}
+}
+}

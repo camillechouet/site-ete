@@ -1,0 +1,40 @@
+{
+"TschentenAlp": {
+"titre": "TschentenAlp en été : la montagne d'Adelboden et sa vue sur le Wildstrubel",
+"intro": "La TschentenAlp est la montagne familière d'Adelboden, accessible en cinq minutes par la télécabine depuis le centre du village. Elle offre une vue sur la vallée de l'Engstligental, le Lohner et le massif du Wildstrubel, jusqu'au Wildhorn.",
+"villages": [
+{
+"nom": "Adelboden",
+"texte": "Village du Engstligental, d'où part la télécabine de la TschentenAlp, au milieu du village.",
+"pour": "Familles et marcheurs",
+"activites": "Randonnées et VTT en été, via ferrata de l'Engstligenalp, visites des Engstligenfälle.",
+"acces": "Train jusqu'à Frutigen, bus jusqu'à Adelboden, puis télécabine depuis le centre."
+},
+{
+"nom": "TschentenAlp",
+"texte": "Alpage-belvédère, à 680 m au-dessus de la rue principale d'Adelboden (ancien nom du secteur : Schwandfeldspitz). Le restaurant de montagne est réputé pour ses spécialités locales, son ambiance conviviale et son parc de jeux Adler pour les petits.",
+"pour": "Familles",
+"vue": "Engstligental, Lohner, massif du Wildstrubel et, vers le nord-ouest, le Gsür.",
+"cadre": "Restaurant de montagne avec terrasse."
+}
+],
+"balades": {
+"resume": "Descentes faciles vers le village et sorties plus longues dans le Engstligental.",
+"paysage": "Engstligental, Lohner, Wildstrubel, Wildhorn.",
+"liste": [
+{
+"nom": "TschentenAlp – Schermtanne – Adelboden",
+"texte": "Randonnée de retour vers Adelboden par la Schermtanne."
+},
+{
+"nom": "TschentenAlp – Höreli",
+"texte": "Excursion jusqu'au Höreli depuis la TschentenAlp."
+},
+{
+"nom": "Engstligenfälle",
+"texte": "Du fond du Engstligental, on rejoint en 1 h 30 le bas des Engstligenfälle, dont les deux gradins forment une chute de 600 m, la deuxième de Suisse."
+}
+]
+}
+}
+}

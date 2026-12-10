@@ -1,0 +1,46 @@
+{
+"Zoncolan": {
+"titre": "Zoncolan en été : le roi des Alpes carniques et son panorama sur la Carnie",
+"intro": "Le Monte Zoncolan, montagne emblématique de la Carnie, culmine à 1 750 m et offre depuis Cima Tamai un panorama jugé superbe. Autour, les bourgs de Sutrio, Ravascletto et Ovaro animent l'été.",
+"villages": [
+{
+"nom": "Ravascletto",
+"texte": "Village au pied du Zoncolan, relié à la montagne par la télécabine Ravascletto–Zoncolan, qui atteint en quelques minutes environ 1 700 m.",
+"pour": "Familles et marcheurs",
+"activites": "Promenades faciles en altitude, y compris avec poussette ou chien, VTT.",
+"acces": "Télécabine Ravascletto–Zoncolan."
+},
+{
+"nom": "Sutrio",
+"texte": "Bourg de la Carnie, d'où une route et un télésiège (Tamai) mènent vers les hauteurs. On y visite la fromagerie Alto But, réputée pour son large choix de fromages et de produits typiques.",
+"pour": "Gourmets et familles",
+"activites": "Visites avec dégustation à la fromagerie, excursions thématiques guidées en été.",
+"commerces": "Fromagerie Alto But, avec fromages et produits typiques locaux."
+},
+{
+"nom": "Ovaro",
+"texte": "Village du pied de la montagne, doté d'un albergo diffuso. Sa montée vers le Zoncolan est un classique pour les cyclistes.",
+"pour": "Cyclistes",
+"cadre": "Albergo diffuso Zoncolan."
+}
+],
+"balades": {
+"resume": "Excursions guidées et promenades faciles depuis la télécabine, avec des vues sur la Carnie et les Dolomites de Pesariis.",
+"paysage": "Carnie, Col Gentile, Val Pesarina et Dolomiti Pesarine.",
+"liste": [
+{
+"nom": "Cima Tamai",
+"texte": "Le sommet est connu pour son panorama sur toute la Carnie, ses vallées d'origine glaciaire et ses bourgs."
+},
+{
+"nom": "Malghe Lavareit et Zoufplan",
+"texte": "Excursions organisées en été vers la Malga Lavareit, au-dessus de Timau, et vers la Malga Zoufplan, sur le Monte Tenchia."
+},
+{
+"nom": "Excursions thématiques guidées",
+"texte": "Chaque jour d'été, des excursions guidées font découvrir panoramas, villages, malghe et pâturages."
+}
+]
+}
+}
+}

@@ -1,0 +1,32 @@
+{
+"Axalp": {
+"titre": "Axalp en été : terrasse sur le lac de Brienz et Schnitzlerweg",
+"intro": "L'Axalp est une clairière à environ 1 535 m au-dessus de Brienz, avec une vue sur le lac de Brienz aux eaux turquoise et sur le Brienzer Rothorn. En été, un télésiège donne accès à des points de vue et à des sentiers.",
+"villages": [
+{
+"nom": "Axalp",
+"alt": 1535,
+"texte": "Clairière de la commune de Brienz, dans l'Oberland bernois. Un endroit idéal pour la randonnée en été.",
+"pour": "Familles et marcheurs",
+"activites": "Promenades en télésiège, Schnitzlerweg avec ses figures en bois sculptées, balançoire panoramique.",
+"lacs": "Hinterburgseeli, lac de montagne vert dans une zone naturelle protégée.",
+"vue": "Vue sur le lac de Brienz et sur le Brienzer Rothorn.",
+"acces": "En 35 minutes depuis Brienz par CarPostal (ligne 155) ou en voiture."
+}
+],
+"balades": {
+"resume": "Randonnées faciles en famille vers un lac de montagne, avec le lac de Brienz en vue.",
+"paysage": "Lac de Brienz, Brienzer Rothorn et alpages de l'Axalp.",
+"liste": [
+{
+"nom": "Schnitzlerweg vers le Hinterburgseeli",
+"texte": "Chemin jalonné de figures en bois sculptées, adapté aux familles, qui mène au Hinterburgseeli, un petit lac de montagne dans une nature presque intacte."
+},
+{
+"nom": "Windegg",
+"texte": "En été, le télésiège donne accès à des points de vue sur le lac de Brienz ; il monte jusqu'à la Windegg, à environ 2 000 m."
+}
+]
+}
+}
+}

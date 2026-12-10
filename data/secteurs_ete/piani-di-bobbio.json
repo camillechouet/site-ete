@@ -1,0 +1,37 @@
+{
+"Piani di Bobbio": {
+"titre": "Piani di Bobbio en été : refuges, crêtes et vue sur les Grigne",
+"intro": "Les Piani di Bobbio, en Valsassina, sont accessibles en cabinovia depuis Barzio. En été, de nombreux sentiers s'y ouvrent, avec une vue sur les Préalpes de Lecco, les Grigne et les Alpes orobiques bergamasques.",
+"villages": [
+{
+"nom": "Piani di Bobbio",
+"texte": "Ancien alpage d'été de l'abbaye de San Colombano di Bobbio, au cœur de la Valsassina. Un domaine de refuges accessibles à des excursions adaptées à tous, y compris aux familles.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées vers les refuges, via ferrata Mario Minonzio sur le Zuccone Campelli (départ en amont de la remontée), traversée vers Artavaggio.",
+"vue": "Les Préalpes de Lecco, les Grigne et les Orobie bergamasques.",
+"cadre": "Refuges à terrasse, dont le Rifugio Lecco, où l'on profite du panorama sur la vallée.",
+"acces": "Cabinovia depuis Barzio, en Valsassina ; depuis Valtorta, par la route des Piani di Ceresola (1 330 m)."
+},
+{
+"nom": "Barzio",
+"texte": "Village de la Valsassina, point de départ de la cabinovia. Un lieu agréable en été pour se détendre dans ses ruelles et observer la vallée d'en haut.",
+"pour": "Familles",
+"acces": "La cabinovia des Piani di Bobbio part de Barzio."
+}
+],
+"balades": {
+"resume": "Boucles vers les refuges et traversée vers les Piani di Artavaggio.",
+"paysage": "Grigne, Préalpes de Lecco, Orobie bergamasques.",
+"liste": [
+{
+"nom": "Traversée Piani di Bobbio – Artavaggio",
+"texte": "Le Sentiero degli Stradini (n° 30) relie les Piani di Bobbio aux Piani di Artavaggio."
+},
+{
+"nom": "Piani di Artavaggio et Rifugio Nicola",
+"texte": "Les Piani di Artavaggio, entre 1 600 et 1 900 m, sont un lieu panoramique de la Valsassina ; le Rifugio Nicola s'atteint en 50 minutes de marche facile. Par temps clair, la vue porte sur le Resegone, les Grigne et les principales cimes lombardes."
+}
+]
+}
+}
+}

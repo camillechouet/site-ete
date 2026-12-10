@@ -1,0 +1,42 @@
+{
+"Oberstdorf – Fellhorn/Kanzelwand": {
+"titre": "Oberstdorf – Fellhorn/Kanzelwand en été : arête frontière, fleurs et grands panoramas",
+"intro": "Le Fellhorn (2 037 m) et la Kanzelwand (2 058 m) se dressent à la frontière entre l'Allemagne et l'Autriche, entre le Kleinwalsertal et la vallée de la Stillach. L'arête qui les relie offre de grands panoramas et une belle flore alpine.",
+"villages": [
+{
+"nom": "Oberstdorf – Fellhorn",
+"texte": "Le versant du Fellhorn est présenté comme un paradis de fleurs, sur la plus grande alpe à vaches d'Allemagne. De nombreux alpages, restaurants d'altitude et refuges s'égrènent autour du Fellhorn et de la zone de Schlappold.",
+"pour": "Marcheurs, familles et amateurs de fleurs",
+"activites": "Sentier de découverte des fleurs, floraison des rhododendrons des Alpes de mi-juin à mi-juillet, accès au Hindelanger Klettersteig.",
+"lacs": "Le Schlappoldsee, atteint par des sentiers depuis le sommet du Fellhorn.",
+"vue": "Depuis le Fellhorn, panorama à 360° ; vue sur le Hoher Ifen depuis le sommet.",
+"cadre": "Nombreux alpages et restaurants d'altitude."
+},
+{
+"nom": "Kanzelwand",
+"alt": 2058,
+"texte": "Sommet situé directement à la frontière entre le Kleinwalsertal et la vallée de la Stillach, avec un panorama sur les Alpes d'Allgäu et du Lechtal.",
+"pour": "Marcheurs",
+"vue": "Panorama sur les Alpes d'Allgäu et du Lechtal."
+}
+],
+"balades": {
+"resume": "Montées aux deux sommets et traversée de l'arête frontière, avec des variantes faciles autour des stations des remontées.",
+"paysage": "Alpes d'Allgäu, Kleinwalsertal, Hoher Ifen, Alpes du Lechtal.",
+"liste": [
+{
+"nom": "Gratwanderung Kanzelwand – Fellhorn",
+"texte": "Traversée de l'arête entre les deux sommets, avec de belles fleurs alpines le long du chemin et un panorama à 360° depuis le Fellhorn."
+},
+{
+"nom": "Du Söllereck au Fellhorn et à la Kanzelwand",
+"texte": "Grande traversée de crête depuis la station haute du Söllereck par la Sölleralpe, le Fellhorn et jusqu'à la station haute de la Kanzelwand. Du Söllerkopf (1 927 m), on aperçoit l'Allgäu et Oberstdorf à ses pieds, ainsi que le Kleinwalsertal."
+},
+{
+"nom": "Tour de la Kanzelwand",
+"texte": "Boucle depuis la station haute de la Kanzelwand par un très beau sentier sur le versant est."
+}
+]
+}
+}
+}

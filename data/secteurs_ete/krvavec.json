@@ -1,0 +1,33 @@
+{
+"Krvavec": {
+"titre": "Krvavec en été : alpages, sommet du Veliki Zvoh et vaches au pâturage",
+"intro": "En été, Krvavec redevient un paradis de bergers, loin de l'effervescence de l'hiver. Les sentiers mènent aux alpages, à la crête du Krvavec (1 853 m) et au Veliki Zvoh (1 971 m), point culminant du petit massif.",
+"villages": [
+{
+"nom": "Krvavec",
+"texte": "Domaine d'alpages du massif de Krvavec, dans les Alpes de Kamnik. Autour du centre de la station, les sentiers rejoignent aussi les planines voisines de Kriška planina (1 480 m) et de Jezerca (1 410 m).",
+"pour": "Marcheurs et familles",
+"activites": "Randonnées vers le Krvavec et le Veliki Zvoh, promenades jusqu'à la « plage » et ses auberges, itinéraires de crête prolongeables vers Korena et Kalški greben.",
+"cadre": "Prairies d'alpage où paissent vaches et génisses, auberges proposant des plats maison."
+}
+],
+"balades": {
+"resume": "Itinéraires balisés faciles vers le Veliki Zvoh depuis les alpages, et boucles plus longues sur les crêtes voisines.",
+"paysage": "Alpes de Kamnik, alpages et pâturages.",
+"liste": [
+{
+"nom": "Kriška planina – Veliki Zvoh",
+"texte": "Itinéraire balisé facile d'environ 1 h 25 et 491 m de dénivelé : on suit la route qui passe la chapelle et les antennes, atteint la selle de Razor entre le Krvavec et le Veliki Zvoh, puis monte au sommet en passant par un petit lac-réservoir."
+},
+{
+"nom": "Planina Jezerca – Veliki Zvoh par le Dom na Krvavcu",
+"texte": "Itinéraire balisé facile d'environ 1 h 40 et 561 m de dénivelé, par la route empierrée qui monte vers le Krvavec et le Zvoh."
+},
+{
+"nom": "Boucle Korena – Veliki Zvoh",
+"texte": "Boucle de 12,4 km (environ 5 h) et 720 m de dénivelé : le Korena (1 999 m) est décrit comme un sommet aux vues extraordinaires, et le Veliki Zvoh se trouve à quelques mètres de l'arrivée de la remontée."
+}
+]
+}
+}
+}

@@ -1,0 +1,38 @@
+{
+"Tauplitz": {
+"titre": "Tauplitz en été : le plateau des six lacs et le Totes Gebirge",
+"intro": "La Tauplitzalm, à 1 650 m, est présentée comme le plus grand plateau de lacs de montagne d'Europe centrale, avec six lacs au pied du Lawinenstein, du Traweng et du Sturzhahn. Un télésiège quadriplace y mène depuis Tauplitz.",
+"villages": [
+{
+"nom": "Tauplitz",
+"texte": "Village de la région Ausseerland Salzkammergut, point de départ du télésiège de la Tauplitzalm.",
+"pour": "Familles et marcheurs",
+"activites": "6-Seen-Wanderung, sentiers d'alpage, via ferrata Gamsblick, tour panoramique en petit train sur la Tauplitzalm.",
+"vue": "À la montée : la Tauplitzalm et le Totes Gebirge ; à la descente : le massif du Grimming et la vallée de l'Enns.",
+"acces": "Télésiège 4 places Tauplitz I+II jusqu'à la Tauplitzalm ; route à péage depuis Bad Mitterndorf."
+},
+{
+"nom": "Tauplitzalm",
+"alt": 1650,
+"texte": "Plateau d'alpages du Totes Gebirge, où l'on peut marcher des heures vers 1 600 m sans gros dénivelé. Heinrich Harrer y a passé ses étés d'alpage de 1933 à 1936, comme aubergiste de la Grazerhütte.",
+"pour": "Marcheurs et familles",
+"lacs": "Six lacs de montagne, du petit Märchensee au grand Steirersee : Krallersee, Großsee, Märchensee, Steirersee, Tauplitzsee et Schwarzensee. Le Krallersee est un lac de tourbière aux reflets sombres, au pied du Lawinenstein.",
+"cadre": "Alpages et cabanes d'auberge sur le plateau."
+}
+],
+"balades": {
+"resume": "Circuits de lacs et d'alpages sur le plateau, des promenades familiales aux boucles plus longues.",
+"paysage": "Plateau des lacs, Totes Gebirge, Lawinenstein, Grimming.",
+"liste": [
+{
+"nom": "6-Seen-Wanderung",
+"texte": "Boucle panoramique passant par six lacs, des parois d'escalade et des cabanes d'alpage, avec des variantes pour les familles. Elle part du Krallersee, au pied du Lawinenstein, puis passe par le Großsee, le Märchensee, le Steirersee et le Tauplitzsee. Environ 494 m de montée entre 1 445 m et 1 656 m."
+},
+{
+"nom": "Steirersee et Steirerseebankerl",
+"texte": "On peut longer le Steirersee par la rive sud ou nord (pied sûr nécessaire pour cette dernière). Un détour mène au célèbre banc du Steirersee."
+}
+]
+}
+}
+}
