@@ -1,0 +1,44 @@
+{
+"Marilleva": {
+"titre": "Marilleva en été : balcon sur le Val di Sole, malghe et pistes cyclables",
+"intro": "Marilleva se compose de deux parties : Marilleva 900, au bord du Noce, et Marilleva 1400, point de départ de toutes les remontées. L'été, les forêts de conifères et les alpages invitent à la balade.",
+"villages": [
+{
+"nom": "Marilleva 900",
+"alt": 900,
+"texte": "Partie basse de Marilleva, sur la rive droite du torrent Noce, atteignable en train par la ligne Trento–Malè.",
+"pour": "Cyclistes, familles.",
+"activites": "Vélo sur la piste cyclable de la Val di Sole, qui traverse la localité.",
+"acces": "Train Trento–Malè."
+},
+{
+"nom": "Marilleva 1400",
+"alt": 1400,
+"texte": "Partie haute de Marilleva, point de départ de toutes les remontées et de promenades en forêt.",
+"pour": "Familles, randonneurs de moyenne montagne.",
+"activites": "Promenades en forêt vers les malghe, parc de jeux suspendu sur le sentier de la Madonnina delle Cime.",
+"vue": "Depuis le Malghetto di Almazzago, belvédère naturel sur toute la Val di Sole.",
+"cadre": "Forêts de conifères.",
+"acces": "Bus de ligne Malè – Mezzana – Marilleva 1400."
+}
+],
+"balades": {
+"resume": "Des promenades en forêt, de facile à moyenne, vers les malghe de la Val di Sole.",
+"paysage": "Forêts de conifères, alpages, vue sur la vallée.",
+"liste": [
+{
+"nom": "Malghetto di Almazzago",
+"texte": "Promenade facile de 4,3 km (environ 1 h 30) dans les forêts de conifères jusqu'à un belvédère sur la Val di Sole ; non praticable en poussette."
+},
+{
+"nom": "Malga Alta di Fazzon",
+"texte": "Itinéraire de 4,4 km, de niveau moyen à facile, d'environ 2 h dans le silence de la forêt."
+},
+{
+"nom": "Madonnina delle Cime",
+"texte": "Sentier avec un parc de jeux suspendu, praticable en poussette."
+}
+]
+}
+}
+}

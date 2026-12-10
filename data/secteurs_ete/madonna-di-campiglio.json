@@ -1,0 +1,36 @@
+{
+"Madonna di Campiglio": {
+"titre": "Madonna di Campiglio en été : lac Nambino, Cinq Lacs et Dolomites de Brenta",
+"intro": "Madonna di Campiglio est le point de départ de nombreuses excursions au pied des Dolomites de Brenta, dans le parc naturel Adamello-Brenta : lacs alpins, cascades et alpages.",
+"villages": [
+{
+"nom": "Madonna di Campiglio",
+"texte": "Station au pied des Dolomites de Brenta, dans le parc naturel Adamello-Brenta.",
+"pour": "Familles, randonneurs de tous niveaux.",
+"activites": "Randonnée, tour des Cinq Lacs, cascades de Vallesinella, itinéraires vers les alpages.",
+"lacs": "Lac Nambino, petit lac alpin sans route ni piste, au pied des Dolomites de Brenta ; Cinq Lacs (Ritorto, Lambin, entre autres) ; lac des Malghette.",
+"vue": "Depuis la Malga Ritorto, point panoramique sur toute la chaîne des Dolomites de Brenta ; depuis la Malga Brenta Bassa, vue sur le secteur central du Brenta et le Crozzon di Brenta.",
+"cadre": "Dolomites inscrites à l'UNESCO, parc naturel Adamello-Brenta.",
+"acces": "Télécabine des Cinq Lacs, qui raccourcit la montée d'environ une heure et demie ; télécabine de Pradalago vers le lac des Malghette."
+}
+],
+"balades": {
+"resume": "Un lac accessible en poussette et un grand tour de lacs au pied du Brenta.",
+"paysage": "Lacs alpins, forêts d'épicéas, pâturages, Dolomites de Brenta.",
+"liste": [
+{
+"nom": "Lac Nambino",
+"texte": "Marche en légère montée, accessible aux poussettes, d'environ 50 minutes ; refuge sur place et tour du lac possible, pique-nique sur les rives."
+},
+{
+"nom": "Tour des Cinq Lacs",
+"texte": "Boucle panoramique au départ de la station haute de la télécabine des Cinq Lacs (2 065 m), avec les lacs Ritorto, Lambin, Serodoli et Gelato, puis descente par le lac Nambino."
+},
+{
+"nom": "Cascades de Vallesinella et Malga Brenta Bassa",
+"texte": "Itinéraire depuis les cascades jusqu'aux beaux pâturages de la Malga Brenta Bassa."
+}
+]
+}
+}
+}

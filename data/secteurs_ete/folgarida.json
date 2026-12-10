@@ -1,0 +1,37 @@
+{
+"Folgarida": {
+"titre": "Folgarida en été : balcon sur le Brenta, Val Meledrio et lac des Malghette",
+"intro": "Folgarida, dont le nom signifie « lieu des fougères », est un balcon sur les Dolomites de Brenta, point de départ de nombreuses randonnées dans le Val Meledrio, au cœur du parc naturel Adamello-Brenta.",
+"villages": [
+{
+"nom": "Folgarida",
+"alt": 1300,
+"texte": "Station de la commune de Dimaro Folgarida, en Val di Sole, au pied des Dolomites de Brenta.",
+"pour": "Familles, randonneurs de moyenne montagne.",
+"activites": "Randonnées faciles à moyennes dans le Val Meledrio et le parc naturel Adamello-Brenta.",
+"lacs": "Lac des Malghette (environ 1 880 m), lac alpin entouré de forêts avec vue sur les Dolomites de Brenta.",
+"vue": "Folgarida est un vrai balcon sur le Brenta, avec les sommets dolomitiques en belle succession ; les prairies du Solander, sur le Monte Vigo, offrent d'immenses panoramas sur les Dolomites de Brenta.",
+"cadre": "Parc naturel Adamello-Brenta, Val Meledrio.",
+"acces": "Télécabine de Folgarida, de 1 300 m jusqu'à Malghet Aut (1 856 m), point de départ de plusieurs itinéraires."
+}
+],
+"balades": {
+"resume": "Des balades faciles vers des lacs et des alpages, avec le Brenta en toile de fond.",
+"paysage": "Dolomites de Brenta, lacs alpins, Val Meledrio.",
+"liste": [
+{
+"nom": "Lac des Malghette",
+"texte": "Promenade de moyenne montagne vers un lac alpin du parc Adamello-Brenta, au-dessus du Val Meledrio."
+},
+{
+"nom": "Prairies du Solander (Monte Vigo)",
+"texte": "Itinéraire facile d'environ 4 km depuis Malghet Aut, avec de grands panoramas sur le Brenta."
+},
+{
+"nom": "Malghetto di Almazzago",
+"texte": "Promenade presque plate depuis Folgarida jusqu'à un belvédère sur Dimaro."
+}
+]
+}
+}
+}

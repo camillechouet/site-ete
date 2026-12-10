@@ -1,0 +1,36 @@
+{
+"Espot": {
+"titre": "Espot en été : Aigüestortes, Sant Maurici et Encantats",
+"intro": "Espot est une porte d'entrée du parc national d'Aigüestortes i Estany de Sant Maurici. Une route mène du village au parking du Prat de Pierró, à l'entrée du parc.",
+"villages": [
+{
+"nom": "Espot",
+"texte": "Village de la vallée de l'Escrita (Pallars Sobirà), point de départ vers le parc national.",
+"pour": "Randonneurs de tous niveaux, familles, amoureux de lacs.",
+"activites": "Randonnées dans le parc national, itinéraires vers le lac de Sant Maurici, le Monestero et le Portarró d'Espot.",
+"lacs": "Estany de Sant Maurici, estany de Monestero.",
+"vue": "Depuis le chemin du Monestero, vue sur Els Encantats (2 747 m) ; depuis le Portarró d'Espot (2 424 m), vue sur l'Estany Llong et le cirque de Colomèrs d'Espot, dominé par le Tuc de Colomèrs (2 936 m).",
+"cadre": "Prairies, sapinières et zones humides (aigüestortes) du parc national.",
+"acces": "Route d'Espot au parking du Prat de Pierró ; transport public jusqu'au lac de Sant Maurici."
+}
+],
+"balades": {
+"resume": "Des itinéraires faciles vers le lac de Sant Maurici et des excursions plus longues vers les cols.",
+"paysage": "Sapinières, lacs d'altitude, aigüestortes.",
+"liste": [
+{
+"nom": "Chemin du lac de Sant Maurici (Ruta de l'isard)",
+"texte": "Itinéraire facile d'environ 1 h 15 (260 m de dénivelé) par les prairies et la sapinière, le long de la rivière Escrita ; les 450 premiers mètres sont adaptés aux personnes à mobilité réduite."
+},
+{
+"nom": "Vallée de Monestero",
+"texte": "Itinéraire d'environ 1 h 30 de difficulté faible depuis le lac de Sant Maurici, jusqu'aux « fangassals » de Monestero, zone d'aigüestortes de grande beauté, puis l'estany de Monestero."
+},
+{
+"nom": "Portarró d'Espot",
+"texte": "Itinéraire de difficulté modérée (environ 2 h 30, 525 m de dénivelé) depuis le lac de Sant Maurici jusqu'au col, à 2 424 m."
+}
+]
+}
+}
+}

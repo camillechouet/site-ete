@@ -1,0 +1,32 @@
+{
+"Pfelders": {
+"titre": "Pfelders en été : village sans voitures, Lazinser Alm et Stettiner Hütte",
+"intro": "Pfelders est un village du Val Passiria, entouré de montagnes massives (Seelenkogel, Hochwilde, Hochweisse, Sefnarspitze). L'été, il sert de point de départ à des randonnées vers les refuges et les alpages.",
+"villages": [
+{
+"nom": "Pfelders",
+"alt": 1628,
+"texte": "Village du Val Passiria, à circulation apaisée.",
+"pour": "Randonneurs, familles.",
+"activites": "Randonnées vers la Lazinser Alm, la Stettiner Hütte et la Zwickauer Hütte.",
+"vue": "Au fond de la vallée, les puissants sommets sont tout proches.",
+"cadre": "Parc naturel du Groupe de Tessa (Texelgruppe).",
+"acces": "Bus 240 depuis Merano jusqu'à Pfelders."
+}
+],
+"balades": {
+"resume": "Une promenade accessible vers l'alpage de Lazins et une randonnée de haute montagne vers la Stettiner Hütte.",
+"paysage": "Vaste vallée de Pfelders, alpages, mélézins.",
+"liste": [
+{
+"nom": "Lazinser Alm (1 882 m)",
+"texte": "Destination de randonnée populaire et facile d'accès, au fond de la vallée, à environ 1 h 30 à pied depuis le village ; prairies d'alpage parfumées autour de l'auberge."
+},
+{
+"nom": "Stettiner Hütte (2 875 m)",
+"texte": "Randonnée de haute montagne par la vallée de Lazins jusqu'au col d'Eisjöchl ; c'est le point d'appui le plus élevé du Meraner Höhenweg, avec une grande terrasse ensoleillée."
+}
+]
+}
+}
+}

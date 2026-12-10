@@ -1,0 +1,32 @@
+{
+"Pinzolo": {
+"titre": "Pinzolo en été : Val Genova, cascades de Nardis et glaciers de l'Adamello",
+"intro": "Pinzolo est l'un des centres principaux de la Val Rendena, point de départ d'excursions et de promenades. À l'entrée de la Val Genova, la « vallée des cascades », les chutes de Nardis comptent parmi les plus célèbres du Trentin.",
+"villages": [
+{
+"nom": "Pinzolo",
+"texte": "Village de la Val Rendena, avec l'église San Vigilio.",
+"pour": "Randonneurs, familles, amateurs de cascades.",
+"activites": "Sentiers vers les bois, d'anciennes carrières et des parcours thématiques ; Val Genova ; Ciclovia dei Fiori ; Biolago.",
+"lacs": "Biolago de Pinzolo.",
+"vue": "Dans la Val Genova, la plaine de Bedole ouvre le paysage vers le bassin glaciaire de l'Adamello.",
+"cadre": "Parc naturel Adamello-Brenta, Geopark.",
+"acces": "Une navette dessert la Val Genova en été (réservation requise)."
+}
+],
+"balades": {
+"resume": "Un grand classique du Trentin : la promenade aux cascades de la Val Genova.",
+"paysage": "Cascades, forêts de conifères, glaciers de l'Adamello et de la Presanella.",
+"liste": [
+{
+"nom": "Cascades de Nardis",
+"texte": "Chutes de plus de 130 m de haut, symbole de la Val Genova et première grande rencontre en remontant la vallée depuis Carisolo ou Ponte Verde ; le sentier longe le torrent entre conifères et petits ponts de bois."
+},
+{
+"nom": "Plaine de Bedole",
+"texte": "Au bout de la vallée, prairies et tourbières parsemées de malghe et de refuges, départ de nombreuses excursions ; refuge Adamello Collini sur place."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Champorcher": {
+"titre": "Champorcher en été : vallée des lacs, lac Miserin et alpages",
+"intro": "La vallée de Champorcher est la première que l'on rencontre en entrant en Vallée d'Aoste, sur le versant orographique droit. Elle est riche en lacs, grands et petits.",
+"villages": [
+{
+"nom": "Champorcher",
+"texte": "Village de la vallée de Champorcher, avec une tour médiévale, une église paroissiale et un musée consacré à la culture du chanvre et au tissage à la main.",
+"pour": "Randonneurs tranquilles, amateurs de lacs.",
+"activites": "Randonnée vers les lacs, itinéraires dans le secteur de Mont Avic.",
+"lacs": "Lac Miserin (environ 2 580 m), parmi les plus grands bassins lacustres de la Vallée d'Aoste ; lacs Vercoche (2 202 m) et Chiletto (2 322 m) ; lacs Raty et Muffé, aux marges du parc naturel du Mont Avic.",
+"vue": "Depuis la Fenêtre de Champorcher (2 826 m), magnifique panorama sur le groupe du Grand Paradis.",
+"cadre": "Les lacs et pâturages de la vallée, aux confins du parc naturel du Mont Avic."
+}
+],
+"balades": {
+"resume": "Des tours de lacs faciles et la montée au lac Miserin, l'une des excursions les plus fréquentées de la région.",
+"paysage": "Lacs, pâturages, parois rocheuses spectaculaires.",
+"liste": [
+{
+"nom": "Lac Miserin et refuge",
+"texte": "L'une des destinations d'excursion les plus populaires de la Vallée d'Aoste ; le refuge Miserin se trouve à côté du lac, ancien hospice de pèlerins."
+},
+{
+"nom": "Tour des 4 lacs",
+"texte": "Excursion simple dans des lieux peu fréquentés, aux limites du parc du Mont Avic, entre eaux, pâturages et parois rocheuses."
+},
+{
+"nom": "Cuvette de Dondena",
+"texte": "Piste de terre construite à l'époque du roi Victor-Emmanuel II, qui chassait dans la vallée de Champorcher."
+}
+]
+}
+}
+}

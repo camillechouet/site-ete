@@ -1,0 +1,36 @@
+{
+"Finkenberg": {
+"titre": "Finkenberg en été : Penkenjoch, panoramas sur les Alpes du Zillertal",
+"intro": "Deux télécabines mènent de Finkenberg au Penkenjoch (2 095 m), avec un panorama sur les Alpes du Zillertal et le glacier de Hintertux.",
+"villages": [
+{
+"nom": "Finkenberg",
+"texte": "Village du Zillertal, point de départ des Finkenberger Almbahnen.",
+"pour": "Familles, randonneurs.",
+"activites": "Sentiers à thème, randonnées panoramiques, FunSportStation et Pepis Kinderland au Penken.",
+"commerces": "Restaurants et auberges d'alpage sur le Penken : Penkenalm, Granatalm, Penkenjochhaus, Penken Panorama Restaurant.",
+"vue": "Panorama sur les trois-mille des Alpes du Zillertal ; depuis le point le plus haut du PanoramaRundWeg, vue sur la vallée de Tux jusqu'aux Alpes de Tux.",
+"cadre": "Chapelle Granatkapelle, près du lac de retenue, conçue par l'architecte suisse Mario Botta.",
+"acces": "Deux télécabines (Finkenberger Almbahnen) de Finkenberg au Penkenjoch ; bus 4104."
+}
+],
+"balades": {
+"resume": "Un sentier panoramique accessible aux poussettes et de plus longues randonnées sur les alpages.",
+"paysage": "Alpes du Zillertal, Hintertux, alpages du Penken.",
+"liste": [
+{
+"nom": "PanoramaRundWeg Penken",
+"texte": "Sentier facile de 4,4 km (environ 1 h 45), adapté aux poussettes, de la station haute de la Kombibahn au Penkenjoch, puis à la station haute de la Penkenbahn."
+},
+{
+"nom": "Penkenjoch – Zirbenweg",
+"texte": "Sentier panoramique facile de 3,0 km (environ 1 h)."
+},
+{
+"nom": "Almenpanorama Penken – Wanglalm",
+"texte": "Randonnée de difficulté moyenne de 12,7 km (environ 4 h 20), avec vue sur les Alpes du Zillertal et la crête principale de Tux."
+}
+]
+}
+}
+}
