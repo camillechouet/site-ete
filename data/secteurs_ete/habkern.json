@@ -1,0 +1,36 @@
+{
+"Habkern": {
+"titre": "Habkern en été : village de la Sonnenterrasse et crêtes du Niederhorn",
+"intro": "Habkern est un petit village de montagne de l'Oberland bernois, à l'écart des grands sites touristiques. De ses chemins partent des crêtes qui rejoignent le Niederhorn, belvédère à 360° sur le lac de Thoune et sur l'Eiger, le Mönch et la Jungfrau.",
+"villages": [
+{
+"nom": "Habkern",
+"alt": 1055,
+"texte": "Petit village de montagne de l'Oberland bernois, relié à Interlaken par bus postal ; certains randonneurs le qualifient de « petite perle ».",
+"pour": "Randonneurs",
+"activites": "Randonnée sur crêtes vers le Niederhorn, Gemmenalphorn et Burgfeldstand.",
+"vue": "Depuis le Niederhorn (1 950 m), panorama à 360° et vue sur le lac de Thoune, l'Eiger, le Mönch et la Jungfrau.",
+"cadre": "Terrasse ensoleillée de Beatenberg et crêtes du Niederhorn.",
+"acces": "Retour de Habkern à Interlaken Ouest en bus postal."
+}
+],
+"balades": {
+"resume": "Des traversées de crête entre le Niederhorn et Habkern, et des liaisons vers Beatenberg.",
+"paysage": "Niederhorn, Thunersee, Alpes bernoises.",
+"liste": [
+{
+"nom": "Niederhorn – Burgfeldstand – Gemmenalphorn – Habkern",
+"texte": "Itinéraire de 10,7 km (3 h 45, 1 200 m de dénivelé), de niveau moyen, présenté par BLS comme le plus beau sentier de Suisse."
+},
+{
+"nom": "Panorama du Güggisgrat",
+"texte": "Randonnée de 11,5 km (environ 3 h 50) du Niederhorn à Habkern par le Gemmenalphorn, Seefeld/Oberberg et Bäreney."
+},
+{
+"nom": "Beatenberg – Habkern",
+"texte": "Randonnée de 12 km (environ 3 h 50) sur la terrasse ensoleillée de Beatenberg jusqu'au village de Habkern."
+}
+]
+}
+}
+}

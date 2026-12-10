@@ -1,0 +1,26 @@
+{
+"Schia": {
+"titre": "Schia en été : pied du Monte Caio et panoramas de l'Apennin parmesan",
+"intro": "Schia est une frazione de Tizzano Val Parma, au pied du Monte Caio, massif isolé de l'Apennin parmesan couvert de forêts et de panoramas. En été, la station de ski devient le point de départ de randonnées, de trail et de VTT.",
+"villages": [
+{
+"nom": "Schia",
+"texte": "Petite localité de montagne au pied du Monte Caio, à moins d'une heure de Parme.",
+"pour": "Randonneurs et familles",
+"activites": "Trekking, trail running, VTT, équitation.",
+"vue": "Au sommet du Monte Caio, près du monument à Fabio Bocchialini, vue à 360° sur l'Apennin parmesan et sur le val Cedra.",
+"cadre": "Forêts et massif isolé de l'Apennin parmesan."
+}
+],
+"balades": {
+"resume": "Des boucles autour du Monte Caio au départ du village.",
+"paysage": "Apennin parmesan, val Cedra.",
+"liste": [
+{
+"nom": "Anello du Monte Caio",
+"texte": "Boucle d'environ 9 km au départ de Schia (environ 3 h, 410 m de dénivelé), avec une aire de pique-nique équipée d'un gril."
+}
+]
+}
+}
+}

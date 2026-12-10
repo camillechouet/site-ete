@@ -1,0 +1,39 @@
+{
+"Marbachegg": {
+"titre": "Marbachegg en été : terrasse ensoleillée de l'Entlebuch face à la Schrattenfluh",
+"intro": "La Marbachegg, dans la biosphère de l'Entlebuch (UNESCO), est une terrasse ensoleillée desservie par la télécabine « Bretzelibahn » depuis Marbach. La vue y embrasse la Schrattenfluh, le Hohgant et, entre eux, les Alpes bernoises.",
+"villages": [
+{
+"nom": "Marbachegg",
+"texte": "Terrasse de montagne au-dessus de Marbach, avec le Berggasthaus Marbachegg et des aires de grillades, dont une au Speichersee.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, grillades, marmottes à observer en été, tours panoramiques.",
+"vue": "Vue sur la Schrattenfluh et le Hohgant, avec les Alpes bernoises entre les deux.",
+"cadre": "Biosphère de l'Entlebuch, classée par l'UNESCO.",
+"acces": "Télécabine (« Bretzelibahn ») depuis Marbach, environ 10 minutes."
+}
+],
+"balades": {
+"resume": "Un petit tour d'horizon et des boucles plus longues, avec descente vers Marbach.",
+"paysage": "Schrattenfluh, Hohgant, Alpes bernoises.",
+"liste": [
+{
+"nom": "Rundweg Marbachegg",
+"texte": "Boucle facile de 1,8 km (40 minutes) au départ du Berggasthaus, où les marmottes s'ébattent en été."
+},
+{
+"nom": "Marbachegg – Hürnli – Marbach",
+"texte": "Randonnée panoramique de 14,6 km de la terrasse de Marbachegg au village de Marbach, par le Hürnli."
+},
+{
+"nom": "Marbachegg – Bumbach – Marbach",
+"texte": "Boucle de 14 km (environ 4 h) à la vue dégagée sur la Schrattenfluh, le Hohgant et les Alpes bernoises."
+},
+{
+"nom": "Marbachegg – Kemmeriboden",
+"texte": "Randonnée de 8,1 km (environ 2 h 35) jusqu'au Kemmeriboden-Bad, réputé pour sa Merängge."
+}
+]
+}
+}
+}

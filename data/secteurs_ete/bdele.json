@@ -1,0 +1,37 @@
+{
+"Bödele": {
+"titre": "Bödele en été : terrasse du Bregenzerwald au-dessus du Rheintal",
+"intro": "Le Bödele est une zone de détente au col du Losenpass, entre Dornbirn et Schwarzenberg, dans le Vorarlberg. Il est connu pour son lac de tourbière d'origine glaciaire, ses tourbières protégées et la vue depuis le Hochälpelekopf sur le Bregenzerwald, la vallée du Rhin et le lac de Constance.",
+"villages": [
+{
+"nom": "Bödele",
+"alt": 1140,
+"texte": "Zone de détente au col du Losenpass, reliée à Dornbirn et à Schwarzenberg par bus.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée de cabane en cabane, tour du Fohramoos, ascension du Hochälpelekopf.",
+"lacs": "Le Bödelesee, lac de tourbière façonné par les glaciers de l'ère glaciaire.",
+"vue": "Depuis le Hochälpelekopf (1 463 m), vue sur le Bregenzerwald, le Rheintal jusqu'au lac de Constance et l'Appenzellerland.",
+"cadre": "Fohramoos : tourbière haute de 55 ha classée Natura 2000.",
+"acces": "Bus de Dornbirn et de Schwarzenberg jusqu'à la Bödele Passhöhe."
+}
+],
+"balades": {
+"resume": "Des boucles de cabane en cabane et une descente panoramique vers Schwarzenberg.",
+"paysage": "Bregenzerwald, Rheintal, lac de Constance.",
+"liste": [
+{
+"nom": "Bödele – Hochälpele",
+"texte": "Boucle de 7,5 km (environ 2 h 30) jusqu'à la croix sommitale et à la Hochälpelehütte, à 1 464 m."
+},
+{
+"nom": "Bödele – Schwarzenberg",
+"texte": "Randonnée panoramique de 9,3 km (3 h), facile, avec descente par la Lustenauer Hütte vers le village de Schwarzenberg."
+},
+{
+"nom": "Bödele – Brüggelekopf",
+"texte": "Tour par le Geißkopf et la Berchtoldshöhe jusqu'au Brüggelekopf (1 182 m), la montagne de la commune d'Alberschwende."
+}
+]
+}
+}
+}

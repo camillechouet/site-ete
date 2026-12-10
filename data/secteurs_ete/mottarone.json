@@ -1,0 +1,27 @@
+{
+"Mottarone": {
+"titre": "Mottarone en été : la terrasse sur les sept lacs",
+"intro": "Le Mottarone, entre le lac Majeur et le lac d'Orta, est un belvédère naturel sur la chaîne des Alpes. Depuis le sommet, le regard embrasse sept lacs, le massif du Mont Rose et la plaine du Pô.",
+"villages": [
+{
+"nom": "Mottarone",
+"texte": "Sommet entre le bassin du lac Majeur et celui du lac d'Orta, au-dessus de Stresa. En été, les sentiers de la montagne se prêtent à la randonnée et à la cueillette des champignons.",
+"pour": "Randonneurs et amateurs de panoramas",
+"activites": "Randonnée, trekking, sentiers à travers bois.",
+"lacs": "Depuis le sommet, vue sur le lac Majeur, le lac d'Orta, le lac de Mergozzo et d'autres bassins : la « terrasse des sept lacs ».",
+"vue": "Panorama à 360° : de la plaine du Pô aux cimes des Alpes, du Mont Rose aux Alpes suisses.",
+"cadre": "Montagne granitique entre Piémont et Lombardie."
+}
+],
+"balades": {
+"resume": "Des sentiers de trekking à travers les bois de la montagne.",
+"paysage": "Lac Majeur, lac d'Orta, Mont Rose, plaine du Pô.",
+"liste": [
+{
+"nom": "Sentiers du Mottarone",
+"texte": "Itinéraires de trekking à travers les bois de la montagne, très fréquentés en été."
+}
+]
+}
+}
+}

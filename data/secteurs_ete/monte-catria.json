@@ -1,0 +1,30 @@
+{
+"Monte Catria": {
+"titre": "Monte Catria en été : forêts de hêtres, ermitage de Fonte Avellana et panorama sur l'Adriatique",
+"intro": "Le Monte Catria (1 701 m), sur la frontière entre Ombrie et Marches, est couvert de hêtraies. Sur son versant nord-est, l'ermitage de Fonte Avellana, fondé vers l'an 980 et cité par Dante, est le point de départ d'ascensions vers le sommet.",
+"villages": [
+{
+"nom": "Fonte Avellana",
+"texte": "Monastère camaldule du Monte Catria, dans la commune de Serra Sant'Abbondio, au cœur de forêts anciennes.",
+"pour": "Randonneurs et amateurs de patrimoine",
+"activites": "Randonnée au sommet, visite du monastère, parcours géologique et naturaliste autour de l'abbaye.",
+"vue": "Depuis le sommet du Monte Catria, la vue embrasse l'Adriatique à l'est et les reliefs ombriens à l'ouest.",
+"cadre": "Hêtraies du Monte Catria ; l'été y est frais et silencieux selon SportOutdoor24."
+}
+],
+"balades": {
+"resume": "L'ascension du Catria par la Rocca Baiarda et un sentier naturaliste autour de l'ermitage.",
+"paysage": "Apennin ombro-marchigiano, Adriatique.",
+"liste": [
+{
+"nom": "Fonte Avellana – Monte Catria",
+"texte": "Ascension par la Rocca Baiarda : environ 950 m de dénivelé et 5 h 30 aller-retour."
+},
+{
+"nom": "Percorso Fonte Avellana",
+"texte": "Itinéraire géologique et naturaliste de 6,5 km (aller-retour) autour du monastère, par des chemins différents à l'aller et au retour."
+}
+]
+}
+}
+}

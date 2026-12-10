@@ -1,0 +1,30 @@
+{
+"Balderschwang": {
+"titre": "Balderschwang en été : crêtes de la Nagelfluhkette et cascade du Scheuenalpe",
+"intro": "Balderschwang est l'un des cinq villages des « Hörner Dörfer » de l'Allgäu, au cœur du parc naturel de la Nagelfluhkette. La randonnée se pratique surtout de mai à novembre, sur les crêtes entre le Rangiswanger Horn et le Bleicherhorn, ou vers l'une des plus hautes cascades du parc.",
+"villages": [
+{
+"nom": "Balderschwang",
+"texte": "Village de montagne de l'Allgäu, dans le parc naturel de la Nagelfluhkette, rattaché à la communauté administrative de la Hörnergruppe. La ligne de bus 46 relie le village au col du Riedbergpass.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée sur les crêtes, cascade du Scheuenwasserfall.",
+"vue": "Le Riedberger Horn, sommet le plus connu du parc naturel, offre une vue très étendue depuis son sommet ; le Siplingerkopf se gagne depuis la crête.",
+"cadre": "Parc naturel de la Nagelfluhkette, à cheval sur le Vorarlberg et l'Allgäu."
+}
+],
+"balades": {
+"resume": "Des tours sur les crêtes et une randonnée familiale vers une cascade.",
+"paysage": "Nagelfluhkette, Allgäuer Alpen.",
+"liste": [
+{
+"nom": "Zeitweg",
+"texte": "Bus 46 jusqu'au Riedbergpass puis retour à pied à Balderschwang par la longue crête entre le Rangiswanger Horn et le Bleicherhorn, avec la possibilité de poursuivre vers le Siplingerkopf."
+},
+{
+"nom": "Scheuenwasserfall",
+"texte": "Boucle de 4,8 km (environ 1 h 40) vers l'une des plus hautes cascades du parc naturel de la Nagelfluhkette ; familiale, avec une possibilité de rafraîchir les pieds dans le bassin au pied de la cascade."
+}
+]
+}
+}
+}

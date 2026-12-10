@@ -1,0 +1,35 @@
+{
+"Rathvel": {
+"titre": "Rathvel en été : étang de tourbière et sommet du Niremont",
+"intro": "Rathvel est une petite station des Préalpes fribourgeoises, entre le Niremont et le Moléson, au-dessus de Châtel-Saint-Denis. Elle est le point de départ de randonnées familiales, d'un sentier autour d'un ancien étang de tourbière et de l'ascension du Niremont, avec sa vue panoramique à 360°.",
+"villages": [
+{
+"nom": "Rathvel",
+"texte": "Petite station au pied du Niremont. Un parking d'une centaine de places se trouve à proximité de la station, et une chapelle de Rathvel se tient sur la route du Moléson.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée au Niremont, tour de l'étang de Rathvel, Sentiers Gourmands.",
+"lacs": "L'étang de Rathvel, ancienne tourbière exploitée il y a plusieurs siècles, se parcourt en une boucle didactique d'environ 30 minutes.",
+"vue": "Du sommet du Niremont (1 514 m), panorama à 360°.",
+"cadre": "Selle entre les sommets du Niremont et du Moléson, dans le sud-ouest des Préalpes fribourgeoises."
+}
+],
+"balades": {
+"resume": "Un petit tour de l'étang, une boucle jusqu'au Niremont et une balade gourmande.",
+"paysage": "Niremont, Moléson, Préalpes fribourgeoises.",
+"liste": [
+{
+"nom": "Étang de Rathvel",
+"texte": "Boucle didactique de 30 minutes autour de l'ancienne tourbière, au départ du parking de la station."
+},
+{
+"nom": "Niremont",
+"texte": "Boucle de 6 km (environ 2 h, 340 m de dénivelé), assez facile, jusqu'au sommet à 1 514 m, avec un panorama à 360°."
+},
+{
+"nom": "Sentier gourmand montagnard",
+"texte": "Boucle panoramique de 8 km (2 h 45, 442 m de dénivelé) d'un niveau moyen ; un forfait gourmand est proposé par l'office du tourisme."
+}
+]
+}
+}
+}
