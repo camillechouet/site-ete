@@ -1,0 +1,29 @@
+{
+"Brunni (Engelberg)": {
+"titre": "Brunni, le côté ensoleillé d'Engelberg",
+"intro": "Le Brunni est la face ensoleillée d'Engelberg, avec une vue sur le Titlis et le Hahnen, la montagne locale. Un bus d'été gratuit relie la gare d'Engelberg à la station inférieure du téléphérique de Brunni, jusqu'à Ristis.",
+"villages": [
+{
+"nom": "Ristis",
+"texte": "Ristis est la station supérieure du téléphérique de Brunni, au-dessus d'Engelberg. Le Panoramaweg y commence.",
+"vue": "Depuis la Brunnihütte, on voit le Titlis et le Hahnen. Le Härzlisee se trouve à proximité.",
+"activites": "La Berglodge Ristis propose hébergement et repas. À la Rigidalalp, un Älplerbeizli sert des spécialités d'Engelberg.",
+"acces": "Le téléphérique de Brunni monte de la station de vallée à Ristis. On peut aussi y marcher depuis Engelberg."
+}
+],
+"balades": {
+"resume": "Au départ de Ristis, les sentiers panoramiques sont faciles, bien aménagés et familiaux.",
+"paysage": "Titlis, Hahnen et Härzlisee.",
+"liste": [
+{
+"nom": "Panoramaweg Ristis – Rigidalalp – Brunnihütte",
+"texte": "Sentier de 3,1 km environ, difficulté moyenne, avec un très beau panorama. Un télésiège ramène de la Brunnihütte à Ristis."
+},
+{
+"nom": "Brunni-Trail",
+"texte": "Sentier nature balisé de 7 km en boucle de Ristis à la Brunnihütte SAC par la Rigidalalp, avec panneaux d'information et chasse au trésor de Globi."
+}
+]
+}
+}
+}

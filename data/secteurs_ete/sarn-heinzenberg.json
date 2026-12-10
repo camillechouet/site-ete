@@ -1,0 +1,34 @@
+{
+"Sarn Heinzenberg": {
+"titre": "Sarn, village du Heinzenberg face au Piz Beverin",
+"intro": "Sarn se trouve sur le Heinzenberg extérieur, à 1 150 m d'altitude. Le village paysan a conservé un cœur authentique, selon MySwitzerland.",
+"villages": [
+{
+"nom": "Sarn",
+"alt": 1150,
+"texte": "Sarn est un village agricole typique. Les vieilles fermes forment ruelles et places, et la fontaine de la place sert encore d'abreuvoir au bétail.",
+"vue": "Sur le circuit panoramique du Heinzenberg, une prairie fleurie ouvre la vue sur le Piz Beverin.",
+"activites": "Le Berggasthaus Parsiras, avec une terrasse panoramique, ainsi que l'Älplibar jalonnent les circuits.",
+"acces": "Un parking gratuit se trouve à Sarn Lescha, près de la remontée. Le car postal dessert l'arrêt Sarn, Lescha."
+}
+],
+"balades": {
+"resume": "Les circuits de Sarn grimpent doucement sur les pentes du Heinzenberg jusqu'aux alpages et à la crête.",
+"paysage": "Prairies fleuries, alpages du Heinzenberg et Piz Beverin.",
+"liste": [
+{
+"nom": "Circuit gourmand de Sarn",
+"texte": "Boucle panoramique de 10,5 km, environ 3 h 45, avec 614 m de dénivelé, entre 1 298 m et 1 860 m, qui passe par le Parsiras."
+},
+{
+"nom": "Sarneralprunde",
+"texte": "Circuit autour de Dultschegnas, Parsiras et la Sarneralp, avec l'Älplibar en chemin."
+},
+{
+"nom": "Rundwanderung Tguma",
+"texte": "Montée par la route d'alpage jusqu'à la Sarner Alp, exploitée l'été, puis par un sentier jusqu'à la crête."
+}
+]
+}
+}
+}

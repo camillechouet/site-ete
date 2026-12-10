@@ -1,0 +1,33 @@
+{
+"Wildhaus": {
+"titre": "Wildhaus, entre les Churfirsten et l'Alpstein",
+"intro": "Wildhaus se situe entre les massifs jumeaux de l'Alpstein et des Churfirsten, non loin de la source de la Thur, dans le Toggenburg.",
+"villages": [
+{
+"nom": "Wildhaus",
+"texte": "Wildhaus est un village du Toggenburg d'où partent plusieurs sentiers thématiques.",
+"vue": "Sur le Toggenburger Höhenweg, les Churfirsten semblent à portée de main, tandis que de l'autre côté se déploient le paysage de la vallée et le Säntis.",
+"activites": "Le Klangweg compte entre 25 et 30 installations sonores, entre Alt St. Johann et Wildhaus. Le Sagenweg raconte des légendes de géants et de dragons sur 12 panneaux.",
+"acces": "Le télésiège de Gamsalp part de Wildhaus ; le Klangweg se termine à l'Oberdorf de Wildhaus."
+}
+],
+"balades": {
+"resume": "Les randonnées de Wildhaus vont du Klangweg, très accessible, aux crêtes face aux Churfirsten.",
+"paysage": "Churfirsten, Säntis et pâturages du Toggenburg.",
+"liste": [
+{
+"nom": "Klangweg Toggenburg",
+"texte": "Promenade facile (T1) au pied des Churfirsten, de l'alpage Sellamatt à l'Iltios, puis jusqu'à l'Oberdorf. Praticable de juin à octobre. L'étape Sellamatt – Iltios dure environ 45 min."
+},
+{
+"nom": "Chäserrugg – Gamsalp",
+"texte": "Courte randonnée depuis le Chäserrugg (2 260 m), sommet panoramique des Churfirsten, jusqu'à la Gamsalp au-dessus de Wildhaus."
+},
+{
+"nom": "Toggenburger Höhenweg",
+"texte": "Itinéraire qui accompagne le Klangweg sur environ deux kilomètres puis monte vers la Vordere Selunalp, proche des grottes préhistoriques du Wildenmannlisloch."
+}
+]
+}
+}
+}

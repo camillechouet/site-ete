@@ -1,0 +1,32 @@
+{
+"Koralpe": {
+"titre": "Koralpe, l'Großer Speikkogel et les prairies d'altitude",
+"intro": "La Koralpe est l'un des massifs des Alpes de Lavanttal, à l'est de la Carinthie. Son sommet, le Großer Speikkogel (2 140 m), est le plus haut des Alpes de Lavanttal.",
+"villages": [
+{
+"nom": "Koralpe",
+"texte": "La Koralpe est un massif d'environ 25 km de long, à l'est de la vallée de la Lavant.",
+"vue": "Le Großer Speikkogel offre un très large panorama. Le Kleiner Speikkogel, 2 117 m, est le plus haut sommet de la région Südsteiermark.",
+"cadre": "La Koralpe est décrite par l'office du tourisme de Styrie comme un lieu d'alpages doux, de ruisseaux clairs et de cascades."
+}
+],
+"balades": {
+"resume": "Les itinéraires de la Koralpe suivent des crêtes herbeuses et mènent au Großer Speikkogel.",
+"paysage": "Alpages doux, crêtes herbeuses et large panorama sur le Lavanttal.",
+"liste": [
+{
+"nom": "Panorama-Rundwanderung Koralpe",
+"texte": "Boucle de 13,1 km, environ 4 h 45, avec 683 m de dénivelé. La montée est relativement raide, puis la crête est plate et confortable, avec un beau panorama."
+},
+{
+"nom": "Lavanttaler Höhenweg, étape 2",
+"texte": "Itinéraire de la Stiftshütte à la Weinebene (16,7 km, environ 5 h 30) qui passe par le Großer Speikkogel."
+},
+{
+"nom": "Koralm Kristall Trail, étape 3",
+"texte": "De la Weinebene à la Stiftshütte, 19 km, environ 6 h, via la Hühnerstütze jusqu'au Großer Speikkogel."
+}
+]
+}
+}
+}

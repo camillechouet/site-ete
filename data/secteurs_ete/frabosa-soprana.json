@@ -1,0 +1,32 @@
+{
+"Frabosa Soprana": {
+"titre": "Frabosa Soprana, entre val Maudagna et val Corsaglia",
+"intro": "Frabosa Soprana est un village piémontais de la province de Cuneo, niché entre la val Maudagna et la val Corsaglia. Il abrite la célèbre grotte de Bossea.",
+"villages": [
+{
+"nom": "Frabosa Soprana",
+"texte": "Le village se trouve sous les pentes du Mondolè. Des sentiers de tous niveaux serpentent entre bois de châtaigniers et hameaux alpins.",
+"activites": "La grotte de Bossea, ouverte en 1874, fut la première grotte aménagée pour le public en Italie. Sa température est constante, à 9 °C.",
+"cadre": "Le sentier n° 6, court et balisé, monte vers la Rocca Davì, dans les collines du Mondolè."
+}
+],
+"balades": {
+"resume": "Au départ de Frabosa Soprana, les promenades visent le Monte Alpet ou des sommets plus exigeants des Alpes ligures.",
+"paysage": "Châtaigniers, hameaux alpins et vue sur le Mondolè.",
+"liste": [
+{
+"nom": "Grotte de Bossea",
+"texte": "Complexe karstique de la val Corsaglia, d'importance scientifique et touristique. La visite dure environ 100 minutes."
+},
+{
+"nom": "Monte Alpet",
+"texte": "Promenades possibles depuis Frabosa Soprana, citées par The Wom."
+},
+{
+"nom": "Sentier n° 6, vers la Rocca Davì",
+"texte": "Court chemin balisé au-dessus du village."
+}
+]
+}
+}
+}

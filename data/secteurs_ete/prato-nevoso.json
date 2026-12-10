@@ -1,0 +1,29 @@
+{
+"Prato Nevoso": {
+"titre": "Prato Nevoso, belvédère sur les Alpes ligures",
+"intro": "Prato Nevoso, à 1 500 m, se trouve dans le cadre des Alpes ligures, dans la province de Cuneo. Italia.it note que la station est située dans une zone très ensoleillée.",
+"villages": [
+{
+"nom": "Prato Nevoso",
+"alt": 1500,
+"texte": "Prato Nevoso est la pointe du comprensorio du Mondolè Ski, avec Artesina et Frabosa Soprana. Le site appartient à la commune de Frabosa Sottana.",
+"activites": "Le Mondolè Park rassemble les Grottes du Caudano, un parc d'aventure et un musée de la montagne.",
+"vue": "Du Monte Mondolè, le panorama couvre les Alpes ligures et, par temps clair, le port de Gênes."
+}
+],
+"balades": {
+"resume": "Le Mondolè est la randonnée de référence depuis Prato Nevoso.",
+"paysage": "Pyramide du Mondolè, crêtes et vue lointaine sur le Viso.",
+"liste": [
+{
+"nom": "Monte Mondolè depuis le Colle Balma",
+"texte": "Itinéraire de 8 km environ selon Visit Cuneese, qui rejoint la crête sud du Mondolè au-dessus de 2 200 m."
+},
+{
+"nom": "Mondolè par le Colle Seirasso",
+"texte": "Boucle de 5,7 km par le Colla Bauzano jusqu'à Artesina, citée par Gulliver."
+}
+]
+}
+}
+}

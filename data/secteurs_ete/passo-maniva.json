@@ -1,0 +1,33 @@
+{
+"Passo Maniva": {
+"titre": "Passo Maniva, prairies alpines et crêtes de la haute Val Trompia",
+"intro": "Le Maniva se trouve dans la haute Val Trompia, en Lombardie. Italia.it le décrit entre prairies alpines et sommets enneigés. Le gestionnaire de la station parle de sentiers bien balisés vers les plus beaux secteurs de la haute vallée.",
+"villages": [
+{
+"nom": "Passo Maniva",
+"alt": 1669,
+"texte": "Le col du Maniva est à 1 669 m, au fond de la Val Trompia. Il sert de point de départ à plusieurs itinéraires de crête.",
+"vue": "Du Dosso Alto (2 065 m), le regard embrasse de nombreux sommets de la province de Brescia, dont le Mont Guglielmo et le Cornone di Blumone.",
+"activites": "Des aires de pique-nique et des refuges jalonnent les sentiers. L'hôtel-restaurant Dosso Alto, au col, sert de base pour un repas ou une nuit."
+}
+],
+"balades": {
+"resume": "Les sentiers du Maniva relient prairies, lacs alpins et crêtes aux passages historiques entre la Val Trompia et la Val Sabbia.",
+"paysage": "Prairies alpines, crêtes rocheuses et sommets de la province de Brescia.",
+"liste": [
+{
+"nom": "Dosso Alto",
+"texte": "Boucle exigeante de 10,7 km au départ du Giogo del Maniva, environ 4 h 45. Le sommet offre un excellent point de vue ; les lacs alpins et les prairies fleuries font partie du paysage."
+},
+{
+"nom": "Passo delle Sette Crocette",
+"texte": "Ancienne route entre la haute Val Trompia et la Val Grigna, avec un mur en pierres sèches et sept croix de fer."
+},
+{
+"nom": "Sentiers de la Résistance",
+"texte": "Trek proposé par la station, qui évoque la chapelle sainte Barbara bâtie comme une grotte, chère aux mineurs."
+}
+]
+}
+}
+}

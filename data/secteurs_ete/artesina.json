@@ -1,0 +1,32 @@
+{
+"Artesina": {
+"titre": "Artesina, au pied du Mondolè",
+"intro": "Artesina fait partie du comprensorio du Mondolè, dans le Monregalese. Le Monte Mondolè, reconnaissable à sa forme de pyramide, domine les vallées de l'Ellero, de la Maudagna et de la Corsaglia.",
+"villages": [
+{
+"nom": "Artesina",
+"texte": "Artesina est l'une des quatre localités du comprensorio du Mondolè, avec Frabosa Soprana, Frabosa Sottana et Prato Nevoso. L'été, la région propose des pistes et installations pour l'e-bike, le VTT, le golf et l'équitation.",
+"vue": "Du sommet du Mondolè, le panorama s'étend sur une grande partie des Alpes ligures, du Mongioie à la Bisalta, sur les Alpes maritimes et, au loin, sur le Viso.",
+"activites": "Le tubing d'été est pensé pour les enfants. Les sorties éducatives aux Grottes du Caudano et de Bossea sont recommandées pour les enfants en âge scolaire."
+}
+],
+"balades": {
+"resume": "L'été, Artesina est le point de départ des randonnées vers le Mondolè et les alpages voisins.",
+"paysage": "Pyramide du Mondolè et vue sur les Alpes ligures.",
+"liste": [
+{
+"nom": "Monte Mondolè depuis Artesina",
+"texte": "Itinéraire en altitude d'environ 12 km, difficile, avec 940 m de dénivelé, et un large panorama des Alpes maritimes à la Méditerranée, selon komoot."
+},
+{
+"nom": "F16, de Frabosa Sottana à Artesina",
+"texte": "Sentier modéré de 8,8 km, avec 573 m de dénivelé, à travers des paysages alpins."
+},
+{
+"nom": "Rifugio Balma",
+"texte": "Point de départ de l'anneau du Mondolè (1 883 m, 500 m de dénivelé), de difficulté E, selon Montagna.tv."
+}
+]
+}
+}
+}
