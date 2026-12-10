@@ -1,0 +1,43 @@
+{
+"Gaschurn": {
+"titre": "Gaschurn en été : Silvretta-Bielerhöhe, Piz Buin et village de randonnée",
+"intro": "Gaschurn-Partenen, village de randonnée certifié du Montafon, est la porte d'accès à la Silvretta-Bielerhöhe, avec les cabanes, les lacs de retenue et les vues sur le Piz Buin.",
+"villages": [
+{
+"nom": "Gaschurn",
+"alt": 979,
+"texte": "Village du Montafon, au départ de la télécabine du Tafamunt.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, VTT et VTT électrique, escalade, musée de l'alpinisme et du tourisme.",
+"vue": "Depuis la Silvretta-Bielerhöhe, on voit le Piz Buin (3 312 m), plus haut sommet du Vorarlberg.",
+"cadre": "Village de randonnée certifié.",
+"acces": "L'été, la Silvretta-Bielerhöhe s'atteint par la Vermuntbahn et le bus-tunnel."
+},
+{
+"nom": "Partenen",
+"alt": 1051,
+"texte": "Hameau de Gaschurn-Partenen, point de départ de la Vermuntbahn vers la Silvretta-Bielerhöhe.",
+"lacs": "Lacs de retenue du Vermunt et de la Silvretta,.",
+"acces": "Vermuntbahn depuis Partenen."
+}
+],
+"balades": {
+"resume": "Des randonnées autour des lacs de retenue et des cabanes, avec un panorama sur les sommets de la Silvretta.",
+"paysage": "Silvretta, lacs de retenue, Piz Buin.",
+"liste": [
+{
+"nom": "Vermuntsee – Silvretta-Bielerhöhe",
+"texte": "Promenade sur la crête du barrage du Vermunt, avec des panneaux d'information, jusqu'à la Silvretta-Bielerhöhe."
+},
+{
+"nom": "Silvrettasee – Wiesbadener Hütte",
+"texte": "Randonnée au départ de la Silvretta-Bielerhöhe (2 000 m) ; dès la première croupe, belle vue sur le Piz Buin."
+},
+{
+"nom": "Vermuntsee – Madlenerhaus",
+"texte": "Retour vers la Silvretta-Bielerhöhe en passant par la Madlenerhaus, avec deux lacs de montagne sur le chemin."
+}
+]
+}
+}
+}

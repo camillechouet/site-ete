@@ -1,0 +1,36 @@
+{
+"Kals-Matrei": {
+"titre": "Kals-Matrei en été : Großglockner, Europa Panoramaweg et trois-mille",
+"intro": "Entre Kals am Großglockner et Matrei en Tyrol oriental, un océan de trois-mille entoure le Großglockner, le plus haut sommet d'Autriche (3 798 m). Des remontées montent à Goldried, à plus de 2 000 m.",
+"villages": [
+{
+"nom": "Kals am Großglockner",
+"texte": "Petit village au pied des parois du Großglockner, entouré de prairies fleuries et de fermes.",
+"pour": "Randonneurs, familles.",
+"activites": "Randonnée, parcours pédagogique, VTT.",
+"commerces": "Bergrestaurant Glocknerblick à Kals.",
+"vue": "Le Großglockner se dresse derrière le village ; sur l'Europa Panoramaweg, 66 trois-mille se découvrent.",
+"cadre": "Parc national des Hohe Tauern.",
+"acces": "Télécabines de Kals et de Matrei vers Goldried."
+}
+],
+"balades": {
+"resume": "Des sentiers faciles à Goldried et plusieurs itinéraires sous le Großglockner.",
+"paysage": "Hohe Tauern, Großglockner, Dorfertal.",
+"liste": [
+{
+"nom": "Europa Panoramaweg",
+"texte": "Large chemin de randonnée à altitude constante, sans grand effort, par la Goldriedalm jusqu'au Kals-Matreier Törl (maison du Törl à 2 207 m)."
+},
+{
+"nom": "Kalser Tauern – Dorfertal",
+"texte": "Itinéraire qui redescend du Kalser Tauern avec le Dorfersee en point de vue, par le Dorfertal jusqu'à la gorge de la Dabaklamm."
+},
+{
+"nom": "Kalser Stockmühlen",
+"texte": "Petits moulins à eau en bois, préservés le long du ruisseau et expliqués sur un court sentier."
+}
+]
+}
+}
+}

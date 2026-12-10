@@ -1,0 +1,30 @@
+{
+"Schruns": {
+"titre": "Schruns en été : Hochjoch, Zamangspitze et vue sur la Zimba",
+"intro": "Schruns, dans le Montafon, est la base du Hochjoch, la montagne locale facilement accessible et idéale pour les randonnées panoramiques. Le Montafon compte plus de 1 160 km de sentiers.",
+"villages": [
+{
+"nom": "Schruns",
+"texte": "Village du Montafon, au pied du Hochjoch ; la gare est à environ 5 minutes à pied de la station basse de la Hochjochbahn.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, parcours artistique et culturel (Kunst- und Kulturweg), via ferrata du Hochjoch, trails VTT du Hochjoch.",
+"vue": "Une table panoramique à la station basse de la Hochjochbahn présente tout le domaine et ses sentiers ; la Zimba, surnommée le « Cervin du Montafon », est un emblème de la vallée.",
+"acces": "Hochjochbahn et Zamangbahn depuis Schruns ; bus du Montafon toutes les demi-heures depuis la gare."
+}
+],
+"balades": {
+"resume": "Des randonnées d'altitude depuis Kapell et le Sennigrat.",
+"paysage": "Verwall, Silvretta et Rätikon encadrent la vallée.",
+"liste": [
+{
+"nom": "Hochjoch – Zamangspitze – St. Gallenkirch",
+"texte": "Parcours dont la vue fait l'une des plus belles randonnées du Montafon ; point culminant à environ 2 397 m. À la Zamangalpe, la spécialité locale est le Sura Kees du Montafon."
+},
+{
+"nom": "Sennigrat – Wormser Hütte",
+"texte": "De la station haute du Sennigrat (environ 2 280 m), un sentier d'altitude en légère montée rejoint la Wormser Hütte en 15 minutes environ."
+}
+]
+}
+}
+}

@@ -1,0 +1,32 @@
+{
+"Ovronnaz": {
+"titre": "Ovronnaz en été : Muverans, lacs de Fully et sentier botanique de la Seya",
+"intro": "À Ovronnaz, connue pour ses sources thermales naturelles, le télésiège de Jorasse dépose les randonneurs au cœur du massif des Muverans, au départ de nombreuses balades.",
+"villages": [
+{
+"nom": "Ovronnaz",
+"texte": "Station thermale nichée dans les montagnes, au départ du télésiège de Jorasse.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, sentier botanique de la Seya, mini-zoo, châteaux gonflables et trottinettes pour les plus jeunes.",
+"lacs": "Lacs de Fully, accessibles en randonnée.",
+"vue": "Panorama sur le Mont-Blanc et la vallée du Rhône depuis le col de Fenestral.",
+"cadre": "Massif des Muverans, cabanes Rambert et Fénestral.",
+"acces": "Télésiège de Jorasse, qui marque le début de plusieurs randonnées."
+}
+],
+"balades": {
+"resume": "Des balades de crête, un sentier botanique et un tour de montagne vers les lacs.",
+"paysage": "Massif des Muverans, lacs de Fully.",
+"liste": [
+{
+"nom": "Parcours de la Seya",
+"texte": "Parcours panoramique de 8,1 km (environ 3 h) le long de la crête entre La Seya et Grand Garde ; la région est réputée pour la diversité de ses fleurs alpines."
+},
+{
+"nom": "Tour du Grand Chavalard",
+"texte": "Randonnée circulaire de moyenne difficulté autour du Grand Chavalard (2 899 m), par le col de Fenestral (2 453 m), avec le Mont-Blanc en toile de fond et le Lac Supérieur de Fully (2 128 m)."
+}
+]
+}
+}
+}

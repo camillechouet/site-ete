@@ -1,0 +1,40 @@
+{
+"Meiringen-Hasliberg": {
+"titre": "Meiringen-Hasliberg en été : Planplatten, lac de Bidmi et sentiers panoramiques",
+"intro": "Le Hasliberg s'étend du col du Brünig à Reuti, relié à Meiringen par un téléphérique, puis par la télécabine jusqu'à Planplatten, un belvédère à 2 245 m au-dessus de Meiringen.",
+"villages": [
+{
+"nom": "Hasliberg Reuti",
+"alt": 1061,
+"texte": "Village du Hasliberg, relié à Meiringen par un téléphérique ; la télécabine monte de là vers Bidmi, Mägisalp et Planplatten.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, Kugelweg (parcours de billes) entre Bidmi et Reuti.",
+"lacs": "Lac de Bidmi, but d'une boucle familiale depuis Reuti par Mägisalp.",
+"vue": "Planplatten, à 2 245 m, est un point de vue remarquable au-dessus de Meiringen.",
+"acces": "Téléphérique Meiringen – Hasliberg Reuti, puis télécabine jusqu'à Planplatten."
+}
+],
+"balades": {
+"resume": "Des sentiers panoramiques pour tous niveaux, du parcours familial à l'itinéraire d'altitude.",
+"paysage": "Oberland bernois.",
+"liste": [
+{
+"nom": "Planplatten – Käserstatt",
+"texte": "Randonnée familiale avec vue, facile, 5,7 km environ en 1 h 40."
+},
+{
+"nom": "Mägisalp – lac de Bidmi",
+"texte": "Boucle familiale d'environ 6,4 km (2 h) depuis Hasliberg Reuti, appréciée pour ses vues."
+},
+{
+"nom": "Panoramaweg Hasliberg",
+"texte": "Itinéraire de 3 h entre le col du Brünig et Hasliberg Reuti."
+},
+{
+"nom": "Gorges de la Aare",
+"texte": "Visite recommandée l'été, à environ 2 km de Meiringen en direction d'Innertkirchen."
+}
+]
+}
+}
+}

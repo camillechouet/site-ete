@@ -1,0 +1,35 @@
+{
+"St. Gallenkirch": {
+"titre": "St. Gallenkirch en été : Garfrescha, Gargellen et chemin de la vallée",
+"intro": "St. Gallenkirch, dans le Montafon, relie les sentiers de la Garfrescha, de Gargellen et du Zamangspitze. On y trouve aussi des balades faciles le long du ruisseau Suggadin.",
+"villages": [
+{
+"nom": "St. Gallenkirch",
+"texte": "Village du Montafon, d'où partent les remontées de la Garfrescha et de la Valisera.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, parcours en boucle St. Gallenkirch – Garfrescha adapté aux poussettes, piscine Aquarena.",
+"vue": "Sur le chemin de la vallée depuis Gargellen, de belles vues sur le paysage culturel du Montafon.",
+"cadre": "Maisäß et murs en pierre sèche de la Rüti, témoins du temps des muletiers.",
+"acces": "Remontées de la Garfrescha et de la Valisera ; bus de la ligne 650."
+}
+],
+"balades": {
+"resume": "Des balades faciles à la Garfrescha et un beau parcours de vallée.",
+"paysage": "Alpages, paysages de Maisäß, vallée de Gargellen.",
+"liste": [
+{
+"nom": "Chemin de la vallée du Montafon : Gargellen – St. Gallenkirch",
+"texte": "Parcours varié de 11,1 km (environ 2 h 20), le long du Suggadinbach, à travers forêts et prairies."
+},
+{
+"nom": "Gantakopf",
+"texte": "Boucle depuis la station haute de la Garfrescha Bahn, qui descend dans la vallée de Nova et passe par l'Alpe Nova, où l'on goûte le Sura Kees du Montafon."
+},
+{
+"nom": "St. Gallenkirch – Garfrescha",
+"texte": "Boucle de 4,4 km (environ 1 h 40), adaptée aux poussettes."
+}
+]
+}
+}
+}

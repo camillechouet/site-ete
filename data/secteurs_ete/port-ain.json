@@ -1,0 +1,26 @@
+{
+"Port Ainé": {
+"titre": "Port Ainé en été : massif de l'Orri et parc naturel de l'Alt Pirineu",
+"intro": "Port Ainé, dans la commune de Rialp, se trouve dans le massif de l'Orri, aux portes du parc naturel de l'Alt Pirineu, le plus vaste de Catalogne. Une atmosphère tranquille et familiale, dans le cadre de la région du Pallars Sobirà.",
+"villages": [
+{
+"nom": "Port Ainé (Cota 2000)",
+"alt": 2000,
+"texte": "Station de montagne à la cote 2 000, sous le pic de l'Orri, dans la commune de Rialp.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée vers la Torreta de l'Orri.",
+"cadre": "Parc naturel de l'Alt Pirineu et région du Pallars Sobirà, qui compte beaucoup de zones protégées."
+}
+],
+"balades": {
+"resume": "Une randonnée de sommet au départ du parking de Port Ainé.",
+"paysage": "Massif de l'Orri, Pyrénées catalanes.",
+"liste": [
+{
+"nom": "Torreta de l'Orri (2 439 m)",
+"texte": "Sommet reconnaissable à ses deux grandes antennes, accessible depuis le parking de Port Ainé à la cote 2 000."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Anzère": {
+"titre": "Anzère en été : lac de Tseuzier, Pas de Maimbré et bisse de Sion",
+"intro": "Anzère, orientée plein sud, est un coin de paradis du Valais pour les amoureux de nature. On y marche vers le lac de Tseuzier, le long de la suone de Sion ou jusqu'au Pas de Maimbré, à 2 300 m environ.",
+"villages": [
+{
+"nom": "Anzère",
+"texte": "Station orientée plein sud, au cœur du Valais, d'où l'on peut admirer la vallée du Rhône et les sommets de plus de 4 000 m de l'autre côté.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, tour des alpages.",
+"lacs": "Lac de retenue de Tseuzier, dans un cadre de forêts et de prairies.",
+"vue": "Depuis le Pas de Maimbré (environ 2 300 m), magnifique panorama ; les alpages voisins ont une atmosphère traditionnelle.",
+"acces": "Téléphérique d'Anzère vers le Pas de Maimbré."
+}
+],
+"balades": {
+"resume": "Des balades faciles autour du lac de Tseuzier et de plus longues randonnées panoramiques.",
+"paysage": "Alpages, forêts, bisses.",
+"liste": [
+{
+"nom": "Tour du lac de Tseuzier",
+"texte": "Randonnée facile de 4,6 km (1 h 30), bien adaptée aux familles ; nombreuses cascades. Le restaurant du barrage est à 1 777 m, avec une terrasse panoramique."
+},
+{
+"nom": "D'Anzère au lac de Tseuzier",
+"texte": "Belle randonnée panoramique de près de 20 km, légèrement en descente, qui suit la suone de Sion à travers alpages et forêts parfumées."
+},
+{
+"nom": "Tour des Alpages",
+"texte": "Boucle de 16,6 km environ, par les fermes d'alpage où le lait des vaches et des moutons est transformé en fromages ; le retour longe le bisse de Sion."
+}
+]
+}
+}
+}
