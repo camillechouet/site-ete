@@ -1,0 +1,35 @@
+{
+"Carezza": {
+"titre": "Carezza en été : lac émeraude, Latemar et Rosengarten",
+"intro": "Le Lago di Carezza (Karersee), au pied du Latemar, est connu pour sa couleur émeraude et pour le reflet de la montagne dans l'eau. Les boucles autour du lac offrent de belles vues sur le Rosengarten et le Latemar.",
+"villages": [
+{
+"nom": "Carezza (Karersee)",
+"texte": "Lieu situé sur le col de Carezza, entre le Rosengarten et le Latemar.",
+"pour": "Familles, promeneurs, randonneurs.",
+"activites": "Randonnée, tour du lac, forêt du Latemar, labyrinthe rocheux du Latemar.",
+"lacs": "Lac de Carezza, à plus de 1 500 m ; un sentier en fait le tour.",
+"vue": "Vues sur le Rosengarten et le Latemar, deux massifs inscrits à l'UNESCO depuis 2009.",
+"cadre": "Forêt du Latemar, réputée pour son bois d'épicéa utilisé pour fabriquer des instruments de musique ; une passerelle suspendue de 2018 mène au lac."
+}
+],
+"balades": {
+"resume": "Des boucles faciles autour du lac, entre forêt et prairies du Latemar.",
+"paysage": "Latemar, Rosengarten, forêts d'épicéas.",
+"liste": [
+{
+"nom": "Boucle entre Rosengarten et Latemar",
+"texte": "Boucle facile d'environ 15 km (4 h 15) autour du lac de Carezza, entre le Rosengarten et le Latemar."
+},
+{
+"nom": "Du Passo Costalunga au lac de Carezza",
+"texte": "Randonnée facile de 4,4 km (1 h 05) à travers la forêt du Latemar."
+},
+{
+"nom": "Labyrinthe rocheux et prairies du Latemar",
+"texte": "Boucle qui passe par le labyrinthe rocheux du Latemar et les prairies du Latemar."
+}
+]
+}
+}
+}

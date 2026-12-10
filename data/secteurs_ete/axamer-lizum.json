@@ -1,0 +1,36 @@
+{
+"Axamer Lizum": {
+"titre": "Axamer Lizum en été : Hoadl, Kalkkögel et Hochtennboden",
+"intro": "L'Axamer Lizum, à 19 km d'Innsbruck, offre 62 km de sentiers balisés au pied des Axamer Kögel, appelés les « Dolomites du Tyrol du Nord ». La télécabine du Hoadl monte jusqu'au plateau ensoleillé à 2 340 m.",
+"villages": [
+{
+"nom": "Axamer Lizum",
+"alt": 1560,
+"texte": "Station au bord nord des Alpes de Stubai, proche d'Innsbruck.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, Herzlteichweg, circuit autour du Hoadl, Zirbenkugelbahn à la Hoadl Haus.",
+"vue": "Depuis le Hochtennboden (2 367 m), panorama à 360° ; depuis le Pleisen et l'Axamer Kögele, vue sur les villages du plateau ouest et jusqu'à l'Inntal.",
+"cadre": "Cadre de haute montagne des Axamer Kögel, appelés les « Dolomites du Tyrol du Nord ».",
+"acces": "Télécabine du Hoadl, de 1 560 à 2 340 m en quelques minutes."
+}
+],
+"balades": {
+"resume": "Des balades familiales près du Hoadl et des sommets plus exigeants.",
+"paysage": "Kalkkögel, Stubaier Alpen, Inntal.",
+"liste": [
+{
+"nom": "Hochtennboden depuis la Hoadl Haus",
+"texte": "Courte randonnée de montagne par le Hoadlsattel, jusqu'au vaste Hochtennboden (2 367 m), avec un panorama à 360°."
+},
+{
+"nom": "Herzlteich",
+"texte": "Randonnée familiale à l'étang en forme de cœur, accessible en descendant du Hoadl ou depuis la station intermédiaire."
+},
+{
+"nom": "Birgitzköpflhaus – Hoadlsattel",
+"texte": "Randonnée exigeante de 11,4 km à l'ombre des Kalkkögel."
+}
+]
+}
+}
+}

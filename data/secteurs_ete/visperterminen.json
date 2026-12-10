@@ -1,0 +1,35 @@
+{
+"Visperterminen": {
+"titre": "Visperterminen en été : village du Heida, plus haut vignoble d'Europe et lac de Gebidum",
+"intro": "Visperterminen, le « Heidadorf » à 1 378 m, abrite le plus haut vignoble d'Europe, où pousse le Heida jusqu'à 1 150 m. Les sentiers thématiques, les suones et le lac de Gebidum se découvrent sous le soleil du Haut-Valais.",
+"villages": [
+{
+"nom": "Visperterminen",
+"alt": 1378,
+"texte": "Village viticole de la vallée de la Viège, connu pour ses 300 jours de soleil par an.",
+"pour": "Familles, randonneurs, amateurs de vin.",
+"activites": "Randonnée, sentier viticole (Reblehrpfad, Heidaweg), visite du village et du musée d'habitat.",
+"lacs": "Lac de Gebidum, accessible en environ 30 minutes par le Panoramaweg Gebiden ; peu profond (2 m), il se réchauffe vite et invite à la baignade.",
+"cadre": "Plus haut vignoble d'Europe, jusqu'à 1 150 m, où se cultive le Heida."
+}
+],
+"balades": {
+"resume": "Des sentiers dans les vignes, le long d'une suone et jusqu'au lac.",
+"paysage": "Vignoble en terrasses, Vallée de la Viège.",
+"liste": [
+{
+"nom": "Reblehrpfad Visp – Visperterminen",
+"texte": "Sentier thématique à travers le vignoble, avec des panneaux d'information."
+},
+{
+"nom": "Suone Beitra",
+"texte": "Randonnée le long d'une suone, ancien canal d'irrigation."
+},
+{
+"nom": "Gebidumpass",
+"texte": "Randonnée de montagne vers le col de Gebidum."
+}
+]
+}
+}
+}

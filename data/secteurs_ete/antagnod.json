@@ -1,0 +1,34 @@
+{
+"Antagnod": {
+"titre": "Antagnod en été : villages walser, Zerbion et Monte Rosa",
+"intro": "Antagnod, dans le Val d'Ayas, est l'un des villages walser de la vallée, entre Champoluc et Brusson. Le massif du Monte Rosa fait le décor de nombreuses balades.",
+"villages": [
+{
+"nom": "Antagnod",
+"texte": "Village walser du Val d'Ayas, à l'architecture de rascard et au clocher remarquable ; accessible aussi en voiture.",
+"pour": "Randonneurs, familles.",
+"activites": "Randonnée, Monte Zerbion, Tour des Six, Alta Via n° 1.",
+"vue": "Depuis le Monte Zerbion, vue à 360° sur le Cervin, le Monte Rosa et le Mont Blanc.",
+"cadre": "Le Monte Rosa ferme la vallée (Castore, Pollux, Breithorn, Lyskamm)."
+}
+],
+"balades": {
+"resume": "Un sentier d'irrigation médiéval, des villages walser et un sommet panoramique.",
+"paysage": "Monte Rosa.",
+"liste": [
+{
+"nom": "Villages walser du Val d'Ayas",
+"texte": "Les villages de Mascognaz, Cuneaz, Frantze, Soussun, Lignod et Antagnod conservent l'architecture walser."
+},
+{
+"nom": "Monte Zerbion",
+"texte": "Randonnée jusqu'à la statue du sommet, avec une vue à 360° ; départ possible du hameau de Barmasc, à environ 1 km d'Antagnod, par le sentier n° 105."
+},
+{
+"nom": "Canal d'irrigation médiéval",
+"texte": "Chemin le long d'un ru, canal d'irrigation médiéval, avec des points de vue sur le Monte Rosa."
+}
+]
+}
+}
+}

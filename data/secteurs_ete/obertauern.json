@@ -1,0 +1,35 @@
+{
+"Obertauern": {
+"titre": "Obertauern en été : lacs d'altitude et cascade du Johannes",
+"intro": "Obertauern, à 1 740 m sur le col des Radstädter Tauern, est aussi un lieu de randonnée l'été. Les lacs d'altitude, la cascade et les alpages offrent des sorties adaptées aux familles.",
+"villages": [
+{
+"nom": "Obertauern",
+"alt": 1740,
+"texte": "Station du col des Radstädter Tauern, entre Untertauern et Tweng, au bord du col.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, Almseilgarten, balades aux lacs.",
+"lacs": "Krummschnabelsee à 1 800 m, qui peut atteindre 24 °C en été et se prête à la baignade ; Hochsee, Grünwaldsee.",
+"cadre": "Cascade du Johanneswasserfall (60 m), derrière laquelle passe un sentier."
+}
+],
+"balades": {
+"resume": "Des randonnées aux lacs et à la cascade, avec des haltes dans les alpages.",
+"paysage": "Radstädter Tauern, lacs de montagne.",
+"liste": [
+{
+"nom": "3-Seen-Wanderung",
+"texte": "Randonnée de 6 km (370 m de montée, environ 2 h 45) aux lacs d'altitude."
+},
+{
+"nom": "Johanneswasserfall",
+"texte": "Randonnée de 9,3 km adaptée aux familles, avec un sentier qui passe derrière la chute de 60 m ; accessible depuis la Felseralm ou la Gnadenalm."
+},
+{
+"nom": "Les 4 lacs vers Hinterweißpriach",
+"texte": "Randonnée qui passe par le Twengeralmsee, le Schönalmsee, les Lacken et le Wirpitschsee."
+}
+]
+}
+}
+}

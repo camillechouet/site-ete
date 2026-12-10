@@ -1,0 +1,35 @@
+{
+"Bosco Gurin": {
+"titre": "Bosco Gurin en été : village walser, Grossalp et lacs d'altitude",
+"intro": "Bosco Gurin, à environ 1 500 m dans la Valle di Bosco, est le village le plus haut du Tessin et le seul où l'on parle allemand. Colonie walser fondée au XIIIe siècle, il relie des sentiers vers des lacs, des cabanes et d'anciens chemins walser.",
+"villages": [
+{
+"nom": "Bosco Gurin",
+"texte": "Village walser, le plus haut du Tessin, où l'on parle encore le Gurinerdeutsch, dialecte walser.",
+"pour": "Randonneurs, familles.",
+"activites": "Randonnée, sentier didactique sur les Walser, musée Walserhaus.",
+"lacs": "Lago Pero et Lago Melo, au bout de randonnées depuis le village.",
+"vue": "Depuis la Grossalp, vue sur le village et la vallée.",
+"cadre": "Village walser fondé au XIIIe siècle."
+}
+],
+"balades": {
+"resume": "Des sentiers balisés vers les lacs, les cabanes et les anciens chemins walser.",
+"paysage": "Valle di Bosco, alpages walser.",
+"liste": [
+{
+"nom": "Bosco Gurin – Grossalp",
+"texte": "Randonnée de 4,6 km (environ 2 h 05, 450 m de montée) jusqu'à la Capanna Grossalp (1 907 m), avec une vue sur le village."
+},
+{
+"nom": "Tour des trois lacs",
+"texte": "Randonnée qui passe notamment par le Lago Pero et le Lago Melo."
+},
+{
+"nom": "Cevio – Bosco Gurin",
+"texte": "Itinéraire de 11,7 km qui monte de la vallée jusqu'au village."
+}
+]
+}
+}
+}

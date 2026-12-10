@@ -1,0 +1,36 @@
+{
+"Obersaxen Mundaun": {
+"titre": "Obersaxen Mundaun en été : terrasse ensoleillée, chemin walser et Piz Mundaun",
+"intro": "Obersaxen Mundaun s'étire sur une terrasse ensoleillée de 12 km de long, entre 1 072 et 1 430 m. Villages walser et romanches, chapelles et sentiers thématiques se découvrent à pied.",
+"villages": [
+{
+"nom": "Obersaxen",
+"texte": "Communauté walser de langue allemande, composée de 29 fermes.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, sentier des Walser (Walserweg), sentier des chapelles.",
+"vue": "Depuis le Walserweg, belle vue sur la vallée jusqu'à Disentis et Coire.",
+"cadre": "Chapelles et hameaux walser, le long du sentier des chapelles.",
+"acces": "Une télécabine mène en été à une terrasse ensoleillée à 1 810 m."
+},
+{
+"nom": "Mundaun (Surcuolm et Flond)",
+"texte": "Villages romanches de Surcuolm et Flond, sur la même terrasse ensoleillée.",
+"cadre": "Le Piz Mundaun domine la région."
+}
+],
+"balades": {
+"resume": "Un sentier walser facile avec vue sur la Surselva et une boucle autour d'un petit lac.",
+"paysage": "Surselva, Piz Mundaun, Lumnezia.",
+"liste": [
+{
+"nom": "Walserweg Giraniga – Miraniga",
+"texte": "Sentier de 8 km (environ 3 h) avec de belles vues de la vallée de Coire jusqu'à Disentis."
+},
+{
+"nom": "Boucle du Dachlisee",
+"texte": "Boucle qui passe par Meierhof, Misanenga, Surcuolm et Valata avant de rejoindre le Dachlisee."
+}
+]
+}
+}
+}

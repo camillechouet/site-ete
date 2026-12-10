@@ -1,0 +1,35 @@
+{
+"Alpe Lusia": {
+"titre": "Alpe Lusia en été : panoramas sur les Pale, lacs et alpages",
+"intro": "L'Alpe Lusia, au-dessus de Moena, s'accède depuis la Val di Fassa comme depuis la Val di Fiemme. L'été, c'est une oasis naturelle de sentiers thématiques, de refuges et de malghe, avec des vues sur les Pale di San Martino et les Dolomites.",
+"villages": [
+{
+"nom": "Alpe Lusia (Moena)",
+"texte": "Zone de randonnée en altitude au-dessus de Moena, qui s'étend entre la Val di Fiemme et la Val di Fassa.",
+"pour": "Randonneurs, familles avec enfants.",
+"activites": "Randonnée, VTT, sentiers thématiques, aires de jeux (dont celle du Chalet Valbona), refuges et malghe.",
+"lacs": "Randonnée vers le lac de l'Alpe Lusia à travers des prairies alpines fleuries ; Giro dei Laghi di Lusia.",
+"vue": "Le point panoramique de Le Cune offre une succession inattendue de sommets sur tous les points cardinaux ; le Rifugio Lusia domine les Pale di San Martino, les Dolomites de la Val di Fassa et le Lagorai.",
+"acces": "Accès depuis Moena ou depuis Bellamonte, à pied ou à vélo, avec des remontées pour raccourcir le trajet."
+}
+],
+"balades": {
+"resume": "Du circuit des lacs au Rifugio Lusia, des randonnées d'altitude avec vue.",
+"paysage": "Pale di San Martino, Lagorai, Dolomites de Fassa.",
+"liste": [
+{
+"nom": "Giro dei Laghi di Lusia",
+"texte": "Randonnée de niveau moyen de 13,1 km (environ 5 h, 519 m de dénivelé), au départ de Bellamonte, entre 1 899 et 2 418 m."
+},
+{
+"nom": "Cima Viezzena",
+"texte": "Randonnée de niveau moyen de 9,5 km (environ 4 h, 521 m de dénivelé), entre 1 965 et 2 486 m."
+},
+{
+"nom": "Ronchi – Someda – Moena",
+"texte": "Promenade d'environ 1 h qui longe les vestiges d'une forteresse austro-hongroise de la Première Guerre mondiale."
+}
+]
+}
+}
+}
