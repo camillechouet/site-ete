@@ -1,0 +1,33 @@
+{
+"Fichtelberg (Oberwiesenthal)": {
+"titre": "Fichtelberg en été : le plus haut sommet de Saxe",
+"intro": "Le Fichtelberg (1 215 m) est le plus haut sommet de Saxe. Oberwiesenthal, la ville la plus haute d'Allemagne, en est le point de départ, et son sommet offre une vue vers le Klínovec tchèque.",
+"villages": [
+{
+"nom": "Kurort Oberwiesenthal",
+"texte": "Station climatique, la plus haute ville d'Allemagne. Il y a environ 350 m de dénivelé entre la ville et le sommet du Fichtelberg.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée, nordic walking, VTT, location de vélos électriques.",
+"vue": "Du Fichtelberg, la vue porte vers le Klínovec (1 244 m), plus haut sommet des monts Métallifères ; par bonne visibilité, on aperçoit même les Krkonoše et la forêt de Bohême."
+}
+],
+"balades": {
+"resume": "Montées au Fichtelberg, itinéraire de crête et boucle ludique.",
+"paysage": "Erzgebirge, Klínovec.",
+"liste": [
+{
+"nom": "Oberwiesenthal – Fichtelberg",
+"texte": "Randonnée familiale d'environ 2 h (380 m de montée) par le Kleiner Fichtelberg (1 206 m) et le Philosophenweg, avec de belles vues."
+},
+{
+"nom": "Abenteuer am Fichtelberg",
+"texte": "Boucle facile de 7,4 km avec une appli qui mêle récit et défis."
+},
+{
+"nom": "Kammweg, étape 8",
+"texte": "De Bärenstein au Fichtelberg : 18 km en 6 h 30."
+}
+]
+}
+}
+}

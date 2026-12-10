@@ -1,0 +1,31 @@
+{
+"Kranjska Gora": {
+"titre": "Kranjska Gora en été : porte nord du parc national du Triglav",
+"intro": "Kranjska Gora s'étend entre les Alpes juliennes et les Karawanks et sert de porte d'entrée nord au parc national du Triglav. L'été y attire marcheurs, cyclistes et grimpeurs.",
+"villages": [
+{
+"nom": "Kranjska Gora",
+"texte": "Station du haut de la vallée de la Sava, entre les Karawanks au nord et les Alpes juliennes au sud. En haute saison, une ligne de bus relie Kranjska Gora à Bovec par le col du Vršič.",
+"pour": "Randonneurs, cyclistes et familles",
+"activites": "Randonnée, vélo, bike park, baignade au lac Jasna.",
+"lacs": "Le lac Jasna, deux lacs reliés à environ 882 m, est un des lacs les plus visités du pays ; on s'y baigne en été.",
+"vue": "Le circuit à vélo vers l'alpage de Jurež est présenté comme l'un des plus panoramiques de la région, avec les Alpes juliennes en permanence en vue.",
+"cadre": "Pied des Alpes juliennes et des Karawanks, aux portes du Triglav."
+}
+],
+"balades": {
+"resume": "Lacs, cascades et sentiers pour tous les niveaux.",
+"paysage": "Alpes juliennes, Karawanks, parc national du Triglav.",
+"liste": [
+{
+"nom": "Lac Jasna",
+"texte": "Reflets de montagnes dans l'eau ; point de départ de randonnées plus longues vers le parc national du Triglav."
+},
+{
+"nom": "Cascades de Martuljek",
+"texte": "Cascades citées, avec le lac Jasna, parmi les sites naturels de l'été."
+}
+]
+}
+}
+}

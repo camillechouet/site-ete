@@ -1,0 +1,29 @@
+{
+"Les Breuleux": {
+"titre": "Les Breuleux en été : pâturages boisés des Franches-Montagnes",
+"intro": "Les Breuleux est un village du haut plateau des Franches-Montagnes, dans le Jura, vers 1 000 m d'altitude. Le paysage est fait de pâturages boisés, de forêts de sapins et de murs en pierres sèches où paissent les chevaux franches-montagnes.",
+"villages": [
+{
+"nom": "Les Breuleux",
+"texte": "Village du plateau des Franches-Montagnes, desservi par le train. Les pâturages boisés qui l'entourent comptent parmi les sites les plus beaux de la région.",
+"activites": "Randonnée.",
+"cadre": "Pâturages boisés, forêts sombres de sapins, murs en pierres sèches ; les chevaux franches-montagnes y paissent en liberté l'été.",
+"acces": "Gare CFF Les Breuleux."
+}
+],
+"balades": {
+"resume": "Boucle au départ du village et traversée de la crête des Franches-Montagnes.",
+"paysage": "Plateau des Franches-Montagnes.",
+"liste": [
+{
+"nom": "Parcours des Breuleux",
+"texte": "Boucle de 2 h 15 (170 m de dénivelé), de difficulté moyenne, à travers les pâturages boisés."
+},
+{
+"nom": "Par la crête des Franches-Montagnes",
+"texte": "Traversée agréable du plateau, de la gare des Breuleux à celle du Creux-des-Biches, entre allées larges et vastes pâtures bordées de murs en pierres sèches."
+}
+]
+}
+}
+}

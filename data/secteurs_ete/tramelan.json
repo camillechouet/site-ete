@@ -1,0 +1,34 @@
+{
+"Tramelan": {
+"titre": "Tramelan en été : Jura bernois, entre éoliennes et Mont-Soleil",
+"intro": "Tramelan est une commune du Jura bernois, à 917 m, sur le Chemin du Jura bernois. Les crêtes proches relient le parc éolien du Mont-Crosin à la centrale solaire du Mont-Soleil, avec des vues sur le Chasseral et le Jura français.",
+"villages": [
+{
+"nom": "Tramelan",
+"alt": 917,
+"texte": "Commune du Jura bernois, étape du Chemin du Jura bernois (Sornetan – Tramelan, puis Tramelan – Saint-Imier).",
+"activites": "Randonnée.",
+"vue": "La randonnée de crête sur la Montagne du Droit offre de belles vues sur le Chasseral et le Jura français.",
+"cadre": "Forêts, pâturages et prairies fleuries du Jura ; le parc éolien du Mont-Crosin produit de l'électricité pour une vingtaine de milliers de ménages."
+}
+],
+"balades": {
+"resume": "Randonnées de crête vers Mont-Soleil et le Chasseral.",
+"paysage": "Chasseral, Mont-Soleil, Jura.",
+"liste": [
+{
+"nom": "Chemin du Jura bernois, étape Tramelan – Saint-Imier",
+"texte": "Itinéraire de crête sur la Montagne du Droit, de la montagne du vent à celle du soleil, entre le parc éolien du Mont-Crosin et la centrale solaire du Mont-Soleil."
+},
+{
+"nom": "Mont-Soleil",
+"texte": "Sommet à 1 173 m, accessible par le funiculaire depuis Saint-Imier, avec une grande aire de pique-nique."
+},
+{
+"nom": "Reconviller – Tramelan",
+"texte": "Randonnée de 13,6 km (5 h 15), de difficulté moyenne, entre pâturages et forêts avec quelques panoramas."
+}
+]
+}
+}
+}

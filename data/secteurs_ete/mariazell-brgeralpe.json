@@ -1,0 +1,36 @@
+{
+"Mariazell – Bürgeralpe": {
+"titre": "Mariazell en été : Bürgeralpe et vue sur trois lacs",
+"intro": "Mariazell est un lieu de pèlerinage de Haute-Styrie dominé par la Bürgeralpe (1 267 m), qui se rejoint en télécabine ou à pied depuis le centre. Du sommet, on voit trois lacs : Kristallsee, Erlaufsee et Hubertussee.",
+"villages": [
+{
+"nom": "Mariazell",
+"alt": 860,
+"texte": "Ville au pied de la Bürgeralpe. La remontée mécanique à cabines de huit places part à quelques minutes de la place principale ; à pied, il faut compter 1 à 1 h 30 depuis le centre.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, Rosenkranzweg, sentiers de la Bürgeralpe.",
+"lacs": "Du sommet, vue sur le Kristallsee, l'Erlaufsee et le Hubertussee.",
+"vue": "Un sentier circulaire adapté aux poussettes part de la station supérieure, passe près de la tour panoramique et mène aux points de vue sur les trois lacs (environ 45 min).",
+"acces": "Bus 172 depuis Bruck an der Mur."
+}
+],
+"balades": {
+"resume": "Du sentier familial du sommet à la boucle autour de la Bürgeralpe.",
+"paysage": "Hochsteiermark, trois lacs, Aussichtswarte.",
+"liste": [
+{
+"nom": "Drei-Seen-Blick",
+"texte": "Boucle de 2,2 km (50 min) depuis la station supérieure, avec trois points de vue sur les lacs."
+},
+{
+"nom": "Rund um die Bürgeralpe (694 et 692)",
+"texte": "Boucle de 9 km (3 h 45), difficulté moyenne, qui monte par le chemin 694 et redescend par le 692 et le Sebastiani-Rosenkranzweg."
+},
+{
+"nom": "Mariazeller AUGENblicke",
+"texte": "Montée de 5,3 km (2 h) de difficulté moyenne par le chemin 694, directement depuis Mariazell."
+}
+]
+}
+}
+}

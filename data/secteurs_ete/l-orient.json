@@ -1,0 +1,31 @@
+{
+"L'Orient": {
+"titre": "L'Orient en été : au bord de l'Orbe, au pied du Mont Tendre",
+"intro": "L'Orient est un village de la Vallée de Joux, sur la rive droite de l'Orbe, au sud de la vallée. La chaîne du Mont Tendre s'étend à l'est, et le lac de Joux, le plus grand lac du Jura, est tout proche.",
+"villages": [
+{
+"nom": "L'Orient",
+"texte": "Village fondé en 1904, rattaché à la commune du Chenit. Son nom vient de sa position sur la rive droite de l'Orbe. Il possède une gare commune avec Le Sentier.",
+"activites": "Randonnée, VTT, balades au bord de l'Orbe et des tourbières.",
+"lacs": "Le lac de Joux, avec ses 9 km², est tout proche ; une promenade de 12 km (3 h) longe sa rive nord du Sentier au Pont.",
+"vue": "Le chemin du Maroc, au-dessus du village, ouvre des vues sur la vallée et le lac de Joux.",
+"cadre": "Fond de vallée humide traversé par l'Orbe et ses tourbières ; la chaîne du Mont Tendre s'étend à l'est.",
+"acces": "Gare Le Sentier-L'Orient, en train."
+}
+],
+"balades": {
+"resume": "Promenades dans la vallée de l'Orbe et vues sur le lac de Joux.",
+"paysage": "Vallée de Joux, lac de Joux, Dent de Vaulion.",
+"liste": [
+{
+"nom": "Rive nord du lac de Joux",
+"texte": "Du Sentier à la Pointe de Sable puis au Pont : 12 km, environ 3 h, avec plusieurs plages le long du plus grand lac du Jura."
+},
+{
+"nom": "Dent de Vaulion",
+"texte": "Montagne emblématique de la Vallée de Joux (1 482 m), qui domine Le Pont et offre un panorama à 360°."
+}
+]
+}
+}
+}
