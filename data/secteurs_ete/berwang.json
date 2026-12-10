@@ -1,0 +1,36 @@
+{
+"Berwang": {
+"titre": "Berwang en été : plateau ensoleillé de la Zugspitz Arena, Rinnen et sentiers d'alpage",
+"intro": "Berwang est le village le plus haut de la Tiroler Zugspitz Arena, à 1 336 m. Son plateau ensoleillé du Berwangertal est un point de départ pour de nombreux sentiers de randonnée et un paradis des fleurs alpines.",
+"villages": [
+{
+"nom": "Berwang",
+"alt": 1336,
+"texte": "Village le plus haut de la Tiroler Zugspitz Arena. Les remontées de Berwang sont ouvertes l'été aux randonneurs et aux vététistes.",
+"pour": "Familles",
+"activites": "Randonnée, VTT (singletrails entre Berwang et Bichlbach), Bärenarena avec piscine et aire de jeux, Alpenkräutergarten à Rinnen.",
+"lacs": "Un petit lac de retenue, au bout d'une boucle au départ de Rinnen.",
+"vue": "Plateau ensoleillé au cœur de la Zugspitz Arena.",
+"cadre": "Plateau ensoleillé, présenté comme un paradis des fleurs et des familles."
+}
+],
+"balades": {
+"resume": "Des promenades faciles vers les hameaux voisins et des boucles vers les alpages.",
+"paysage": "Berwangertal, Zugspitz Arena.",
+"liste": [
+{
+"nom": "Spazierweg nach Rinnen",
+"texte": "Promenade plate de 2,6 km (45 min), adaptée aux poussettes."
+},
+{
+"nom": "Berwang – Rinnen – Brand – Mitteregg",
+"texte": "Randonnée facile de 12,2 km (3 h 45) par les hameaux de Rinnen, Brand et Mitteregg."
+},
+{
+"nom": "Kögele-Hütte",
+"texte": "Boucle de 7,4 km depuis Berwang."
+}
+]
+}
+}
+}

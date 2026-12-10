@@ -1,0 +1,36 @@
+{
+"Eggberge": {
+"titre": "Eggberge en été : terrasse ensoleillée à 1 000 m au-dessus de l'Urnersee",
+"intro": "Les Eggberge sont une terrasse ensoleillée au-dessus de l'Urnersee, dans le canton d'Uri, à environ 1 400 m. Ce hameau de vacances est le point de départ de randonnées à travers prairies et forêts de montagne, avec de larges vues sur la vallée de la Reuss.",
+"villages": [
+{
+"nom": "Eggberge",
+"texte": "Hameau de vacances à environ 1 000 m au-dessus de l'Urnersee, desservi par le téléphérique de Flüelen.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées, Wildheuerpfad, Schächentaler Höhenweg, ascension du Rophaien.",
+"lacs": "Un petit lac (Seeli) sur le parcours Eggberge – Biel.",
+"vue": "Vue sur la vallée de la Reuss, l'Urnersee, la région du Gothard, le Krönten, le Spannort et la Rigi.",
+"cadre": "Quand le temps est gris dans la vallée, le ciel est souvent bleu au-dessus, aux Eggberge.",
+"acces": "Téléphérique Flüelen – Eggberge (10 minutes, de 450 m à 1 450 m)."
+}
+],
+"balades": {
+"resume": "Des promenades de dimanche aux grandes randonnées vers le col du Klausen.",
+"paysage": "Urnersee, Reusstal, Rophaien, Schächental.",
+"liste": [
+{
+"nom": "Wildheuerpfad am Rophaien",
+"texte": "Sentier du foin sauvage sur le flanc du Rophaien, avec vue sur la vallée d'Uri."
+},
+{
+"nom": "Schächentaler Höhenweg",
+"texte": "Chemin de crête le long du Schächental, en direction du col du Klausen."
+},
+{
+"nom": "Eggberge – Biel",
+"texte": "Itinéraire familial avec un petit lac (Seeli), des kiosques d'alpage et des foyers de pique-nique."
+}
+]
+}
+}
+}

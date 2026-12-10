@@ -1,0 +1,36 @@
+{
+"Rigi": {
+"titre": "Rigi en été : la « reine des montagnes » et son panorama à 360°",
+"intro": "La Rigi, au bord du lac des Quatre-Cantons, est surnommée la « reine des montagnes ». Du Rigi Kulm, le panorama s'étend sur 13 lacs, le Pilate, le Titlis et, par temps clair, l'Oberland bernois.",
+"villages": [
+{
+"nom": "Rigi Kulm et Rigi Kaltbad",
+"texte": "Plusieurs trains à crémaillère et un téléphérique desservent le massif ; le Rigi Kulm en est le sommet.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, parapente (4 sites de décollage), promenades en calèche depuis Kaltbad, chemins thématiques (Mark Twain, Wildtierspur, Bänkliweg, Zwärgliweg).",
+"lacs": "Treize lacs visibles du sommet, dont le lac des Quatre-Cantons.",
+"vue": "Panorama à 360° sur les lacs et les Alpes centrales, du Säntis aux Alpes bernoises.",
+"cadre": "Plus de 3 000 bovins pâturent le massif en été, autour d'environ 150 chalets d'alpage.",
+"acces": "Trains à crémaillère depuis Vitznau et Arth-Goldau ; téléphérique panoramique de Weggis à Rigi Kaltbad."
+}
+],
+"balades": {
+"resume": "Des promenades de crête faciles et de grandes traversées avec vue sur les lacs.",
+"paysage": "Lac des Quatre-Cantons, lac de Zoug, Alpes centrales.",
+"liste": [
+{
+"nom": "Panoramaweg Rigi Scheidegg – Rigi Kulm",
+"texte": "Itinéraire de 8,2 km (1 h 50), 584 m de montée, facile et très panoramique."
+},
+{
+"nom": "Rigi Kulm – Rigi Kaltbad – Rigi Scheidegg",
+"texte": "Marche de 10,2 km (2 h 50), difficulté moyenne, avec vue du Säntis aux Alpes bernoises."
+},
+{
+"nom": "Rigi Kulm Grat",
+"texte": "Promenade facile de 4,1 km (1 h 15) sur la crête."
+}
+]
+}
+}
+}

@@ -1,0 +1,37 @@
+{
+"Schwarzsee": {
+"titre": "Schwarzsee en été : lac Noir, Riggisalp et paysages du parc du Gantrisch",
+"intro": "Le Schwarzsee (lac Noir), dans le canton de Fribourg, fait partie du parc naturel du Gantrisch. Autour du lac, entre prairies, montagnes et larges panoramas, les possibilités de promenade sont nombreuses.",
+"villages": [
+{
+"nom": "Schwarzsee",
+"alt": 1046,
+"texte": "Petite station du canton de Fribourg, dans le parc naturel du Gantrisch. D'après la légende, le géant Gargantua s'y serait lavé les pieds.",
+"pour": "Familles",
+"activites": "Sentier Kneipp, sentier de la sorcière, VTT et bike park, minigolf, télésiège de Riggisalp.",
+"lacs": "Le tour du lac (4 km, facile, environ 1 h 15) passe par une sculpture de dragon.",
+"vue": "Depuis Rippetli, vue sur le lac Noir ; panorama sur les montagnes.",
+"cadre": "Avec de la chance, on peut apercevoir des marmottes, des chamois ou des aigles royaux.",
+"acces": "Bus depuis Fribourg jusqu'à Schwarzsee, Bad."
+}
+],
+"balades": {
+"resume": "Un tour du lac facile, des boucles familiales et de longues randonnées vers les alpages.",
+"paysage": "Lac Noir, Kaiseregg, Breccaschlund.",
+"liste": [
+{
+"nom": "Tour du lac Noir",
+"texte": "Circuit facile de 4 km avec très peu de dénivelé."
+},
+{
+"nom": "Vallée de la Brecca",
+"texte": "Circuit d'environ quatre heures dans la réserve naturelle du Breccaschlund, depuis l'arrivée du télésiège de Riggisalp à 1 493 m."
+},
+{
+"nom": "Traversée Schwarzsee – Jaun",
+"texte": "Randonnée facile qui commence à la station haute du télésiège."
+}
+]
+}
+}
+}

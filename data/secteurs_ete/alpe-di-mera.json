@@ -1,0 +1,35 @@
+{
+"Alpe di Mera": {
+"titre": "Alpe di Mera en été : hameau sans voiture, vues sur le Mont Rose et la Valsesia",
+"intro": "L'Alpe di Mera, rattachée à Scopello, en Haute Valsesia, domine la vallée avec des vues sur le Mont Rose. L'été, des sentiers pédestres et cyclables partent de l'arrivée du télésiège de Scopello.",
+"villages": [
+{
+"nom": "Alpe di Mera",
+"texte": "Hameau de la commune de Scopello, dans le parc naturel de la Haute Valsesia, accessible par le télésiège depuis Scopello ou à pied.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, parcours cyclables, aire de jeux à l'arrivée du télésiège.",
+"vue": "Parcours cyclo-pédestre avec vues sur la Valsesia et le Mont Rose.",
+"cadre": "Hameau de montagne dans le parc naturel de la Haute Valsesia.",
+"acces": "Télésiège depuis Scopello ; ou sentier 236, environ 1 h 50 à pied."
+}
+],
+"balades": {
+"resume": "Une boucle facile autour du hameau et des montées vers la Cima d'Ometto.",
+"paysage": "Valsesia, Mont Rose, parc naturel de la Haute Valsesia.",
+"liste": [
+{
+"nom": "Mera bike path",
+"texte": "Boucle cyclo-pédestre facile de 4,3 km (1 h 30) qui parcourt les points les plus panoramiques de l'Alpe di Mera."
+},
+{
+"nom": "Sentier 236 Scopello – Alpe di Mera",
+"texte": "Montée à pied d'environ 1 h 50 depuis Scopello."
+},
+{
+"nom": "Cima d'Ometto",
+"texte": "Excursion de difficulté moyenne, 3 à 4 h depuis Pila (686 m), jusqu'à 1 911 m."
+}
+]
+}
+}
+}

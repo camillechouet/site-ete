@@ -1,0 +1,35 @@
+{
+"Tarvisio": {
+"titre": "Tarvisio en été : lacs de Fusine, Monte Lussari et Alpes juliennes",
+"intro": "Tarvisio, à l'extrême nord-est de l'Italie, est le point de départ de nombreuses excursions dans les Alpes juliennes, près de la frontière avec la Slovénie et l'Autriche. L'été, lacs glaciaires, forêts et sentiers de montagne se succèdent.",
+"villages": [
+{
+"nom": "Tarvisio",
+"texte": "Station du Frioul, dans les Alpes juliennes. Le télésiège mène en été au Monte Lussari, avec son village et son sanctuaire.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, VTT, canoë, tour des malghe, fun bob, escapade au Monte Lussari.",
+"lacs": "Les deux lacs glaciaires de Fusine, dans le parc naturel du même nom ; le tour des lacs est facile.",
+"vue": "Les lacs s'inscrivent dans l'amphithéâtre du Mangart ; au Monte Forno, les frontières d'Italie, de Slovénie et d'Autriche se rejoignent.",
+"cadre": "Forêt des Trois Frontières, vaste de 24 000 hectares entre Italie, Autriche et Slovénie."
+}
+],
+"balades": {
+"resume": "Un tour facile des lacs, un refuge au pied du Mangart et un sanctuaire en altitude.",
+"paysage": "Alpes juliennes, Mangart, forêt de Tarvisio.",
+"liste": [
+{
+"nom": "Tour des lacs de Fusine",
+"texte": "Itinéraire facile (T1) autour des deux lacs."
+},
+{
+"nom": "Rifugio Zacchi",
+"texte": "Excursion au refuge (1 380 m), au pied du Mangart."
+},
+{
+"nom": "Monte Lussari",
+"texte": "Montée en télésiège et village à 1 780 m environ, avec sanctuaire."
+}
+]
+}
+}
+}

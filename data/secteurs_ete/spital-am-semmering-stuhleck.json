@@ -1,0 +1,34 @@
+{
+"Spital am Semmering – Stuhleck": {
+"titre": "Stuhleck en été : plus haut sommet des Fischbacher Alpen, au-dessus de Spital am Semmering",
+"intro": "Le Stuhleck, à 1 782 m, est le plus haut sommet des Fischbacher Alpen, en Styrie. Au départ de Spital am Semmering, on le gagne par des chemins balisés qui passent par des refuges et offrent de belles vues.",
+"villages": [
+{
+"nom": "Spital am Semmering",
+"alt": 777,
+"texte": "Commune de Styrie au pied du Stuhleck, desservie par la S6 et la ligne ferroviaire du Südbahn. Parking gratuit au parking des remontées du Stuhleck.",
+"pour": "Randonneurs",
+"activites": "Randonnées vers le Stuhleck et le Hocheck, haltes aux refuges.",
+"cadre": "Le Stuhleck fut en 1892 le premier sommet alpin gravi à ski ; refuges Alois-Günther-Haus au sommet et Karl-Lechner-Haus."
+}
+],
+"balades": {
+"resume": "Des boucles vers le sommet du Stuhleck depuis le village, avec halte au refuge.",
+"paysage": "Fischbacher Alpen, Kampalpe.",
+"liste": [
+{
+"nom": "Der 5er Weg auf das Stuhleck",
+"texte": "Randonnée panoramique de 15,9 km (5 h 50) par le Hocheck (1 488 m) jusqu'au Stuhleck et à l'Alois-Günther-Haus."
+},
+{
+"nom": "Stuhlecktour",
+"texte": "Boucle de 14,6 km (5 h 40) depuis la mairie de Spital, par le Karl-Lechner-Haus et le Kaltenbachgraben au retour."
+},
+{
+"nom": "Nordalpenweg 01",
+"texte": "Itinéraire de longue distance qui part de Spital am Semmering."
+}
+]
+}
+}
+}

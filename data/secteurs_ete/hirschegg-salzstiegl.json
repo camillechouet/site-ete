@@ -1,0 +1,36 @@
+{
+"Hirschegg – Salzstiegl": {
+"titre": "Salzstiegl en été : alpages de la Lipizzanerheimat et vues sur la Styrie et la Carinthie",
+"intro": "Le Salzstiegl domine Hirschegg, dans la Weststeiermark, au cœur d'une région d'alpages aux doux reliefs. Depuis le Salzstieglhaus, à environ 1 543 m, partent des randonnées vers l'Speikkogel et vers Hirschegg.",
+"villages": [
+{
+"nom": "Salzstiegl",
+"alt": 1543,
+"texte": "Point de départ au Salzstieglhaus, à environ 1 543 m (Moasterhaus Salzstiegl). La région est celle de la Lipizzanerheimat et des Steirische Rucksackdörfer.",
+"pour": "Randonneurs",
+"activites": "Randonnées, randonnées guidées aux plantes d'alpage au lac de montagne.",
+"lacs": "Un lac de montagne au Salzstiegl, but d'une randonnée guidée de plantes d'alpage.",
+"vue": "Du Peterer Riegel, vue sur la Carinthie et la Styrie.",
+"cadre": "Paysage de collines douces et d'alpages."
+}
+],
+"balades": {
+"resume": "Des chemins d'alpage vers les crêtes et la descente vers Hirschegg.",
+"paysage": "Lipizzanerheimat, Weststeiermark, Speikkogel.",
+"liste": [
+{
+"nom": "Salzstiegl – Speikkogel",
+"texte": "Boucle de 6,2 km (2 h 30), 430 m de dénivelé."
+},
+{
+"nom": "Salzstiegl – Hirschegg par le Peterer Riegel",
+"texte": "Randonnée de 16 km (6 h) avec vue sur la Carinthie et la Styrie depuis le Peterer Riegel."
+},
+{
+"nom": "Salzstiegl – Hirschegg par le Altes Almhaus et St. Hemma",
+"texte": "Randonnée de 16,3 km (4 h 30) sans sommet, tranquille, bien pour les débutants."
+}
+]
+}
+}
+}
