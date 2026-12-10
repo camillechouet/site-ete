@@ -1,0 +1,37 @@
+{
+"Villars-sur-Ollon": {
+"titre": "Villars-sur-Ollon, lacs de montagne et panoramas sur les Alpes vaudoises",
+"intro": "Villars-sur-Ollon est entourée des sommets de la Berneuse, des Diablerets et du Grand Muveran. Selon Hotelplan, la région compte plus de 550 km de sentiers de randonnée et propose des excursions vers les lacs de Chavonnes, Noir et de Bretaye.",
+"villages": [
+{
+"nom": "Villars-sur-Ollon",
+"alt": 1300,
+"texte": "Villars-sur-Ollon est une station des Alpes vaudoises, entourée de la Berneuse (2 045 m), des Diablerets (3 210 m) et du Grand Muveran (3 051 m).",
+"lacs": "Le lac des Chavonnes, à 1 690 m dans la forêt, se rejoint à pied en 30 minutes depuis la gare de Bretaye. En été, son eau atteint 21 à 24 °C et il est présenté comme idéal pour la baignade.",
+"acces": "Le train de montagne relie Bex à Bretaye. Une télécabine part de Villars vers Roc d'Orsay, d'où il faut environ 25 minutes de marche jusqu'au sommet du Chamossaire."
+}
+],
+"balades": {
+"resume": "Entre Bretaye, les Chavonnes et le Chamossaire, les randonnées de Villars combinent lacs, forêts et vues sur le massif.",
+"paysage": "Lacs de montagne, forêts et alpages face aux Diablerets.",
+"liste": [
+{
+"nom": "Chaux-Ronde, Conche et lac des Chavonnes",
+"texte": "Depuis la gare de Bretaye, environ 15 minutes de marche mènent au télésiège Lac-Noir – Chaux-Ronde. Au sommet, un superbe panorama attend les marcheurs, avant la descente vers Conche puis le lac des Chavonnes."
+},
+{
+"nom": "Boucle de Bretaye par le lac des Chavonnes",
+"texte": "Randonnée en boucle aux paysages changeants, entre 1 700 m et 1 935 m, selon Alpes vaudoises."
+},
+{
+"nom": "Chamossaire",
+"texte": "Depuis Roc d'Orsay, environ 25 minutes de marche suffisent pour atteindre le sommet, que l'on reconnaît de loin à son émetteur."
+},
+{
+"nom": "Les Ecovets",
+"texte": "Aux Ecovets, sur la boucle vers Panex et Ollon, on admire une très belle vue sur le lac Léman."
+}
+]
+}
+}
+}

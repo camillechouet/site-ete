@@ -1,0 +1,37 @@
+{
+"Kreischberg": {
+"titre": "Kreischberg, la montagne de Murau en été",
+"intro": "L'été, le Kreischberg est présenté par l'office du tourisme comme un secteur de randonnée familial au-dessus de la limite des arbres, avec de nombreux points de vue. Une télécabine à 10 places monte à environ 1 800 m.",
+"villages": [
+{
+"nom": "St. Georgen am Kreischberg",
+"texte": "La station se trouve près de Murau, en Styrie, au pied d'un secteur de randonnée familial.",
+"activites": "Un lac de retenue, un Dinowald de 1,6 km adapté aux poussettes, un disc-golf et une piste de mountain cart complètent les sentiers.",
+"vue": "Les crêtes offrent un panorama sur les Tauern et les Nockberge, selon l'office du tourisme.",
+"acces": "La télécabine à 10 places conduit à la station supérieure, à 1 771 m."
+}
+],
+"balades": {
+"resume": "Du pied de la montagne au sommet, les randonnées vont de la balade en famille à la longue traversée de crête.",
+"paysage": "Alpages et vue sur les Tauern et les Nockberge.",
+"liste": [
+{
+"nom": "Kreischberg-Runde",
+"texte": "Itinéraire familial au-dessus de la limite des arbres, jusqu'au sommet (1 997 m) et retour, avec de nombreux points de vue. Environ 3 h."
+},
+{
+"nom": "Kreischberg Erlebniswanderung",
+"texte": "Sentier thématique de 4,1 km, environ 2 h."
+},
+{
+"nom": "Tour du Speichersee",
+"texte": "Petite boucle de 1,4 km autour du lac de retenue."
+},
+{
+"nom": "8 sommets, du Kreischberg à la Frauenalpe",
+"texte": "Traversée de 21 km réservée aux randonneurs aguerris, avec huit sommets consécutifs et un panorama à 360°."
+}
+]
+}
+}
+}

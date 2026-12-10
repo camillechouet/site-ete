@@ -1,0 +1,28 @@
+{
+"Fanningberg": {
+"titre": "Fanningberg, le belvédère de Mauterndorf dans le Lungau",
+"intro": "Le Fanningberg domine Mauterndorf et Weißpriach, dans le Lungau. Son sommet culmine à 2 150 m selon Salzburgerland. Le fond de vallée étant déjà à plus de 1 000 m, l'ascension fait une belle demi-journée.",
+"villages": [
+{
+"nom": "Mauterndorf",
+"texte": "Mauterndorf est un bourg médiéval du Lungau, juste après Tweng en venant d'Obertauern. Le Fanningberg se dresse directement au-dessus.",
+"activites": "Plusieurs cabanes jalonnent la montagne : la Sauschneideralm, avec ses chaises longues, la Zirmbar et, le jeudi en été, le Gamsstadl.",
+"vue": "Depuis le Samerbauer, sur le chemin, la vue plonge sur Mariapfarr, présentée comme la commune la plus ensoleillée d'Autriche, avec 300 jours de soleil par an."
+}
+],
+"balades": {
+"resume": "Les itinéraires du Fanningberg alternent forêt couverte de lichens, cabanes d'alpage et crêtes panoramiques.",
+"paysage": "Forêts, alpages et vue sur le Lungau.",
+"liste": [
+{
+"nom": "Fanninghöhe et Zechnerriegel",
+"texte": "Deux sommets panoramiques, faciles d'accès pour les enfants depuis la station inférieure : 5,1 km, environ 2 h."
+},
+{
+"nom": "Du Fanningberg à Weißpriach",
+"texte": "Traversée de 11,3 km, environ 3 h, par le Moserkopf (1 901 m) et la Sauschneideralm (1 560 m) jusqu'à Weißpriach."
+}
+]
+}
+}
+}

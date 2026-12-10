@@ -1,0 +1,28 @@
+{
+"Elm": {
+"titre": "Elm, village Wakker au pied du Martinsloch",
+"intro": "Elm, village lauréat du prix Wakker, est connu pour le Martinsloch, une ouverture d'environ 15 m de diamètre dans les Tschingelhörner. Deux fois par an, le soleil la traverse pour éclairer le clocher du village.",
+"villages": [
+{
+"nom": "Elm",
+"texte": "Le village se trouve au cœur du site UNESCO Haut lieu tectonique suisse Sardona. Le départ de plusieurs randonnées d'altitude s'y trouve.",
+"vue": "Les neuf Tschingelhörner dominent le village ; le chevauchement principal glaronais se lit nettement dans la roche.",
+"activites": "Le Sardona-Welterbe-Weg y passe pour sa 6e étape, jusqu'à Flims."
+}
+],
+"balades": {
+"resume": "Les balades d'Elm explorent le site UNESCO, de la Tschinglen au col de Segnes.",
+"paysage": "Tschingelhörner, Martinsloch et site UNESCO Sardona.",
+"liste": [
+{
+"nom": "Col de Segnes (2 625 m)",
+"texte": "Le sentier serpente le long d'une arête rocheuse jusqu'au col, d'où l'on profite d'un panorama de montagne inoubliable."
+},
+{
+"nom": "Sardona-Welterbe-Weg, étape 6",
+"texte": "Elm – Martinsloch / Segnespass – Flims : environ 20 km et 8 h, avec la plaine alluviale et marécageuse de Segnesboden, puis la Segneshütte."
+}
+]
+}
+}
+}

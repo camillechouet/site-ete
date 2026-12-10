@@ -1,0 +1,34 @@
+{
+"Golm": {
+"titre": "Golm, montagne d'aventure entre Montafon et Rätikon",
+"intro": "Le Golm est le point de départ du Montafon. Ses sentiers donnent sur la Zimba, les Drei Türme, la Sulzfluh et la Schesaplana.",
+"villages": [
+{
+"nom": "Vandans",
+"texte": "Vandans est le village au pied du Golm, dans le Montafon. La Golmerbahn y a sa station de vallée.",
+"vue": "La randonnée en altitude du Golm ouvre un panorama sur la Zimba, les Drei Türme, la Sulzfluh et la Schesaplana.",
+"activites": "L'été, le Waldseilpark, une luge d'été de 2,5 km et un Flying Fox côtoient les sentiers. Le Waldrutschenpark compte sept toboggans jusqu'à 65 m de long.",
+"lacs": "Le Lünersee, lac naturel d'un bleu turquoise à 1 980 m, est l'objectif de plusieurs randonnées depuis la région.",
+"acces": "La Golmerbahn part de Vandans ; on peut aussi la prendre à Latschau."
+}
+],
+"balades": {
+"resume": "Du Golm aux sources du Rätikon, les randonnées offrent des panoramas continus sur le Montafon.",
+"paysage": "Rätikon, panoramas sur le Montafon et dolines calcaires.",
+"liste": [
+{
+"nom": "Du Golm au Lünersee",
+"texte": "Randonnée de 12 km et environ 5 h 30 du Rätikon, avec vue panoramique constante sur le Montafon. Le paysage de dolines au-dessus de la Heinrich-Hueter-Hütte est typique."
+},
+{
+"nom": "Rellstal – Schweizertor – Lünersee",
+"texte": "Grande boucle panoramique de 14 km, environ 6 h, avec un jardin alpin fleuri et de nombreuses marmottes entre le Schweizertor et le Lünersee."
+},
+{
+"nom": "Forschungspfad de Golmi",
+"texte": "Sentier de découverte autour de la force de l'eau, proposé par l'office du tourisme du Golm."
+}
+]
+}
+}
+}

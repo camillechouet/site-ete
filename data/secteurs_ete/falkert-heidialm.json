@@ -1,0 +1,29 @@
+{
+"Falkert – Heidialm": {
+"titre": "Falkert et Heidi-Alm, au cœur des Nockberge",
+"intro": "Le Heidi-Alm Falkert se trouve au milieu de la réserve de biosphère des Nockberge, aux montagnes douces. Il est présenté comme l'une des plus belles destinations de randonnée de Carinthie, directement sur l'Alpe-Adria-Trail et le Nockberge Trail.",
+"villages": [
+{
+"nom": "Falkert / Heidi-Alm",
+"texte": "L'Heidi-Alm Falkert est un alpage familial du parc national des Nockberge. Le secteur est lié au personnage de Heidi.",
+"lacs": "Le Falkertsee est un lac de montagne auprès de l'Heidi Hotel. Le Turracher See se trouve aussi dans la région.",
+"activites": "L'été, un terrain d'aventure et un parc d'escalade amusent les enfants. Deux via ferrata s'adressent aux grimpeurs confirmés.",
+"vue": "Le Falkert, culminant à 2 308 m, est une montagne herbeuse aux formes douces, dont la face sud présente une impressionnante paroi rocheuse."
+}
+],
+"balades": {
+"resume": "Des sentiers variés pour tous les âges partent de l'Heidi-Alm, sur fond de collines herbeuses.",
+"paysage": "Collines herbeuses des Nockberge, lacs et alpages.",
+"liste": [
+{
+"nom": "Alpe-Adria-Trail et Nockberge Trail",
+"texte": "Les deux itinéraires passent directement à l'Heidi-Alm."
+},
+{
+"nom": "Tour du Falkert",
+"texte": "Randonnée en boucle sur le Falkert, recensée par Tour Kärnten."
+}
+]
+}
+}
+}

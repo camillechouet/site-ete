@@ -1,0 +1,38 @@
+{
+"Civetta": {
+"titre": "Civetta, Alleghe et les lacs au pied de la grande paroi",
+"intro": "Le Civetta est un massif des Dolomites d'Agordo, entre Alleghe, Selva di Cadore et le Val di Zoldo. L'été, on marche entre lacs alpins et refuges.",
+"villages": [
+{
+"nom": "Alleghe",
+"texte": "Alleghe s'étend sur les rives du lac du même nom, né en 1771 lorsqu'un éboulement du Monte Piz a barré le Cordevole.",
+"lacs": "Le lac d'Alleghe reflète l'une des parois les plus célèbres des Dolomites. Un sentier plat en fait le tour.",
+"vue": "Le lac est cité comme l'un des meilleurs endroits pour observer le Civetta.",
+"activites": "Les installations d'Alleghe sont aménagées pour transporter personnes et vélos. Il existe plus de 75 km de pistes de VTT avec un seul titre de transport."
+},
+{
+"nom": "Selva di Cadore",
+"texte": "Selva di Cadore, dans le Val Fiorentina, est décrite comme une halte tranquille, idéale pour se détendre l'été.",
+"activites": "L'été, la localité propose de nombreuses excursions de niveaux variés."
+}
+],
+"balades": {
+"resume": "Les randonnées du Civetta vont des promenades de refuge en refuge aux itinéraires d'altitude, avec le lac Coldai pour étape classique.",
+"paysage": "Lacs, refuges et parois dolomitiques.",
+"liste": [
+{
+"nom": "Tour du lac d'Alleghe",
+"texte": "Sentier plat qui embrasse tout le bassin, avec un court passage en montée."
+},
+{
+"nom": "Piani di Pezzè",
+"texte": "Montagne facile accessible depuis Alleghe, d'après The Wom."
+},
+{
+"nom": "Lac Coldai",
+"texte": "Lac de montagne niché entre le Civetta et le Coldai. On y découvre, au nord du lac, une vue panoramique sur Alleghe."
+}
+]
+}
+}
+}

@@ -1,0 +1,33 @@
+{
+"Obertraun – Krippenstein": {
+"titre": "Krippenstein, le belvédère de la région du patrimoine mondial",
+"intro": "Depuis le Dachstein Krippenstein, on embrasse le massif du Dachstein et la région du patrimoine mondial avec Obertraun, Hallstatt et Bad Goisern, d'après l'office du tourisme Dachstein Salzkammergut.",
+"villages": [
+{
+"nom": "Obertraun",
+"texte": "Obertraun, au pied du Krippenstein, fait partie de la région du patrimoine mondial Hallstatt–Dachstein/Salzkammergut. Elle est présentée comme un point de départ pour la randonnée, l'alpinisme, le vélo et la baignade.",
+"lacs": "La plage de Obertraun se trouve dans la baie la plus chaude du Hallstättersee, où l'on peut se baigner du matin au soir.",
+"vue": "Les 5fingers, cinq passerelles suspendues à plus de 300 m au-dessus du vide, dévoilent le lac fjord du Hallstättersee en 30 minutes de marche.",
+"activites": "Les grottes de glace et de Mammouth, le requin du Dachstein et une plateforme panoramique sont à voir sur le Krippenstein."
+}
+],
+"balades": {
+"resume": "Sur le plateau du Krippenstein, au-dessus de 2 000 m, un réseau de sentiers balisés mène aux belvédères et au paysage karstique.",
+"paysage": "Plateau karstique, vue sur le Dachstein et le Hallstättersee.",
+"liste": [
+{
+"nom": "Sentier karstique du Krippenstein",
+"texte": "Sentier pédagogique familial sur le plateau du Dachstein, sur toute sa longueur adapté aux poussettes."
+},
+{
+"nom": "Nature Trail par le Wiesberghaus jusqu'à Hallstatt",
+"texte": "Itinéraire de randonnée cité par l'office du tourisme de Hallstatt depuis le plateau."
+},
+{
+"nom": "Thème de Koppen",
+"texte": "Chemin thématique dans la vallée, d'Obertraun à la grotte de Koppenbrüller, via le lac Koppenwinkl et l'alpage Koppenwinklalm."
+}
+]
+}
+}
+}
