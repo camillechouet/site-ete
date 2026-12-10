@@ -1,0 +1,29 @@
+{
+"Rosskopf": {
+"titre": "Rosskopf, montagne de Vipiteno en vue des Alpes du Stubai",
+"intro": "Le Rosskopf (Monte Cavallo) est la montagne de Vipiteno, dans le Wipptal. Une télécabine part à quelques minutes du centre médiéval et mène à un secteur de randonnée très prisé des familles.",
+"villages": [
+{
+"nom": "Vipiteno (Sterzing)",
+"texte": "Sterzing, ville médiévale, est reliée au Rosskopf par une télécabine.",
+"vue": "Du Köpfl, point culminant du Rosskopf, la vue s'étend à l'est sur la vallée de l'Isarco vers les Alpes du Zillertal et les Dolomites, et au sud sur le Ridnauntal et les Alpes du Stubai.",
+"activites": "Le Rossy Park et son mini-zoo, une plateforme panoramique, la « Wunschglocke » et un Panorama Mountain Coaster complètent l'offre.",
+"acces": "La télécabine du Rosskopf part à quelques minutes à pied du centre de Sterzing."
+}
+],
+"balades": {
+"resume": "Le Rosskopf est un secteur de randonnée familial, avec chemins faciles, cabanes d'alpage et sommet accessible à tous.",
+"paysage": "Crêtes herbeuses, alpages et vue sur les Alpes du Stubai et du Zillertal.",
+"liste": [
+{
+"nom": "Köpfl, sommet du Rosskopf",
+"texte": "Tour facile, environ 2 h, praticable de mi-mai à novembre."
+},
+{
+"nom": "Rosskopf-Runde",
+"texte": "Boucle de 12,5 km, environ 6 h, par la Ochsenscharte et les Vallmingalmen ; le biotope de la Kastellacke est sur le parcours."
+}
+]
+}
+}
+}

@@ -1,0 +1,43 @@
+{
+"Paganella": {
+"titre": "Paganella, le plus beau belvédère du Trentin",
+"intro": "La Paganella domine l'altiplano d'Andalo, entre les Dolomites de Brenta et le lac de Molveno. L'été, la montagne est une destination de promenades et d'excursions entre forêts et prairies alpines.",
+"villages": [
+{
+"nom": "Andalo",
+"alt": 1039,
+"texte": "Andalo se trouve entre les Dolomites de Brenta et la Paganella.",
+"vue": "La vue sur les Dolomites de Brenta et le lac de Molveno est l'atout du village.",
+"activites": "La télécabine d'Andalo monte à Prati di Gaggia, d'où une promenade conduit au belvédère sur le lac de Molveno. Le refuge Dosson se trouve à la station intermédiaire de la télécabine Andalo – Doss Pelà.",
+"lacs": "Le petit lac de Nembia se rejoint par une promenade depuis Molveno."
+},
+{
+"nom": "Molveno",
+"texte": "Molveno est connu pour son lac, où se reflètent les Dolomites de Brenta.",
+"lacs": "Le tour du lac de Molveno fait environ 11 km, soit 3 h 30, sur un sentier plutôt plat."
+}
+],
+"balades": {
+"resume": "Entre lacs, forêts et sommets, les randonnées de la Paganella vont de la promenade au trek jusqu'à la Cima Paganella.",
+"paysage": "Lacs de Molveno et de Nembia, Dolomites de Brenta.",
+"liste": [
+{
+"nom": "Cima Paganella (2 125 m)",
+"texte": "Au sommet, la vue est à 360° : de la vallée de l'Adige et des Dolomites de Brenta jusqu'au lac de Garde, au val di Non, aux Pale di San Martino et au Latemar."
+},
+{
+"nom": "Sentier SAT 340",
+"texte": "Chemin creusé dans la roche, avec vue sur les Dolomites de Brenta et le lac de Molveno."
+},
+{
+"nom": "Tour du lac de Molveno",
+"texte": "Promenade adaptée à tous, d'environ 11 km et 3 h 30."
+},
+{
+"nom": "Parco del Respiro",
+"texte": "Terrasse panoramique sous 1 000 m d'altitude."
+}
+]
+}
+}
+}

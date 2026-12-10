@@ -1,0 +1,35 @@
+{
+"Nara": {
+"titre": "Nara, versant ensoleillé du Val Blenio",
+"intro": "Le Nara est un secteur du Val Blenio, au Tessin. D'après Ticino Turismo, ses installations occupent un versant ensoleillé au cœur de la vallée et c'est un lieu à découvrir été comme hiver.",
+"villages": [
+{
+"nom": "Nara",
+"texte": "Le Nara est présenté par Ticino Turismo comme un versant ensoleillé au cœur du Val Blenio.",
+"acces": "L'été, la région du Nara est accessible en voiture. Les remontées mécaniques ne fonctionnent alors que lors d'événements."
+}
+],
+"balades": {
+"resume": "Le Val Blenio offre de vastes randonnées entre pâturages, cols historiques et plateaux, du Nara au Lukmanier.",
+"paysage": "Pâturages, cols historiques et vue sur les sommets du Val Blenio.",
+"liste": [
+{
+"nom": "Nara Alpen Rundtour",
+"texte": "Itinéraire en boucle recensé par Ticino.ch dans la région du Nara."
+},
+{
+"nom": "Passo del Nara et via des Leponti",
+"texte": "Le col du Nara est une voie historique, celle des Lépontes. Des sorties organisées la parcourent."
+},
+{
+"nom": "Val di Campo et Capanna Bovarina",
+"texte": "Plateau du Val di Campo avec de petits lacs, vers la Capanna Bovarina et le Lukmanier."
+},
+{
+"nom": "Altopiano de la Greina",
+"texte": "Plateau de la Greina, accessible depuis Olivone, au pied du Sosto (2 221 m)."
+}
+]
+}
+}
+}

@@ -1,0 +1,38 @@
+{
+"Spittal – Goldeck": {
+"titre": "Goldeck, belvédère sur Spittal et le Millstätter See",
+"intro": "Le Goldeck culmine à 2 142 m, dans les Alpes de Gailtal, au-dessus de Spittal an der Drau. Il offre une vue sur la ville et sur le Millstätter See.",
+"villages": [
+{
+"nom": "Spittal an der Drau",
+"texte": "Spittal an der Drau est le point de départ de la route et de la remontée du Goldeck.",
+"vue": "Du Goldeck, la vue porte sur Spittal an der Drau et sur le Millstätter See.",
+"activites": "La région Millstätter See – Goldeck a été distinguée « région de randonnée de l'année ». Le tubing d'été est proposé aux enfants.",
+"lacs": "Le Millstätter See est le deuxième plus grand lac de Carinthe après le Wörthersee. Ses baies abritées se réchauffent jusqu'à 28 °C en été.",
+"acces": "La Goldeck-Panoramastraße, route à péage de 14,5 km depuis Zlan, mène au parking de Seetal. Les haltes le long de la route offrent des vues sur le Millstätter See, les Nockberge, les Hohe Tauern, les Alpes de Gailtal et les Karawanken."
+}
+],
+"balades": {
+"resume": "Au Goldeck, les sentiers partent du parking de Seetal ou de la remontée mécanique, avec des cabanes d'alpage en chemin.",
+"paysage": "Sommets de la Latschurgruppe, vue sur le lac et les Nockberge.",
+"liste": [
+{
+"nom": "Viergipfel-Panorama-Wanderung",
+"texte": "Boucle de 6,56 km, environ 1 h 50, qui enchaîne les sommets marquants de la Latschurgruppe."
+},
+{
+"nom": "Panoramaweg Seetal",
+"texte": "Sentier panoramique cité parmi les balades du Goldeck."
+},
+{
+"nom": "Goldeckhütte",
+"texte": "Cabane à 1 945 m, citée comme adaptée aux familles."
+},
+{
+"nom": "Via Paradiso",
+"texte": "Itinéraire de randonnée autour du Millstätter See."
+}
+]
+}
+}
+}

@@ -1,0 +1,29 @@
+{
+"Les Diablerets": {
+"titre": "Les Diablerets, du Lac Retaud au Glacier 3000",
+"intro": "Les Diablerets offrent des balades de toutes difficultés, des promenades en famille autour du Lac Retaud aux montées plus exigeantes vers le Glacier 3000, selon l'office du tourisme.",
+"villages": [
+{
+"nom": "Les Diablerets",
+"texte": "L'été, le village sert de base pour le Lac Retaud, Isenau et le Glacier 3000.",
+"lacs": "Le Lac Retaud est un site idyllique face au grandiose panorama du glacier des Diablerets.",
+"vue": "Autour du Lac Retaud, on voit le glacier des Diablerets, le Scex Rouge, le Nägelihorn et l'Oldenhorn.",
+"activites": "Au Glacier 3000, le Peak Walk relie deux sommets à 3 000 m. Un sentier sécurisé traverse le glacier jusqu'à la Quille du Diable et le restaurant Refuge l'Espace. La cascade du Dar possède une via ferrata."
+}
+],
+"balades": {
+"resume": "Les randonnées des Diablerets relient le Lac Retaud, Isenau et le Glacier 3000, avec la vue sur le glacier pour fil conducteur.",
+"paysage": "Glacier des Diablerets, Lac Retaud et alpages d'Isenau.",
+"liste": [
+{
+"nom": "Lac Retaud et Isenau",
+"texte": "Du Lac Retaud à Isenau, il faut compter environ 30 minutes de marche."
+},
+{
+"nom": "Glacier 3000",
+"texte": "Le Peak Walk relie deux sommets à 3 000 m ; un sentier sécurisé traverse le glacier jusqu'à la Quille du Diable."
+}
+]
+}
+}
+}

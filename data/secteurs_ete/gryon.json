@@ -1,0 +1,40 @@
+{
+"Gryon": {
+"titre": "Gryon, Barboleuse et les alpages des Chaux",
+"intro": "Gryon et Barboleuse, dans les Alpes vaudoises, ouvrent l'été sur les alpages des Chaux, de Taveyanne et de Solalex, face aux Muverans et au massif de l'Argentine.",
+"villages": [
+{
+"nom": "Gryon",
+"texte": "La Maison du Tourisme de Gryon, à Barboleuse, renseigne sur les randonnées de la région.",
+"acces": "Le train BVB dessert Barboleuse et Gryon."
+},
+{
+"nom": "Barboleuse",
+"texte": "De Barboleuse, une télécabine monte aux Chaux de début juillet à fin octobre, point de départ de nombreuses randonnées.",
+"acces": "Le train BVB dessert Barboleuse. Le parking y est gratuit."
+}
+],
+"balades": {
+"resume": "Depuis les Chaux, les randonnées mènent à Taveyanne, Solalex ou Barboleuse, entre alpages et sommets de l'Argentine et des Muverans.",
+"paysage": "Alpages, hameaux de chalets et vue sur le massif de l'Argentine et les Muverans.",
+"liste": [
+{
+"nom": "Les Chaux – Barboleuse par Frience",
+"texte": "Agréable descente qui offre des vues panoramiques sur le massif de l'Argentine et les Muverans."
+},
+{
+"nom": "Les Chaux – Taveyanne – Barboleuse",
+"texte": "Montée depuis la télécabine puis hameau pittoresque de Taveyanne, une trentaine de chalets, une étable et un restaurant."
+},
+{
+"nom": "Les Chaux – Solalex",
+"texte": "Itinéraire de 4,3 km, environ 1 h 20, qui part de la station supérieure de la télécabine."
+},
+{
+"nom": "Chaux Ronde",
+"texte": "Boucle de 5,63 km depuis la télécabine, d'après komoot."
+}
+]
+}
+}
+}

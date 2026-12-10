@@ -1,0 +1,32 @@
+{
+"Roccaraso": {
+"titre": "Roccaraso, porte de l'Altopiano delle Cinquemiglia",
+"intro": "Roccaraso se trouve entre le parc national de la Majella et le parc national des Abruzzes, du Latium et du Molise, au bord de l'Altopiano delle Cinquemiglia.",
+"villages": [
+{
+"nom": "Roccaraso",
+"texte": "Roccaraso est la base de départ des sentiers du secteur et de l'Altopiano delle Cinquemiglia.",
+"vue": "Le Monte Aremogna et le Monte Meta veillent sur le bourg, au bord de l'Altopiano delle Cinquemiglia.",
+"activites": "Un réseau de sentiers, les Sentieri Roccaraso, propose des itinéraires de trekking. L'équitation est aussi proposée."
+}
+],
+"balades": {
+"resume": "Au-dessus de Roccaraso, les itinéraires sillonnent plateaux, forêts et sommets des Monti di Roccaraso.",
+"paysage": "Plateaux verdoyants, pâturages et sommets comme le Monte Aremogna et le Monte Meta.",
+"liste": [
+{
+"nom": "Altopiano delle Cinquemiglia",
+"texte": "Vaste plateau à environ 1 250 m, mer de prairies vertes en été."
+},
+{
+"nom": "Piana dell'Aremogna",
+"texte": "Plateau situé à 1 300–1 400 m d'altitude, au pied du Monte Aremogna."
+},
+{
+"nom": "Pratone et rifugi d'été",
+"texte": "Le Pratone est le repère des enfants. Des refuges ouvrent l'été, dont la Baita Paradiso."
+}
+]
+}
+}
+}

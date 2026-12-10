@@ -1,0 +1,43 @@
+{
+"Wildkogel (Neukirchen – Bramberg)": {
+"titre": "Wildkogel, balcon sur les Hohe Tauern entre Neukirchen et Bramberg",
+"intro": "La Wildkogel-Arena réunit Neukirchen et Bramberg, dans la région du parc national des Hohe Tauern. L'été, deux remontées mécaniques, la Wildkogelbahn et la Smaragdbahn, mènent à un secteur de randonnée d'altitude à environ 2 000 m, avec vue sur les Hohe Tauern.",
+"villages": [
+{
+"nom": "Neukirchen",
+"texte": "Neukirchen forme avec Bramberg le cœur de la Wildkogel-Arena. La Wildkogelbahn y part vers les sentiers d'altitude.",
+"activites": "À la station intermédiaire de la Wildkogelbahn, le Rutschenweg propose dix toboggans en acier inoxydable de 22 à 53 m.",
+"acces": "La Wildkogelbahn emmène les randonneurs vers le secteur d'altitude, autour de 2 000 m."
+},
+{
+"nom": "Bramberg",
+"texte": "Bramberg se trouve à l'autre extrémité de la Wildkogel-Arena. Sa Smaragdbahn fonctionne aussi en été.",
+"vue": "Depuis la station supérieure de la Smaragdbahn, le panorama s'ouvre sur les Hohe Tauern.",
+"activites": "Le Smaragdbahnweg redescend jusqu'à la station intermédiaire ; le mountaincart fait aussi partie de l'offre d'été.",
+"cadre": "Le Habachtal, réputé pour ses émeraudes, se situe dans le parc national des Hohe Tauern."
+}
+],
+"balades": {
+"resume": "Le secteur d'altitude de la Wildkogel-Arena propose des promenades familiales, des sentiers panoramiques et, dans les vallées voisines du parc national, des randonnées plus engagées.",
+"paysage": "Pâturages d'altitude, vue sur les Hohe Tauern et vallées du parc national.",
+"liste": [
+{
+"nom": "Panoramaweg et Adler-Toni-Weg",
+"texte": "Deux sentiers d'altitude de la Wildkogel-Arena, cités par l'office du tourisme avec le Rutschenweg."
+},
+{
+"nom": "Cascade d'Untersulzbach",
+"texte": "Boucle de 2 km, environ 1 h, jusqu'à la cascade d'Untersulzbach (point culminant à 1 025 m)."
+},
+{
+"nom": "Obersulzbachtal",
+"texte": "Depuis l'Obersulzbachtal, on rejoint la Kürsingerhütte et on peut marcher vers le Keeskogel (3 291 m)."
+},
+{
+"nom": "Habachtal",
+"texte": "Dans cette vallée latérale du parc national, on peut chercher des émeraudes, une particularité unique en Europe selon l'office du tourisme."
+}
+]
+}
+}
+}
