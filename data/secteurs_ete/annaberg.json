@@ -1,0 +1,33 @@
+{
+"Annaberg": {
+"titre": "Annaberg en été : Naturpark Ötscher-Tormäuer et Tirolerkogel",
+"intro": "Annaberg est un village de randonnée du Mostviertel, au cœur du Naturpark Ötscher-Tormäuer, avec vue sur l'Ötscher. Le Tirolerkogel et son Annaberger Haus offrent un panorama sur l'Ötscher, le Schneeberg et le Hochschwab.",
+"villages": [
+{
+"nom": "Annaberg",
+"texte": "Village du Naturpark Ötscher-Tormäuer (170 km²). Le Annaberger Haus (42 lits, ouvert toute l'année) se trouve sur le Tirolerkogel, à 1 377 m.",
+"activites": "Randonnée, équitation avec des haflingers.",
+"vue": "Depuis le Tirolerkogel, la vue porte sur l'Ötscher, le Schneeberg et le Hochschwab ; l'Ötscher se voit déjà du parking du Wastl.",
+"cadre": "Naturpark Ötscher-Tormäuer."
+}
+],
+"balades": {
+"resume": "Un classique familial vers le Tirolerkogel et des étapes du tour de l'Ötscher.",
+"paysage": "Ötscher, Schneeberg, Hochschwab.",
+"liste": [
+{
+"nom": "Annaberg – Tirolerkogel",
+"texte": "Randonnée familiale classique vers le Annaberger Haus, au sommet du Tirolerkogel."
+},
+{
+"nom": "Wastl – Anna-Alm",
+"texte": "Randonnée de 7,6 km de niveau moyen."
+},
+{
+"nom": "Ötscher-Rundwanderweg, étape 6",
+"texte": "Du Schutzhaus Vorderötscher à Annaberg : 16,8 km (5 h 15)."
+}
+]
+}
+}
+}

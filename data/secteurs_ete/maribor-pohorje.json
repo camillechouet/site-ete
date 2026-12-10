@@ -1,0 +1,28 @@
+{
+"Maribor – Pohorje": {
+"titre": "Mariborsko Pohorje en été : montagne de loisirs aux portes de Maribor",
+"intro": "Le Mariborsko Pohorje, avec Areh, est présenté comme le plus grand centre de plein air de Slovénie, tout près de la ville de Maribor. Randonnée, vélo et activités en forêt y sont proposés.",
+"villages": [
+{
+"nom": "Mariborsko Pohorje",
+"texte": "Massif au-dessus de Maribor, avec les centres de plein air de Bolfenk et d'Areh ; le plus grand centre de plein air de Slovénie, à côté de la ville.",
+"pour": "Randonneurs, vététistes et familles",
+"activites": "Randonnée, VTT, Areh Movement Park."
+}
+],
+"balades": {
+"resume": "Des sentiers de toutes difficultés à Areh et sur le Pohorje.",
+"paysage": "Forêts du Pohorje.",
+"liste": [
+{
+"nom": "Pohorje – Kozjak Trail",
+"texte": "Sentier circulaire de 174 km en 20 étapes entre le Pohorje et le Kozjak."
+},
+{
+"nom": "Tour de Bolfenk",
+"texte": "Une tour-belvédère de près de 20 m de haut, vieille de plus d'un siècle, se dresse à Bolfenk."
+}
+]
+}
+}
+}

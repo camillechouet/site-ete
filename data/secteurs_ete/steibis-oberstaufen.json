@@ -1,0 +1,35 @@
+{
+"Steibis (Oberstaufen)": {
+"titre": "Steibis en été : plateau du Naturpark Nagelfluhkette, Imberg et Hochgrat",
+"intro": "Steibis est le quartier d'Oberstaufen au pied de l'Imberg et du Hochgrat, dans le Naturpark Nagelfluhkette. Une télécabine mène en quelques minutes à 1 200 m, d'où partent des promenades de prairie jusqu'aux crêtes alpines.",
+"villages": [
+{
+"nom": "Steibis",
+"alt": 860,
+"texte": "Village sur un plateau en légère pente, relié par bus à Oberstaufen. La Imbergbahn, une télécabine à huit places, monte à environ 1 200 m.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, sentier d'aventure alpine, tours de crête.",
+"cadre": "Naturpark Nagelfluhkette, alpages comme l'Alpe Remmelegg, première fois citée en 1579.",
+"acces": "Bus depuis Oberstaufen (arrêt Steibis – Ortsmitte)."
+}
+],
+"balades": {
+"resume": "Boucles faciles autour de l'Imberg et tours de crête vers le Hochgrat.",
+"paysage": "Nagelfluhkette, Hochgrat, Allgäu.",
+"liste": [
+{
+"nom": "Rundwanderung Imberg",
+"texte": "Boucle facile de 9,3 km (3 h 15) autour de l'Imberg (1 293 m)."
+},
+{
+"nom": "Alperlebnispfad Imberg",
+"texte": "Sentier de découverte alpine à l'Imberg ; le Mounteens-Detektivweg est un parcours pour les familles."
+},
+{
+"nom": "Premiumwanderweg Alpin Luftiger Grat",
+"texte": "Itinéraire exigeant de 10,2 km (4 h 30) vers les plus beaux points de vue du parc naturel, avec le Hochgrat (1 834 m) comme sommet."
+}
+]
+}
+}
+}

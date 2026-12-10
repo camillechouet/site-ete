@@ -1,0 +1,33 @@
+{
+"Neusell": {
+"titre": "Neusell en été : Sattel-Hochstuckli, la montagne des familles",
+"intro": "Neusell fait partie du domaine de Sattel-Hochstuckli, canton de Schwyz, présenté comme « la montagne des familles ». Une télécabine rotative monte depuis Sattel, et plusieurs sentiers panoramiques partent des hauteurs.",
+"villages": [
+{
+"nom": "Neusell",
+"texte": "Lieu du domaine de Sattel-Hochstuckli, relié par une télécabine rotative qui monte de Sattel au Mostelberg.",
+"pour": "Familles",
+"activites": "Randonnée, sentier à énigmes, passerelle suspendue Skywalk de 374 m.",
+"cadre": "Domaine de Sattel-Hochstuckli, tourné vers les familles."
+}
+],
+"balades": {
+"resume": "Un tour du sommet tranquille et une randonnée jusqu'à la Rotenflue.",
+"paysage": "Vue à 360° depuis le sommet du Hochstuckli.",
+"liste": [
+{
+"nom": "Gipfelrundweg Sattel-Hochstuckli",
+"texte": "Boucle gemütlich de 6,9 km (2 h 20, 488 m de montée) autour du Hochstuckli, très panoramique et adaptée aux familles."
+},
+{
+"nom": "Hochstuckli-Gipfelgenuss",
+"texte": "Randonnée de 10,9 km du Mostelberg à la Rotenflue, avec une vue à 360°."
+},
+{
+"nom": "Rätselpfad",
+"texte": "Sentier à énigmes du domaine."
+}
+]
+}
+}
+}

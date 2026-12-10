@@ -1,0 +1,35 @@
+{
+"Schetteregg": {
+"titre": "Schetteregg en été : Vorsäß et alpages du Bregenzerwald",
+"intro": "Schetteregg est un domaine de randonnée du Bregenzerwald, au-dessus d'Egg, connu pour ses nombreux chalets d'alpage (Vorsäß). Les sentiers y sont faciles et familiaux, avec vue sur le Bregenzerwald.",
+"villages": [
+{
+"nom": "Schetteregg",
+"alt": 1066,
+"texte": "Domaine de ski et de randonnée au-dessus d'Egg, dans le Bregenzerwald, entre le Hirschberg et le Diedamskopf.",
+"pour": "Familles",
+"activites": "Randonnée, Käseweg.",
+"vue": "Le Blickpunkt Schetteregg figure parmi les points de vue d'Egg.",
+"cadre": "Zone de Vorsäß, connue pour ses nombreux chalets d'alpage."
+}
+],
+"balades": {
+"resume": "Boucles faciles dans les Vorsäß et sur le Käseweg.",
+"paysage": "Bregenzerwald, Hirschberg, Diedamskopf.",
+"liste": [
+{
+"nom": "Vorsäßrundweg Egg-Schetteregg",
+"texte": "Boucle facile de 8 km, environ 200 m de montée, adaptée aux familles."
+},
+{
+"nom": "Falzalpenrundwanderung",
+"texte": "Boucle par la Obere Falz et l'Alpe Brongen ; les alpages sont exploités de juin à mi-septembre."
+},
+{
+"nom": "Käseweg Bregenzerwald, étape Hittisau – Schetteregg",
+"texte": "Étape de 15 km (5 h) de niveau moyen du Käseweg."
+}
+]
+}
+}
+}

@@ -1,0 +1,33 @@
+{
+"Unterberg": {
+"titre": "Unterberg en été : sommet des Gutensteiner Alpen et son refuge familial",
+"intro": "L'Unterberg (1 342 m) domine le Lamwegtal, dans les Gutensteiner Alpen, en Basse-Autriche. Le Unterberg-Schutzhaus, refuge familial à 1 187 m, est le point de départ de l'ascension jusqu'à la croix sommitale.",
+"villages": [
+{
+"nom": "Unterberg",
+"texte": "Massif des Gutensteiner Alpen au-dessus de Muggendorf. Le Unterberg-Schutzhaus, à 1 187 m, est un refuge familial entouré de prairies d'alpage.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée ; le sommet est à 20 minutes du refuge.",
+"cadre": "Prairies d'alpage et aire de jeux près du refuge."
+}
+],
+"balades": {
+"resume": "Une montée courte depuis le refuge ou des tours plus longs depuis Muggendorf.",
+"paysage": "Gutensteiner Alpen.",
+"liste": [
+{
+"nom": "Myralucke – Unterberg-Schutzhaus",
+"texte": "Environ 2 h depuis la Myralucke jusqu'au refuge, puis 20 min jusqu'au sommet."
+},
+{
+"nom": "Muggendorf – Unterberg",
+"texte": "Depuis Muggendorf par l'Enziansteig, environ 3 h."
+},
+{
+"nom": "Muggendorf – Trafelberg – Unterberg – Trattental",
+"texte": "Boucle de 17,7 km par le Trattental, le Lamweg et le Trafelberg."
+}
+]
+}
+}
+}
