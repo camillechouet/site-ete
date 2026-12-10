@@ -1,0 +1,31 @@
+{
+"Garessio 2000": {
+"titre": "Garessio en été : Alta Val Tanaro, thermes et sentiers de crête",
+"intro": "Garessio 2000 est un secteur de montagne de la commune de Garessio, dans l'Alta Val Tanaro (Piémont). La vallée est connue pour sa biodiversité botanique, ses sites culturels et un vaste système karstique.",
+"villages": [
+{
+"nom": "Garessio",
+"alt": 584,
+"texte": "Bourg de la Val Tanaro surnommé « perle des Alpes maritimes » : en été, ses thermes, et un centre historique qui se visite à toute saison.",
+"pour": "Randonneurs",
+"activites": "Randonnée, thermes, visite du centre historique.",
+"vue": "En haut de la vallée, les villages de Viozene et d'Upega et le Monte Mongioie.",
+"cadre": "L'Alta Via dei Monti Liguri touche la vallée près du Rifugio di Pian dell'Arma."
+}
+],
+"balades": {
+"resume": "Des étapes de l'Alto Tanaro Tour passent par Garessio.",
+"paysage": "Val Tanaro, Alpes ligures.",
+"liste": [
+{
+"nom": "Alto Tanaro Tour, étape 8",
+"texte": "Du Rifugio Pian dell'Arma à Garessio : 17,3 km, 6 h 30."
+},
+{
+"nom": "Alto Tanaro Tour, étape 9",
+"texte": "De Garessio à Barchi : 14,4 km (5 h 40)."
+}
+]
+}
+}
+}

@@ -1,0 +1,34 @@
+{
+"Sudelfeld": {
+"titre": "Sudelfeld en été : alpages, Rosengasse et vues sur le Wendelstein",
+"intro": "Le Sudelfeld se trouve entre Bayrischzell, Oberaudorf et Flintsbach, dans les Préalpes bavaroises. La Rosengasse est un départ classique vers le Traithen et le Brünnstein, et le Wendelstein peut se gagner par les alpages.",
+"villages": [
+{
+"nom": "Sudelfeld",
+"texte": "Secteur d'alpages entre Bayrischzell et Oberaudorf. En saison d'été, des bus relient la gare de Bayrischzell au Sudelfeld et au Wendelstein.",
+"pour": "Randonneurs",
+"activites": "Randonnée, cascades de Tatzelwurm, ascension du Wendelstein, du Traithen ou du Brünnstein.",
+"vue": "Un banc sur le chemin de la Rosengasse offre une vue sur le Sudelfeld et sur les crêtes vertes environnantes.",
+"cadre": "Alpages comme la Rosengassenalm."
+}
+],
+"balades": {
+"resume": "Des départs de la Rosengasse vers les sommets voisins.",
+"paysage": "Wendelstein, Brünnstein, Traithen.",
+"liste": [
+{
+"nom": "Rosengasse – Brünnsteinhaus",
+"texte": "Montée d'environ 2 h (5,4 km) du parking de la Rosengasse à la cabane de la section Rosenheim, de juin à octobre."
+},
+{
+"nom": "Rosengasse – Traithen",
+"texte": "Boucle de 9 km (environ 4 h 30) par la Rosengassenalm, avec un point haut à 1 832 m."
+},
+{
+"nom": "Du Sudelfeld au Wendelstein",
+"texte": "Randonnée par les alpages de Wendelstein et la Zellerscharte jusqu'au sommet (1 838 m), qui offre un panorama circulaire."
+}
+]
+}
+}
+}

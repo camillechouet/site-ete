@@ -1,0 +1,34 @@
+{
+"Radstadt – Altenmarkt": {
+"titre": "Altenmarkt-Zauchensee en été : lac, alpages et sommets du Pongau",
+"intro": "Altenmarkt-Zauchensee est un village de randonnée certifié, au cœur de la Salzburger Sportwelt. Autour de Zauchensee, l'été se partage entre lac, alpages et sommets comme la Steinfeldspitze.",
+"villages": [
+{
+"nom": "Zauchensee",
+"texte": "Village de la commune d'Altenmarkt-Zauchensee, au bord d'un lac de montagne. Les gares les plus proches sont Radstadt et Bischofshofen.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, baignade, pêche et paddle sur le lac, Mondpfad autour du lac.",
+"lacs": "Le Zauchensee se prête à la baignade, à la pêche et au paddle ; le Mondpfad en fait le tour.",
+"vue": "Le Strims-Rundweg, un sentier forestier de moyenne altitude, offre une vue sur le cirque d'alpages de Zauchensee."
+}
+],
+"balades": {
+"resume": "Des sentiers faciles autour du lac et des tours plus alpins.",
+"paysage": "Zauchensee, Tauern, Strimskogel.",
+"liste": [
+{
+"nom": "Steinfeldspitze",
+"texte": "Randonnée plus alpine jusqu'à 2 344 m."
+},
+{
+"nom": "Tauernkarleitenalm",
+"texte": "Tour plus facile vers l'alpage de la Tauernkarleiten."
+},
+{
+"nom": "Zauchensee – Hakopf",
+"texte": "Randonnée par les Strimsalmen jusqu'au Hakopf, avec retour par la Sonnalm."
+}
+]
+}
+}
+}

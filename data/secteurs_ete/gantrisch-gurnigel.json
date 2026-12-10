@@ -1,0 +1,30 @@
+{
+"Gantrisch-Gurnigel": {
+"titre": "Gurnigel en été : crêtes du Gantrisch et panorama sur l'Oberland bernois",
+"intro": "Le Gurnigel, dans le parc naturel du Gantrisch, est le point de départ de plusieurs sentiers sur les crêtes de la chaîne du Gantrisch. Depuis les hauteurs, la vue porte sur l'Oberland bernois, le Mittelland et les sommets du Gantrisch.",
+"villages": [
+{
+"nom": "Gurnigel",
+"texte": "Col du Gurnigel, avec le Berghaus Gurnigel, point de départ de plusieurs randonnées. Le Gurnigelbad, au bas du col, est un point de départ du Gantrisch Panoramaweg.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée, Gantrisch Panoramaweg, Gäggersteg.",
+"vue": "Depuis l'Obergurnigel, vue lointaine sur l'Oberland bernois, le Mittelland et la chaîne du Gantrisch ; le sentier du Selibüel offre un cadre de sommets avec l'Ochse, le Bürglen, le Gantrisch et le Nünenenflue.",
+"cadre": "Parc naturel du Gantrisch et son parc des étoiles (Sternenpark)."
+}
+],
+"balades": {
+"resume": "Une grande crête panoramique et une randonnée vers l'Obergurnigel.",
+"paysage": "Gantrisch, Oberland bernois, Mittelland.",
+"liste": [
+{
+"nom": "Gantrisch Panoramaweg",
+"texte": "Itinéraire de 21 km (environ 7 h) du Gurnigelbad à Zollhaus, par le Berghaus Gurnigel, l'Oberer Gurnigel, le Selibüel et la Schüpfeflue ; le Gäggersteg en est l'un des points forts et se parcourt aussi en boucle familiale."
+},
+{
+"nom": "Obergurnigel",
+"texte": "Randonnée de 7 km (2 h 45), exigeante, entre le col du Gurnigel et le Gurnigelbad, avec vue lointaine depuis la crête."
+}
+]
+}
+}
+}

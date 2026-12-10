@@ -1,0 +1,33 @@
+{
+"Golte": {
+"titre": "Golte en été : haut plateau de Mozirje, alpages et sommets de Savinja",
+"intro": "Le haut plateau de Golte, au-dessus de Mozirje, est un point de départ pour les ascensions du Komen, du Smrekovec et du Raduha. La cabane Mozirska koča, sur l'alpage de Golička, mène à plusieurs sommets d'environ 1 560 à 1 590 m.",
+"villages": [
+{
+"nom": "Golte",
+"texte": "Plateau au-dessus de Mozirje, accessible par la route via Šmihel ou par la télécabine « Nihalka » depuis Žekovec (environ 10 minutes). L'Hotel Golte est à 15 minutes à pied de la Mozirska koča.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée, sentiers vers la Mozirska koča.",
+"vue": "Plusieurs sommets accessibles depuis la Mozirska koča : Boskovec (1 587 m), Ojstri vrh (1 584 m), Medvedjak (1 563 m) et Smrekovec (1 577 m)."
+}
+],
+"balades": {
+"resume": "Des sentiers faciles vers la cabane et des sommets autour du plateau.",
+"paysage": "Alpes de Savinja, plateau de Golte.",
+"liste": [
+{
+"nom": "Hotel Golte – Mozirska koča",
+"texte": "Sentier balisé facile, environ 15 minutes."
+},
+{
+"nom": "Atelsko sedlo – Mozirska koča",
+"texte": "Environ 1 h 30, sentier balisé facile."
+},
+{
+"nom": "Radegunda – Mozirska koča",
+"texte": "Environ 2 h 15 par Zagradiška puša, sentier balisé facile."
+}
+]
+}
+}
+}

@@ -1,0 +1,31 @@
+{
+"Les Rasses": {
+"titre": "Les Rasses en été : terrasse du Jura vaudois et vue depuis le Chasseron",
+"intro": "Sainte-Croix / Les Rasses reposent sur une terrasse ensoleillée et protégée (1 100 m) au cœur du Jura vaudois. Le Chasseron (1 607 m), tout proche, offre une vue à 360° sur le lac de Neuchâtel et, plus loin, sur le Léman.",
+"villages": [
+{
+"nom": "Les Rasses",
+"alt": 1100,
+"texte": "Village de Sainte-Croix, capitale de la musique mécanique, avec le musée CIMA des boîtes à musique et automates.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée, ascension du Chasseron, gorges de Covatannaz.",
+"vue": "Du Chasseron, vue sur le lac de Neuchâtel, le Léman et les Alpes.",
+"cadre": "Vastes pâturages du Jura vaudois et chemin de crête."
+}
+],
+"balades": {
+"resume": "Le Chasseron par une boucle ou par la crête du Jura Höhenweg.",
+"paysage": "Jura vaudois, lac de Neuchâtel, Alpes.",
+"liste": [
+{
+"nom": "Parcours du Chasseron",
+"texte": "Boucle de 11 km (5 h, 520 m de dénivelé) au départ des Rasses (itinéraire n° 470)."
+},
+{
+"nom": "Jura Höhenweg",
+"texte": "Itinéraire n° 5 qui traverse le Jura vaudois ; le Chasseron en est une étape."
+}
+]
+}
+}
+}

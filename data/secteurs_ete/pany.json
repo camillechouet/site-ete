@@ -1,0 +1,35 @@
+{
+"Pany": {
+"titre": "Pany en été : village du soleil au-dessus du Prättigau",
+"intro": "Pany (1 251 m) est le centre touristique de la commune de Luzein, qui s'étend sur le versant sud ensoleillé du moyen Prättigau. Plus de 70 km de sentiers bien balisés et plusieurs itinéraires de VTT en font un terrain de jeu pour randonneurs et vététistes.",
+"villages": [
+{
+"nom": "Pany",
+"alt": 1251,
+"texte": "Village du versant sud du Prättigau, desservi par l'autopostale depuis Schiers ou Küblis, elles-mêmes sur la ligne de la RhB.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, VTT, baignade à la piscine de Pany.",
+"vue": "Vue sur le Prättigau et, depuis l'Alp Valpun, panorama vers le nord et le Rätikon.",
+"cadre": "Alp Valpun : l'alpage de Luzein et Pany produit en été fromage d'alpage, beurre et sérac."
+}
+],
+"balades": {
+"resume": "Des balades villageoises et des tours d'alpage.",
+"paysage": "Prättigau, Rätikon.",
+"liste": [
+{
+"nom": "Alp Valpun",
+"texte": "Montée à l'alpage depuis Pany ; depuis Bova, environ 50 minutes de marche."
+},
+{
+"nom": "Hängebrückentour Buchner Tobel",
+"texte": "Itinéraire loin des grands flux : passerelle suspendue de 70 m au-dessus du Grüsttobel, réserve naturelle du Stelsersee, panorama sur le Prättigau."
+},
+{
+"nom": "Par les vieilles ruelles de Pany à Küblis",
+"texte": "Chemin de 2,6 km (1 h) reliant Pany, Luzein et Küblis ; retour en autopostale."
+}
+]
+}
+}
+}

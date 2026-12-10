@@ -1,0 +1,39 @@
+{
+"Jaun": {
+"titre": "Jaun en été : le village alémanique de la Gruyère au pied des Gastlosen",
+"intro": "Jaun (Bellegarde en français) est la seule commune germanophone de la Gruyère. Au sud du village s'élève la chaîne des Gastlosen, surnommée les « Dolomites suisses », de vertigineuses parois calcaires bien connues des grimpeurs.",
+"villages": [
+{
+"nom": "Jaun (Bellegarde)",
+"alt": 1014,
+"texte": "Village du fond de la vallée de la Jogne, relié aux transports publics TPF (arrêt Jaun, Dorf). Un télésiège monte aux Gastlosen ; une cascade se trouve dans le village.",
+"pour": "Randonneurs et grimpeurs",
+"activites": "Tour des Gastlosen, escalade, randonnée jusqu'au Chalet du Soldat.",
+"vue": "Le sentier du Tour des Gastlosen longe les parois calcaires, entre 1 500 et 1 900 m.",
+"cadre": "Refuges d'alpage avec plateaux de fromages et plats fribourgeois (Gruyère AOP, fondue moitié-moitié) ; buvette de Musersbergli, accessible par le télésiège."
+}
+],
+"balades": {
+"resume": "Le tour des Gastlosen et des traversées vers Charmey ou Schwarzsee.",
+"paysage": "Gastlosen, vallée de la Jogne, col des Euschels.",
+"liste": [
+{
+"nom": "Jaun – Chalet du Soldat",
+"texte": "Randonnée panoramique d'environ 6 km (2 h 30, assez facile) au pied des Gastlosen."
+},
+{
+"nom": "Tour des Gastlosen",
+"texte": "Boucle autour de la chaîne des Gastlosen ; expérience alpine exigée."
+},
+{
+"nom": "Traversée Schwarzsee – Jaun",
+"texte": "Traversée de 12 km par la vallée de la Brecca et le col des Euschels, avec les panoramas des Gastlosen."
+},
+{
+"nom": "Charmey – Jaun",
+"texte": "Première étape du trekking L'Aventurier : randonnée facile le long de la Jogne, sans difficulté technique."
+}
+]
+}
+}
+}
