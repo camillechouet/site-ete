@@ -1,0 +1,36 @@
+{
+"Turracher Höhe": {
+"titre": "Turracher Höhe en été : trois lacs, pins cembro et Nockberge",
+"intro": "La Turracher Höhe, plateau à environ 1 763 m entre Carinthie et Styrie, est cernée par les sommets doux des Nockberge. Trois lacs de montagne, entourés de l'une des plus grandes forêts de pins cembro d'Autriche, composent le décor d'été.",
+"villages": [
+{
+"nom": "Turracher Höhe",
+"alt": 1763,
+"texte": "Plateau de haute altitude au cœur des Nockberge, à cheval sur la Carinthie et la Styrie.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, tour des trois lacs, ascension du Rinsennock, Nockberge-Trail.",
+"lacs": "Turracher See, Schwarzsee et Grünsee ; les eaux restent fraîches en été.",
+"vue": "Depuis le Rinsennock (2 334 m), vue sur le Turracher See.",
+"cadre": "Forêt de pins cembro des Nockberge, réserve de biosphère de l'UNESCO ; sommets jusqu'à 2 441 m (Eisenhut)."
+}
+],
+"balades": {
+"resume": "Le tour des trois lacs, très familial, et une boucle sur le Rinsennock.",
+"paysage": "Nockberge, pins cembro, lacs de montagne.",
+"liste": [
+{
+"nom": "Tour des trois lacs",
+"texte": "Sentier circulaire bien balisé avec panneaux d'information, adapté aux familles ; environ 2 h 30 de marche."
+},
+{
+"nom": "Rinsennock et Kornock",
+"texte": "Boucle depuis le Turracher See qui monte au Rinsennock (2 334 m), le plus haut sommet des Turracher Alpen, puis redescend par le Kornock (2 193 m)."
+},
+{
+"nom": "Nockberge-Trail",
+"texte": "Les étapes Innerkrems – Turracher Höhe et Turracher Höhe – Falkertsee passent par la Turracher Höhe."
+}
+]
+}
+}
+}

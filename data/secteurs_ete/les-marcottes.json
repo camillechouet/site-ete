@@ -1,0 +1,35 @@
+{
+"Les Marécottes": {
+"titre": "Les Marécottes en été : zoo alpin, gorges du Dailley et sentiers de La Creusaz",
+"intro": "Les Marécottes, village de la vallée du Trient à 1 100 m, est relié à Martigny par le train du Mont-Blanc Express. L'été, la télécabine de La Creusaz donne accès aux sentiers, et le zoo alpin, le plus haut d'Europe, est proche de la gare.",
+"villages": [
+{
+"nom": "Les Marécottes",
+"texte": "Village de la vallée du Trient, rattaché à la commune de Salvan, à environ 15 minutes de Martigny.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, Tour des hameaux, zoo alpin, piscine alpestre, gorges du Dailley.",
+"vue": "La randonnée du Tour des hameaux offre des points de vue à couper le souffle.",
+"cadre": "Zoo alpin dans une forêt de mélèzes ; piscine alpestre creusée dans le rocher entre deux bandes de granit.",
+"acces": "Train Mont-Blanc Express depuis Martigny ; télécabine pour La Creusaz (1 777 m)."
+}
+],
+"balades": {
+"resume": "Un tour des hameaux ouvert à tous et des gorges proches du village.",
+"paysage": "Vallée du Trient, Valais.",
+"liste": [
+{
+"nom": "Tour des hameaux",
+"texte": "Randonnée accessible à tous qui fait découvrir le patrimoine bâti des hameaux de Salvan, des gravures rupestres, le musée Marconi, le zoo alpin et la piscine."
+},
+{
+"nom": "Gorges du Dailley",
+"texte": "Gorges de Salvan, un passage obligé pour les amateurs de paysages spectaculaires, accessibles à pied."
+},
+{
+"nom": "La Creusaz",
+"texte": "Sentiers de randonnée facilement accessibles en télécabine depuis Les Marécottes."
+}
+]
+}
+}
+}

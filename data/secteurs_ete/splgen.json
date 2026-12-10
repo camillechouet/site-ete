@@ -1,0 +1,35 @@
+{
+"Splügen": {
+"titre": "Splügen en été : village du col, Roflaschlucht et Via Spluga",
+"intro": "Splügen, dans le Rheinwald, est l'un des villages de col les plus typiques des Grisons, où les maisons de bois des Walser côtoient des maisons de pierre d'inspiration italienne. Le réseau de sentiers compte environ 400 km, avec la Roflaschlucht et le col du Splügen à proximité.",
+"villages": [
+{
+"nom": "Splügen",
+"alt": 1457,
+"texte": "Village de col du Rheinwald, au pied du col du Splügen, l'un des plus anciens passages alpins.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, Via Spluga, vélo sur la Rheinwald-Route, visite du musée du Rheinwald.",
+"cadre": "Maisons de bois des Walser à côté de maisons de pierre d'inspiration italienne ; vallée peu peuplée.",
+"acces": "Sortie d'autoroute A13 Splügen/Splügenpass, parking public."
+}
+],
+"balades": {
+"resume": "Des étapes de la Via Spluga et une boucle du Rheinwald.",
+"paysage": "Rheinwald, Viamala, col du Splügen.",
+"liste": [
+{
+"nom": "Zillis – Andeer – Roflaschlucht – Splügen",
+"texte": "Étape de la Via Spluga de 20 km (environ 6 h) qui traverse la Roflaschlucht, avec une galerie rocheuse passant derrière la cascade."
+},
+{
+"nom": "Via Spluga vers le col du Splügen",
+"texte": "Le sentier historique monte de Splügen au col du Splügen (2 113 m), puis descend vers Montespluga."
+},
+{
+"nom": "Boucle de Splügen",
+"texte": "Randonnée de niveau moyen de 15,6 km (environ 4 h 20, 240 m de dénivelé) autour du village historique."
+}
+]
+}
+}
+}

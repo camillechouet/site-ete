@@ -1,0 +1,35 @@
+{
+"Adelboden": {
+"titre": "Adelboden en été : Engstligenalp et les chutes d'Engstligen",
+"intro": "Adelboden, dans l'Oberland bernois, donne accès à l'Engstligenalp, l'un des plus grands plateaux des Alpes suisses. Les chutes d'Engstligen, hautes de 600 m, comptent parmi les plus hautes de Suisse.",
+"villages": [
+{
+"nom": "Adelboden",
+"texte": "Village de l'Engstligental, dans l'Oberland bernois.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, gorges de Choleren, chemin de l'eau, sentiers à thème Globi sur l'Engstligenalp.",
+"vue": "Vue sur les chutes d'Engstligen depuis la cabine du téléphérique.",
+"cadre": "L'Engstligenalp, l'un des plus grands plateaux des Alpes suisses, avec chemins plats, ruisseaux de montagne et vaches en été.",
+"acces": "Téléphérique Adelboden – Engstligenalp."
+}
+],
+"balades": {
+"resume": "Des promenades au fil de l'eau et la montée à l'Engstligenalp.",
+"paysage": "Oberland bernois, Engstligenalp.",
+"liste": [
+{
+"nom": "Chutes d'Engstligen",
+"texte": "Les chutes tombent de 600 m, sont les deuxièmes de Suisse et protégées depuis 1948 ; elles s'atteignent depuis le village en environ 1 h 30."
+},
+{
+"nom": "Adelboden – Engstligenalp",
+"texte": "Randonnée de 7,5 km environ (730 m de montée) qui longe les chutes, pour randonneurs et amateurs de nature."
+},
+{
+"nom": "Gorges de Choleren",
+"texte": "Montée le long du Tschentebach, avec ponts et escaliers qui passent près de cascades et de formations rocheuses."
+}
+]
+}
+}
+}

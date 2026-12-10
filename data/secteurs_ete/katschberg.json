@@ -1,0 +1,35 @@
+{
+"Katschberg": {
+"titre": "Katschberg en été : Aineck, Nockberge et Hohe Tauern",
+"intro": "Le Katschberg se trouve entre le parc national des Hohe Tauern et la réserve de biosphère des Nockberge. Un télésiège mène au Aineck (2 220 m), où un panorama attend le randonneur, et d'où part le Nockberge-Trail.",
+"villages": [
+{
+"nom": "Katschberg",
+"texte": "Station de la région Katschberg Lieser-Maltatal, entre le parc national des Hohe Tauern et la réserve de biosphère des Nockberge.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, Nockberge-Trail, sentiers familiaux, tir à l'arc, chasse au trésor GPS.",
+"vue": "Panorama depuis le Aineck (2 220 m), où se trouve la Adlerhorsthütte.",
+"cadre": "Collines vertes de la réserve de biosphère des Nockberge, et sommets rocheux de la Maltatal.",
+"acces": "Télésiège jusqu'au Aineck ; bus d'été des Nockberge vers Innerkrems, la Nockalmstraße et le Falkertsee."
+}
+],
+"balades": {
+"resume": "Du Aineck, la première étape du Nockberge-Trail et des sentiers familiaux.",
+"paysage": "Nockberge, Hohe Tauern.",
+"liste": [
+{
+"nom": "Nockberge-Trail",
+"texte": "Itinéraire de huit étapes à travers les sommets doux des Nockberge, qui part du Katschberg et rejoint Bad Kleinkirchheim puis le Millstätter See."
+},
+{
+"nom": "Katschberg – Neue Bonner Hütte",
+"texte": "Première étape du Nockberge-Trail, courte et panoramique, à partir de la station de vallée Aineck."
+},
+{
+"nom": "Aineck",
+"texte": "Sommet à 2 220 m, atteint par le télésiège ou à pied, avec une vue panoramique et un refuge pour une pause."
+}
+]
+}
+}
+}

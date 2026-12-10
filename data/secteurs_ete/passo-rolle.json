@@ -1,0 +1,36 @@
+{
+"Passo Rolle": {
+"titre": "Passo Rolle en été : Pale di San Martino, lacs de Colbricon et Val Venegia",
+"intro": "Le Passo Rolle relie San Martino di Castrozza au Val di Fiemme, au pied des Pale di San Martino et du Cimon della Pala. L'été, il sert de point de départ à des randonnées vers des lacs, des alpages et des sommets, dans le parc naturel Paneveggio – Pale di San Martino.",
+"villages": [
+{
+"nom": "Passo Rolle",
+"texte": "Col des Dolomites à environ 1 980 m, entre la vallée du Cismon et celle du Travignolo, dans le parc naturel Paneveggio – Pale di San Martino.",
+"pour": "Randonneurs, familles.",
+"activites": "Randonnée vers les lacs de Colbricon, la Val Venegia, la Baita Segantini et les sommets du Colbricon et de la Cavallazza.",
+"lacs": "Petits lacs de Colbricon, proches du col.",
+"vue": "Vue sur les Pale di San Martino, le Cimon della Pala et la Vezzana ; depuis la Cima Cavallazza, sur le Catinaccio, la Marmolada et le Latemar.",
+"cadre": "Parc naturel Paneveggio – Pale di San Martino ; tranchées de la Première Guerre mondiale sur les sommets voisins.",
+"acces": "Plusieurs parkings au col et à la Malga Rolle."
+}
+],
+"balades": {
+"resume": "Des promenades faciles vers des belvédères et des lacs, des boucles plus longues vers les sommets.",
+"paysage": "Pale di San Martino, Lagorai, Cimon della Pala.",
+"liste": [
+{
+"nom": "Cristo Pensante et Baita Segantini",
+"texte": "Promenade facile jusqu'au Monte Castellaz, un balcon panoramique sur la chaîne nord des Pale di San Martino."
+},
+{
+"nom": "Boucle de la Cima Cavallazza",
+"texte": "Itinéraire de niveau moyen de 7,3 km (environ 3 h, 410 m de dénivelé) avec tranchées et fortifications de la Première Guerre mondiale, et vue sur les Pale, les pics du Colbricon et la forêt de Paneveggio."
+},
+{
+"nom": "Punta Rolle",
+"texte": "Excursion non particulièrement difficile, qui offre un beau panorama sur le Passo Rolle, San Martino di Castrozza et les Pale di San Martino."
+}
+]
+}
+}
+}

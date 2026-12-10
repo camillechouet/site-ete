@@ -1,0 +1,36 @@
+{
+"Venet": {
+"titre": "Venet en été : Glanderspitze, alpages et vue sur l'Inntal",
+"intro": "Le Venet domine Zams, près de Landeck, dans le Tyrol occidental. La Venetbahn mène à la Venet Gipfelhütte, à 2 212 m ; de là, des sentiers rejoignent des alpages comme la Gogles Alm et la Glanderspitze, qui offre un panorama à 360°.",
+"villages": [
+{
+"nom": "Zams – Venet",
+"alt": 767,
+"texte": "Zams, près de Landeck, au pied du massif du Venet, au-dessus de l'Inntal.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, VTT, Glanderspitze, alpages Galflunalm et Gogles Alm.",
+"vue": "Glanderspitze (2 512 m) : panorama à 360° ; vue sur l'Inntal depuis la crête.",
+"cadre": "Crête de landes vertes et de prairies maigres de haute montagne.",
+"acces": "Venetbahn depuis Zams jusqu'à la station supérieure, avec restaurant panoramique et refuge de sommet."
+}
+],
+"balades": {
+"resume": "Des boucles au départ de la station supérieure, vers les alpages et les sommets de la crête.",
+"paysage": "Ötztaler Alpen, Inntal.",
+"liste": [
+{
+"nom": "Glanderspitze",
+"texte": "Petite boucle de 7,1 km (environ 3 h) depuis la station supérieure ; le dernier tronçon vers la croix sommitale est plus rocheux et plus raide."
+},
+{
+"nom": "Gogles Alm",
+"texte": "Alpage à 2 017 m, rejoint en environ une heure par un sentier de pré depuis la station supérieure."
+},
+{
+"nom": "Galflunalm",
+"texte": "Randonnée d'alpage ; boucle d'environ 12,5 km (près de 4 h) par la Galflunalm et la Goglesalm."
+}
+]
+}
+}
+}

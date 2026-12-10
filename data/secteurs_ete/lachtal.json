@@ -1,0 +1,35 @@
+{
+"Lachtal": {
+"titre": "Lachtal en été : randonnée en crête jusqu'à 2 000 m dans les Wölzer Tauern",
+"intro": "Le Lachtal, au-dessus d'Oberwölz en Styrie, est un vaste domaine de randonnée. La télécabine à six places monte jusqu'à 2 000 m, d'où partent des randonnées de sommet en sommet ou de crête, avec des vues dégagées.",
+"villages": [
+{
+"nom": "Lachtal (Oberwölz)",
+"texte": "Domaine de randonnée d'altitude au-dessus d'Oberwölz, plus petite ville historique de Styrie, au cœur des Wölzer Tauern.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, sentier à thème « Wildes Lachtal » (19 stations d'expérience), aires de jeux, zoo de contact, parcours VTT vers le Tauernwindpark.",
+"vue": "Panorama sur les sommets depuis les randonnées de crête au départ de la station supérieure.",
+"cadre": "Alpages verts et refuges d'alpage le long des sentiers.",
+"acces": "Sesselbahn à six places jusqu'à 2 000 m d'altitude."
+}
+],
+"balades": {
+"resume": "Un sentier à thème familial et la grande boucle des sommets du Lachtal.",
+"paysage": "Wölzer Tauern, alpages.",
+"liste": [
+{
+"nom": "Lachtaler Gipfelwanderung",
+"texte": "Boucle d'environ 4 h 30 depuis la station de vallée, par la chapelle de Tanzstatt, le lac de retenue, le Kleiner Zinken, le Hoher Zinken, le Schießeck et la Rossalm."
+},
+{
+"nom": "Wildes Lachtal",
+"texte": "Sentier à thème et pédagogique de 4,3 km, d'environ 1 h 30, avec 19 stations d'expérience ; il est gratuit et passe près de refuges."
+},
+{
+"nom": "Randonnées de refuge en refuge",
+"texte": "Depuis les stations de vallée et de montagne, itinéraires de crête ou entre refuges d'alpage."
+}
+]
+}
+}
+}
