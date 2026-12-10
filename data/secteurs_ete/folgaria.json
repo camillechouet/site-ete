@@ -1,0 +1,35 @@
+{
+"Folgaria": {
+"titre": "Folgaria en été : plateau de l'Alpe Cimbra, forts de la Grande Guerre et belvédères",
+"intro": "Folgaria est le centre principal de l'Alpe Cimbra, un doux plateau trentin au-dessus de Rovereto. L'été, elle propose randonnées, VTT et golf, avec des sentiers thématiques et des panoramas.",
+"villages": [
+{
+"nom": "Folgaria",
+"texte": "Centre principal de l'Alpe Cimbra, avec une rue centrale piétonne. Le plateau comprend aussi Lavarone, Luserna et la Vigolana.",
+"pour": "Familles, cyclistes et marcheurs",
+"activites": "Randonnées, Sentiero dell'Acqua, Sentiero Cimbro dell'Immaginario, VTT (100 km dei Forti), bike park, golf à 18 trous.",
+"lacs": "Le lac de Lavarone, naturel et entouré de bois, se baigne en été.",
+"vue": "Du refuge Filzi à Serrada, vue à 360° du Pasubio aux Petites Dolomites, des Lessini aux Apennins.",
+"cadre": "Plateau doux et ensoleillé."
+}
+],
+"balades": {
+"resume": "Des promenades thématiques et des balades vers des belvédères, des forts et des biotopes.",
+"paysage": "Pasubio, Petites Dolomites, Lessini.",
+"liste": [
+{
+"nom": "Rifugio Filzi",
+"texte": "Excursion depuis Serrada, avec un panorama à 360° et retour par le même chemin en environ une heure."
+},
+{
+"nom": "Torbiera di Echen",
+"texte": "Balade au biotope, praticable en poussette."
+},
+{
+"nom": "Sentiero del Mulpoch",
+"texte": "Sentier thématique pour enfants, avec un moulin."
+}
+]
+}
+}
+}

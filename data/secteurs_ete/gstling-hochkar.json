@@ -1,0 +1,36 @@
+{
+"Göstling – Hochkar": {
+"titre": "Hochkar en été : plus de 150 km de sentiers et panorama jusqu'au Gesäuse",
+"intro": "Le Hochkar est le plus haut sommet des Göstlinger Alpen, à 1 808 m, en Basse-Autriche. L'été, c'est un domaine d'alpages avec plus de 150 km de sentiers balisés, à partir du village de randonnée de Göstling.",
+"villages": [
+{
+"nom": "Göstling an der Ybbs",
+"alt": 532,
+"texte": "Village de randonnée du Mostviertel, dans les Göstlinger Alpen, à la frontière entre Basse-Autriche, Styrie et Haute-Autriche. Le Wildnisgebiet Dürrenstein, plus grande forêt vierge d'Europe centrale, se visite avec des guides.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, escalade, brunch de montagne, yoga au lever du soleil, aire de jeux alpine, pont suspendu Hochkar 360° Skytour.",
+"vue": "Du sommet du Hochkar, vue sur le Gesäuse et le piémont alpin.",
+"cadre": "Alpages exploités jusqu'à 1 880 m environ, avec des cabanes ouvertes.",
+"acces": "Route alpine du Hochkar (péage) jusqu'à la station basse de la Hochkarbahn, puis télésiège quadruple jusqu'à 1 770 m."
+}
+],
+"balades": {
+"resume": "Une courte montée au sommet pour la vue et de grands tours vers le Dürrenstein.",
+"paysage": "Göstlinger Alpen, Gesäuse, Alpenvorland.",
+"liste": [
+{
+"nom": "Gipfelwanderung Hochkar",
+"texte": "Promenade de 0,7 km (15 min) vers la croix sommitale, très belle le matin."
+},
+{
+"nom": "Hochkar-Schutzhaus",
+"texte": "Randonnée difficile de 12,7 km (6 h) au départ de Göstling, avec halte au refuge."
+},
+{
+"nom": "Hochkar et Dürrenstein en deux jours",
+"texte": "Tour de montagne de deux jours avec possibilités de halte et de belles vues."
+}
+]
+}
+}
+}

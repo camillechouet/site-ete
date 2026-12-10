@@ -1,0 +1,36 @@
+{
+"Grimmialp": {
+"titre": "Grimmialp en été : tout au fond du Diemtigtal, chemin de Grimmimutz et alpages",
+"intro": "La Grimmialp se trouve tout au fond du Diemtigtal, dans le parc naturel du même nom, au pied de montagnes qui ferment la vallée. L'été, c'est un point de départ pour des promenades en famille, des randonnées d'alpage et des tours à vélo.",
+"villages": [
+{
+"nom": "Grimmialp",
+"alt": 1231,
+"texte": "Hameau au bout de la vallée, où se dressent le Seehorn, la Spillgerte, le Rauflihorn et la Männlifluh. Une remontée mécanique, le télésiège des Grimmialpbergbahnen, mène au départ de promenades.",
+"pour": "Familles",
+"activites": "Sentier d'aventure Grimmimutz, Jodelerlebnis GrimmiJutz, randonnées, VTT et vélo électrique.",
+"vue": "Depuis la boucle de Grimmialp, belle vue sur le parc naturel du Diemtigtal.",
+"cadre": "Prairies d'alpage et sommets qui ferment la vallée ; avec un peu de chance, on aperçoit des bouquetins.",
+"acces": "Car postal depuis la gare d'Oey-Diemtigen jusqu'à l'arrêt Grimmialp."
+}
+],
+"balades": {
+"resume": "Un sentier d'aventure pour les enfants, une boucle d'alpage et la longue marche de vallée jusqu'à Oey.",
+"paysage": "Naturpark Diemtigtal, Fromattgrat, alpages de Nidegg.",
+"liste": [
+{
+"nom": "Erlebnisweg Grimmimutz",
+"texte": "Sentier d'aventure pour les familles, inspiré d'une histoire pour enfants, d'environ 1 h 30 de marche."
+},
+{
+"nom": "Grimmialp Trail",
+"texte": "Boucle de 7 km (3 h 20, 380 m de dénivelé) le long du Senggibach puis par les alpages de Nidegg, avec vue sur la vallée."
+},
+{
+"nom": "Talwanderweg Diemtigtal",
+"texte": "Itinéraire de 15,8 km de Grimmialp à Oey, le long de deux torrents, entre forêts fraîches et prairies fleuries."
+}
+]
+}
+}
+}

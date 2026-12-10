@@ -1,0 +1,35 @@
+{
+"Hochrindl": {
+"titre": "Hochrindl en été : plateau d'alpages et d'arolles aux portes des Nockberge",
+"intro": "La Hochrindl est un haut plateau de Carinthie aux prairies douces, aux forêts denses et à un large panorama sur les Nockberge, tout près du parc de biosphère de l'UNESCO.",
+"villages": [
+{
+"nom": "Hochrindl",
+"texte": "Plateau d'alpages de la commune d'Albeck, jadis marqué par l'économie d'alpage, sans véritable localité. À l'ouest s'étend le parc de biosphère UNESCO des Nockberge.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées, tour des cabanes, Zirbenweg (chemin des arolles).",
+"vue": "Panorama sur les Nockberge carinthiens, notamment depuis le point de vue de la Weißes Kreuz.",
+"cadre": "Prairies d'alpage douces, forêts denses et bois d'arolles.",
+"acces": "Parking de la Hochrindl, point de départ des tours."
+}
+],
+"balades": {
+"resume": "Des boucles faciles autour des cabanes d'alpage et des tours plus longues vers les crêtes.",
+"paysage": "Nockberge, Gurktaler Alpen.",
+"liste": [
+{
+"nom": "Hiasl-Zirbenhütte, petit tour",
+"texte": "Boucle facile de 1,5 km (30 min) au départ de la Hiasl Zirbenhütte, dans les Nockberge."
+},
+{
+"nom": "Hüttenwanderweg Hochrindl",
+"texte": "Tour des cabanes de 7 km (3 h) sur le plateau de la Hochrindl."
+},
+{
+"nom": "Weißes Kreuz et Haidnerhöhe",
+"texte": "Randonnée au départ de la Hochrindl, par les arolles et les pâturages, vers le point de vue de la Weißes Kreuz avec son panorama."
+}
+]
+}
+}
+}

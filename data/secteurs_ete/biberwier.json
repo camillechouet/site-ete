@@ -1,0 +1,36 @@
+{
+"Biberwier": {
+"titre": "Biberwier en été : Marienberg, alpages et vues sur la Zugspitz Arena",
+"intro": "Biberwier est un village de la Tiroler Zugspitz Arena, à environ 989 m, à l'ancienne voie romaine Via Claudia Augusta. L'été, son Hausberg, le Marienberg, est un domaine de randonnée et de VTT favorable aux familles.",
+"villages": [
+{
+"nom": "Biberwier",
+"alt": 989,
+"texte": "Village au sud du Lermooser Moos, sur la Via Claudia Augusta. Le Marienberg en est la montagne du village.",
+"pour": "Familles, marcheurs et cyclistes",
+"activites": "Randonnée, VTT, luge d'été de 1,3 km (la plus longue du Tyrol), monster scooter, mountain cart.",
+"vue": "Du col du Marienbergjoch, vue sur le Zugspitzbecken et la vallée du Gurgl.",
+"cadre": "Domaine familial de randonnée et de VTT, avec de nombreuses auberges d'alpage.",
+"acces": "Télésiège Marienbergbahn en deux tronçons jusqu'au Marienbergjoch."
+}
+],
+"balades": {
+"resume": "Des tours d'alpage vers le Marienbergjoch et un chemin thématique.",
+"paysage": "Mieminger Kette, Wetterstein, Zugspitz Arena.",
+"liste": [
+{
+"nom": "Marienbergalm",
+"texte": "Randonnée de 7,6 km (4 h 10) de difficulté moyenne, par le Marienbergjoch (1 789 m), jusqu'à la Marienbergalm."
+},
+{
+"nom": "Marienbergjoch par la Nassereither Alm",
+"texte": "Marche facile de 4,9 km à travers les prairies d'alpage, 300 m de dénivelé."
+},
+{
+"nom": "Montanwanderung",
+"texte": "Chemin thématique de 9,8 km (4 h) avec un beau panorama."
+}
+]
+}
+}
+}

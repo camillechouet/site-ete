@@ -1,0 +1,36 @@
+{
+"Hoch-Ybrig": {
+"titre": "Hoch-Ybrig en été : crêtes panoramiques, Seeblisee et 170 km de sentiers",
+"intro": "Le Hoch-Ybrig, dans les Préalpes schwytzoises, est un domaine de montagne à environ une heure de Zurich. L'été, prairies vertes, vue panoramique et nombreux foyers de grillade le long des chemins en font un petit paradis de randonnée.",
+"villages": [
+{
+"nom": "Hoch-Ybrig",
+"texte": "Domaine dominé par le Drusberg, le Forstberg et le Twäriberg, qui forment la crête frontière avec le Muotatal et le pays de Glaris. Le téléphérique de Weglosen mène au Seebli ; de là, des télésièges montent au Spirstock (1 771 m) et au Sternen (1 856 m).",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, VTT (première tournée VTT avec remontées de Suisse centrale), parapente, grillades aux foyers aménagés.",
+"lacs": "Le Seeblisee, que l'on atteint à pied depuis la Fuederegg.",
+"vue": "Petit paradis de randonnée avec vues sur les Préalpes schwytzoises ; le Panoramaweg est une crête facile avec un beau panorama.",
+"cadre": "Prairies vertes, restaurants de montagne confortables.",
+"acces": "Téléphérique Weglosen – Seebli ; la ligne postale Hoch-Ybrig depuis Einsiedeln longe le Sihlsee."
+}
+],
+"balades": {
+"resume": "Une crête panoramique facile, un lac de montagne et des tours plus longues vers les sommets.",
+"paysage": "Drusberg, Forstberg, Twäriberg, Sihlsee.",
+"liste": [
+{
+"nom": "Panoramaweg Hoch-Ybrig",
+"texte": "Randonnée de crête facile avec un beau panorama, adaptée aux familles avec de petits enfants et aux poussettes."
+},
+{
+"nom": "Fuederegg et Seeblisee",
+"texte": "Descente à pied de la crête vers le Seeblisee et ses foyers de grillade."
+},
+{
+"nom": "Du Hoch-Ybrig vers les Mythen",
+"texte": "Randonnée de difficulté moyenne de 10,6 km (5 h) par la Holzegg."
+}
+]
+}
+}
+}

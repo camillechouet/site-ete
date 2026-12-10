@@ -1,0 +1,35 @@
+{
+"Riesneralm": {
+"titre": "Riesneralm en été : Riesnerkrispen, sentiers pieds nus et piscine de sommet",
+"intro": "La Riesneralm, à Donnersbachwald, dans les Niedere Tauern, propose l'été une montagne à explorer en remontée mécanique, avec des vues à 360° vers environ 1 900 m.",
+"villages": [
+{
+"nom": "Riesneralm",
+"texte": "Domaine de la Riesneralm, accessible depuis la station basse de Donnersbachwald par deux télésièges (20 minutes jusqu'à la station haute). Parking gratuit à la station basse ; en été, pas de liaison en bus vers Donnersbachwald.",
+"pour": "Familles et randonneurs",
+"activites": "Gipfel-Barfuß-Weg, Jagasteig, TierHOLZpark, Summit Trail, 5-Gipfel-Tour.",
+"lacs": "Le Gipfelbad, piscine de sommet de 60 m² avec panorama à 360°, pour se rafraîchir les jours chauds.",
+"vue": "Même l'été, la Riesneralm offre à environ 1 900 m des vues remarquables, d'après Schladming-Dachstein.",
+"cadre": "Alpages et sommets ; TierHOLZpark avec des animaux en bois grandeur nature."
+}
+],
+"balades": {
+"resume": "Des sentiers courts depuis la station haute et une grande traversée des cinq sommets.",
+"paysage": "Niedere Tauern, Riesnerkrispen, Großes Bärneck.",
+"liste": [
+{
+"nom": "Gipfel-Barfuß-Weg",
+"texte": "Chemin facile de 0,7 km (25 min) en serpentins avec 19 stations, jusqu'à la croix du Riesnerkrispen à 1 922 m."
+},
+{
+"nom": "Jagasteig",
+"texte": "Sentier d'aventure familial le long de la crête, avec plusieurs miradors pour explorer la forêt."
+},
+{
+"nom": "5-Gipfel-Tour",
+"texte": "Boucle de 15,2 km (5 h 30) de difficulté moyenne, de la station intermédiaire jusqu'aux cinq sommets autour du Großes Bärneck."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Campitello Matese": {
+"titre": "Campitello Matese en été : pâturages, sentiers et vue sur le lac du Matese",
+"intro": "Campitello Matese est le village d'altitude du massif du Matese, au Molise, à une vingtaine de kilomètres de Bojano. L'été, les pâturages verts accueillent randonneurs et grimpeurs sur les sentiers vers le refuge Colle del Caprio et le Monte Gallinola.",
+"villages": [
+{
+"nom": "Campitello Matese",
+"texte": "Station du Molise, hameau de San Massimo, à une vingtaine de kilomètres de Bojano. Le massif fait partie du Parc national du Matese, créé en 2025.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnées, escalade, promenades à cheval, VTT, parapente.",
+"lacs": "Le Lago del Matese, plus haut lac karstique d'Italie à environ 1 014 m, avec des sorties guidées en canoë et en kayak ; la rive molisane est tournée vers Campitello.",
+"vue": "Cadre en amphithéâtre naturel.",
+"cadre": "Pâturages verts en été."
+}
+],
+"balades": {
+"resume": "Des sentiers vers les refuges et les sommets, et une longue étape du Sentiero Italia.",
+"paysage": "Massif du Matese, pâturages, lac karstique.",
+"liste": [
+{
+"nom": "Refuge Colle del Caprio",
+"texte": "Sentier qui monte de Campitello vers le refuge Colle del Caprio (1 850 m)."
+},
+{
+"nom": "Monte Gallinola",
+"texte": "Sommet de 1 923 m, accessible par les sentiers qui partent de la station."
+},
+{
+"nom": "San Gregorio Matese – Campitello Matese (Sentiero Italia CAI S21)",
+"texte": "Étape de 13,1 km avec 1 162 m de dénivelé positif, réservée aux randonneurs expérimentés."
+}
+]
+}
+}
+}
