@@ -1,0 +1,33 @@
+{
+"Les Bugnenets-Savagnières": {
+"titre": "Les Bugnenets-Savagnières en été : sous le Chasseral, dans le Jura bernois",
+"intro": "Les Bugnenets-Savagnières se trouvent sur le versant nord du Chasseral, dans le Parc régional Chasseral. Le sommet voisin domine les lacs de Bienne, Neuchâtel et Morat et la chaîne des Alpes.",
+"villages": [
+{
+"nom": "Les Savagnières",
+"texte": "Village du Parc régional Chasseral, point de départ de randonnées vers le Chasseral et la Combe Grède.",
+"activites": "Randonnée, observation des chamois et des marmottes dans la Combe Grède, avec un guide.",
+"vue": "Le chemin entre La Clochette et le Bec-à-l'Oiseau offre une vue sur les Alpes. Du Chasseral voisin, le panorama porte sur les lacs de Bienne, Neuchâtel et Morat et sur les Alpes du Säntis au Mont-Blanc.",
+"cadre": "Parc régional Chasseral, dans le Jura bernois."
+}
+],
+"balades": {
+"resume": "Balades au pied du Chasseral et dans la Combe Grède.",
+"paysage": "Chasseral, lacs du pied du Jura, Alpes.",
+"liste": [
+{
+"nom": "Bec-à-l'Oiseau",
+"texte": "Chemin aller-retour depuis La Clochette jusqu'au Bec-à-l'Oiseau et sa buvette, avec une vue sur les Alpes."
+},
+{
+"nom": "Combe Grède",
+"texte": "Réserve où vivent plusieurs espèces protégées ; sortie guidée possible depuis Les Savagnières pour observer chamois et marmottes."
+},
+{
+"nom": "Crêtes du Chasseral",
+"texte": "Randonnée balisée sur la crête nord, avec une très belle vue sur les lacs de Bienne et de Neuchâtel."
+}
+]
+}
+}
+}

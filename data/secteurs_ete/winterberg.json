@@ -1,0 +1,33 @@
+{
+"Winterberg": {
+"titre": "Winterberg en été : Kahler Asten, Hochheide et Rothaarsteig",
+"intro": "Winterberg, dans le Naturpark Sauerland-Rothaargebirge, est la porte d'entrée du Kahler Asten (842 m), deuxième sommet de Rhénanie-du-Nord-Westphalie. Sa lande de bruyère protégée et ses sentiers certifiés en font un but de randonnée estival.",
+"villages": [
+{
+"nom": "Winterberg",
+"texte": "Station du Hochsauerland. Le sommet du Kahler Asten se trouve à environ 3,3 km au sud-ouest du centre-ville.",
+"activites": "Randonnée, VTT, sentiers du Rothaarsteig.",
+"vue": "L'Astenturm et la station météo se dressent au sommet du Kahler Asten, entouré de lande.",
+"cadre": "Naturpark Sauerland-Rothaargebirge ; lande de bruyère (Hochheide) classée en réserve naturelle depuis 1965, sur la ligne de partage des eaux entre Rhin et Weser."
+}
+],
+"balades": {
+"resume": "Boucles autour du Kahler Asten et sentiers premium du Rothaargebirge.",
+"paysage": "Hochheide du Kahler Asten, Rothaargebirge.",
+"liste": [
+{
+"nom": "Kahler Asten Rundwanderweg",
+"texte": "Parcours de 5,7 km (1 h 45) à travers la lande de bruyère, qui passe notamment par la source de la Lenne, la plus haute de Rhénanie-du-Nord-Westphalie."
+},
+{
+"nom": "Sauerland-Höhenflug",
+"texte": "Itinéraire de longue distance qui permet de rejoindre le Kahler Asten depuis Winterberg, à moins de 10 km."
+},
+{
+"nom": "Kahler-Asten-Steig",
+"texte": "Chemin distingué comme Premiumweg par le Deutsches Wanderinstitut et certifié Traumtour 2017."
+}
+]
+}
+}
+}
