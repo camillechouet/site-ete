@@ -1,0 +1,30 @@
+{
+"Königsleiten": {
+"titre": "Königsleiten en été : Gipfelwelt, lac Kröndlwurm et Jodelwanderweg",
+"intro": "Königsleiten, un village d'alpage de la Zillertal Arena, se trouve près des chutes de Krimml et du Großvenediger. Autour de la station haute de la Dorfbahn, la Gipfelwelt propose des expériences en famille.",
+"villages": [
+{
+"nom": "Königsleiten",
+"texte": "Village d'alpage calme, près des chutes de Krimml et du Großvenediger.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, Jodelwanderweg, Gipfelwelt Königsleiten.",
+"lacs": "Kröndlwurmsee, lac associé à la légende du mystérieux Kröndlwurm.",
+"acces": "Dorfbahn de Königsleiten ; bus de randonnée 4094."
+}
+],
+"balades": {
+"resume": "Un sentier à thème pour toute la famille, au départ de la station haute de la Dorfbahn.",
+"paysage": "Alpages, lac de montagne.",
+"liste": [
+{
+"nom": "Jodelwanderweg",
+"texte": "Sentier thématique de 6,5 km (environ 3 h, essentiellement en descente) avec huit stations aménagées, au départ de la station haute de la Dorfbahn ."
+},
+{
+"nom": "Kröndlwurmsee",
+"texte": "Lac près de la station haute de la Dorfbahn, avec un sentier à thème sur la légende du Kröndlwurm."
+}
+]
+}
+}
+}

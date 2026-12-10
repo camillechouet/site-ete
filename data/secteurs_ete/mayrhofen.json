@@ -1,0 +1,35 @@
+{
+"Mayrhofen": {
+"titre": "Mayrhofen en été : Penken, Ahorn et Berliner Höhenweg",
+"intro": "Mayrhofen, à 630 m, se trouve au bout du Zillertal, là où commencent le Tuxertal, le Zillergrund, le Zemmgrund et le Stilluptal. Avec Hippach, la commune compte plus de 500 km de sentiers.",
+"villages": [
+{
+"nom": "Mayrhofen",
+"alt": 630,
+"texte": "Village au bout du Zillertal, au pied des montagnes Penken et Ahorn.",
+"pour": "Randonneurs de tous niveaux, familles.",
+"activites": "Randonnée au Penken et à l'Ahorn (lac, GreifenBrücke, Falkensteig), Berliner Höhenweg.",
+"vue": "Le PanoramaRundWeg du Penken passe par la chapelle Granatkapelle.",
+"cadre": "Parc naturel des Alpes du Zillertal."
+}
+],
+"balades": {
+"resume": "Des promenades panoramiques sur les montagnes de Mayrhofen et un grand itinéraire de refuge en refuge.",
+"paysage": "Alpes du Zillertal.",
+"liste": [
+{
+"nom": "PanoramaRundWeg Penken",
+"texte": "Sentier facile de 4,4 km (environ 1 h 45), accessible aux poussettes, au Penken."
+},
+{
+"nom": "Breitlahner – Berliner Hütte",
+"texte": "Randonnée de refuge de difficulté moyenne, 17,9 km (environ 6 h) ; la Berliner Hütte se trouve à 2 044 m."
+},
+{
+"nom": "Berliner Höhenweg",
+"texte": "Tour exigeant de 73 km en 8 étapes à travers le parc naturel des Alpes du Zillertal, au départ de Mayrhofen."
+}
+]
+}
+}
+}

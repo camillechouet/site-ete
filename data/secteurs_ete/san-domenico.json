@@ -1,0 +1,35 @@
+{
+"San Domenico": {
+"titre": "San Domenico en été : porte du parc Veglia-Devero et Alpe Veglia",
+"intro": "San Domenico, un petit village qui domine le parc naturel Veglia-Devero, est un point de départ pour les excursions vers l'Alpe Ciamporino, le Lago della Strega, le refuge Crosta et les sentiers de l'Alpe Veglia.",
+"villages": [
+{
+"nom": "San Domenico",
+"texte": "Village de la Val Cairasca (Varzo), à proximité du parc de l'Alpe Veglia et de l'Alpe Devero, en haute Ossola.",
+"pour": "Randonneurs, familles.",
+"activites": "Randonnée.",
+"vue": "Sur le sentier entre Varzo et San Domenico, le panorama s'ouvre sur la plaine de Domodossola.",
+"cadre": "Parc naturel de l'Alpe Veglia, premier parc créé dans la région Piémont (1978).",
+"acces": "Télésiège vers l'Alpe Ciamporino."
+}
+],
+"balades": {
+"resume": "Des balades faciles à Alpe Veglia et un sentier panoramique depuis Varzo.",
+"paysage": "Alpages, parc naturel Veglia-Devero.",
+"liste": [
+{
+"nom": "Alpe Veglia et lac d'Avino",
+"texte": "Excursion depuis Ponte Campo (1 318 m) au pied du Monte Leone, d'environ 6 h aller-retour pour 930 m de dénivelé,."
+},
+{
+"nom": "Slow Trek Alpe Ciamporino – Alpe Veglia – San Domenico",
+"texte": "Itinéraire de 12 km, environ 2 h 30 de l'Alpe Ciamporino à l'Alpe Veglia, puis 2 h 30 de l'Alpe Veglia à San Domenico."
+},
+{
+"nom": "Varzo – San Domenico",
+"texte": "Excursion panoramique à travers pâturages et prairies alpines, avec une vue qui s'ouvre sur la plaine de Domodossola."
+}
+]
+}
+}
+}

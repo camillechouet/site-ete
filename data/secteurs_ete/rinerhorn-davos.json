@@ -1,0 +1,36 @@
+{
+"Rinerhorn (Davos)": {
+"titre": "Rinerhorn en été : Jatzmeder, vallée de Sertig et Monstein",
+"intro": "Le Rinerhorn, à Davos Glaris, est un secteur de randonnée de Davos Klosters. Au départ de la station haute, des promenades faciles mènent à Monstein ou dans la vallée de Sertig.",
+"villages": [
+{
+"nom": "Rinerhorn (Jatzmeder)",
+"texte": "Station haute du Rinerhorn, à Davos Glaris, avec le restaurant de montagne Jatzmeder et sa terrasse ensoleillée.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, aire de jeux avec vue, Hydropower Adventure Trail.",
+"commerces": "Restaurant de montagne Jatzmeder.",
+"vue": "Depuis l'Äbirügg, une grande zone de grill offre un beau panorama sur Davos.",
+"cadre": "Vallée de Sertig toute proche, avec sa cascade.",
+"acces": "Remontée du Rinerhorn à côté de la gare de Davos Glaris (Chemins de fer rhétiques)."
+}
+],
+"balades": {
+"resume": "Des promenades faciles vers Monstein et Sertig, une cascade et des alpages.",
+"paysage": "Alpages, vallée de Sertig, vue sur Davos.",
+"liste": [
+{
+"nom": "Rinerhorn – Sertig",
+"texte": "Itinéraire populaire entre la vallée de Sertig et le restaurant Jatzmeder, de difficulté moyenne (7,3 km, environ 2 h 10), par Sertig Sand et l'Äbirügg ; point haut 2 108 m."
+},
+{
+"nom": "Sentier d'altitude vers Monstein",
+"texte": "Randonnée facile au départ de la station haute."
+},
+{
+"nom": "Hydropower Adventure Trail",
+"texte": "Sentier de 4,8 km entre la station haute et Davos Glaris."
+}
+]
+}
+}
+}

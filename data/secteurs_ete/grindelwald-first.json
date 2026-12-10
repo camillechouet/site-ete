@@ -1,0 +1,37 @@
+{
+"Grindelwald First": {
+"titre": "Grindelwald First en été : Bachalpsee, Eiger, Mönch et Jungfrau",
+"intro": "First, à 2 166 m au-dessus de Grindelwald, est un belvédère sur l'Eiger, le Mönch et la Jungfrau et le point de départ de la randonnée classique vers le Bachalpsee.",
+"villages": [
+{
+"nom": "First",
+"alt": 2166,
+"texte": "Station haute de la télécabine de First, au-dessus de Grindelwald, avec un restaurant de montagne et une auberge de montagne.",
+"pour": "Familles, randonneurs, amateurs de panoramas.",
+"activites": "Randonnée au Bachalpsee, First Cliff Walk, First Flyer, mountain carts, aire de jeux pour enfants.",
+"lacs": "Bachalpsee (2 265 m).",
+"commerces": "Restaurant de montagne et Berghaus First, avec hébergement.",
+"vue": "Vue sur l'Eiger, le Mönch et la Jungfrau ; le Wetterhorn et l'Eiger se découvrent aussi dans le panorama.",
+"acces": "Télécabine de First au départ de Grindelwald."
+}
+],
+"balades": {
+"resume": "Un grand classique, accessible à tous âges, et des itinéraires plus longs vers le Faulhorn.",
+"paysage": "Lac d'altitude, reflets des Alpes bernoises enneigées.",
+"liste": [
+{
+"nom": "First – Bachalpsee – First",
+"texte": "Boucle facile d'environ 6 km et 2 h, à plus de 2 200 m ; le sentier est assez large pour une poussette."
+},
+{
+"nom": "First Cliff Walk",
+"texte": "Passerelle aménagée à First."
+},
+{
+"nom": "Faulhorn et Bachalpsee",
+"texte": "Itinéraire d'environ 6 h par le Faulhorn (2 681 m) jusqu'au Bachalpsee."
+}
+]
+}
+}
+}

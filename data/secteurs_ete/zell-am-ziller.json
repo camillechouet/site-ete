@@ -1,0 +1,36 @@
+{
+"Zell am Ziller": {
+"titre": "Zell am Ziller en été : Gerlosstein, Rosenalm et promenade de la Ziller",
+"intro": "Zell am Ziller, à 575 m, au cœur du Zillertal, est la première porte d'entrée de la Zillertal Arena. Autour du Kreuzjoch et du Gerlosstein, les randonnées sont particulièrement belles.",
+"villages": [
+{
+"nom": "Zell am Ziller",
+"alt": 575,
+"texte": "Village du cœur du Zillertal, avec une promenade facile le long de la Ziller.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnées au Kreuzjoch et au Gerlosstein, Schmankerlweg à la Rosenalm, promenade de la Ziller.",
+"commerces": "Pâtisseries au centre du village.",
+"vue": "Du Gerloskögerl (1 632 m), vue sur tout le Zillertal ; l'Almrosen-Panorama-Wanderung offre une belle vue sur le Zillertal arrière et tous les trois-mille.",
+"acces": "Télécabine du Gerlosstein à Hainzenberg ; bus de randonnée 4094."
+}
+],
+"balades": {
+"resume": "Des promenades faciles en bord de rivière et en alpage, et un sommet panoramique accessible par la télécabine.",
+"paysage": "Alpages, Zillertal.",
+"liste": [
+{
+"nom": "Promenade de la Ziller",
+"texte": "Itinéraire facile le long de la rivière, accessible aux poussettes ; Hippach est à 4 km et Mayrhofen à 8 km."
+},
+{
+"nom": "Almpromenade Gerlosstein",
+"texte": "Sentier pédagogique de 2 km avec des panneaux sur la légende des sorcières du Gerlosstein."
+},
+{
+"nom": "Gerlossteinwand (2 166 m)",
+"texte": "Randonnée de montagne de niveau moyen, 5 km, environ 2 h 15 de montée, depuis la station haute de la Gerlossteinbahn."
+}
+]
+}
+}
+}

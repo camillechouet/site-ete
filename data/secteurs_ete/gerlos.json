@@ -1,0 +1,36 @@
+{
+"Gerlos": {
+"titre": "Gerlos en été : lac de Durlaßboden, col du Gerlos et vallées latérales",
+"intro": "Gerlos, dans la Zillertal Arena, est une base pour randonner dans des vallées latérales comme le Wildgerlostal et le Schönachtal. L'été, le lac de retenue de Durlaßboden s'y réchauffe jusqu'à environ 21 °C.",
+"villages": [
+{
+"nom": "Gerlos",
+"alt": 1250,
+"texte": "Village de la vallée de Gerlos, qui monte jusqu'au col du Gerlos (1 531 m).",
+"pour": "Familles, randonneurs, amateurs de baignade en lac.",
+"activites": "Randonnée, parcours de fitness, parc d'aventure Abenteuerland Gerlos avec parcours dans les arbres.",
+"lacs": "Lac de retenue de Durlaßboden : dès la fin juin jusqu'à fin août, l'eau se réchauffe à environ 21 °C.",
+"vue": "Sur le col du Gerlos, une tour d'observation donne sur la vallée de la Salzach, le Krimmler Achental et les chutes de Krimml.",
+"acces": "Bus de randonnée 4094, avec la carte d'hôte."
+}
+],
+"balades": {
+"resume": "Des randonnées en vallée, autour du lac ou jusqu'à un sommet panoramique, dans un réseau de 400 km de sentiers.",
+"paysage": "Lac de retenue, vallées latérales, col du Gerlos.",
+"liste": [
+{
+"nom": "Wildgerlostal",
+"texte": "Vallée latérale avec une randonnée circulaire autour du lac de retenue de Durlaßboden."
+},
+{
+"nom": "Schönachtal et Lackenalm",
+"texte": "Randonnée familiale vers l'alpage de la Lackenalm."
+},
+{
+"nom": "Isskogel",
+"texte": "Sommet accessible par des sentiers qui offrent de beaux points de vue."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Hochkrimml": {
+"titre": "Hochkrimml en été : chutes de Krimml, Achental et Hohe Tauern",
+"intro": "Krimml-Hochkrimml est une porte d'entrée de la Zillertal Arena côté Pinzgau. Le village est dominé par les chutes de Krimml, d'une hauteur de 380 m, dans le parc national des Hohe Tauern.",
+"villages": [
+{
+"nom": "Krimml",
+"texte": "Village au pied des chutes de Krimml, les plus grandes d'Europe.",
+"pour": "Familles, marcheurs, amateurs de nature et de cascades.",
+"activites": "Sentier des chutes d'eau, randonnées dans le Krimmler Achental, Hohe Tauern Panorama Trail.",
+"vue": "Plusieurs plates-formes d'observation le long du sentier offrent des vues sur les chutes et le Krimmler Achental.",
+"cadre": "Parc national des Hohe Tauern.",
+"acces": "Porte d'entrée de la Zillertal Arena côté Pinzgau."
+}
+],
+"balades": {
+"resume": "Le chemin des chutes, accessible à presque tous, et des randonnées dans le Krimmler Achental.",
+"paysage": "Cascades, parc national des Hohe Tauern.",
+"liste": [
+{
+"nom": "Chemin des chutes de Krimml",
+"texte": "Depuis le parking, la chute inférieure se rejoint en 10 à 15 minutes ; la chute supérieure se rejoint en 1 h 30 environ, pour 430 m de dénivelé au total."
+},
+{
+"nom": "Krimmler Achental par l'ancien Tauernweg",
+"texte": "Ancien chemin qui remonte la vallée du Krimmler Achental."
+},
+{
+"nom": "Hohe Tauern Panorama Trail",
+"texte": "Itinéraire de longue distance en 10 étapes (150 km) qui part des chutes de Krimml."
+}
+]
+}
+}
+}
