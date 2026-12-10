@@ -1,0 +1,35 @@
+{
+"Gerlitzen": {
+"titre": "Gerlitzen en été : vue du Großglockner à l'Adriatique, au-dessus de l'Ossiacher See",
+"intro": "La Gerlitzen Alpe (1 911 m) domine la rive nord de l'Ossiacher See. Du sommet, la vue porte du Großglockner à l'Adriatique, et 147 km de sentiers balisés proposent promenades faciles comme tours de montagne.",
+"villages": [
+{
+"nom": "Annenheim",
+"texte": "Village de la rive nord de l'Ossiacher See, d'où part la télécabine Kanzelbahn vers la Gerlitzen.",
+"pour": "Familles et marcheurs",
+"activites": "Randonnées en boucle, tubing, parcours en hauteur, parapente.",
+"lacs": "L'Ossiacher See, aux pieds de la montagne.",
+"vue": "Du Großglockner à l'Adriatique, avec l'Ossiacher See à ses pieds.",
+"acces": "Kanzelbahn depuis Annenheim ; route de la Gerlitzen depuis Bodensdorf."
+}
+],
+"balades": {
+"resume": "Boucles faciles en famille autour des cabanes et grandes randonnées vers l'Ossiacher See.",
+"paysage": "Ossiacher See, Carinthie, vue lointaine sur le Großglockner.",
+"liste": [
+{
+"nom": "Tour des 4 cabanes",
+"texte": "Boucle d'environ 9 km (3 h) d'une cabane à l'autre."
+},
+{
+"nom": "Neugarten Almsee",
+"texte": "Randonnée de 7,3 km (2 h 45) vers le Neugarten Almsee."
+},
+{
+"nom": "Alpe-Adria-Trail, étape 19 : Gerlitzen – Ossiach",
+"texte": "Étape de l'Alpe-Adria-Trail qui descend de la Gerlitzen vers Ossiach."
+}
+]
+}
+}
+}

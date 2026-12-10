@@ -1,0 +1,34 @@
+{
+"Maria Alm": {
+"titre": "Maria Alm en été : entre Steinernes Meer et Hochkönig",
+"intro": "Maria Alm, avec ses deux villages de montagne Hintermoos et Hinterthal, compte environ 2 150 habitants et garde son caractère villageois. Elle se tient au milieu des montagnes du Steinernes Meer, du Hochkönig et des Pinzgauer Grasberge.",
+"villages": [
+{
+"nom": "Maria Alm",
+"texte": "Village du Pinzgau, au pied du Hochkönig. La Natrun-Bahn monte à la montagne locale ; l'étape 1 du Königsweg relie Maria Alm à Dienten.",
+"pour": "Familles et marcheurs",
+"activites": "Waldrutschenpark, flowtrail, Natrun – Jufen, tour panoramique du village.",
+"lacs": "Le Prinzensee, où le panorama montagneux se reflète.",
+"vue": "Les boucles du village, d'environ 3,8 km, offrent un bon panorama sur Maria Alm."
+}
+],
+"balades": {
+"resume": "Promenades en boucle au-dessus du village, sentiers de crête autour du Natrun et grandes traversées vers Dienten.",
+"paysage": "Steinernes Meer, Hochkönig, Pinzgauer Grasberge, Hundstein.",
+"liste": [
+{
+"nom": "Panorama-Dorfrunde",
+"texte": "Boucle de 3,8 km (environ 50 minutes) ; elle convient aux familles."
+},
+{
+"nom": "Natrun – Jufen",
+"texte": "Boucle d'environ 8 km (3 h 20) jusqu'au Gasthof Jufen, avec un enclos de gibier et une aire de jeux près de l'auberge."
+},
+{
+"nom": "Königsweg, étape 1 : Maria Alm – Dienten",
+"texte": "Étape 1 du Königsweg, par les alpages, jusqu'à Dienten."
+}
+]
+}
+}
+}

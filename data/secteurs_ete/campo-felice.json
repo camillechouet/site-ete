@@ -1,0 +1,39 @@
+{
+"Campo Felice": {
+"titre": "Campo Felice en été : plateau karstique, Altopiano delle Rocche et grands horizons de l'Apennin",
+"intro": "Campo Felice est un plateau karstique du parc régional Sirente-Velino, aux pieds du Monte Velino. En été, on y marche et on y chevauche dans la verdure, et par temps clair, on y voit les plus hauts sommets de l'Apennin des Abruzzes.",
+"villages": [
+{
+"nom": "Rocca di Cambio",
+"texte": "Plus haute commune de l'Apennin (au-dessus de 1 400 m), sur l'Altopiano delle Rocche. De là, on rejoint les Piani di Pezza.",
+"pour": "Randonneurs",
+"activites": "Randonnées, VTT (bike park), promenades à cheval, boucle Monte Cagno – Monte Ocre – Monte Cefalone.",
+"vue": "Par temps clair, les plus hautes cimes de l'Apennin des Abruzzes sont visibles."
+},
+{
+"nom": "Rocca di Mezzo",
+"texte": "Commune de l'Altopiano delle Rocche, qu'elle partage avec Rocca di Cambio et Ovindoli. On la rejoint à pied depuis Campo Felice ; le Rifugio Sebastiani se trouve sur son territoire.",
+"pour": "Marcheurs et familles",
+"activites": "Randonnée, promenade à cheval, VTT."
+}
+],
+"balades": {
+"resume": "Un plateau d'altitude ouvert, avec sentiers de crête vers les Piani di Pezza et boucles panoramiques.",
+"paysage": "Altopiano delle Rocche, Velino-Sirente.",
+"liste": [
+{
+"nom": "Piani di Pezza",
+"texte": "Plateau atteint depuis Rocca di Cambio."
+},
+{
+"nom": "Anello Monte Cagno – Monte Ocre – Monte Cefalone",
+"texte": "Boucle de 14 à 17 km et 900 à 1 180 m de dénivelé depuis Rocca di Cambio, sur des crêtes panoramiques qui dominent l'Altopiano delle Rocche."
+},
+{
+"nom": "Campo Felice – Rocca di Mezzo",
+"texte": "On relie à pied Campo Felice et Rocca di Mezzo."
+}
+]
+}
+}
+}

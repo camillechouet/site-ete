@@ -1,0 +1,35 @@
+{
+"Petzen": {
+"titre": "Petzen en été : sommets frontières des Karavanke et vue sur la Carinthie",
+"intro": "La Petzen, dans les Karavanke, s'élève à la frontière entre la Carinthie et la Slovénie, au sud de Bleiburg (« Top of Südkärnten »). Le Kordeschkopf culmine à 2 126 m.",
+"villages": [
+{
+"nom": "Feistritz ob Bleiburg",
+"alt": 550,
+"texte": "Village à 550 m entre le Jaunfeld et le massif de la Petzen.",
+"pour": "Familles et marcheurs",
+"activites": "Randonnées, Fun Park au Pirkdorfer See, Geopark Karawanken (Geo.Dom).",
+"lacs": "Le Pirkdorfer See.",
+"acces": "Téléphérique de la Petzen, station haute à 1 708 m."
+}
+],
+"balades": {
+"resume": "Randonnées frontalières faciles depuis la station haute, avec de larges horizons sur les Karavanke.",
+"paysage": "Karavanke, frontière slovène, Jaunfeld.",
+"liste": [
+{
+"nom": "Kordeschkopf et Dom na Peci",
+"texte": "Randonnée jusqu'au Kordeschkopf (2 126 m), le plus haut sommet de la Petzen, puis la cabane slovène Dom na Peci ; passeport valide nécessaire."
+},
+{
+"nom": "Oberer Petzen-Rundmarsch",
+"texte": "Boucle d'environ 7,2 km (3 h 45) avec le lac-réservoir."
+},
+{
+"nom": "Panoramaweg Südalpen, étape 13",
+"texte": "Étape de grande randonnée."
+}
+]
+}
+}
+}

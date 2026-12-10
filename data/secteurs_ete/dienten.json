@@ -1,0 +1,36 @@
+{
+"Dienten": {
+"titre": "Dienten en été : village des légendes au pied du Hochkönig",
+"intro": "Dienten, à 1 071 m, est le plus haut centre de village de la région Hochkönig, au pied du massif du Hochkönig. Ses alpages, ses sentiers en balcon et son Schaukelpark offrent des vues marquantes sur le Hochkönig et sur les Hohe Tauern.",
+"villages": [
+{
+"nom": "Dienten am Hochkönig",
+"alt": 1071,
+"texte": "Plus haut centre de village de la région Hochkönig, avec environ 800 habitants ; présenté comme un village de légendes.",
+"pour": "Familles et marcheurs",
+"activites": "Schaukelpark Hochkönig au Gabühel, randonnées d'alpage, Königsweg.",
+"vue": "Du banc sous le tilleul de plus de 500 ans, près de l'église : vue sur Dienten et le majestueux Hochkönig.",
+"cadre": "La Königsbergalm est l'une des 13 Kräuteralmen du Hochkönig ; la Bürglalm a une terrasse."
+}
+],
+"balades": {
+"resume": "Promenade de village à vue, alpages en balcon et traversées vers Hinterthal ou Dienten, avec le Hochkönig en toile de fond.",
+"paysage": "Hochkönig, Hohe Tauern, Dachstein, Steinernes Meer.",
+"liste": [
+{
+"nom": "Dientner Sattel – Dienten",
+"texte": "Randonnée en alpage vers 1 740 m, avec un panorama du Hochkönig au Dachstein, aux Hohe Tauern avec le Großglockner et au Wilder Kaiser."
+},
+{
+"nom": "Erichhütte",
+"alt": 1545,
+"texte": "Randonnée facile jusqu'à la cabane (1 545 m), avec une belle vue sur le Hochkönig."
+},
+{
+"nom": "Huberalm et Königsbergalm",
+"texte": "Boucle d'alpages au sud de Dienten, avec un panorama sur les Hohe Tauern et le Klingspitz (1 988 m)."
+}
+]
+}
+}
+}

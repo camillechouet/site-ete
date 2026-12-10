@@ -1,0 +1,35 @@
+{
+"Mühlbach am Hochkönig": {
+"titre": "Mühlbach am Hochkönig en été : village du cuivre, Hochkeil et vues sur le Dachstein",
+"intro": "Mühlbach am Hochkönig, dans le Pongau, compte environ 1 500 habitants et plus de 4 000 ans d'histoire minière du cuivre. En été, les sentiers montent vers le Hochkeil et la Karbachalm, avec le Hochkönig, le Tennengebirge et le Dachstein en vue.",
+"villages": [
+{
+"nom": "Mühlbach am Hochkönig",
+"texte": "Commune du Pongau de 4 000 ans d'histoire minière du cuivre ; le musée de la mine en rappelle l'histoire.",
+"pour": "Familles et marcheurs",
+"activites": "Karbachalmbahn, Toni's Almspielplatz, Mitterberger Erzweg, promenades au village avec les sculptures de la Paussenberggalerie.",
+"vue": "Depuis la Karbachalm : le Hochkönig, le Tennengebirge, le Dachstein et les Niedere Tauern.",
+"cadre": "L'Alpengasthof Rapoldsberg offre une vue sur la vallée de Mühlbach.",
+"acces": "Karbachalmbahn."
+}
+],
+"balades": {
+"resume": "Promenades de village, boucle familiale sur l'histoire minière et panoramas depuis le Hochkeil et la Karbachalm.",
+"paysage": "Hochkönig, Tennengebirge, Dachstein, Niedere Tauern.",
+"liste": [
+{
+"nom": "Hochkeil",
+"texte": "Randonnée d'environ 6 km (2 h) avec le « Kino am Berg », point de vue ; du cuivre y a été extrait il y a 5 000 ans."
+},
+{
+"nom": "Mitterberger Erzweg",
+"texte": "Sentier de 5,5 km sur l'histoire minière, adapté aux familles."
+},
+{
+"nom": "Karbachalm – Pronebenalm – Mühlbach",
+"texte": "Randonnée depuis la Karbachalm vers le village, ponctuée par la Paussenberggalerie."
+}
+]
+}
+}
+}

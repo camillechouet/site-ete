@@ -1,0 +1,37 @@
+{
+"Reutte – Hahnenkamm": {
+"titre": "Reutte – Hahnenkamm en été : belvédère sur le Lechtal et la Zugspitze",
+"intro": "La Hahnenkammbahn monte de Höfen à la station haute, vers 1 700 m. La vue embrasse le bassin de Reutte, le Lechtal, les Alpes d'Allgäu et le Wetterstein avec la Zugspitze.",
+"villages": [
+{
+"nom": "Höfen",
+"alt": 868,
+"texte": "Petite commune au pied du Hahnenkamm, en face de Reutte ; son territoire monte jusqu'au Hahnenkamm (1 938 m), zone de parapente.",
+"pour": "Familles et marcheurs",
+"activites": "Alpenblumengarten de la Bergwacht Reutte, aire de jeux, boucles d'alpage.",
+"lacs": "Le Bergsee du Hahnenkamm (1 732 m), avec 500 m de promenade sans obstacle sur la crête du barrage.",
+"vue": "Depuis les alpages de la station haute : panorama sur la vallée du Lech.",
+"cadre": "Höfener Alm (1 670 m) et Lechaschauer Alm (1 671 m), avec vue sur le Lechtal.",
+"acces": "Hahnenkammbahn depuis Höfen."
+}
+],
+"balades": {
+"resume": "Boucles d'alpage en famille et crêtes à faire sur la journée, avec vue sur la Zugspitze et le Lechtal.",
+"paysage": "Lechtal, Alpes d'Allgäu et de Lechtal, Tannheimer Tal, Zugspitze.",
+"liste": [
+{
+"nom": "Bergsee-Runde",
+"texte": "Promenade de 500 m (15 min) sur la crête du barrage, accessible à tous."
+},
+{
+"nom": "Boucle des trois cols",
+"texte": "Circuit de 9,4 km (3 h 30 à 4 h) au départ de la station haute."
+},
+{
+"nom": "Gehrenalpe",
+"texte": "Randonnée à la Gehrenalpe (1 610 m)."
+}
+]
+}
+}
+}

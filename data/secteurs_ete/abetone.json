@@ -1,0 +1,36 @@
+{
+"Abetone": {
+"titre": "Abetone en été : crêtes de l'Apennin, Lago Nero et Libro Aperto",
+"intro": "Le col de l'Abetone est le point de départ de randonnées sur la crête de l'Apennin tosco-émilien : Libro Aperto (1 937 m) pour le panorama, Lago Nero pour son cadre.",
+"villages": [
+{
+"nom": "Abetone",
+"texte": "Le col de l'Abetone est le point de départ de randonnées sur la crête de l'Apennin tosco-émilien.",
+"pour": "Randonneurs",
+"activites": "Randonnées vers le Libro Aperto, le Monte Gomito et le Monte Maiori, Orto Botanico.",
+"lacs": "Le Lago Nero, lac glaciaire à environ 1 730 m ; le Lago Piatto, dans la Val di Luce.",
+"vue": "Le Libro Aperto offre un très large panorama ; vues sur le Monte Cimone.",
+"cadre": "Le Lago Nero se trouve dans la hêtraie de la vallée du Sestaione.",
+"acces": "Télésiège Val di Luce – Monte Gomito (vélos admis), qui rejoint le Lago Nero."
+}
+],
+"balades": {
+"resume": "Des sorties faciles autour des lacs aux grandes boucles de crête, avec le Cimone en toile de fond.",
+"paysage": "Apennin tosco-émilien, Monte Cimone, Libro Aperto.",
+"liste": [
+{
+"nom": "Libro Aperto",
+"texte": "Environ 2 h 30 depuis Boscolungo jusqu'à 1 937 m, avec un très large panorama ; massif de Monte Rotondo et Monte Belvedere."
+},
+{
+"nom": "Monte Gomito – Denti della Vecchia – Lago Nero",
+"texte": "Boucle de 12,3 km (4 h 27) et 570 m de dénivelé."
+},
+{
+"nom": "Via Ximeniana",
+"texte": "Route historique d'où partent des itinéraires de randonnée."
+}
+]
+}
+}
+}
