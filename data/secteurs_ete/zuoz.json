@@ -1,0 +1,34 @@
+{
+"Zuoz": {
+"titre": "Zuoz en été : village engadinois préservé, alpages et sentiers",
+"intro": "Zuoz est considéré comme l'un des plus beaux villages de la Haute-Engadine, et comme le mieux conservé. Son noyau abrite de nombreux bâtiments du XVIe siècle, et ses sentiers mènent aux alpages et aux lacs de montagne.",
+"villages": [
+{
+"nom": "Zuoz",
+"texte": "Village typique de l'Engadine, dont la place du village réunit l'ancienne auberge Crusch Alva, l'église San Luzi, la tour et les maisons Planta.",
+"pour": "Familles, randonneurs, amateurs d'art et d'architecture.",
+"activites": "Randonnée, golf de Zuoz-Madulain, rafting sur l'Inn, galeries d'art, Skyspace Piz Uter de James Turrell près de l'hôtel Castell.",
+"cadre": "Village ancien de la Haute-Engadine, au noyau bien conservé avec des bâtiments du XVIe siècle.",
+"acces": "Gare des Chemins de fer rhétiques à Zuoz."
+}
+],
+"balades": {
+"resume": "Des boucles au départ du village, jusqu'aux alpages et à un petit lac de montagne.",
+"paysage": "Forêts, prairies fleuries, alpages, Haute-Engadine.",
+"liste": [
+{
+"nom": "Zuoz – Alp Laret – Alp Griatschouls – S-chanf",
+"texte": "Parcours qui traverse la forêt jusqu'à l'alpage de Griatschouls, redescend vers S-chanf, puis retourne à Zuoz au-dessus du village."
+},
+{
+"nom": "Munt Seja – Lej da Prastinaun – Alp Arpiglia",
+"texte": "Boucle avec une pause au petit lac de montagne Lej da Prastinaun, puis par la Val Granda jusqu'à l'Alp Arpiglia, exploitée en été."
+},
+{
+"nom": "Via Engiadina, étape Bever – Zuoz",
+"texte": "Étape qui passe par de belles forêts et des prairies alpines fleuries, entre deux des plus beaux villages de l'Engadine."
+}
+]
+}
+}
+}

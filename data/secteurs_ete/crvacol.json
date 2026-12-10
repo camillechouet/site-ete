@@ -1,0 +1,34 @@
+{
+"Crévacol": {
+"titre": "Crévacol en été : Saint-Rhémy-en-Bosses et Grand-Saint-Bernard",
+"intro": "Crévacol se trouve à Saint-Rhémy-en-Bosses, dernier village du Val du Grand-Saint-Bernard, bien exposé au soleil l'été. Les sentiers mènent à la Tête de Crévacol, à l'hospice du Grand-Saint-Bernard et aux lacs de Fenêtre.",
+"villages": [
+{
+"nom": "Saint-Rhémy-en-Bosses",
+"texte": "Dernier village de la vallée du Grand-Saint-Bernard ; calme et à l'écart de la route.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, étapes de la Via Alpina et du Sentiero Italia.",
+"vue": "Sur le sentier vers le col de Champillon, vue sur le massif des Combins.",
+"cadre": "Bonne exposition au soleil en été comme en hiver ; spécialité locale : le jambon de Bosses."
+}
+],
+"balades": {
+"resume": "Des randonnées vers un sommet facile, un col mythique et des lacs.",
+"paysage": "Combins, crête frontière entre l'Italie et la Suisse.",
+"liste": [
+{
+"nom": "Tête de Crévacol",
+"texte": "Sommet avec croix et cabane, d'environ 2 h 25 de montée ; point de vue discret sur la Coumba Freida, avec des échappées sur la muraille du Grand Crêton."
+},
+{
+"nom": "Saint-Rhémy-en-Bosses – hospice du Grand-Saint-Bernard",
+"texte": "Randonnée sans difficulté sur la Via Alpina, qui prépare à un tour des Combins."
+},
+{
+"nom": "Mont Fourchon",
+"texte": "Belle randonnée vers un sommet facile d'accès, sur la crête frontière entre l'Italie et la Suisse, près du col du Grand-Saint-Bernard."
+}
+]
+}
+}
+}

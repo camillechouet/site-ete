@@ -1,0 +1,31 @@
+{
+"Reinswald": {
+"titre": "Reinswald en été : Urlesteig et Alpes de Sarentino",
+"intro": "Reinswald, au fond du Val Sarentino, est un domaine de randonnée avec la télécabine au bord du village et l'Urlesteig, un sentier thématique pour toute la famille.",
+"villages": [
+{
+"nom": "Reinswald",
+"texte": "Village au fond du Val Sarentino, à une trentaine de km de Bolzano, au pied du Pichlberg ; la télécabine part du bord du village.",
+"pour": "Familles, randonneurs.",
+"activites": "Urlesteig, randonnée de refuge en refuge, jeux au Sunnolm.",
+"vue": "Le panorama des Alpes de Sarentino invite à marcher de cabane en cabane.",
+"cadre": "Alpes de Sarentino, aux alpages doux.",
+"acces": "Télécabine de Reinswald ; service de bus de randonnée dans le Val Sarentino."
+}
+],
+"balades": {
+"resume": "Un sentier thématique pour les familles et des refuges d'alpage.",
+"paysage": "Alpages doux des Alpes de Sarentino.",
+"liste": [
+{
+"nom": "Urlesteig",
+"texte": "Sentier de découverte ouvert en 2012, avec des étapes de différentes longueurs sur l'eau, l'escalade et la nature ; une section de 60 minutes apprend tout sur le Val Sarentino, de l'alpage au pin nain."
+},
+{
+"nom": "Cabanes d'alpage",
+"texte": "Plusieurs cabanes participent au circuit de cabane en cabane, dont Reinswalder Mühlen (1 550 m) et la Getrum-Alm."
+}
+]
+}
+}
+}

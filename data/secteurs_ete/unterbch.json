@@ -1,0 +1,36 @@
+{
+"Unterbäch": {
+"titre": "Unterbäch en été : plateau ensoleillé, Brandalp et Moosalp",
+"intro": "Unterbäch, village d'un plateau ensoleillé du Valais, a le Bietschhorn en arrière-plan. Un télésiège mène à la Brandalp, d'où partent de nombreuses promenades.",
+"villages": [
+{
+"nom": "Unterbäch",
+"texte": "Village sur un haut plateau ensoleillé, relié à Rarogne par un téléphérique.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, trottinettes de la Brandalp, tour des suones, Frauenzitate-Trail.",
+"lacs": "Lac Chrumm See, près de la station haute de Seefeld, un des plus beaux points photo de la région d'Augstbord.",
+"commerces": "Restaurant de montagne Alpenrösli à côté de la station haute du télésiège de la Brandalp.",
+"vue": "Vue sur le Bietschhorn depuis le village.",
+"acces": "Téléphérique Raron–Unterbäch (8 minutes), puis télésiège Unterbäch–Brandalp."
+}
+],
+"balades": {
+"resume": "Un but d'excursion apprécié l'été comme l'hiver, à la Brandalp, et des chemins vers le Moosalp.",
+"paysage": "Plateau ensoleillé, Bietschhorn.",
+"liste": [
+{
+"nom": "Brandalp – Moosalp",
+"texte": "Environ trois heures de marche depuis Unterbäch via la Brandalp ; deux restaurants à la Moosalp."
+},
+{
+"nom": "Frauenzitate-Trail",
+"texte": "Sentier facile de 5 km entre la Brandalp et le village, ponctué de citations de femmes célèbres ; bien balisé, il est utilisé été comme hiver."
+},
+{
+"nom": "Suonenwanderung (Brandalp)",
+"texte": "Randonnée de trois heures le long d'une suone, entre 1 595 et 1 800 m."
+}
+]
+}
+}
+}

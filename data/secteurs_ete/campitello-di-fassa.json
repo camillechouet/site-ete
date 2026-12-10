@@ -1,0 +1,35 @@
+{
+"Campitello di Fassa": {
+"titre": "Campitello di Fassa en été : Col Rodella, balcon des Dolomites",
+"intro": "Campitello di Fassa, petit village ladin au cœur de la Val di Fassa, est le point de départ vers le Col Rodella, le « balcon des Dolomites », et ses randonnées face au Sassolungo.",
+"villages": [
+{
+"nom": "Campitello di Fassa",
+"alt": 1448,
+"texte": "Petit village ladin entouré de sommets dolomitiques et de vallées silencieuses, point de départ vers le Sassolungo et le Sassopiatto.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, VTT, escalade, vol libre depuis le Col Rodella.",
+"vue": "Du Col Rodella (2 480 m), vue panoramique à 360° sur les Dolomites de Fassa ; un sentier mène au sommet en une quinzaine de minutes.",
+"acces": "Téléphérique du Col Rodella depuis Campitello."
+}
+],
+"balades": {
+"resume": "Des balades faciles au Col Rodella et une promenade de fond de vallée.",
+"paysage": "Groupe du Sassolungo, Sella, Dolomites de Fassa.",
+"liste": [
+{
+"nom": "Col Rodella – refuges Pertini et Sasso Piatto",
+"texte": "Randonnée facile et classique depuis le Col Rodella, environ 200 m de dénivelé, 1 h 30 à 2 h pour atteindre le refuge."
+},
+{
+"nom": "Trek du Sassolungo (tour du Col Rodella)",
+"texte": "Boucle d'environ 5 h 30 avec une descente agréable dans le fond de vallée vers Campitello (environ 45 min)."
+},
+{
+"nom": "Campitello – Soreghes – Canazei – Campitello",
+"texte": "Promenade de fond de vallée pour débutants, environ 2 h."
+}
+]
+}
+}
+}

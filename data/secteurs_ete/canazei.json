@@ -1,0 +1,34 @@
+{
+"Canazei": {
+"titre": "Canazei en été : lac de Fedaia, Marmolada et sentier Viel del Pan",
+"intro": "Canazei, en haute Val di Fassa, est un paradis pour la randonnée l'été : promenades le long du torrent, treks en altitude et excursions face à la Marmolada et au lac de Fedaia.",
+"villages": [
+{
+"nom": "Canazei",
+"texte": "Village de la haute Val di Fassa, entouré de sentiers de promenade et de grandes randonnées.",
+"pour": "Randonneurs, familles, vététistes.",
+"activites": "Promenades le long du torrent, randonnée, VTT, piste cyclable des Dolomites de Fiemme et Fassa.",
+"lacs": "Lac de Fedaia, aux eaux turquoise, au pied de la Marmolada, accessible par des itinéraires faciles.",
+"vue": "Sur le sentier Viel del Pan, la Marmolada et son glacier se déploient devant vous, avec le lac de Fedaia à ses pieds."
+}
+],
+"balades": {
+"resume": "Une des randonnées les plus célèbres des Dolomites, au bord du lac de Fedaia.",
+"paysage": "Marmolada, lac de Fedaia, Dolomites de Fassa.",
+"liste": [
+{
+"nom": "Sentier Viel del Pan",
+"texte": "Un des plus beaux itinéraires des Dolomites, facilement accessible depuis la Val di Fassa ; 4,2 km (1 h 30) entre Col dei Rossi et Col de Paussa."
+},
+{
+"nom": "Col dei Rossi – lac de Fedaia",
+"texte": "Itinéraire d'environ 7 km (2 h 35) jusqu'au refuge Marmolada Castiglioni, face au lac."
+},
+{
+"nom": "Lac de Fedaia",
+"texte": "Un des points de vue les plus accessibles au pied de la Marmolada, pour de courtes excursions adaptées à tous."
+}
+]
+}
+}
+}

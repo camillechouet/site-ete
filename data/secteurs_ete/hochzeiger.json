@@ -1,0 +1,30 @@
+{
+"Hochzeiger": {
+"titre": "Hochzeiger en été : Sechszeiger, panorama à 360° et sentiers d'altitude",
+"intro": "Depuis Jerzens, dans le Pitztal, les remontées du Hochzeiger mènent à 2 370 m, à la station haute du Sechszeiger, point de départ de nombreuses randonnées. Le sommet du Sechszeiger offre un panorama à 360°.",
+"villages": [
+{
+"nom": "Jerzens",
+"texte": "Village du Pitztal, au départ de la télécabine du Hochzeiger qui monte jusqu'à la station intermédiaire.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, Gratwanderung (randonnée d'arête) au Hochzeiger, ZirbenPark et rocher d'escalade Pitzis Kletterfelsen à 30 min à pied du Hochzeigerhaus.",
+"vue": "Depuis le Hochzeiger, beaucoup de hauts sommets des Alpes de l'Ötztal et des massifs de l'autre côté de la vallée de l'Inn se laissent voir ; le sommet du Sechszeiger offre un panorama à 360°.",
+"acces": "Télécabine de Hochzeiger depuis Jerzens, puis télésiège double du Sechszeiger jusqu'à 2 370 m."
+}
+],
+"balades": {
+"resume": "Randonnées au départ de la station haute du Sechszeiger, avec des points de vue sur les Alpes de l'Ötztal.",
+"paysage": "Alpes de l'Ötztal.",
+"liste": [
+{
+"nom": "Hochzeiger – Sechszeiger – Kalbenalm",
+"texte": "Itinéraire dont la montée est surtout récompensée par la vue sur les sommets alentour."
+},
+{
+"nom": "Hochzeiger (2 560 m)",
+"texte": "Sommet du Geigenkamm, dans les Alpes de l'Ötztal, à l'est de Jerzens, accessible depuis la station haute du Sechszeiger."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Pozza di Fassa": {
+"titre": "Pozza di Fassa en été : Val San Nicolò et balcons de Buffaure",
+"intro": "Pozza di Fassa donne accès à la Val San Nicolò, vallée latérale aux prairies fleuries, et à des balcons panoramiques sur les Dolomites, atteints en télécabine.",
+"villages": [
+{
+"nom": "Pozza di Fassa",
+"texte": "Village de la Val di Fassa, point de départ de la Val San Nicolò et de la télécabine vers les hauteurs.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, promenades en poussette dans la Val San Nicolò, télécabine vers Buffaure.",
+"vue": "La télécabine de Pozza mène en altitude, à un lieu de promenades variées avec des panoramas sur les plus belles cimes dolomitiques.",
+"cadre": "Val San Nicolò, vallée interdite aux voitures (sauf résidents), avec ses prairies fleuries et ses petites maisons en bois.",
+"acces": "Navette de Pozza à Saùch, avec un passage toutes les 30 minutes en été."
+}
+],
+"balades": {
+"resume": "Une vallée adaptée aux familles, des cascades et un col panoramique.",
+"paysage": "Prairies, granges en bois, cascades, hauts sommets.",
+"liste": [
+{
+"nom": "Val San Nicolò",
+"texte": "Promenade facile, avec peu de dénivelé, adaptée à toute la famille ; on peut s'arrêter à plusieurs endroits, notamment à la Baita Ta Ciajaa, à la Baita Ciampiè et à la Baita alle Cascate."
+},
+{
+"nom": "Passo San Nicolò",
+"texte": "Au bout de la vallée, le refuge est au centre d'une selle herbeuse très panoramique, qui se couvre de fleurs jaunes en début d'été."
+},
+{
+"nom": "Buffaure – Val San Nicolò",
+"texte": "Itinéraire alternatif pour rejoindre la vallée en partant de Buffaure."
+}
+]
+}
+}
+}
