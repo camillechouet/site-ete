@@ -1,0 +1,37 @@
+{
+"Ortisei": {
+"titre": "Ortisei en été : Seceda, Alpe di Siusi et Resciesa depuis le centre piéton",
+"intro": "Depuis le centre piéton d'Ortisei, trois remontées indépendantes mènent à trois paysages très différents : les parois rocheuses du Seceda, les forêts tranquilles de Resciesa et les prairies ondulées de l'Alpe di Siusi.",
+"villages": [
+{
+"nom": "Ortisei",
+"alt": 1236,
+"texte": "Village principal du Val Gardena, avec un centre historique et une zone piétonne bordée de cafés.",
+"pour": "Randonneurs, familles, amateurs de panoramas dolomitiques.",
+"activites": "Randonnée, VTT, parapente, via ferrata Sas Rigais depuis le Seceda.",
+"commerces": "Centre piéton avec cafés et boutiques.",
+"vue": "Depuis la croix sommitale du Seceda (2 519 m), panorama à 360° des Odle et des Torri Fermeda au groupe du Sella, du Sassolungo et du Sassopiatto à l'Alpe di Siusi, avec l'Ortles au loin.",
+"cadre": "Le Seceda se trouve sur le versant ensoleillé du Val Gardena, au cœur du parc naturel Cisles-Odle, dans les Dolomites inscrites à l'UNESCO.",
+"acces": "Télécabine Ortisei – Furnes puis téléphérique jusqu'au Seceda ; télécabine de l'Alpe di Siusi accessible par une passerelle au-dessus de la route principale."
+}
+],
+"balades": {
+"resume": "Des itinéraires panoramiques directement au départ d'Ortisei, du Seceda à l'Alpe di Siusi.",
+"paysage": "Odle, Sassolungo, Sassopiatto, hauts pâturages.",
+"liste": [
+{
+"nom": "Montée d'Ortisei au Seceda",
+"texte": "L'une des randonnées les plus spectaculaires du Val Gardena, récompensée par un panorama sur le groupe des Odle."
+},
+{
+"nom": "De Resciesa au Seceda",
+"texte": "Boucle depuis Ortisei (1 236 m) par la station haute de Resciesa (2 093 m), le refuge Brogles (2 119 m) et la Forcella de Mesdì (2 597 m), puis le Seceda."
+},
+{
+"nom": "Traversée de l'Alpe di Siusi",
+"texte": "Itinéraire de difficulté moyenne d'environ 5 h 30 depuis la station haute de la télécabine (2 005 m), par la malga Tirler et Compaccio, avec la vue sur le plus grand plateau d'Europe."
+}
+]
+}
+}
+}

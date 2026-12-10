@@ -1,0 +1,34 @@
+{
+"Klausberg": {
+"titre": "Klausberg en été : Klaussee, Rauchkofel et Family Park",
+"intro": "L'été, l'Arena Klausberg se transforme en paradis de la randonnée, avec les spots réputés du Klaussee (2 162 m) et du Rauchkofel (2 653 m), au milieu de 80 trois-mille.",
+"villages": [
+{
+"nom": "Steinhaus (Cadipietra)",
+"alt": 1050,
+"texte": "Village du Ahrntal au pied du Klausberg, départ de la télécabine K-Express.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée vers le Klaussee et le Rauchkofel, Family Park Klausberg (Dinoland, parcours d'aventure, monde de l'eau, parcours d'équilibre).",
+"lacs": "Klaussee (2 162 m).",
+"commerces": "Refuges d'alpage tels que Moaregg Alm, Kristallalm et Almboden.",
+"vue": "Vues sur la crête principale des Alpes de Zillertal depuis les sentiers.",
+"cadre": "Nature entourée de 80 trois-mille.",
+"acces": "Télécabine K-Express (10 places), de 1 050 à 1 600 m."
+}
+],
+"balades": {
+"resume": "Des sentiers de lacs et de sommets accessibles depuis la télécabine.",
+"paysage": "Alpes de Zillertal, lacs d'altitude.",
+"liste": [
+{
+"nom": "Klaussee",
+"texte": "Lac d'altitude à 2 162 m, l'un des spots les plus connus du secteur."
+},
+{
+"nom": "Rauchkofel (2 653 m)",
+"texte": "Sommet réputé du secteur, avec la Breite Rast (2 098 m) sur le parcours."
+}
+]
+}
+}
+}

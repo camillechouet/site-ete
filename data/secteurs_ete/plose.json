@@ -1,0 +1,40 @@
+{
+"Plose": {
+"titre": "Plose en été : Plosehütte, Telegrafo et sentiers panoramiques sur Bressanone",
+"intro": "La Plose, montagne de Bressanone, offre en été de nombreuses possibilités sur des pentes ensoleillées avec une vue sur les Dolomites, inscrites à l'UNESCO.",
+"villages": [
+{
+"nom": "Plose (Valcroce)",
+"alt": 2050,
+"texte": "Station haute de la télécabine de Sant'Andrea, point de départ de sentiers panoramiques.",
+"pour": "Familles, randonneurs.",
+"activites": "WoodyWalk (sentier d'aventure), sentier circulaire Lorggen, Haute Route de Bressanone, ascensions vers le Telegrafo et le Monte Forca.",
+"commerces": "Refuges La Finestra et Rossalm ; Skihütte ; Plosehütte CAI (2 447 m).",
+"vue": "Depuis la terrasse de la Plosehütte CAI, vue à 360° sur les Alpes de Zillertal et du Stubai, l'Ortles, l'Adamello, le groupe du Brenta et les Dolomites ; le Telegrafo (2 486 m) a une table d'orientation.",
+"acces": "Télécabine de Sant'Andrea (ou télésiège de Plancios) ; télécabine Pfannspitze jusqu'à 2 545 m, avec vue sur les Odle."
+}
+],
+"balades": {
+"resume": "Des promenades en famille et des boucles panoramiques vers la Plosehütte.",
+"paysage": "Pentes ensoleillées, Odle, Putia.",
+"liste": [
+{
+"nom": "WoodyWalk",
+"texte": "Sentier d'aventure panoramique avec vue sur les Odle et le groupe du Putia, jusqu'au refuge Rossalm ; praticable en poussette."
+},
+{
+"nom": "Sentier circulaire Lorggen",
+"texte": "Boucle familiale depuis la station haute de la télécabine jusqu'à la Plosehütte, puis retour vers Valcroce."
+},
+{
+"nom": "Haute Route de Bressanone",
+"texte": "Sentier alpin panoramique de difficulté moyenne, du Giogo Bello à la Plosehütte CAI (2 447 m)."
+},
+{
+"nom": "Tour des trois sommets",
+"texte": "Itinéraire vers le Telegrafo puis le Monte Forca (2 576 m), le plus haut du groupe ; dernier tronçon équipé de câbles."
+}
+]
+}
+}
+}

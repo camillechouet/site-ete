@@ -1,0 +1,37 @@
+{
+"Passo San Pellegrino": {
+"titre": "Passo San Pellegrino en été : lac glaciaire, lac de Cavia et Col Margherita",
+"intro": "À 1 918 m, entre Trentin et Vénétie, le col de San Pellegrino sépare les Dolomites de Gardena et de Fassa de celles de Feltre et des Pale di San Martino. L'été, il offre des randonnées de toutes difficultés.",
+"villages": [
+{
+"nom": "Passo San Pellegrino",
+"alt": 1918,
+"texte": "Col entre Moena (Val di Fassa) et Falcade (Vénétie), point de départ de sentiers de durées variées.",
+"pour": "Familles, randonneurs de tous niveaux.",
+"activites": "Promenade du lac, boucles dans les pâturages et les bois, Trekking des Légendes, ascension de Cima Bocche.",
+"lacs": "Lac de San Pellegrino, d'origine glaciaire, facile à atteindre à pied depuis le col ; lac de Cavia, retenue artificielle sur le plateau des Zinghen Alti.",
+"vue": "Les eaux du lac de San Pellegrino reflètent les vues des Dolomites.",
+"cadre": "Pâturages, bois et ponts de bois autour du lac.",
+"acces": "Téléphérique reliant le col au Col Margherita."
+}
+],
+"balades": {
+"resume": "Une promenade facile autour du lac et des itinéraires plus longs vers le lac de Cavia.",
+"paysage": "Lac glaciaire, pâturages, plateau des Zinghen Alti.",
+"liste": [
+{
+"nom": "Tour du lac de San Pellegrino",
+"texte": "L'une des promenades les plus simples avec des enfants."
+},
+{
+"nom": "Col Margherita – sentier géologique – lac de Cavia",
+"texte": "Itinéraire qui relie le Col Margherita au lac de Cavia, puis à la Casera dei Zinghen Aut et au col, jusqu'au refuge Fior di Roccia."
+},
+{
+"nom": "Trekking des Légendes",
+"texte": "Itinéraire qui relie des refuges et des lieux emblématiques des Dolomites."
+}
+]
+}
+}
+}

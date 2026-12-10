@@ -1,0 +1,33 @@
+{
+"Santa Cristina": {
+"titre": "Santa Cristina en été : Sassolungo, Col Raiser et lac Santo",
+"intro": "Santa Cristina occupe le centre ensoleillé du Val Gardena, au pied du Sassolungo et entourée de pâturages de montagne. L'été, elle offre un réseau presque infini de promenades et de sentiers.",
+"villages": [
+{
+"nom": "Santa Cristina",
+"texte": "Village au milieu du Val Gardena, l'un des berceaux de la culture ladine, point de départ idéal vers les deux autres villages de la vallée.",
+"pour": "Familles, randonneurs de tous niveaux.",
+"activites": "Promenades, randonnées vers le Col Raiser et le Ciampinoi, VTT.",
+"lacs": "Lech Sant (lac Santo), petit lac de montagne avec une malga, adapté aux familles.",
+"commerces": "De nombreux commerces au village.",
+"vue": "Du Ciampinoi (2 260 m), situé sous le Sassolungo, la vue embrasse les trois villages du Val Gardena : Santa Cristina, Ortisei et Selva.",
+"cadre": "Au pied du Sassolungo, entouré de pâturages de montagne.",
+"acces": "Téléphérique du Col Raiser depuis le village ; la remontée vers le Ciampinoi est aussi possible depuis le secteur."
+}
+],
+"balades": {
+"resume": "Des promenades faciles au lac Santo et des boucles plus longues vers le Seceda.",
+"paysage": "Pâturages, lac de montagne, Sassolungo.",
+"liste": [
+{
+"nom": "Col Raiser – malga Lech Sant",
+"texte": "Excursion à la malga posée près d'un petit lac de montagne, adaptée aux familles avec enfants."
+},
+{
+"nom": "Boucle Santa Cristina – Seceda – Lech Sant",
+"texte": "Boucle de difficulté moyenne d'environ 16,1 km (4 h 30) depuis le parking Cristauta-Praplan (1 751 m)."
+}
+]
+}
+}
+}

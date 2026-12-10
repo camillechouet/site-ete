@@ -1,0 +1,35 @@
+{
+"Selva di Val Gardena": {
+"titre": "Selva di Val Gardena en été : tour du Sassolungo, Passo Sella et Ciampinoi",
+"intro": "Selva, le village le plus haut du Val Gardena, est encadrée par le groupe du Puez, les cimes du Cir, le massif du Sella et le Sassolungo. Les cols Sella et Gardena sont tout proches.",
+"villages": [
+{
+"nom": "Selva di Val Gardena",
+"texte": "Village au fond du Val Gardena, entre le Passo Gardena (vers l'Alta Badia) et le Passo Sella (vers le Val di Fassa).",
+"pour": "Randonneurs, familles, cyclistes.",
+"activites": "Randonnée, tour du Sassolungo, cyclisme, parcours de slackline sur la prairie communale.",
+"vue": "Depuis la station haute du Ciampinoi (2 254 m), panorama sur le groupe du Sella, le Sassolungo et le Sassopiatto ; la forcella du Sassolungo ouvre sur le Sella et la Marmolada.",
+"cadre": "La Cité des pierres, au pied du Sassolungo côté Passo Sella, est parsemée de gros blocs détachés de la montagne.",
+"acces": "Télécabine du Ciampinoi au centre du village ; bus 471 jusqu'au Passo Sella."
+}
+],
+"balades": {
+"resume": "Des itinéraires de col en col et le tour du Sassolungo, symbole de la vallée.",
+"paysage": "Sassolungo, Sassopiatto, groupe du Sella.",
+"liste": [
+{
+"nom": "Selva – Ciampinoi – Passo Sella",
+"texte": "Itinéraire de difficulté moyenne de 10,2 km (environ 3 h 37) avec un grand panorama depuis le Ciampinoi."
+},
+{
+"nom": "Tour du Sassolungo",
+"texte": "Depuis le Passo Sella, remontée jusqu'à la forcella du Sassolungo, descente au refuge Vicenza puis tour de la montagne ; altitude entre 2 047 et 2 683 m."
+},
+{
+"nom": "Plan de Gralba – Passo Sella",
+"texte": "Montée de 4,1 km (environ 1 h 33) entre le massif du Sella et le Sassolungo."
+}
+]
+}
+}
+}

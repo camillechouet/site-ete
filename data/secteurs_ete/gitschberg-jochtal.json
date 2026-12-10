@@ -1,0 +1,36 @@
+{
+"Gitschberg Jochtal": {
+"titre": "Gitschberg Jochtal en été : plus de 50 alpages et la Rodenecker-Lüsner Alm",
+"intro": "Dans la région de ski et d'alpages de Gitschberg Jochtal, plus de 50 alpages et refuges marquent le paysage, dont le village d'alpage de Fane Alm.",
+"villages": [
+{
+"nom": "Rodeneck",
+"texte": "Village ensoleillé du secteur, avec le château de Rodenegg dont les fresques datent du XIIIe siècle.",
+"pour": "Randonneurs, amateurs de patrimoine, familles.",
+"activites": "Randonnée sur la Rodenecker-Lüsner Alm, sentier de Finth.",
+"vue": "Promenades douces avec panorama sur la Rodenecker-Lüsner Alm.",
+"acces": "Depuis Mühlbach vers Rodeneck, jusqu'au parking de Zumis (payant) ; un bus des alpages existe."
+},
+{
+"nom": "Terenten (Terento)",
+"texte": "Village ensoleillé parsemé de fermes isolées.",
+"pour": "Promeneurs, curieux de nature.",
+"activites": "Sentier pédagogique des moulins, randonnées vers les pyramides de terre et les lacs de montagne."
+}
+],
+"balades": {
+"resume": "Des promenades pour tous les âges sur les alpages, rythmées par les refuges.",
+"paysage": "Alpages, refuges, vues sur les montagnes alentour.",
+"liste": [
+{
+"nom": "Rodenecker-Lüsner Alm",
+"texte": "Promenades pour tous les âges avec un panorama sur la nature ; on peut poursuivre vers la Rastnerhütte, la Starkenfeldhütte ou la Kreuzwiesen Alm."
+},
+{
+"nom": "Pyramides de terre de Terenten",
+"texte": "Randonnée vers les pyramides de terre et les lacs de montagne de Terenten."
+}
+]
+}
+}
+}

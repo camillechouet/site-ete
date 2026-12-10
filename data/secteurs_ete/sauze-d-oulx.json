@@ -1,0 +1,37 @@
+{
+"Sauze d'Oulx": {
+"titre": "Sauze d'Oulx en été : lacs du Monte Fraiteve et Via Lattea",
+"intro": "Sauze d'Oulx, dans le val de Suse au pied du Monte Genevris, fait partie du domaine de la Via Lattea. L'été, ses prairies fleuries, ses lacs et ses crêtes invitent à la randonnée à pied ou à vélo.",
+"villages": [
+{
+"nom": "Sauze d'Oulx",
+"alt": 1509,
+"texte": "Bourg de montagne de la province de Turin, au pied du Monte Genevris.",
+"pour": "Randonneurs, familles, cyclistes.",
+"activites": "Promenades dans les prairies fleuries, excursions en altitude à pied ou à vélo, pique-niques.",
+"lacs": "Lago Nero et Lago Losetta, au pied du Monte Fraiteve ; lac Laune, sous le Monte Genevris.",
+"commerces": "La place Fraiteve concentre bars, restaurants et boutiques.",
+"vue": "Le Monte Fraiteve est le plus haut sommet de la ligne de partage entre Sauze d'Oulx et Sestrières.",
+"cadre": "Températures estivales souvent autour de 25 °C."
+}
+],
+"balades": {
+"resume": "Des lacs d'altitude et des sommets facilement accessibles depuis la station.",
+"paysage": "Prairies fleuries, mélèzes, crêtes frontalières.",
+"liste": [
+{
+"nom": "Monte Fraiteve",
+"texte": "Sommet accessible depuis Sauze d'Oulx, nœud de remontées de la Via Lattea."
+},
+{
+"nom": "Lago Nero et Lago Losetta",
+"texte": "Randonnées vers deux lacs au pied du Monte Fraiteve, particulièrement agréables en automne avec les couleurs des mélèzes."
+},
+{
+"nom": "Monte Genevris et lac Laune",
+"texte": "Itinéraire au départ du village, au pied de la station."
+}
+]
+}
+}
+}
