@@ -1,0 +1,26 @@
+{
+"Palumbosila": {
+"titre": "Palumbosila en été : lacs et forêts du Parc national de la Sila",
+"intro": "Palumbosila se trouve dans le Parc national de la Sila, en Calabre, le « Gran Bosco d'Italia » : un vaste plateau de forêts et de lacs où l'été se prête aux randonnées.",
+"villages": [
+{
+"nom": "Villaggio Palumbo",
+"texte": "Le Villaggio Palumbo possède une piste de bobsleigh équipée, utilisable aussi en été.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, trekking, bobsleigh d'été.",
+"lacs": "En été, les lacs Arvo, Ampollino et Cecita sont de bons buts d'excursion dans la Sila.",
+"cadre": "Parc national de la Sila, présenté comme situé sur le plus grand plateau d'Europe ; il s'étend sur 73 695 hectares."
+}
+],
+"balades": {
+"resume": "Les sentiers et les lacs du Parc national de la Sila.",
+"paysage": "Parc national de la Sila, Calabre.",
+"liste": [
+{
+"nom": "Lago Arvo",
+"texte": "Sentier du parc (PNS 1 – CAI 440) autour du lac Arvo."
+}
+]
+}
+}
+}

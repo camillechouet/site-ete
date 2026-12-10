@@ -1,0 +1,35 @@
+{
+"Lofer": {
+"titre": "Lofer en été : Almenwelt Lofer et Loferer Steinberge",
+"intro": "Lofer, dans la vallée de la Saalach (Salzbourg), est le point de départ de l'Almenwelt Lofer, vaste alpage de randonnée, et des sommets calcaires des Loferer Steinberge.",
+"villages": [
+{
+"nom": "Lofer",
+"texte": "Deux télécabines Almbahn montent en environ 700 m de dénivelé vers l'Almenwelt Lofer ; une aire de jeux d'alpage se trouve à la station haute de l'Almbahn II.",
+"pour": "Familles et randonneurs",
+"activites": "Sept chemins de randonnée en boucle autour de la Loferer Alm, VTT, randonnées vers la Steinplatte ou Unken.",
+"lacs": "Le Rote Marmorsee, petit détour sur la randonnée de la Loferer Alm à la Steinplatte.",
+"vue": "Le Grubhörndl (1 747 m) est un sommet panoramique au-dessus de la Loferer Alm.",
+"cadre": "Autour des Loferer Steinberge, douze des seize randonnées pour enfants passent par une cabane ou un alpage exploité."
+}
+],
+"balades": {
+"resume": "Des boucles d'alpage faciles et des sommets pour randonneurs plus aguerris.",
+"paysage": "Loferer Steinberge, Loferer Alm.",
+"liste": [
+{
+"nom": "Grubhörndl – Loferer Alm",
+"texte": "Boucle facile de 4 h 30 environ (750 m de dénivelé), avec forêt, chute d'eau, prairies d'alpage et vue sur les Loferer Steinberge."
+},
+{
+"nom": "Loferer Alm – Steinplatte",
+"texte": "Randonnée de 9,4 km (3 h 30) avec détour par le Rote Marmorsee."
+},
+{
+"nom": "Kammerlinghorn",
+"texte": "Sommet de 2 484 m, l'un des objectifs les plus élevés des Loferer Steinberge."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Amden": {
+"titre": "Amden en été : terrasse ensoleillée au-dessus du Walensee et sentiers panoramiques",
+"intro": "Amden s'étend sur une terrasse ensoleillée au-dessus du Walensee, en Suisse orientale. Autour du village, les sentiers montent du lac turquoise jusqu'aux sommets du Speer, du Leistchamm et du Mattstock.",
+"villages": [
+{
+"nom": "Amden",
+"texte": "Village de la destination Amden-Weesen, au-dessus du lac de Walenstadt. Arrêt de bus « Amden, Dorf ».",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, sentier ludique Munggeweg avec douze stations pour les enfants, Hasenboden Höhenweg.",
+"lacs": "Le Walensee turquoise, qu'on longe sur le sentier de Weesen à Quinten.",
+"vue": "Du Durschlegi, vue sur la plaine de la Linth, le Walensee et les Alpes glaronnaises ; par temps clair, le panorama porte jusqu'en Autriche, au Liechtenstein et au lac de Constance.",
+"cadre": "Paysage préalpin de forêts, de marais, de sommets et de ruisseaux, avec des plantes d'allure méditerranéenne près du lac."
+}
+],
+"balades": {
+"resume": "Des sentiers en balcon, des cascades et des sommets au-dessus du lac.",
+"paysage": "Walensee, Churfirsten, Alpstein, Alpes glaronnaises.",
+"liste": [
+{
+"nom": "Höhenweg Amden",
+"texte": "Sentier d'altitude avec vue sur le Toggenburg, l'Alpstein, les Alpes glaronnaises et le Walensee ; il se termine à Arvenbüel."
+},
+{
+"nom": "Durschlegi",
+"texte": "Promenade par l'Alp Oberfurgglen et le Hasenboden jusqu'au point de vue de Durschlegi."
+},
+{
+"nom": "Cascades de Seerenbach",
+"texte": "Boucle depuis Weesen ou Betlis, avec un tunnel offrant une vue sur le Walensee ; une aire de feu se trouve sous les chutes."
+}
+]
+}
+}
+}

@@ -1,0 +1,31 @@
+{
+"Borno": {
+"titre": "Borno en été : Altopiano del Sole, sentiers balisés et fraîcheur de la Val Camonica",
+"intro": "Borno se trouve sur l'Altopiano del Sole, le plateau parcouru par le torrent Trobiolo dans la moyenne Val Camonica, en Lombardie. L'été, on y vient pour de belles promenades et des températures plus fraîches.",
+"villages": [
+{
+"nom": "Borno",
+"texte": "Village de l'Altopiano del Sole, avec un office de tourisme sur la Piazza Caduti. Le nombre d'habitants y augmente fortement en été, attiré par les balades et la fraîcheur.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées sur sentiers balisés aux couleurs blanc et rouge du CAI.",
+"lacs": "Le lac Lova, au-dessus de Borno, est un but de randonnée dans un paysage alpin.",
+"vue": "Sur le sentier Borno – Lazzaretti – Fonte Pizzoli, on longe de plain-pied une fontaine en bois avec vue sur la Valle Camonica et sur les balcons rocheux du « Visigher ».",
+"cadre": "Le plateau est présenté comme un paradis pour les randonneurs, débutants comme experts ; la réserve de Giovetto, la « forêt des fourmis », en est un joyau forestier."
+}
+],
+"balades": {
+"resume": "Des sentiers de tous niveaux, de la promenade en balcon aux itinéraires plus exigeants.",
+"paysage": "Altopiano del Sole, Valle Camonica, réserve de Giovetto.",
+"liste": [
+{
+"nom": "Borno – Lazzaretti – Fonte Pizzoli – Balestrini",
+"texte": "Itinéraire de Borno (900 m) à Balestrini (1 171 m), avec une section de plain-pied face à la Valle Camonica."
+},
+{
+"nom": "Lac Lova",
+"texte": "Excursion vers le lac au-dessus de Borno, sur l'Altopiano del Sole."
+}
+]
+}
+}
+}

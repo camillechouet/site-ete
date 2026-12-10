@@ -1,0 +1,34 @@
+{
+"Grasgehren": {
+"titre": "Grasgehren en été : point de départ vers le Riedberger Horn, dans le parc naturel de la Nagelfluhkette",
+"intro": "Grasgehren, près du col du Riedberg, est un point de départ de randonnées dans le parc naturel de la Nagelfluhkette, avec une cabane de montagne et des sentiers vers le Riedberger Horn, le Wannenkopf et le Besler.",
+"villages": [
+{
+"nom": "Grasgehren",
+"texte": "Hameau au Riedbergpass, avec une cabane de montagne (Berghütte) à 1 447 m d'altitude où l'on peut faire halte, séjourner et dormir.",
+"pour": "Randonneurs",
+"activites": "Randonnée sur des sentiers balisés, notamment des chemins Premium de la Nagelfluhkette.",
+"vue": "Du Riedberger Horn, on découvre toute la chaîne principale de l'Allgäu : c'est l'un des plus beaux belvédères de l'Allgäu.",
+"cadre": "Parc naturel de la Nagelfluhkette, Alpes de l'Allgäu."
+}
+],
+"balades": {
+"resume": "Une courte montée vers le Riedberger Horn et des boucles plus longues vers les crêtes voisines.",
+"paysage": "Riedberger Horn, Wannenkopf, Besler, Allgäu.",
+"liste": [
+{
+"nom": "Grasgehren – Riedberger Horn",
+"texte": "Montée de 4,3 km (1 h 50) jusqu'au Riedberger Horn, avec vue sur la Nagelfluhkette, les Alpes de l'Allgäu et Grasgehren."
+},
+{
+"nom": "Wannenkopf",
+"texte": "Boucle de 11 km (3 h 40, difficile) au départ de Grasgehren, vers le Wannenkopf (1 712 m), sommet du groupe des Hörner."
+},
+{
+"nom": "Nagelfluhschleife Beslerrunde",
+"texte": "Chemin Premium bien balisé menant au plateau sommital du Besler."
+}
+]
+}
+}
+}

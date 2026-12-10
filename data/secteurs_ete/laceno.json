@@ -1,0 +1,31 @@
+{
+"Laceno": {
+"titre": "Laceno en été : plateau karstique et prés dans les Monti Picentini",
+"intro": "Laceno, hameau de Bagnoli Irpino, est un plateau situé à plus de 1 000 m au cœur des Monti Picentini, en Campanie. Un lac karstique l'occupe, qui se retire en été et laisse place à des prés, des sources et des fleurs sauvages.",
+"villages": [
+{
+"nom": "Laceno",
+"texte": "Seul hameau de la commune de Bagnoli Irpino, sur un plateau d'environ 1 050 à 1 090 m, à moins de deux heures de Naples.",
+"pour": "Familles, randonneurs et cyclistes",
+"activites": "Promenades faciles dans le fond de la vallée, pique-nique, randonnées plus longues de 3 à 6 heures, vélo.",
+"lacs": "Le lac de Laceno, karstique : au cœur de l'été il se retire, et le fond devient une prairie propice à de simples promenades.",
+"vue": "Le Monte Cervialto et les hêtres encadrent le plateau.",
+"cadre": "Le plateau, dans le parc régional des Monti Picentini, attire en juillet et août ceux qui cherchent la fraîcheur des bois."
+}
+],
+"balades": {
+"resume": "Des promenades faciles autour du plateau et des sorties plus longues dans la montagne.",
+"paysage": "Monti Picentini, Monte Cervialto.",
+"liste": [
+{
+"nom": "Promenade dans le fond de vallée du lac",
+"texte": "Balade facile sur le fond du lac asséché, en été, entre prés et sources."
+},
+{
+"nom": "Grotta del Caliendo",
+"texte": "Cavité parmi les plus importantes et connues de la Campanie, sur le territoire de Bagnoli Irpino ; son exploration a commencé en 1932."
+}
+]
+}
+}
+}

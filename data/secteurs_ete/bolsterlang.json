@@ -1,0 +1,34 @@
+{
+"Bolsterlang": {
+"titre": "Bolsterlang en été : Hörnerdörfer, panoramas de crête et alpages de l'Allgäu",
+"intro": "Bolsterlang est l'un des cinq Hörnerdörfer de l'Allgäu, au pied de la chaîne des Hörner. L'été, les prés ouverts, les vaches et les sentiers panoramiques y composent le paysage typique de l'Allgäu.",
+"villages": [
+{
+"nom": "Bolsterlang",
+"texte": "Village des Hörnerdörfer (Fischen, Ofterschwang, Obermaiselstein, Bolsterlang, Balderschwang). La Hörnerbahn de Bolsterlang est l'une des quatre remontées d'été des Hörnerdörfer.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée dans un réseau d'environ 400 km de sentiers répartis en trois étages d'altitude, minigolf.",
+"vue": "La Hörnertour est une randonnée facile en famille, célèbre pour son panorama.",
+"cadre": "Prairies ouvertes, vaches, chemins panoramiques et sommets de belvédère, dans le parc naturel de la Nagelfluhkette ; le Berggasthof Hörnerhaus se trouve sur le Bolsterlanger Horn, au cœur du secteur de randonnée."
+}
+],
+"balades": {
+"resume": "Des promenades de crête faciles au départ de la Hörnerbahn.",
+"paysage": "Hörnergruppe, Allgäu, Nagelfluhkette.",
+"liste": [
+{
+"nom": "Hörner-Panorama-Tour",
+"texte": "Le classique incontesté des Hörnerdörfer, avec de faibles montées et descentes ; adapté aux familles avec petits randonneurs."
+},
+{
+"nom": "Hörnertour",
+"texte": "Randonnée facile de 10 km (4 h) entre la station basse de la Hörnerbahn à Bolsterlang et un arrêt de bus à Ofterschwang ; un classique des Allgäu depuis les années 1930."
+},
+{
+"nom": "Rangiswanger Horn",
+"texte": "Boucle de 6,1 km (2 h 20), difficulté moyenne, avec l'aide de la remontée jusqu'au sommet panoramique."
+}
+]
+}
+}
+}

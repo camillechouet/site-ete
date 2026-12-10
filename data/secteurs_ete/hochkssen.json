@@ -1,0 +1,30 @@
+{
+"Hochkössen": {
+"titre": "Hochkössen en été : Unterberghorn, parapente et Kaiserwinkl",
+"intro": "Hochkössen, dans la région du Kaiserwinkl au Tyrol, est en été un secteur de randonnée apprécié sur le versant nord de l'Unterberghorn (1 773 m), dans le Kaisergebirge.",
+"villages": [
+{
+"nom": "Hochkössen",
+"texte": "La télécabine d'Hochkössen conduit les promeneurs à 1 500 m sur l'Unterberghorn.",
+"pour": "Familles",
+"activites": "Randonnée, parapente (l'Unterberg près de Kössen est présenté comme un paradis des sports aériens), piscine de forêt chauffée à Kössen, Motorikpark.",
+"lacs": "Le Walchsee, tout proche, est entouré de beaux chemins de randonnée et réputé pour la qualité de son eau.",
+"cadre": "Plus de 200 km de sentiers balisés dans le Kaiserwinkl ; la « Schwemm » (65 hectares) est la plus vaste zone de tourbières d'un seul tenant du Tyrol du Nord."
+}
+],
+"balades": {
+"resume": "Des boucles pour toute la famille et un canyon à la frontière avec la Bavière.",
+"paysage": "Unterberghorn, Kaisergebirge, Kaiserwinkl.",
+"liste": [
+{
+"nom": "Peternhof Runde",
+"texte": "Boucle facile de 7 km (3 h, 220 m de dénivelé), adaptée aux familles, au départ du bureau d'information de Kössen."
+},
+{
+"nom": "Schmugglerweg Klobenstein",
+"texte": "Canyon alpin entre la Bavière et le Tyrol."
+}
+]
+}
+}
+}
