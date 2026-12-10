@@ -1,0 +1,35 @@
+{
+"Brixen im Thale": {
+"titre": "Brixen im Thale en été : au pied de la Hohe Salve, entre alpages et lacs de montagne",
+"intro": "Brixen im Thale se trouve à la tête du Brixental, dans les Grasberge des Kitzbüheler Alpen. Sa télécabine est le point d'accès à la Hohe Salve, « la montagne-maison », et aux lacs d'alpage du Filzalmsee et du Brantlalmsee.",
+"villages": [
+{
+"nom": "Brixen im Thale",
+"texte": "Village qui a donné son nom au Brixental, vallée latérale de l'Inn. Il se situe au point le plus haut de la vallée, dans les montagnes herbeuses des Kitzbüheler Alpen.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées, tours à vélo, Wappenweg, tour de la Hohe Salve.",
+"lacs": "Le Filzalmsee et le Brantlalmsee, objectifs proposés aux enfants et aux gourmands à partir de la télécabine.",
+"vue": "Depuis la Hohe Salve, vue panoramique sur le Brixental et les Kitzbüheler Alpen.",
+"acces": "Gondelbahn depuis le village."
+}
+],
+"balades": {
+"resume": "Boucles autour de la Hohe Salve, lacs d'alpage et grandes randonnées vers le sommet.",
+"paysage": "Kitzbüheler Alpen, Brixental, Hohe Salve.",
+"liste": [
+{
+"nom": "Um die Hohe Salve",
+"texte": "Boucle panoramique d'environ 12 km (4 h) qui part de l'idyllique Filzalmsee."
+},
+{
+"nom": "Brixen – Hohe Salve",
+"texte": "Randonnée de 15,2 km (6 h) et 1 000 m de dénivelé depuis la station basse, jusqu'à 1 829 m, présentée comme la montagne-maison de Brixen."
+},
+{
+"nom": "Wappenweg",
+"texte": "Boucle de 15,5 km (6 h) depuis la télécabine de Brixen, culminant à 1 826 m."
+}
+]
+}
+}
+}

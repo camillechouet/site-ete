@@ -1,0 +1,31 @@
+{
+"Westendorf": {
+"titre": "Westendorf en été : Brixental, Choralpe et sentiers panoramiques",
+"intro": "Westendorf est l'un des trois villages du Brixental, sur le plateau ensoleillé de la vallée, à environ 800 m d'altitude. Les 500 km de sentiers bien balisés de la région permettent à chacun de trouver son itinéraire, des promenades faciles aux sommets de plus de 2 400 m.",
+"villages": [
+{
+"nom": "Westendorf",
+"alt": 800,
+"texte": "Village du Brixental, avec Brixen im Thale et Kirchberg. Les sommets y atteignent par endroits plus de 2 400 m, au-dessus de pentes douces.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées, Himmelsteig avec l'Adlerhorst, Alpinolino sur la Choralpe, Kids-Canyoning.",
+"cadre": "Cabanes d'alpage dont la DAV Alpenrosenhütte et la Fleidingalm.",
+"acces": "Windautaler Wandertaxi pour les randonnées du fond de la vallée."
+}
+],
+"balades": {
+"resume": "De nombreux sentiers autour du Brixental, avec des aires de jeux et de découverte en montagne.",
+"paysage": "Kitzbüheler Alpen, Brixental.",
+"liste": [
+{
+"nom": "Himmelsteig et Adlerhorst",
+"texte": "Parcours familial à Westendorf, qui conduit jusqu'à l'Adlerhorst."
+},
+{
+"nom": "Alpinolino sur la Choralpe",
+"texte": "Aire de jeux avec une ancienne remontée à un siège comme balançoire."
+}
+]
+}
+}
+}

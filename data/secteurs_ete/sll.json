@@ -1,0 +1,36 @@
+{
+"Söll": {
+"titre": "Söll en été : Hexenwasser et Hohe Salve",
+"intro": "Au départ de Söll, la télécabine Hochsöll monte à la Bergerlebniswelt Hexenwasser, à 1 150 m au pied de la Hohe Salve, un monde de jeux et de découverte sur le thème de l'eau et des sorcières. Au-dessus, la Hohe Salve (1 829 m) est un sommet panoramique.",
+"villages": [
+{
+"nom": "Söll",
+"texte": "Village du Tyrol sur la Loferer Straße. De la station haute de la Hohe Salve, une télécabine descend à Hochsöll et au Hexenwasser.",
+"pour": "Familles",
+"activites": "Hexenwasser (plus de 60 stations), sentier pieds nus à Hochsöll, Quellen-Wanderweg, Salvenblick-Runde.",
+"lacs": "L'Ahornsee, au nord de Söll.",
+"vue": "Le Salvenblick-Runde offre une belle vue sur la Hohe Salve.",
+"cadre": "Alpengasthof Hochsöll, Stöcklalm, Gründlalm et Gasthaus Salvenmoos pour les haltes.",
+"acces": "Gondelbahn Hochsöll depuis la station basse de Söll."
+}
+],
+"balades": {
+"resume": "Promenades courtes à Hochsöll et boucles vers les sources de la Hohe Salve.",
+"paysage": "Hohe Salve, Wilder Kaiser, Kitzbüheler Alpen.",
+"liste": [
+{
+"nom": "Salvenblick-Runde",
+"texte": "Boucle facile de 1,8 km (35 min) à partir de la station haute de la télécabine Hexenwasser, avec une vue sur la Hohe Salve, par le « Blaues Wunder » et la Stöcklalm."
+},
+{
+"nom": "Quellen-Wanderweg",
+"texte": "Randonnée de 10,3 km (3 h 45), 530 m de dénivelé, pour découvrir la zone des sources de la Hohe Salve."
+},
+{
+"nom": "Barfussweg Hochsöll",
+"texte": "Sentier facile d'environ 1 h 30, à pieds nus, à Hochsöll."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Going": {
+"titre": "Going en été : village d'artisans face au Wilder Kaiser",
+"intro": "Going am Wilden Kaiser se présente comme un village d'artisans calme et idyllique, avec un panorama sur le Wilder Kaiser. La région est l'un des plus beaux espaces de randonnée et d'escalade d'Autriche, selon bergfex.",
+"villages": [
+{
+"nom": "Going am Wilden Kaiser",
+"texte": "Village au pied du Wilder Kaiser, point de départ de promenades de village et de la traversée du Kaiser.",
+"pour": "Familles et randonneurs",
+"activites": "Goinger Dorfrunde, Schwendter Runde, Astbergbahn, tour de l'Astbergsee, Hollenauer Kreuz.",
+"lacs": "Le Naturbadesee de Going et l'Astbergsee, au-dessus du village.",
+"vue": "Le Kraftplatz de Going (1 030 m) est présenté comme la meilleure loge naturelle face au Wilder Kaiser ; l'Astbergsee offre une vue sur le massif.",
+"cadre": "Plateau ensoleillé de Going, avec des fermes au pied du Wilder Kaiser."
+}
+],
+"balades": {
+"resume": "Promenades de village et balades en balcon avec vue sur le Wilder Kaiser.",
+"paysage": "Wilder Kaiser.",
+"liste": [
+{
+"nom": "Goinger Dorfrunde",
+"texte": "Promenade facile de 4,2 km (1 h 15) qui fait découvrir les coins cachés du village, avec une vue sur le Wilder Kaiser sous un autre angle."
+},
+{
+"nom": "Hollenauer Kreuz Runde",
+"texte": "Boucle de 5,8 km (2 h 20) depuis le centre de Going, avec un chemin le long du ruisseau et la vue sur le Wilder Kaiser depuis le Kraftplatz."
+},
+{
+"nom": "Badesee Rundweg",
+"texte": "Promenade facile de 6,4 km (1 h) autour de Going, qui passe près du lac de baignade."
+}
+]
+}
+}
+}

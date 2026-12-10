@@ -1,0 +1,35 @@
+{
+"Ellmau": {
+"titre": "Ellmau en été : face au Wilder Kaiser, depuis le Hartkaiser",
+"intro": "Ellmau est le village du Wilder Kaiser. La Hartkaiserbahn, une gondole à 10 places, y monte en quelques minutes vers un belvédère face au Wilder Kaiser, jusqu'aux Loferer Steinberge.",
+"villages": [
+{
+"nom": "Ellmau",
+"texte": "Village au pied du Wilder Kaiser, point de départ du Hartkaiserweg. Le Bergdoktorhaus, cabinet de la série, se trouve à Faistenbichl.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées, Ellmi's Zauberwelt (monde féerique avec gobelins et fées), Schnitzfigurenweg, Hartkaiser-Runde, Rübezahl-Alm.",
+"vue": "Depuis la station haute du Hartkaiser, vue sur le massif du Wilder Kaiser jusqu'aux Loferer Steinberge et sur les montagnes herbeuses des Kitzbüheler Alpen, dont le Kitzbüheler Horn.",
+"cadre": "Rübezahl-Alm, auberge d'alpage rustique avec une terrasse qui donne sur le Wilder Kaiser.",
+"acces": "Hartkaiserbahn depuis Ellmau, gondole à 10 places, accessible aux personnes à mobilité réduite."
+}
+],
+"balades": {
+"resume": "Promenades faciles autour du Hartkaiser et grandes boucles vers les alpages.",
+"paysage": "Wilder Kaiser, Kitzbüheler Alpen.",
+"liste": [
+{
+"nom": "Hartkaiserweg",
+"texte": "Montée de 8,2 km et 720 m de dénivelé, de Ellmau à la station haute, par la Bergschenke, la Rübezahl-Alm et la Jägerhütte."
+},
+{
+"nom": "Hartkaiser-Runde",
+"texte": "Boucle facile de 15 à 17 km, de la Hartkaiserbahn vers la Rübezahl-Alm, puis par le Schnitzfigurenweg jusqu'à Ellmi's Zauberwelt."
+},
+{
+"nom": "11er-Kaiserblick-Runde",
+"texte": "Longue boucle de 22,8 km (8 h) sur la montagne-maison, par des alpages typiques et avec un panorama sur le Wilder Kaiser et le Hartkaiser."
+}
+]
+}
+}
+}

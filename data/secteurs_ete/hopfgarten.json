@@ -1,0 +1,36 @@
+{
+"Hopfgarten": {
+"titre": "Hopfgarten en été : la Hohe Salve, belvédère du Brixental",
+"intro": "Au départ de Hopfgarten, la télécabine de la Hohe Salve mène en deux étapes à 1 829 m, directement au sommet. La Hohe Salve est présentée comme sans doute le plus beau belvédère du Tyrol, avec une chapelle et un restaurant tournant.",
+"villages": [
+{
+"nom": "Hopfgarten im Brixental",
+"texte": "Village du Brixental, siège de la Bergbahn Hohe Salve. Huit villages de vacances forment la région Hohe Salve.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées familiales sur la Hohe Salve, géant d'escalade au sommet, tour des trois lacs (9,7 km), Salvi's Kraxxl-Platzl.",
+"lacs": "Trois lacs-réservoirs sur la Seenrunde : Speichersee Hohe Salve, Salvensee et Filzalmsee.",
+"vue": "La vue depuis le sommet de la Hohe Salve est qualifiée de grandiose.",
+"cadre": "Gipfelalm Hohe Salve, restaurant tournant, et le Salvenkirchlein.",
+"acces": "Bergbahn Hohe Salve depuis Hopfgarten, en deux étapes."
+}
+],
+"balades": {
+"resume": "Boucles familiales autour de la Hohe Salve et montée à pied jusqu'au sommet.",
+"paysage": "Kitzbüheler Alpen, Brixental.",
+"liste": [
+{
+"nom": "Seenrunde um die Hohe Salve",
+"texte": "Chemin panoramique de 9,7 km passant par trois lacs-réservoirs, au départ de la station intermédiaire, idéal pour les familles."
+},
+{
+"nom": "Höhenrundweg Hohe Salve",
+"texte": "Promenade de 7,4 km (2 h) sur les alpages, à partir de la Kleine Salve, autour de la Hohe Salve."
+},
+{
+"nom": "De Hopfgarten au sommet de la Hohe Salve",
+"texte": "Montée de 7,9 km (5 h) jusqu'au sommet, à 1 828 m."
+}
+]
+}
+}
+}

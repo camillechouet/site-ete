@@ -1,0 +1,35 @@
+{
+"Wiriehorn": {
+"titre": "Wiriehorn en été : Geopfad et alpages du Parc naturel du Diemtigtal",
+"intro": "Le Wiriehorn est une montagne d'aventure du Parc naturel du Diemtigtal, dans l'Oberland bernois. En été, on y marche tranquillement, on y suit le Geopfad et on y trouve un bike park downhill.",
+"villages": [
+{
+"nom": "Diemtigtal – Riedli",
+"texte": "Station basse du Wiriehorn, dans le Diemtigtal, labellisé parc naturel régional en 2011. Le télésiège du Wiriehorn mène à la station Nüegg, où se trouve le Berghotel Wiriehorn.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnées, Geopfad Wiriehorn, Bikepark Wiriehorn, descente en trottinette.",
+"vue": "En montant de la vallée au Berghotel Wiriehorn, le panorama sur le Diemtigtal s'ouvre de plus en plus.",
+"cadre": "Alpages laitiers du Diemtigtal ; l'Alp Schwarzenberg produit du fromage d'alpage.",
+"acces": "Car postal jusqu'à Riedli (station basse du Wiriehorn), puis télésiège."
+}
+],
+"balades": {
+"resume": "Randonnées d'alpage et sentier géologique autour du Wiriehorn.",
+"paysage": "Naturpark Diemtigtal, Berner Alpen.",
+"liste": [
+{
+"nom": "Rund ums Wiriehorn",
+"texte": "Boucle de 9,2 km (3 h 30) et 658 m de dénivelé, par les alpages laitiers du Diemtigtal ; le restaurant de l'Alp Schwarzenberg sert son fromage."
+},
+{
+"nom": "Geopfad Wiriehorn",
+"texte": "Sentier thématique en boucle d'environ 12 km, qui raconte comment la mer d'autrefois a donné ce paysage d'alpages, comment le Wiriehorn a pris sa forme."
+},
+{
+"nom": "Alpkäsewanderung Tschuggen",
+"texte": "Randonnée depuis la station basse du Wiriehorn à travers la forêt, jusqu'à l'Alp Tschuggen, pour découvrir les produits d'alpage."
+}
+]
+}
+}
+}

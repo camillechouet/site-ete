@@ -1,0 +1,36 @@
+{
+"Scheffau": {
+"titre": "Scheffau en été : Brandstadl, KaiserWelt et lacs d'alpage face au Wilder Kaiser",
+"intro": "Scheffau am Wilden Kaiser donne accès au Brandstadl (1 650 m) par une télécabine à 8 places. Cette montagne offre un panorama à 360° : d'un côté, les pics du Wilder Kaiser ; de l'autre, les montagnes herbeuses des Kitzbüheler Alpen.",
+"villages": [
+{
+"nom": "Scheffau am Wilden Kaiser",
+"texte": "Village de Tyrol, dont la télécabine Brandstadlbahn conduit à la KaiserWelt, grand espace de jeux en montagne avec le KaiserWald, un mur d'escalade et des cabanes dans les arbres.",
+"pour": "Familles",
+"activites": "KaiserWelt, tour des lacs (Brantlalm et Jochstubn), randonnées sur le Brandstadl, Panoramarunde Brandstadl – Hartkaiser.",
+"lacs": "Le Jochstubnsee, à environ une heure de marche facile ; le Brantlalmsee.",
+"vue": "Depuis le Brandstadl : le Wilder Kaiser, le Kitzbüheler Horn et les Hohe Tauern.",
+"cadre": "Berggasthäuser et alpages avec des terrasses ensoleillées.",
+"acces": "Brandstadlbahn I et II, gondole à 8 places, au départ de Scheffau."
+}
+],
+"balades": {
+"resume": "Boucles faciles autour du Brandstadl et vers le Hartkaiser, avec des lacs et des aires de jeux.",
+"paysage": "Wilder Kaiser, Kitzbüheler Alpen.",
+"liste": [
+{
+"nom": "Brandstadl-Runde",
+"texte": "Randonnée facile de 12,7 km (4 h 45) vers le Brandstadl, la KaiserWelt et le Jochstubnsee."
+},
+{
+"nom": "Panoramarunde Brandstadl – Hartkaiser",
+"texte": "Boucle facile de 5,8 km (1 h 45) entre la station haute du Brandstadl et celle du Hartkaiser, accessible en fauteuil roulant."
+},
+{
+"nom": "Jochstubnweg",
+"texte": "Promenade facile d'environ 3 km, d'une heure, adaptée aux poussettes, vers le Jochstubnsee."
+}
+]
+}
+}
+}
