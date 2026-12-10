@@ -1,0 +1,42 @@
+{
+"Brunico – Kronplatz": {
+"titre": "Brunico et Kronplatz en été : sommet panoramique et musées de montagne",
+"intro": "Brunico, à quelques minutes de télécabine du Kronplatz (Plan de Corones, 2 275 m), offre un centre historique vivant et un sommet au panorama sur les Dolomites et les Alpes. L'été, familles, randonneurs et amateurs de culture y trouvent leur compte.",
+"villages": [
+{
+"nom": "Brunico",
+"texte": "Ville du Val Pusteria, avec un centre historique riche en magasins, restaurants et histoire.",
+"pour": "Familles, randonneurs, amateurs de culture.",
+"activites": "Randonnée, vélo, visite du Messner Mountain Museum Ripa dans le château.",
+"commerces": "Centre historique avec boutiques et restaurants, autour de la Via Centrale.",
+"vue": "Depuis le sommet du Kronplatz, panorama sur les Dolomites et les Alpes.",
+"acces": "La télécabine mène en quelques minutes au Kronplatz."
+},
+{
+"nom": "Kronplatz (Plan de Corones)",
+"alt": 2275,
+"texte": "Sommet à 2 275 m avec le Messner Mountain Museum Corones et le LUMEN, musée de la photographie de montagne.",
+"activites": "Randonnée, sentiers panoramiques, musées au sommet.",
+"vue": "Panorama à 360° sur les Dolomites et les Alpes."
+}
+],
+"balades": {
+"resume": "Des chemins faciles au sommet et des itinéraires culturels autour de Brunico.",
+"paysage": "Dolomites, Alpes, trois parcs naturels proches.",
+"liste": [
+{
+"nom": "Concordia 360° – Kronplatz",
+"texte": "Chemin panoramique de 2 km (environ 1 h) au départ de la station supérieure."
+},
+{
+"nom": "Corones – Kronplatz",
+"texte": "Chemin panoramique de 6 km (environ 3 h), avec 140 m de dénivelé."
+},
+{
+"nom": "Pyramides de terre de Perca",
+"texte": "Site naturel proche de Brunico."
+}
+]
+}
+}
+}

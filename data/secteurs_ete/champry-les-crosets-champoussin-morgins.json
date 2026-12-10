@@ -1,0 +1,52 @@
+{
+"Champéry - Les Crosets - Champoussin - Morgins": {
+"titre": "Région Dents du Midi en été : lacs, Portes du Soleil et vue sur les Dents Blanches",
+"intro": "Champéry, Les Crosets, Champoussin et Morgins font partie de la Région Dents du Midi, au cœur des Portes du Soleil. Le téléphérique de Champéry, la télécabine de Morgins et le télésiège des Mossettes offrent la vue panoramique sur les Dents du Midi et les Dents Blanches.",
+"villages": [
+{
+"nom": "Champéry",
+"alt": 1050,
+"texte": "Village niché au pied des Dents du Midi, entre traditions et tourisme.",
+"activites": "Randonnée, lacs d'Anthème, Galerie Défago, VTT.",
+"lacs": "Circuit des lacs d'Anthème, avec la Haute Cime (3 257 m) au-dessus.",
+"cadre": "Chalets brunis par le temps."
+},
+{
+"nom": "Les Crosets",
+"alt": 1700,
+"texte": "Station située à 1 700 m, dans la Région Dents du Midi.",
+"activites": "Randonnée, télésiège des Mossettes.",
+"lacs": "Lac Vert (Chésery), où l'on peut se rafraîchir les pieds."
+},
+{
+"nom": "Morgins",
+"alt": 1400,
+"texte": "Village-station du Val d'Illiez, relié aux Portes du Soleil.",
+"activites": "Randonnée, lac de Morgins, télécabine de Morgins.",
+"lacs": "Lac de Morgins."
+},
+{
+"nom": "Champoussin",
+"texte": "Station de la Région Dents du Midi, accessible par bus depuis Val-d'Illiez."
+}
+],
+"balades": {
+"resume": "Des tours de lacs et des vues sur les Dents du Midi.",
+"paysage": "Dents du Midi, Dents Blanches, vallée du Rhône.",
+"liste": [
+{
+"nom": "Boucle des lacs d'Anthème",
+"texte": "Randonnée circulaire au départ de la gare de Champéry vers un lac idyllique, au pied de la Haute Cime."
+},
+{
+"nom": "Lac Vert (Chésery)",
+"texte": "Boucle en altitude dans le cirque au-dessus des Crosets, avec descente par Planachaux vers Champéry."
+},
+{
+"nom": "Lac de Salanfe",
+"texte": "Lac de barrage niché au pied du versant sud des Dents du Midi."
+}
+]
+}
+}
+}

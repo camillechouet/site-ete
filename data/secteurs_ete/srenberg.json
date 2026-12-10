@@ -1,0 +1,34 @@
+{
+"Sörenberg": {
+"titre": "Sörenberg en été : Brienzer Rothorn, Schrattenfluh et biosphère de l'Entlebuch",
+"intro": "Sörenberg est niché entre la Schrattenfluh et le Brienzer Rothorn, au cœur de la réserve de biosphère UNESCO Entlebuch. Les sentiers panoramiques offrent des vues sur la Schrattenfluh, le Rothorn et les paysages vallonnés de la biosphère.",
+"villages": [
+{
+"nom": "Sörenberg",
+"texte": "Station de vacances de la région Sörenberg-Flühli, dans la biosphère UNESCO Entlebuch.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, Panorama-Rundweg, Steinbock-Trek, Mooraculum (aire de jeux), Kneippanlage à Flühli.",
+"vue": "La Schrattenfluh et le Brienzer Rothorn, le plus haut sommet lucernois, dominent le paysage.",
+"cadre": "Prairies, tourbières et paysages de la réserve de biosphère UNESCO Entlebuch."
+}
+],
+"balades": {
+"resume": "Un tour panoramique facile et des randonnées au Brienzer Rothorn.",
+"paysage": "Schrattenfluh, Brienzer Rothorn, biosphère de l'Entlebuch.",
+"liste": [
+{
+"nom": "Panorama-Rundweg",
+"texte": "Montée régulière mais tranquille, récompensée par des vues sur la Schrattenfluh, le Brienzer Rothorn et la biosphère."
+},
+{
+"nom": "Brienzer Rothorn – Eisee – Schönebode",
+"texte": "Randonnée de niveau moyen de 6,3 km (environ 2 h 10)."
+},
+{
+"nom": "Sörenberg – Bleikenchopf – Flühli",
+"texte": "Randonnée exigeante de 12,5 km (4 h 40) avec un panorama remarquable."
+}
+]
+}
+}
+}

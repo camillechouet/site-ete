@@ -1,0 +1,37 @@
+{
+"Sella Nevea": {
+"titre": "Sella Nevea en été : Canin, Montasio et refuge Gilberti",
+"intro": "Sella Nevea, entre le Monte Canin et le massif du Montasio, est un point de départ pour explorer les Alpes juliennes. L'été, des sentiers mènent aux refuges, aux alpages et à des paysages de haute altitude.",
+"villages": [
+{
+"nom": "Sella Nevea",
+"alt": 1140,
+"texte": "Station des Alpes juliennes, à l'intérieur du Parc naturel régional des Préalpes juliennes.",
+"pour": "Familles, randonneurs confirmés.",
+"activites": "Randonnée, sentier botanique du Bila Pec, parc aventure.",
+"lacs": "Le Lago del Predil est accessible depuis la station.",
+"vue": "Du Monte Bila Pec (2 146 m), panorama sur le Canin, le Jof di Montasio, le Monte Forato et les cimes slovènes.",
+"cadre": "Le Rifugio Gilberti, à 1 850 m, se trouve au centre du Vallon de Prevala.",
+"acces": "Plateau du Montasio, Fontanone di Goriuda et Lago del Predil à proximité."
+}
+],
+"balades": {
+"resume": "Du refuge Gilberti à l'altopiano du Montasio, des itinéraires de tous niveaux.",
+"paysage": "Alpes juliennes, Canin, Montasio.",
+"liste": [
+{
+"nom": "Sentier botanique du Bila Pec",
+"texte": "Itinéraire balisé (CAI 632) au départ du Rifugio Gilberti, entre les roches calcaires blanches du Canin."
+},
+{
+"nom": "Monte Bila Pec",
+"texte": "Randonnée depuis le Rifugio Gilberti (300 m de dénivelé) jusqu'à un sommet à 2 146 m."
+},
+{
+"nom": "Malghe del Montasio",
+"texte": "Tour des alpages du Montasio, décrit comme un paradis panoramique."
+}
+]
+}
+}
+}

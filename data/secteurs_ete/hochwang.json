@@ -1,0 +1,34 @@
+{
+"Hochwang": {
+"titre": "Hochwang en été : crête du Schanfigg, prairies fleuries et grande vue",
+"intro": "Le Hochwang couronne la vallée du Schanfigg au nord. Depuis Fatschél, des randonnées mènent à la crête, réputée pour sa vue, et à la section du Schanfigger Höhenweg entre Fondei et Hochwang, avec ses tourbières, ses prairies fleuries et ses granges en bois.",
+"villages": [
+{
+"nom": "Fatschél (Hochwang)",
+"texte": "Village sur le versant ensoleillé du Hochwang, dans le Schanfigg ; il est le point de départ des Sportbahnen Hochwang.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, Dörferweg Schanfigg et Schanfigger Höhenweg.",
+"vue": "Depuis le Hochwang ou le Blackter Fürggli, la vue est décrite comme inoubliable.",
+"cadre": "Entre Fondei et Hochwang : paysages de tourbières, prairies fleuries et granges en bois brunies par le soleil."
+}
+],
+"balades": {
+"resume": "Une boucle panoramique depuis Fatschél et des étapes du Schanfigger Höhenweg.",
+"paysage": "Crête du Hochwang, Schanfigg, tourbières.",
+"liste": [
+{
+"nom": "Fatschél – Hochwang – Fatschél",
+"texte": "Boucle de 13,8 km (environ 5 h), de niveau moyen, avec 980 m de dénivelé."
+},
+{
+"nom": "Schanfigger Höhenweg, étape Fondei – Hochwang",
+"texte": "Section réputée comme motif photo, entre tourbières, prairies fleuries et granges en bois."
+},
+{
+"nom": "Dörferweg Schanfigg",
+"texte": "Réseau de 52 km de sentiers reliant tous les villages de la vallée ; il croise le Höhenweg au Hochwang."
+}
+]
+}
+}
+}

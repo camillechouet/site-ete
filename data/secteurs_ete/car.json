@@ -1,0 +1,31 @@
+{
+"Carì": {
+"titre": "Carì en été : balcon sur la Leventina et lac alpin",
+"intro": "Carì, au-dessus de Faido, est un petit village de vacances en été comme en hiver, avec un beau panorama sur la Leventina. On y pratique la randonnée, le trekking à cheval et la balade.",
+"villages": [
+{
+"nom": "Carì",
+"texte": "Village de la Leventina, sur le versant sud de la vallée, au-dessus de Faido.",
+"pour": "Randonneurs, sportifs, amoureux de nature.",
+"activites": "Randonnée, trekking à cheval, nordic walking, VTT, parapente, tennis.",
+"lacs": "Lago di Carì, lac alpin au-dessus de Faido.",
+"vue": "Splendide panorama sur la Leventina.",
+"acces": "Accessible en voiture ou en bus depuis Faido, 12 km."
+}
+],
+"balades": {
+"resume": "Des promenades dans la nature et une randonnée jusqu'au lac.",
+"paysage": "Leventina.",
+"liste": [
+{
+"nom": "Capanna Gana Rossa et Lago di Carì",
+"texte": "Boucle d'environ 11 km au départ de Carì, vers la cabane et le lac alpin."
+},
+{
+"nom": "Longues promenades dans la verdure",
+"texte": "Balades de différentes longueurs autour du village."
+}
+]
+}
+}
+}

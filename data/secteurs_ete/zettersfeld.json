@@ -1,0 +1,35 @@
+{
+"Zettersfeld": {
+"titre": "Zettersfeld en été : « toit ensoleillé » de Lienz et vue sur les Dolomites",
+"intro": "Le Zettersfeld est le « Sonnendach » de Lienz, au pied de la Schobergruppe. De là, la vue s'ouvre sur les Dolomites de Lienz, et plusieurs sentiers partent de la station supérieure.",
+"villages": [
+{
+"nom": "Zettersfeld",
+"texte": "Montagne de Lienz, dans la Schobergruppe.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, Familienpark Zettersfeld (aire de jeux en bois), VTT, balade jusqu'à la Vinzenz-Biedner-Hütte.",
+"vue": "Depuis la Vinzenz-Biedner-Hütte (1 850 m) et l'Almwiese du Zettersfeld, panorama sur les Dolomites de Lienz.",
+"cadre": "Versant est ensoleillé du Zettersfeld ; la Naturfreundehütte est un bon point d'étape.",
+"acces": "Bus n° 1 jusqu'à la station inférieure de la Zettersfeldbahn."
+}
+],
+"balades": {
+"resume": "Du Lienzer Höhenweg aux lacs de Neualpe, des itinéraires faciles à moyens.",
+"paysage": "Schobergruppe, Dolomites de Lienz.",
+"liste": [
+{
+"nom": "Vers la Vinzenz-Biedner-Hütte",
+"texte": "Environ une demi-heure depuis la station supérieure de la Zettersfeldbahn ou la Faschingalm."
+},
+{
+"nom": "Lienzer Höhenweg vers la Lienzer Hütte",
+"texte": "Itinéraire facile d'environ 4 h vers la Lienzer Hütte (1 977 m)."
+},
+{
+"nom": "Neualpseen",
+"texte": "Randonnée facile d'environ 2 h 30 vers les lacs, vers 2 400 m."
+}
+]
+}
+}
+}

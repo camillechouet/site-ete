@@ -1,0 +1,36 @@
+{
+"Elsigen-Metsch": {
+"titre": "Elsigen-Metsch en été : Elsigenalp, Brandsee et randonnées sans cohue",
+"intro": "Elsigen-Metsch fait partie d'Adelboden-Lenk. Sur le plateau de l'Elsigenalp, à environ 1 800 m, le domaine se transforme l'été en un territoire de randonnée sans foule, loin du trafic de Frutigen et de la vallée de la Kander.",
+"villages": [
+{
+"nom": "Elsigenalp",
+"alt": 1800,
+"texte": "Plateau d'alpage accessible par téléphérique depuis Elsigbach en 7 minutes.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, balades, baignade au Brandsee, places de grillade au bord de l'Elsigsee.",
+"lacs": "Le Brandsee, à proximité du Berghaus, est utilisé comme lac de baignade l'été ; le petit Elsigsee, atteignable en environ 35 minutes par des chemins d'alpage, peut s'assécher en été.",
+"vue": "La Bergsee- und Gipfletour atteint un sommet panoramique.",
+"cadre": "Plateau d'alpage, base de nombreuses randonnées."
+}
+],
+"balades": {
+"resume": "Des boucles courtes autour des lacs et une tournée plus longue vers un sommet panoramique.",
+"paysage": "Alpes bernoises.",
+"liste": [
+{
+"nom": "Elsigenalp – petit lac de montagne",
+"texte": "Boucle de 7,4 km (environ 2 h 50, 514 m de dénivelé), jusqu'à 2 299 m."
+},
+{
+"nom": "Bergsee- und Gipfletour",
+"texte": "Boucle de 9,7 km (environ 4 h) qui combine un sommet panoramique et un lac de montagne."
+},
+{
+"nom": "Elsigsee",
+"texte": "Balade vers un petit lac de montagne par des chemins d'alpage."
+}
+]
+}
+}
+}
