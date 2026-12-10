@@ -1,0 +1,31 @@
+{
+"Lurisia": {
+"titre": "Lurisia en été : thermes, Monte Pigna et vues sur les Alpes ligures",
+"intro": "Lurisia, hameau de Roccaforte Mondovì dans le Piémont, est protégé par la silhouette du Monte Pigna (1 768 m), dans les Alpes ligures. Station thermale, c'est aussi un point de départ de randonnées en forêt et en altitude.",
+"villages": [
+{
+"nom": "Lurisia Terme",
+"alt": 720,
+"texte": "Hameau thermal de Roccaforte Mondovì, au pied du Monte Pigna. Des fontaines y offrent de l'eau aux randonneurs.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, promenades à cheval depuis le centre équestre de Lurisia Terme.",
+"lacs": "Un petit lac artificiel se trouve sur le chemin de l'Albergo-Rifugio del Pigna.",
+"vue": "Au Monte Pigna, belvédère panoramique : l'Albergo-Rifugio del Pigna est à 1 501 m ; le sommet (1 768 m) est à une demi-heure de marche de là."
+}
+],
+"balades": {
+"resume": "Des montées vers le Monte Pigna, soit par les chemins, soit avec l'aide des remontées.",
+"paysage": "Alpes ligures, vallée de l'Ellero.",
+"liste": [
+{
+"nom": "Monte Pigna depuis Sant'Anna di Prea",
+"texte": "Itinéraire en boucle qui passe par le lac artificiel et l'Albergo-Rifugio del Pigna (1 501 m), puis une demi-heure de montée jusqu'au sommet à 1 768 m."
+},
+{
+"nom": "Villanova Mondovì – Lurisia – Roccaforte",
+"texte": "Itinéraire d'environ 35 km par le Colle Mortè et le Pilone dell'Olocco, praticable en l'absence de neige ; l'automne est indiqué comme le plus beau moment."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Brauneck": {
+"titre": "Brauneck en été : sommet de 1 555 m au-dessus de l'Isarwinkel, accessible en téléphérique",
+"intro": "Le Brauneck (1 555 m), au-dessus de Lenggries dans l'Isarwinkel, est un but d'été prisé des randonneurs et des parapentistes. Le téléphérique monte à proximité du sommet, d'où partent des promenades d'alpage en alpage.",
+"villages": [
+{
+"nom": "Lenggries",
+"alt": 815,
+"texte": "Station climatique de Haute-Bavière, porte d'entrée du Karwendel. Le téléphérique du Brauneck part de la station basse, avec un grand parking ; Lenggries se rejoint en train depuis Munich.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, parapente, « Fest am Berg » d'été avec musique dans les alpages.",
+"vue": "Depuis le Brauneck-Gipfelhaus (1 540 m), vue vers le sud ; à l'est, panorama sur Lenggries, le Sonntraten, le Geierstein et le Fockenstein.",
+"cadre": "Alpages et refuges comme la Tölzer Hütte (1 450 m) ; la Stiealm sert une cuisine d'herbes en été."
+}
+],
+"balades": {
+"resume": "De courtes promenades depuis la station haute, et de longues boucles par les crêtes.",
+"paysage": "Isarwinkel, Bayerische Voralpen, Benediktenwand.",
+"liste": [
+{
+"nom": "Brauneck-Panoramaweg",
+"texte": "Promenade facile de 3,9 km (1 h 30), 240 m de dénivelé, d'alpage en alpage, avec une vue plongeante sur la Stiealm."
+},
+{
+"nom": "Zur Stiealm am Brauneck",
+"texte": "Itinéraire facile de 4 km (2 h 15), 300 m de dénivelé."
+},
+{
+"nom": "Brauneck – Kotalm – Latschenkopf",
+"texte": "Boucle de 15 km (environ 7 h) par la crête, jusqu'au Latschenkopf à 1 712 m."
+}
+]
+}
+}
+}

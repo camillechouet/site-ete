@@ -1,0 +1,34 @@
+{
+"Gallio – Le Melette": {
+"titre": "Gallio et Le Melette en été : alpages, hêtres monumentaux et panoramas sur le plateau d'Asiago",
+"intro": "Gallio, sur le plateau d'Asiago (Altopiano dei Sette Comuni), est dominé par Le Melette, une croupe d'alpages et de forêts. Autour de la commune, les chemins mènent aux malghe, à des hêtres centenaires et à des vues sur les Dolomites.",
+"villages": [
+{
+"nom": "Gallio",
+"texte": "Commune du centre du plateau des Sept Communes. Les pistes de ski de Gallio se transforment en bike park l'été.",
+"pour": "Randonneurs",
+"activites": "Randonnée, VTT en bike park, balades dans la Valle dei Mulini, excursions aux malghe.",
+"vue": "Depuis L'Ongara, vue sur Le Melette, le Monte Fior, la plaine de Gallio et d'Asiago ; depuis le Monte Longara, vue vers les Dolomites et le Lagorai, avec les Pale di San Martino.",
+"cadre": "Aux Melette di Gallio, hêtres centenaires et monumentaux, appelés « le Puche », dans un paysage de conte de fées."
+}
+],
+"balades": {
+"resume": "Des chemins d'alpage, des vallons de moulins et un sanctuaire dans un canyon.",
+"paysage": "Plateau d'Asiago, Melette di Gallio, Dolomites au loin.",
+"liste": [
+{
+"nom": "Valle dei Mulini",
+"texte": "Promenade qui longe des sources, des moulins et des constructions restaurées dans le bois."
+},
+{
+"nom": "Santuario della Madonna del Buso et canyon du Buso Vecio",
+"texte": "L'une des excursions les plus caractéristiques du plateau."
+},
+{
+"nom": "Les Melette et Malga Meletta Lemerle",
+"texte": "Excursion panoramique parmi les sommets doux des Melette."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Hohentauern": {
+"titre": "Hohentauern en été : village de col, lacs de montagne et « places célestes »",
+"intro": "Hohentauern, dans le Murtal en Styrie, est un village de col à environ 1 270 m. En été, il propose des promenades faciles, des sentiers thématiques et des randonnées vers les lacs et les sommets des Tauern.",
+"villages": [
+{
+"nom": "Hohentauern",
+"texte": "Village du col du Triebener Tauern, sur la B114. Un grand parking se trouve directement au col, un autre plus petit près de la mairie ; arrêt de bus « Hohentauern Ort ».",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées, sentier thématique Schauplätze, promenades jusqu'aux bancs « Wolkenbankerl ».",
+"lacs": "Le Großer Scheibelsee, avec un tour de lac possible ; le Gefrorener See, à 2 076 m, reste couvert de glace même en été.",
+"vue": "Les « 7 himmlische Plätze » : sept bancs « Wolkenbankerl » placés sur des points de vue, par exemple sur le chemin de la Moaralm ou au Scheibelsee.",
+"cadre": "À partir de la mi-juin, les prairies d'alpage se couvrent de rhododendrons (Almrausch)."
+}
+],
+"balades": {
+"resume": "Des boucles faciles autour du village et des randonnées vers les lacs de montagne.",
+"paysage": "Tauern de Styrie, Murtal.",
+"liste": [
+{
+"nom": "Schauplätze Hohentauern",
+"texte": "Sentier thématique facile de 5,1 km (1 h 30, 107 m de dénivelé) qui passe par dix stations d'information sur l'histoire du village, ses habitants et la nature."
+},
+{
+"nom": "Kurze Runde ab Hohentauern",
+"texte": "Petite boucle facile de 4,3 km (1 h 30)."
+},
+{
+"nom": "Runde um den Großen Scheibelsee",
+"texte": "Tour du lac depuis la Edelrautehütte, accessible par une route d'accès à péage."
+}
+]
+}
+}
+}

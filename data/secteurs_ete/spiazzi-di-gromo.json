@@ -1,0 +1,34 @@
+{
+"Spiazzi di Gromo": {
+"titre": "Spiazzi di Gromo en été : forêts, lacs d'altitude et Val Sedornia dans l'Alta Val Seriana",
+"intro": "Spiazzi di Gromo, hameau de Gromo dans l'Alta Val Seriana (Bergame), est une station de ski qui devient l'été un point de départ de randonnées. Forêts, lacs alpins et petites vallées latérales s'y découvrent à pied.",
+"villages": [
+{
+"nom": "Spiazzi di Gromo",
+"texte": "Hameau de la commune de Gromo, à environ 48 km de Bergame par la route ; un bar se trouve sur la place du village.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, trekking, parc suspendu dans les bois pour les familles.",
+"lacs": "Les lacs de Cardeto, au bout d'une boucle d'un niveau difficile.",
+"cadre": "Sentiers en forêt ; Gromo, village historique voisin, se visite à pied en deux heures environ, et sa formaggella de la Val Seriana est une spécialité."
+}
+],
+"balades": {
+"resume": "Des promenades en forêt dans la Val Sedornia et des randonnées plus exigeantes vers les refuges.",
+"paysage": "Val Seriana, Orobie.",
+"liste": [
+{
+"nom": "Spiazzi – Rifugio Vodala",
+"texte": "Itinéraire du CAI de Bergame qui part des Spiazzi di Gromo vers le refuge Vodala."
+},
+{
+"nom": "Boario Spiazzi – Val Sedornia",
+"texte": "Excursion du CAI de Bergame qui entre dans la Val Sedornia, petite vallée latérale de la Val Seriana."
+},
+{
+"nom": "Boucle des lacs de Cardeto",
+"texte": "Boucle classée difficile."
+}
+]
+}
+}
+}

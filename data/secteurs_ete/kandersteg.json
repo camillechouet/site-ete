@@ -1,0 +1,35 @@
+{
+"Kandersteg": {
+"titre": "Kandersteg en été : Oeschinensee, Gasterntal et alpages en fleurs",
+"intro": "Kandersteg, dans l'Oberland bernois, est entouré de sommets de plus de 2 500 m. L'Oeschinensee, inscrit au patrimoine mondial de l'UNESCO, et le Gasterntal, vallée sauvage avec cascades et glaciers, sont ses deux grands buts de promenade.",
+"villages": [
+{
+"nom": "Kandersteg",
+"texte": "Village du Kandertal, accessible en train avec BLS. Une télécabine mène à l'Oeschinensee, qu'on peut aussi rejoindre à pied en une heure environ.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, promenade en barque sur l'Oeschinensee, grillades aux foyers officiels, luge d'été, mountain tubing.",
+"lacs": "L'Oeschinensee, un des plus beaux lacs de montagne des Alpes ; baignade possible l'été. Le Blausee est également dans les environs.",
+"vue": "Vue sur le massif de la Blüemlisalp depuis l'Oeschinensee ; la Allmenalp est un point de vue au-dessus de Kandersteg.",
+"cadre": "Les alpages autour de l'Oeschinensee sont pleins de fleurs et d'herbes aromatiques en été."
+}
+],
+"balades": {
+"resume": "Un lac de légende, une vallée sauvage et de grandes traversées de passes.",
+"paysage": "Blüemlisalp, Doldenhorn, Oeschinensee, Gasterntal.",
+"liste": [
+{
+"nom": "Kandersteg – Oeschinensee",
+"texte": "Une heure de marche par le chemin le plus court, ou télécabine ; l'Oeschinensee se trouve sur la Via Alpina n° 1."
+},
+{
+"nom": "Gasterntal : Kandersteg – Selden",
+"texte": "Randonnée facile (T2) de 10,4 km, environ 3 h, le long de la Kander et entre de hautes parois rocheuses ; bus de retour avec réservation."
+},
+{
+"nom": "Gasterntal – Lötschenpass",
+"texte": "Traversée plus exigeante de Kandersteg au Lötschental, de la mi-juin à octobre."
+}
+]
+}
+}
+}

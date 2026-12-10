@@ -1,0 +1,35 @@
+{
+"Ebenalp": {
+"titre": "Ebenalp en été : grottes du Wildkirchli, auberge d'Äscher et sentiers vers le Seealpsee",
+"intro": "L'Ebenalp, dans l'Alpstein appenzellois, se gagne par le téléphérique de Wasserauen. Tout en haut, on trouve des grottes préhistoriques, l'auberge d'Äscher accrochée à la paroi et des sentiers vers le Seealpsee turquoise.",
+"villages": [
+{
+"nom": "Ebenalp",
+"texte": "Station supérieure du téléphérique Wasserauen – Ebenalp. Le Wildkirchli, avec ses grottes karstiques, se rejoint en 15 minutes à pied.",
+"pour": "Randonneurs",
+"activites": "Randonnée, parapente, escalade ; jardin alpin naturel.",
+"lacs": "Le Seealpsee, aux eaux claires, atteint par une randonnée de 2 à 2,5 heures jusqu'à Wasserauen.",
+"vue": "L'auberge Äscher, devenue mondialement connue comme sujet photographique, s'adosse à la paroi rocheuse.",
+"cadre": "Grottes préhistoriques du Wildkirchli, avec une chapelle fondée en 1621 ; petit musée sur place."
+}
+],
+"balades": {
+"resume": "Un site historique à quelques minutes, puis des boucles dans l'Alpstein jusqu'au lac.",
+"paysage": "Alpstein, Säntis, Seealpsee.",
+"liste": [
+{
+"nom": "Ebenalp – Wildkirchli – Äscher",
+"texte": "Court trajet depuis la station supérieure vers les grottes puis l'auberge d'Äscher."
+},
+{
+"nom": "Ebenalp – Wildkirchli – Seealpsee – Wasserauen",
+"texte": "Descente d'environ 2 h 10 (6 km) par le Wildkirchli et l'Äscher ; chemin raide avec passages exposés, pied sûr et absence de vertige requis."
+},
+{
+"nom": "Ebenalp – Schäfler – Meglisalp – Seealpsee – Wasserauen",
+"texte": "Boucle de 14,6 km (environ 5 h 25, T3) par le hameau de Meglisalp ; des fermes du Seealpsee vendent du fromage."
+}
+]
+}
+}
+}

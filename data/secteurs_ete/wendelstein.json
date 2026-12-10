@@ -1,0 +1,35 @@
+{
+"Wendelstein": {
+"titre": "Wendelstein en été : sommet panoramique de 1 838 m, accessible en train à crémaillère ou en téléphérique",
+"intro": "Le Wendelstein (1 838 m), dans le Mangfallgebirge, est le sommet le plus commode des Alpes bavaroises : un train à crémaillère historique monte de Brannenburg et un téléphérique de Bayrischzell-Osterhofen. De là-haut, la vue porte jusqu'aux Alpes centrales.",
+"villages": [
+{
+"nom": "Bayrischzell",
+"alt": 800,
+"texte": "Station climatique de Haute-Bavière, qui a le Wendelstein pour montagne familière. Le téléphérique part d'Osterhofen, à Bayrischzell, et atteint le sommet en sept minutes.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, église du Wendelstein, observatoire et aire de jeux au sommet.",
+"vue": "Panorama sur les Alpes centrales depuis le Wendelstein.",
+"cadre": "Plateau de Hochkreuth sous le Wendelstein ; Wendelsteinalmen, avec boissons et goûters en été ; grotte du Wendelstein (Wendelsteinhöhle) à 1 711 m."
+}
+],
+"balades": {
+"resume": "Du tour de sommet tranquille à la grande ascension depuis la vallée.",
+"paysage": "Mangfallgebirge, vallée de la Leitzach, vallée de l'Inn.",
+"liste": [
+{
+"nom": "Panoramaweg rund um den Wendelstein",
+"texte": "Promenade facile de 1,8 km (1 h), 150 m de dénivelé, autour du sommet."
+},
+{
+"nom": "Bayrischzell – Wendelstein",
+"texte": "Boucle de 13,8 km (environ 5 h 50), à travers les alpages jusqu'à la gare supérieure."
+},
+{
+"nom": "Wendelsteinalmen et Mitteralm",
+"texte": "La Mitteralm, à 1 200 m, est la seule cabane du Wendelstein où l'on peut dormir ; elle a un arrêt à la demande du train à crémaillère."
+}
+]
+}
+}
+}
