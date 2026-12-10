@@ -1,0 +1,31 @@
+{
+"Pruggern – Galsterberg": {
+"titre": "Pruggern – Galsterberg en été : alpages tranquilles et marmottes",
+"intro": "Le Galsterberg, à Pruggern, est présenté comme une petite montagne pleine de qualités, tranquille et ensoleillée en été, pour les familles, les marcheurs et les amoureux de la nature.",
+"villages": [
+{
+"nom": "Pruggern",
+"texte": "Village du Gröbminger Land, dans la région Schladming-Dachstein. La route monte du village jusqu'à la station de vallée du Galsterberg par le Pruggererbergweg.",
+"pour": "Familles, marcheurs et amoureux de la nature",
+"activites": "Randonnées d'alpage et observation de la nature sur le Galsterberg."
+},
+{
+"nom": "Galsterbergalm",
+"alt": 1800,
+"texte": "La Galsterbergalmhütte se trouve à 1 800 m, en pleine zone de randonnée, avec une vue magnifique. Des marmottes, installées en 2013, s'y sont bien acclimatées.",
+"pour": "Familles et marcheurs",
+"vue": "Position panoramique à 1 800 m."
+}
+],
+"balades": {
+"resume": "Randonnées d'alpage autour de la Galsterbergalm, dans une ambiance calme.",
+"paysage": "Alpages du Galsterberg et région Schladming-Dachstein.",
+"liste": [
+{
+"nom": "Randonnée à la Galsterbergalmhütte",
+"texte": "Itinéraire qui monte vers l'alpage et la cabane à 1 800 m, dans le domaine de randonnée de la Galsterbergalm."
+}
+]
+}
+}
+}

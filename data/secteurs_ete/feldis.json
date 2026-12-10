@@ -1,0 +1,35 @@
+{
+"Feldis": {
+"titre": "Feldis en été : balcon ensoleillé sur le Domleschg et fleurs d'altitude",
+"intro": "Feldis est un petit village de montagne posé sur une terrasse ensoleillée, au-dessus du Domleschg, en Grisons. On y monte en téléphérique depuis Rhäzüns, puis en télésiège vers la Mutta, d'où la vue s'ouvre loin sur les montagnes.",
+"villages": [
+{
+"nom": "Feldis / Veulden",
+"texte": "Le plus haut des villages de montagne du Domleschg, sur le versant de la chaîne du Stätzerhorn. Environ 130 habitants et une offre touristique petite et soignée.",
+"pour": "Marcheurs et amateurs de calme",
+"activites": "Randonnées vers la Mutta et le Dreibündenstein, circuit des fleurs (Flower Walk), visites guidées du village.",
+"vue": "Depuis la Mutta : le Domleschg avec le Piz Beverin et le Heinzenberg, au loin le Finsteraarhorn, le Tödi, le Ringelspitz et le Calanda, et sur la vallée du Rhin de Coire le Falknis, le Vilan et la Schesaplana.",
+"cadre": "Village décrit comme un oasis de tranquillité, sur une terrasse ensoleillée au cœur des Grisons. En été, les restaurants du village ont des terrasses ensoleillées.",
+"acces": "Téléphérique de Rhäzüns à Feldis, puis télésiège jusqu'à la Mutta."
+}
+],
+"balades": {
+"resume": "Sentiers d'altitude et circuit fleuri autour du village, avec vue sur le Domleschg et le Heinzenberg.",
+"paysage": "Domleschg, Piz Beverin, Heinzenberg, Rhin de Coire et Alpes grisonnes.",
+"liste": [
+{
+"nom": "Flower Walk (Blumen und Gletscherspuren)",
+"texte": "Circuit autour de Feldis, qui se transforme en été en mer de fleurs colorées, puis traverse un mélézin pâturé et une forêt d'épicéas riche en fougères pour revenir au village. Un second sentier mène au « Thusisblick », avec un grand panorama sur le Domleschg et Thusis, et une aire de pique-nique avec grill."
+},
+{
+"nom": "Entre Feldis et le Dreibündenstein",
+"texte": "Treize figures féminines en bois de mélèze jalonnent le paysage entre Feldis et le Dreibündenstein."
+},
+{
+"nom": "Heinzenberg",
+"texte": "Randonnée d'altitude de l'autre côté de la vallée, avec le Piz Beverin, emblème du Domleschg, toujours en vue."
+}
+]
+}
+}
+}

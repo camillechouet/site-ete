@@ -1,0 +1,32 @@
+{
+"Cimone": {
+"titre": "Cimone en été : le toit de l'Apennin septentrional et son panorama à 360°",
+"intro": "Le Monte Cimone (2 165 m) est la plus haute cime de l'Apennin septentrional et de l'Émilie-Romagne. Sestola, à ses pieds, est une station de villégiature estivale, et la montagne se découvre à pied ou par la remontée du Passo del Lupo.",
+"villages": [
+{
+"nom": "Sestola",
+"texte": "Bourg d'environ 2 600 habitants au pied du Cimone, décoré du drapeau orange du Touring Club Italien. En été, c'est un lieu de villégiature pour ceux qui fuient la chaleur de la plaine.",
+"pour": "Randonneurs et familles",
+"activites": "Excursions vers le Cimone, le Passo del Falco, le Passo del Lupo et le Lago della Ninfa ; VTT.",
+"lacs": "Le Lago della Ninfa est un but d'excursion proche.",
+"vue": "Au sommet du Cimone, panorama à 360°.",
+"cadre": "Le giardino Esperia, jardin botanique d'importance nationale, vaut la visite.",
+"acces": "La route panoramique mène de Sestola à Pian del Falco puis au Passo del Lupo (1 538 m), à environ 7 km."
+}
+],
+"balades": {
+"resume": "Montée au sommet par les sentiers CAI depuis le Passo del Lupo ou le Lago della Ninfa, et sentier de l'Atmosphère.",
+"paysage": "Apennin tosco-émilien, Parco del Frignano.",
+"liste": [
+{
+"nom": "Monte Cimone depuis le Passo del Lupo",
+"texte": "Une télécabine relie le Passo del Lupo à Pian Cavallaro, d'où l'on atteint le sommet en environ une heure et demie ; sinon, on peut monter à pied par le sentier CAI 449."
+},
+{
+"nom": "Sentiero dell'Atmosfera",
+"texte": "Sentier du Parco del Frignano, praticable en général de mai à octobre ; des excursions guidées sont organisées en été par l'Ente Parchi Emilia Centrale."
+}
+]
+}
+}
+}

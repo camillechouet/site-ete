@@ -1,0 +1,40 @@
+{
+"Wagrain": {
+"titre": "Wagrain en été : Grafenberg, panoramas d'altitude et lac de montagne",
+"intro": "À Wagrain, le Grafenberg (environ 1 700 m) abrite un monde d'aventure en pleine nature, avec plus de 30 stations, à côté du Grafenbergsee. Au-delà, des randonnées d'altitude offrent de larges vues sur les montagnes alentour.",
+"villages": [
+{
+"nom": "Wagrain",
+"texte": "Village de la Salzburger Sportwelt, présenté comme point de départ idéal pour des vacances de randonnée en famille.",
+"pour": "Familles et marcheurs",
+"activites": "Natur- und Bergerlebniswelt Wagrainis Grafenberg, sentier KUHbidu, bike park, parcours d'accrobranche.",
+"lacs": "Le Grafenbergsee se trouve à côté de la station haute du Grafenberg."
+},
+{
+"nom": "Grafenberg",
+"alt": 1700,
+"texte": "Montagne de loisirs pour toute la famille, avec grande balançoire, tyrolienne, tour d'escalade et hamacs pour se reposer.",
+"pour": "Familles",
+"vue": "Vue sur l'univers alpin autour de Wagrain."
+}
+],
+"balades": {
+"resume": "Promenades en famille autour du Grafenberg et randonnées d'altitude vers la Gabel et le Sonntagskogel.",
+"paysage": "Montagnes de la Salzburger Sportwelt et Radstädter Tauern.",
+"liste": [
+{
+"nom": "Gabel et Maurachalm",
+"texte": "Randonnée d'altitude d'environ 9,5 km (3 h 30), avec 650 m de dénivelé et un point culminant à 2 037 m, de la station haute du Grafenberg à la Gabel, puis la Maurachalm."
+},
+{
+"nom": "Sonntagskogel et Grindkogel",
+"texte": "Boucle panoramique de 6 km autour du Sonntagskogel et du Grindkogel, par la Maurachalm."
+},
+{
+"nom": "Grafenberg – Kleinarl",
+"texte": "Randonnée d'altitude d'environ 11,5 km par la Gabel et le Penkkopf, jusqu'à la Kleinarler Hütte puis Kleinarl."
+}
+]
+}
+}
+}

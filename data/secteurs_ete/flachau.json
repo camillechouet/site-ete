@@ -1,0 +1,38 @@
+{
+"Flachau": {
+"titre": "Flachau en été : Grießenkareck, panorama sur les Radstädter Tauern et alpages",
+"intro": "Flachau est le point de départ de randonnées vers le Grießenkareck, un belvédère à 360° qui offre une vue sur de nombreux sommets des Radstädter Tauern. La vallée compte aussi sept alpages exploités et six auberges de montagne.",
+"villages": [
+{
+"nom": "Flachau",
+"texte": "Village de la Salzburger Sportwelt, point de départ des remontées Starjet 1 et 2. Pour les marcheurs, la vallée est faite de montagnes, d'alpages avec vaches et de grands panoramas.",
+"pour": "Familles et marcheurs",
+"activites": "Randonnée du Grießenkareck, étapes du Salzburger Almenweg, mini-golf, parc d'aventure et montagnes russes alpines « Lucky Flitzer »."
+},
+{
+"nom": "Flachauwinkl",
+"texte": "Hameau de la haute vallée de Flachau, avec un lac de baignade.",
+"pour": "Familles",
+"lacs": "Le Badesee de Flachauwinkl, avec un snack au bord de l'eau et un terrain de beach-volley."
+}
+],
+"balades": {
+"resume": "Boucles autour du Grießenkareck et étapes du Salzburger Almenweg à travers les alpages.",
+"paysage": "Radstädter Tauern et Salzburger Sportwelt.",
+"liste": [
+{
+"nom": "Grießenkareck",
+"texte": "Randonnée au sommet d'un belvédère à 360° : boucle d'environ 5 km (1 h 45) et 290 m de montée, avec de beaux points de vue sur les sommets des Radstädter Tauern. Une version plus longue, en altitude, fait environ 10,7 km (4 h 30) et culmine à 2 028 m."
+},
+{
+"nom": "Grießenkareck – Frauenalm – Flachauwinkl",
+"texte": "Randonnée panoramique qui redescend vers la vallée de Flachauwinkl."
+},
+{
+"nom": "Salzburger Almenweg",
+"texte": "L'étape 17 relie Flachau à Zauchensee par les Lackenalmen et le Lackenkogel ; l'étape 16 arrive à Flachau depuis la Kogelalm (Wagrain)."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Moléson": {
+"titre": "Moléson en été : panorama sur le Léman, la Gruyère et le Mont-Blanc",
+"intro": "Du sommet du Moléson, à 2 002 m, le panorama à 360° embrasse le lac Léman, l'horizon jurassien et les sommets de l'Oberland bernois jusqu'au Mont-Blanc. Le village de Moléson-sur-Gruyères domine le bourg médiéval de Gruyères.",
+"villages": [
+{
+"nom": "Moléson-sur-Gruyères",
+"alt": 1100,
+"texte": "Petite station sur un plateau, au-dessus du bourg médiéval de Gruyères et de la plaine des Marches. Le téléphérique du Moléson mène au sommet.",
+"pour": "Familles et randonneurs",
+"activites": "Parc de loisirs, dévalkarts, bob-luge, via ferrata, sentier des fromageries.",
+"vue": "Panorama à 360° depuis le sommet : Léman, Jura, Oberland bernois, Mont-Blanc.",
+"acces": "Le funiculaire puis le téléphérique permettent de monter au sommet sans effort."
+}
+],
+"balades": {
+"resume": "Du sentier des fromageries aux crêtes et aux itinéraires de sommet.",
+"paysage": "Gruyère, Léman, Mont-Blanc, Dents-du-Midi.",
+"liste": [
+{
+"nom": "Crête du Moléson",
+"texte": "Randonnée familiale sur la crête, entre 1 398 m et 2 001 m, avec des vues sur les Préalpes."
+},
+{
+"nom": "Sentier des fromageries",
+"texte": "Chemin d'environ 2 h entre la fromagerie d'alpage de Moléson-sur-Gruyères et La Maison du Gruyère à Pringy, à travers pâturages et chalets historiques."
+},
+{
+"nom": "Le Moléson par le Petit et le Gros-Moléson",
+"texte": "Boucle de 7,6 km (2 h 45) au départ de Moléson-sur-Gruyères, adaptée aux familles, par le Petit-Moléson, le Gros-Moléson et Plan-Francey."
+}
+]
+}
+}
+}

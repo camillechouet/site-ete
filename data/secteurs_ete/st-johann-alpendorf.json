@@ -1,0 +1,40 @@
+{
+"St. Johann-Alpendorf": {
+"titre": "St. Johann-Alpendorf en été : Gernkogel, Liechtensteinklamm et panoramas",
+"intro": "Au Alpendorf, la gondole monte au Gernkogel (1 787 m), la « montagne des fantômes » des enfants. Tout près, la Liechtensteinklamm compte parmi les gorges les plus longues, les plus profondes et les plus impressionnantes des Alpes.",
+"villages": [
+{
+"nom": "Alpendorf",
+"texte": "Quartier de St. Johann im Pongau, point de départ de la gondole du Gernkogel. La région est présentée comme un endroit où les familles se sentent chez elles.",
+"pour": "Familles et marcheurs",
+"activites": "Montée à la Geisterberg, aire de jeux d'aventure, sentier botanique des arbres, parc d'escalade au Hahnbaum, randonnées vers le Gernkogel, le Hirschkogel et le Sonntagskogel.",
+"vue": "Depuis la Stern Alm : vue sur l'Alpendorf, St. Johann et les Hohe Tauern, Niedere Tauern, Tennengebirge et Hagengebirge.",
+"acces": "La gondole d'Alpendorf monte en été jusqu'au Gernkogel (1 787 m)."
+},
+{
+"nom": "St. Johann im Pongau",
+"texte": "Centre économique et culturel du Pongau, avec une rue commerçante où se côtoient boutiques, cafés et jardins de restaurants.",
+"pour": "Familles",
+"commerces": "Rue commerçante avec boutiques, cafés et terrasses."
+}
+],
+"balades": {
+"resume": "Circuits courts en famille autour du Gernkogel et de la gorge, et traversées plus longues du Salzburger Almenweg.",
+"paysage": "Hohe Tauern, Niedere Tauern, Tennengebirge et Hagengebirge ; par temps clair, jusqu'au Dachstein.",
+"liste": [
+{
+"nom": "Liechtensteinklamm",
+"texte": "Boucle de 5,3 km (environ 1 h 50, 240 m de dénivelé) depuis l'Alpendorf à travers la gorge, avec des cascades tonitruantes et des rochers couverts de mousse. Ouverte aux visiteurs depuis 1875."
+},
+{
+"nom": "Alpendorf – Geisterberg",
+"texte": "Montée à pied d'environ 2 h 30, sur un chemin facile, jusqu'à l'espace d'aventure des enfants sur le Gernkogel."
+},
+{
+"nom": "Salzburger Almenweg",
+"texte": "Les étapes 13 et 14 passent par le Gernkogel, le Sonntagskogel et la Gabel jusqu'à Kleinarl."
+}
+]
+}
+}
+}

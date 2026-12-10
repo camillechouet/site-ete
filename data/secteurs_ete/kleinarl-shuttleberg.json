@@ -1,0 +1,32 @@
+{
+"Kleinarl – Shuttleberg": {
+"titre": "Kleinarl – Shuttleberg en été : Jägersee, Tappenkarsee et chemins en famille",
+"intro": "Kleinarl est un petit village pittoresque où la randonnée est reine. Le fond de la vallée abrite deux lacs, le Jägersee et le Tappenkarsee, dans un cadre de sommets de plus de 2 000 m.",
+"villages": [
+{
+"nom": "Kleinarl",
+"alt": 850,
+"texte": "Village pittoresque au fond de la vallée de Kleinarl, avec un fond de vallée unique marqué par le Jägersee et le Tappenkarsee.",
+"pour": "Familles et marcheurs",
+"activites": "Chemin au bord de la Kleinarler Ache, randonnée en famille autour du Jägersee, sentier des enfants du Shuttleberg avec onze toboggans à travers les prairies.",
+"lacs": "Le Jägersee, à 4 km du village, se rejoint facilement en bus, en voiture ou à vélo. On peut y louer des barques ; la baignade n'y est pas autorisée. Le Tappenkarsee se situe plus haut.",
+"vue": "Depuis le Shuttleberg, on voit le fond de la vallée de Kleinarl au-dessus du Jägersee.",
+"cadre": "Le Jägersee se trouve dans une zone de protection du paysage ; de puissants sommets de plus de 2 000 m s'y reflètent. Le Gasthof Jägersee a une terrasse ensoleillée."
+}
+],
+"balades": {
+"resume": "Promenade facile autour du Jägersee et grande randonnée jusqu'au Tappenkarsee.",
+"paysage": "Lacs de montagne et sommets de plus de 2 000 m dans la vallée de Kleinarl.",
+"liste": [
+{
+"nom": "Jägerseeweg",
+"texte": "Chemin familial de 11,7 km (3 h) au départ du village, le long de la Kleinarler Ache et autour du lac, adapté aux poussettes. On peut le raccourcir en prenant le bus, ou se garer au lac pour n'en faire que le tour (environ 2 km)."
+},
+{
+"nom": "Du Jägersee au Tappenkarsee",
+"texte": "Environ 8 km et près de 700 m de montée, 5 à 6 heures aller-retour. Le Tappenkarsee est décrit comme l'un des lacs de montagne les plus beaux et les plus élevés des Alpes orientales."
+}
+]
+}
+}
+}
