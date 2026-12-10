@@ -1,0 +1,30 @@
+{
+"St. Johann in Tirol": {
+"titre": "St. Johann in Tirol en été : Kitzbüheler Horn et Wilder Kaiser",
+"intro": "La région de St. Johann in Tirol s'étend entre le Kitzbüheler Horn et le Wilder Kaiser, avec plus de 200 km de sentiers pour tous les niveaux. La télécabine de l'Harschbichl monte au pied du Horn.",
+"villages": [
+{
+"nom": "St. Johann in Tirol",
+"texte": "Bourg des Alpes de Kitzbühel, avec Oberndorf, Kirchdorf et Erpfendorf dans la région. La télécabine mène à l'Harschbichl (1 604 m).",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, mountain cart, VTT, parc d'escalade Hornpark à la station intermédiaire, via ferrata vers le Horn.",
+"vue": "Du Kitzbüheler Horn (1 996 m), panorama sur St. Johann et le Wilder Kaiser.",
+"cadre": "L'Adlerweg, qui traverse le Tyrol, démarre à St. Johann."
+}
+],
+"balades": {
+"resume": "La montée classique du Horn depuis la station haute de l'Harschbichl.",
+"paysage": "Wilder Kaiser, Kitzbüheler Horn.",
+"liste": [
+{
+"nom": "Horn-Gipfel-Höhenweg",
+"texte": "Boucle panoramique de 5 km (3 h, environ 455 m de dénivelé), de difficulté moyenne, par le Ludwig-Scheiber-Steig jusqu'au sommet du Horn."
+},
+{
+"nom": "Harschbichlalm",
+"texte": "Randonnée de 8,3 km depuis St. Johann vers l'alpage de l'Harschbichl."
+}
+]
+}
+}
+}

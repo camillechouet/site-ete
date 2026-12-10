@@ -1,0 +1,34 @@
+{
+"Selital": {
+"titre": "Selital en été : belvédère du parc naturel du Gantrisch",
+"intro": "La Berghütte Selital, à 1 503 m dans le parc naturel du Gantrisch, domine la chaîne du Gantrisch et le Mittelland bernois. Elle est idéale pour les familles, et départ du Gantrisch Panoramaweg.",
+"villages": [
+{
+"nom": "Selital",
+"texte": "Cabane de montagne ouverte toute l'année, accessible en voiture en été ; des places de parking sont disponibles.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, Gantrisch Panoramaweg, rallye-énigmes pour familles.",
+"vue": "Vue sur la chaîne du Gantrisch et sur le Mittelland.",
+"cadre": "Parc naturel du Gantrisch, qui compte aussi un parc des étoiles (Sternenpark)."
+}
+],
+"balades": {
+"resume": "Un grand chemin panoramique et une boucle courte pour les enfants.",
+"paysage": "Chaîne du Gantrisch, Mittelland.",
+"liste": [
+{
+"nom": "Gantrisch Panoramaweg",
+"texte": "Itinéraire panoramique avec passage par le Gäggersteg ; le livret du parcours est disponible à la Berghütte Selital."
+},
+{
+"nom": "Gurnigel Bad – Zollhaus",
+"texte": "Randonnée de 21 km (6 h 40) passant par la Schüpfeflue, le Gurnigel Berghaus et l'embranchement de Selital."
+},
+{
+"nom": "Rallye-énigmes pour familles",
+"texte": "Boucle de 3 km (1 h 30, 100 m de dénivelé), facile, au départ de Selital."
+}
+]
+}
+}
+}

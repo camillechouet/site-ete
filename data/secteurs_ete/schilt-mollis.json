@@ -1,0 +1,34 @@
+{
+"Schilt (Mollis)": {
+"titre": "Schilt et Fronalp en été : balcon du Glarnerland au-dessus de Mollis",
+"intro": "Le secteur du Schilt et du Fronalpstock, au-dessus de Näfels-Mollis, s'étend d'environ 1 400 à 1 600 m, avec une vue loin sur la région de la Linth et les Alpes glaronnaises. C'est un coin tranquille du Glarnerland.",
+"villages": [
+{
+"nom": "Fronalp (Mollis)",
+"alt": 1389,
+"texte": "Le Naturfreundehaus Fronalp (53 couchages) est un point de départ et une étape appréciés pour randonner ou faire du VTT. On l'atteint par une route de montagne goudronnée d'environ 9 km depuis la vallée.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, VTT, sentier thématique Schabziger Höhenweg avec aires de jeux.",
+"vue": "Depuis le Naturfreundehaus, vue sur le Glärnisch et le Tödi."
+}
+],
+"balades": {
+"resume": "Des sentiers thématiques faciles et des sommets de 2 000 m au-dessus de la vallée de la Linth.",
+"paysage": "Glärnisch, Klöntalersee, région de la Linth.",
+"liste": [
+{
+"nom": "Schabziger Höhenweg",
+"texte": "Chemin facile de 6,5 km (2 h 20) de Filzbach par Habergschwänd jusqu'au Fronalpstock ; aires de jeux à Habergschwänd et au Naturfreundehaus."
+},
+{
+"nom": "Schilt par le Tristli",
+"texte": "Itinéraire du Naturfreundehaus Fronalp via le Schilt, le Tristli, Rotärd et Äugsten, avec des vues sur le massif du Glärnisch et le Klöntalersee."
+},
+{
+"nom": "Fronalpstock et Schilt",
+"texte": "Les deux sommets marquent l'entrée de la vallée de la Linth."
+}
+]
+}
+}
+}

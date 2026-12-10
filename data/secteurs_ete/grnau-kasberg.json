@@ -1,0 +1,30 @@
+{
+"Grünau – Kasberg": {
+"titre": "Kasberg en été : alpages, cabanes et panoramas dans l'Almtal",
+"intro": "Le Kasberg est un secteur de randonnée de Grünau im Almtal, en Haute-Autriche. La route à péage de Farrenau mène au Berggasthof Hochberghaus, point de départ des tours d'alpage, adaptés aux enfants de tout âge.",
+"villages": [
+{
+"nom": "Grünau im Almtal",
+"texte": "Village de l'Almtal, accessible en train par l'Almtalbahn depuis Wels. Un taxi (Traunstein Taxi) relie la gare au Hochberghaus.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée sur les alpages, Almsommer (de juin à septembre, environ 100 bovins pâturent sur les alpages).",
+"vue": "Les itinéraires d'alpage offrent des panoramas de 1 150 à 1 600 m.",
+"cadre": "Au Hochberghaus, les « Almpfandl » et spécialités des paysans d'alpage."
+}
+],
+"balades": {
+"resume": "Une boucle d'alpage classique au départ du Hochberghaus.",
+"paysage": "Alpages du Kasberg, Almtal.",
+"liste": [
+{
+"nom": "Kasbergalmrunde",
+"texte": "Boucle de 8 km (4 h, 450 m de dénivélé) du Hochberghaus par la Farrenaualm, la Kasbergalm, le Kasbergalmsee, le Spitzplaneck et la Sepp-Huber-Hütte."
+},
+{
+"nom": "Höhenweg ab Hochberghaus",
+"texte": "Itinéraire panoramique entre 1 150 et 1 600 m, reliant les alpages et les points de vue."
+}
+]
+}
+}
+}

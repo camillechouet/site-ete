@@ -1,0 +1,35 @@
+{
+"Präbichl": {
+"titre": "Präbichl en été : passe de l'Erzberg, sentiers du minerai et sommets de Styrie",
+"intro": "Le Präbichl, entre l'Erzberg et Leoben, offre en été des randonnées jusqu'à la Leobner Mauer et le Hochturm, un chemin thématique sur l'histoire du minerai et un parc d'aventure.",
+"villages": [
+{
+"nom": "Präbichl",
+"alt": 1226,
+"texte": "Col de la Haute-Styrie, où s'arrête le bus Postbus 820 depuis la gare de Leoben. Un Hüttendorf offre une vue à 360°.",
+"pour": "Familles et randonneurs",
+"activites": "Alpfox Adventure Park, mountain carts, luge d'été, télésiège, randonnée sur le Hochturm et la Leobner Mauer.",
+"vue": "La Leobner Hütte offre un panorama de montagne.",
+"cadre": "L'Erzberg, plus grand site d'exploitation à ciel ouvert d'Europe centrale, est tout proche."
+}
+],
+"balades": {
+"resume": "Un sentier thématique familial et de beaux sommets autour du col.",
+"paysage": "Leobner Mauer, Hochturm, Erzberg.",
+"liste": [
+{
+"nom": "Erzwanderweg Präbichl – Vordernberg",
+"texte": "Randonnée familiale de 6,5 km (un peu plus de 2 heures) le long de l'ancienne voie du minerai ; panneaux d'information sur l'histoire du minerai de l'Erzberg."
+},
+{
+"nom": "Leobner Mauer",
+"texte": "Boucle de 11 km (5 h, 700 m de dénivelé) avec point culminant à 1 866 m."
+},
+{
+"nom": "Hochturm depuis le Präbichl",
+"texte": "Randonnée de 13 km de difficulté moyenne avec trois cabanes et un sommet panoramique, accessible en transports publics."
+}
+]
+}
+}
+}

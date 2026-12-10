@@ -1,0 +1,34 @@
+{
+"San Candido – Baranci": {
+"titre": "Monte Baranci en été : le royaume du Géant, sentiers familiaux et balcon sur les Dolomites",
+"intro": "À quelques minutes du centre de San Candido (Innichen), un télésiège quatre places monte au Monte Baranci. Le Monte Baranci est consacré aux familles : le Regno del Gigante Baranci en est le cœur, et la Piccola Rocca dei Baranci offre aux randonneurs l'une des plus belles vues sur les Dolomites.",
+"villages": [
+{
+"nom": "San Candido",
+"texte": "Bourg de la Haute Pusteria, au départ du télésiège quatre places du Monte Baranci. On rejoint San Candido par la gare (ligne 400) ou en bus.",
+"pour": "Familles et randonneurs",
+"activites": "Royaume du Géant Baranci, sentier thématique aux Bagni di San Candido, sources de la Drave, descente à Dobbiaco par le bois.",
+"vue": "La Piccola Rocca dei Baranci passe pour l'un des plus beaux belvédères sur les Dolomites.",
+"cadre": "Les sources de la Drave : promenade familiale facile d'environ 45 minutes."
+}
+],
+"balades": {
+"resume": "Des boucles pour les enfants au pied du télésiège et une montée panoramique plus exigeante.",
+"paysage": "Dolomites des Trois Cimes, Haute Pusteria.",
+"liste": [
+{
+"nom": "Regno del Gigante Baranci",
+"texte": "Boucle familiale facile de 2 km (environ 45 minutes, 95 m de dénivelé) avec 10 stations, au départ de la station haute du télésiège."
+},
+{
+"nom": "San Candido – Piccola Rocca dei Baranci",
+"texte": "Randonnée assez exigeante de 8 km (3 h 30, 993 m de dénivelé), culminant à 2 158 m ; le sentier est assez raide par endroits sur le dernier tronçon."
+},
+{
+"nom": "Sentier forestier vers Dobbiaco",
+"texte": "Du refuge Gigante Baranci, descente à travers bois jusqu'à Dobbiaco ; le train de la Pusteria ramène à San Candido."
+}
+]
+}
+}
+}

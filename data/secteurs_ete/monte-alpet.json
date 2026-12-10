@@ -1,0 +1,28 @@
+{
+"Monte Alpet": {
+"titre": "Monte Alpet en été : sommet du Monregalese autour de Prà di Roburent",
+"intro": "Le Monte Alpet (1 611 m) se trouve dans le Monregalese, au-dessus de Prà di Roburent, dans le Piémont. Dès que la neige a disparu, les sentiers mènent à la croix de sommet.",
+"villages": [
+{
+"nom": "Prà di Roburent",
+"texte": "Hameau de Roburent, point de départ de randonnées vers l'Alpet ; des itinéraires partent aussi de San Giacomo di Roburent et de Corsaglia.",
+"pour": "Randonneurs",
+"activites": "Randonnée."
+}
+],
+"balades": {
+"resume": "Un sommet facile à situer, atteint depuis plusieurs vallées.",
+"paysage": "Monregalese, Alpes ligures.",
+"liste": [
+{
+"nom": "Croix du Monte Alpet",
+"texte": "Depuis le départ du télésiège, on suit les chemins de service le long des pistes jusqu'à la crête, puis on atteint en peu de temps la croix de sommet."
+},
+{
+"nom": "Alpet depuis Prà di Roburent",
+"texte": "Itinéraire d'environ 600 m de dénivelé au départ de Prà di Roburent."
+}
+]
+}
+}
+}

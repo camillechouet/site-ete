@@ -1,0 +1,32 @@
+{
+"Jaunpass": {
+"titre": "Jaunpass en été : col entre Simmental et Gruyère, hauts-marais et dents de roche",
+"intro": "Le Jaunpass relie le Simmental bernois à la Gruyère fribourgeoise. L'été, une randonnée classique mène du col à Jaun (Bellegarde), entre hauts-marais, croupes vertes et crêtes rocheuses de la chaîne des Gastlosen.",
+"villages": [
+{
+"nom": "Jaunpass",
+"texte": "Col du canton de Berne, relié au Simmental et à la Gruyère. Un bureau de tourisme, à Boltigen-Jaunpass (Reidenbach), renseigne sur la région.",
+"pour": "Randonneurs",
+"activites": "Randonnée.",
+"vue": "Les croupes arrondies au-dessus de la vallée d'Abländschen contrastent avec les dents rocheuses de la chaîne des Gastlosen.",
+"acces": "En train jusqu'à Boltigen, puis en bus jusqu'au Jaunpass."
+},
+{
+"nom": "Jaun",
+"texte": "Village fribourgeois dont le nom français, Bellegarde, évoque une tour de guet.",
+"pour": "Randonneurs",
+"activites": "Arrivée de la randonnée depuis le col."
+}
+],
+"balades": {
+"resume": "Une grande randonnée de crête entre le col et Jaun.",
+"paysage": "Hauts-marais, Gastlosen, vallée de Jaun.",
+"liste": [
+{
+"nom": "Jaunpass – Hochmoor und wilde Bergzähne",
+"texte": "Randonnée de 10,4 km (3 h 30), de difficulté moyenne, du col à Jaun par Grosse Bäder, Leimera et Kappelboden ; depuis la crête, vue sur les montagnes de la vallée de Jaun et sur Jaun, 700 m plus bas."
+}
+]
+}
+}
+}
