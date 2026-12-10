@@ -1,0 +1,34 @@
+{
+"Eriz": {
+"titre": "Eriz en été : vallée sauvage face au Justistal et au Sigriswilergrat",
+"intro": "Eriz est une vallée de l'Oberland bernois, au bout du Zulgtal, reliée au Justistal par le col de la Sichle. Des randonnées d'alpage la relient à Merligen et au Sigriswilergrat.",
+"villages": [
+{
+"nom": "Eriz",
+"texte": "Vallée du Zulgtal, avec un arrêt de bus à Innereriz.",
+"pour": "Randonneurs",
+"activites": "Randonnée d'alpage, traversée de la Sichle.",
+"vue": "Le Justistal, long de 7,5 km, est une vallée d'alpage typique ; l'entrée du Justistal est marquée par le Niederhorn.",
+"cadre": "Alpages du Justistal, avec neuf exploitations d'alpage."
+}
+],
+"balades": {
+"resume": "Des traversées d'alpage entre le Justistal et le Eriz.",
+"paysage": "Justistal, Sigriswilergrat, Sichle.",
+"liste": [
+{
+"nom": "Justistal et Sichle vers l'Eriz",
+"texte": "Randonnée de 14,9 km (5 h 40) de Merligen, par le Justistal et la Sichle (1 679 m), de niveau moyen."
+},
+{
+"nom": "Merligen – Justistal – Grüenebergpass – Innereriz",
+"texte": "Randonnée de 19,2 km (6 h 35), exigeante, jusqu'à Innereriz."
+},
+{
+"nom": "Sigriswil – Sigriswilgrat – Eriz",
+"texte": "Randonnée panoramique de 17,6 km (6 h 50), très exigeante, avec des passages qui demandent un pied sûr et l'absence de vertige."
+}
+]
+}
+}
+}

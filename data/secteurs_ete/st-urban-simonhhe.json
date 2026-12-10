@@ -1,0 +1,35 @@
+{
+"St. Urban – Simonhöhe": {
+"titre": "St. Urban en été : village de randonnée sur l'Urbansee",
+"intro": "St. Urban am Urbansee est une destination familiale de Carinthie, certifiée village de randonnée. L'été, on y vient pour la baignade, la randonnée, l'équitation et le VTT, avec la Simonhöhe tout près.",
+"villages": [
+{
+"nom": "St. Urban",
+"alt": 780,
+"texte": "Village de randonnée certifié de la région Mittelkärnten, au bord de l'Urbansee.",
+"pour": "Familles",
+"activites": "Baignade, randonnée, équitation, VTT.",
+"lacs": "Urbansee, avec un sentier nature de 1,9 km (40 min) autour du lac.",
+"cadre": "Naturidyll familial ; la Simonhöhe est un massif de randonnée l'été."
+}
+],
+"balades": {
+"resume": "Un sentier du lac et des boucles sur la Simonhöhe.",
+"paysage": "Urbansee, Simonhöhe, Mittelkärnten.",
+"liste": [
+{
+"nom": "Urbansee Naturerlebnispfad",
+"texte": "Sentier de 1,9 km (40 minutes) autour du lac."
+},
+{
+"nom": "Paulsbergweg",
+"texte": "Boucle de 5 km (1 h 25) sur la Simonhöhe."
+},
+{
+"nom": "Hocheckweg",
+"texte": "Boucle exigeante de 14,7 km (4 h 35) par la Simonhöhe et le sommet du Hocheck, avec retour à St. Urban."
+}
+]
+}
+}
+}

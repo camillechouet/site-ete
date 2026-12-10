@@ -1,0 +1,35 @@
+{
+"Kranzberg (Mittenwald)": {
+"titre": "Kranzberg en été : le balcon de Mittenwald face au Karwendel",
+"intro": "Le Hoher Kranzberg (1 391 m) est la montagne de Mittenwald, un belvédère accessible toute l'année. Sa vue donne sur le Karwendel et le Wetterstein, avec plusieurs lacs de baignade au pied.",
+"villages": [
+{
+"nom": "Mittenwald",
+"texte": "Village de la haute vallée de l'Isar, entre le Wetterstein et le Karwendel. Le Kranzberg est sa montagne de randonnée en été.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, sentier pieds nus à mi-hauteur, baignade, VTT.",
+"lacs": "Quatre lacs de baignade en été ; le Lautersee, le Ferchensee et le Wildensee sont sur les itinéraires.",
+"vue": "Le Karwendel se dresse tout près ; vue sur le Wetterstein, le Estergebirge, et par temps clair sur l'Alpspitze et la Zugspitze.",
+"cadre": "Bancs d'observation au sommet pour un pique-nique face à la vue."
+}
+],
+"balades": {
+"resume": "Un belvédère facile et des tours de lacs.",
+"paysage": "Karwendel, Wetterstein, Isartal.",
+"liste": [
+{
+"nom": "Hoher Kranzberg depuis Mittenwald",
+"texte": "Boucle de 12,5 km (3 h, 600 m de dénivé), de niveau moyen, avec le tour des lacs."
+},
+{
+"nom": "Tour du Lautersee",
+"texte": "Petite boucle par le Panoramaweg Kaffeefeld jusqu'au Lautersee, retour par le Laintal (1 h 30, facile)."
+},
+{
+"nom": "Wildensee et Kranzberg",
+"texte": "Depuis le parking des remontées, vers le Wildensee puis le sommet."
+}
+]
+}
+}
+}

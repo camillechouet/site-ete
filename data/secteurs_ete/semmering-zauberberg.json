@@ -1,0 +1,34 @@
+{
+"Semmering – Zauberberg": {
+"titre": "Semmering en été : Zauberberg, panoramas sur la Rax et le Schneeberg",
+"intro": "Le Semmering, surnommé le « Zauberberg », est entouré de la Rax et du Schneeberg, les plus hauts sommets de Basse-Autriche. La ligne ferroviaire du Semmering est classée au patrimoine mondial de l'UNESCO depuis 1998 et se découvre à pied.",
+"villages": [
+{
+"nom": "Semmering",
+"texte": "Station climatique de la Basse-Autriche. Le Hirschenkogel, relié par une télécabine, porte la Millenniumswarte.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, Bahnwanderweg, Panoramawandern Sonnwendstein – Zauberberg, VTT, parc de corde.",
+"vue": "Depuis le Hirschenkogel, panorama sur le Semmering-Rax-Schneeberg jusqu'au bassin de Vienne ; l'Adlitzgraben offre une vue sur la ligne ferroviaire.",
+"cadre": "Ligne ferroviaire du Semmering, patrimoine mondial de l'UNESCO."
+}
+],
+"balades": {
+"resume": "Le long de la ligne ferroviaire et sur les belvédères.",
+"paysage": "Rax, Schneeberg, bassin de Vienne.",
+"liste": [
+{
+"nom": "Bahnwanderweg Semmering",
+"texte": "Sentier qui suit la ligne ferroviaire du Semmering, avec des aires de repos et des points de vue photogéniques."
+},
+{
+"nom": "Panoramawanderweg Sonnwendstein – Zauberberg",
+"texte": "Vues sur le bassin de Vienne, la vallée de la Mürz et les derniers contreforts des Alpes orientales, Rax et Schneeberg."
+},
+{
+"nom": "Gipfel-Rundwanderweg Hirschenkogel",
+"texte": "Petite boucle familiale passant par la Millenniumswarte, qui offre une vue sur le Semmering, la Rax et le Schneeberg."
+}
+]
+}
+}
+}

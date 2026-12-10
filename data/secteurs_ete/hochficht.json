@@ -1,0 +1,26 @@
+{
+"Hochficht": {
+"titre": "Hochficht en été : plateau frontière du Böhmerwald",
+"intro": "Le Hochficht est un plateau du Böhmerwald, à la frontière entre l'Autriche et la République tchèque. Le Gipfel-Gehnussweg y traverse quatre sommets, avec des vues sur le Böhmerwald, le lac de Lipno et jusqu'aux Alpes.",
+"villages": [
+{
+"nom": "Hochficht",
+"texte": "Plateau du Böhmerwald, point de départ de sentiers de crête le long de la frontière.",
+"pour": "Randonneurs",
+"activites": "Randonnée, Weg der Entschleunigung.",
+"vue": "Sur le plateau, vue sur le Böhmerwald, le lac de Lipno et jusqu'aux Alpes.",
+"cadre": "Böhmerwald, région du Mühlviertel."
+}
+],
+"balades": {
+"resume": "Une boucle de crête sur quatre sommets.",
+"paysage": "Böhmerwald, Moldau, Alpes.",
+"liste": [
+{
+"nom": "Gipfel-Gehnussweg",
+"texte": "Boucle de 10,3 km (2 h 45), de niveau moyen, par le Stinglfelsen (1 260 m), le Hochficht, le Schönbergfelsen et le Reischlberg."
+}
+]
+}
+}
+}

@@ -1,0 +1,26 @@
+{
+"Monte Carpegna": {
+"titre": "Monte Carpegna en été : sentiers du parc du Sasso Simone et Simoncello",
+"intro": "Le Monte Carpegna (1 415 m selon le parc) est le sommet du Parc interrégional du Sasso Simone et Simoncello, dans le Montefeltro. Ses nombreux sentiers se prêtent à la randonnée, au VTT et à l'équitation, entre hêtraies et prairies.",
+"villages": [
+{
+"nom": "Carpegna",
+"texte": "Village sur le versant sud du Monte Carpegna, dans le territoire du parc, avec le siège du parc interrégional.",
+"pour": "Randonneurs, vététistes et cavaliers",
+"activites": "Randonnée, VTT, randonnée équestre.",
+"vue": "Vue sur le Sasso Simone depuis le Monte Simoncello.",
+"cadre": "Parc de 4 991 hectares ; le Sasso Simone et le Simoncello sont deux grands blocs calcaires à sommet plat."
+}
+],
+"balades": {
+"resume": "Des boucles dans le parc, de la hêtraie aux deux rochers.",
+"paysage": "Montefeltro, Sasso Simone et Simoncello.",
+"liste": [
+{
+"nom": "Faggete e prati del Monte Carpegna",
+"texte": "Itinéraire du parc dans les hêtraies et les prairies du Monte Carpegna."
+}
+]
+}
+}
+}

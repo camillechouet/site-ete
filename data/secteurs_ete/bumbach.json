@@ -1,0 +1,29 @@
+{
+"Bumbach": {
+"titre": "Bumbach en été : hameau du Schangnau face au Hohgant",
+"intro": "Bumbach est un hameau de Schangnau, dans l'Emmental, avec vue sur le Hohgant, montagne locale du Schangnau. Des chemins relient le hameau à la Marbachegg et à Kemmeriboden-Bad.",
+"villages": [
+{
+"nom": "Bumbach",
+"texte": "Hameau de Schangnau, desservi par le car postal (arrêt devant le restaurant Alpenrose).",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée, Themenweg Beat Feuz.",
+"vue": "Le Hohgant, montagne locale de Schangnau, semble à portée de main ; vue sur la Schrattenfluh."
+}
+],
+"balades": {
+"resume": "Un sentier à thème facile et une boucle avec la Marbachegg.",
+"paysage": "Hohgant, Schrattenfluh, Alpes bernoises.",
+"liste": [
+{
+"nom": "Themenweg Beat Feuz",
+"texte": "Chemin de 4,5 km (environ 1 h, 113 m de dénivelé), facile, le long de l'Emme de Bumbach à Kemmeriboden-Bad, avec une slackline pour les enfants."
+},
+{
+"nom": "Marbachegg – Bumbach – Marbach",
+"texte": "Boucle de 14 km (4 h) avec des vues sur la Schrattenfluh, le Hohgant et les Alpes bernoises."
+}
+]
+}
+}
+}

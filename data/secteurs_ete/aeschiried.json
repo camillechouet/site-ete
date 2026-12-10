@@ -1,0 +1,38 @@
+{
+"Aeschiried": {
+"titre": "Aeschiried en été : terrasse ensoleillée au-dessus du lac de Thoune",
+"intro": "Aeschiried est une terrasse ensoleillée au-dessus du lac de Thoune, avec vue sur le Niesen. Des chemins panoramiques mènent vers Spiez, Faulensee, Leissigen ou Därligen.",
+"villages": [
+{
+"nom": "Aeschiried",
+"texte": "Village sur la crête ensoleillée entre le Suldtal et le lac de Thoune, au-dessus de Spiez, desservi par bus (arrêt Aeschiried Schulhaus). Un restaurant s'y trouve.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, point de vue de l'Aussichtswarte, balançoire panoramique.",
+"vue": "Vue sur le lac de Thoune et sur le Niesen ; l'Aussichtswarte offre une vue plongeante sur le lac ; la balançoire panoramique ouvre sur les prés et, au loin, sur le lac.",
+"cadre": "Crête héritée de la dernière glaciation, entre le Suldtal et le lac de Thoune."
+}
+],
+"balades": {
+"resume": "Des chemins panoramiques au-dessus du lac de Thoune.",
+"paysage": "Lac de Thoune, Niesen, Morgenberghorn.",
+"liste": [
+{
+"nom": "Liebliche Landschaft am Thunersee",
+"texte": "Promenade facile de 7,7 km (2 h 10) d'Aeschiried à Faulensee."
+},
+{
+"nom": "Hinab und entlang dem Thunersee",
+"texte": "Randonnée de 11,2 km (3 h 10) d'Aeschiried à la gare de Spiez, avec un beau panorama."
+},
+{
+"nom": "Alpwiesen mit Seesicht",
+"texte": "Randonnée par la Brunnialp vers Leissigen, avec une vue magnifique depuis la Brunnialp."
+},
+{
+"nom": "Panoramaweg Kiental – Thunersee",
+"texte": "Itinéraire de 12,3 km (3 h 45) du Kiental à Aeschiried."
+}
+]
+}
+}
+}
