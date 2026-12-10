@@ -1,0 +1,39 @@
+{
+"Arber": {
+"titre": "Arber en été : le roi du Bayerischer Wald et ses deux lacs glaciaires",
+"intro": "Le Großer Arber (1 456 m) est le plus haut sommet du Bayerischer Wald. Le Großer Arbersee et le Kleiner Arbersee, deux lacs d'origine glaciaire, et un vaste panorama sur le Parc national et le Böhmerwald en font un site de randonnée.",
+"villages": [
+{
+"nom": "Arber",
+"texte": "Massif du Bayerischer Wald. Une télécabine mène à la station supérieure, d'où un chemin confortable conduit au sommet.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, tour des lacs, ascension du Großer Arber.",
+"lacs": "Le Großer Arbersee (947 m) se parcourt en 30 minutes par un sentier circulaire de 1,7 km certifié « Reisen für Alle » ; le Kleiner Arbersee est un lac de moraine de 6,3 ha, en réserve naturelle.",
+"vue": "Du sommet, vue sur le Kaitersberg, le Lamer Winkel, le Künische Gebirge, le Parc national et le Böhmerwald ; depuis le Richard-Wagner-Kopf, vue jusqu'aux Alpes.",
+"cadre": "Le Kleiner Arbersee est en réserve naturelle."
+}
+],
+"balades": {
+"resume": "Des tours de lac faciles et plusieurs boucles autour du sommet.",
+"paysage": "Bayerischer Wald, Arbersee.",
+"liste": [
+{
+"nom": "Rund um den Großen Arbersee",
+"texte": "Sentier circulaire de 1,7 km (30 minutes), facile, à l'ombre."
+},
+{
+"nom": "Arber – plateau sommital",
+"texte": "Balade de 1,9 km (45 minutes), facile."
+},
+{
+"nom": "Großer und Kleiner Arber",
+"texte": "Randonnée de 6,4 km (environ 3 h)."
+},
+{
+"nom": "Vom Arbersee auf den Arber",
+"texte": "Montée de 9 km (3 h 50)."
+}
+]
+}
+}
+}

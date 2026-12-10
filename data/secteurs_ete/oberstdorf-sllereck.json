@@ -1,0 +1,35 @@
+{
+"Oberstdorf – Söllereck": {
+"titre": "Söllereck en été : montagne familiale d'Oberstdorf face à l'Allgäu",
+"intro": "Le Söllereck est la montagne familiale d'Oberstdorf, côté allemand du Kleinwalsertal. Entre sentier pieds nus, Sölleralpe et vues sur la chaîne principale de l'Allgäu, la télécabine de Kornau ouvre des balades faciles.",
+"villages": [
+{
+"nom": "Oberstdorf",
+"alt": 813,
+"texte": "Village de l'Allgäu. Le Söllereck, montagne familiale, est desservi par une télécabine (station de vallée à Kornau).",
+"pour": "Familles",
+"activites": "Randonnée, Naturerlebnisweg avec sentier pieds nus, Allgäu Coaster, parcours de corde.",
+"vue": "La Sölleralpe, sur le versant sud-est de la crête du Fellhorn, offre une belle vue sur la chaîne principale de l'Allgäu.",
+"cadre": "Alpe Söller, avec fromage fabriqué sur place."
+}
+],
+"balades": {
+"resume": "Des balades faciles, du sentier d'alpage à la traversée vers le Fellhorn.",
+"paysage": "Allgäuer Hauptkamm, Kleinwalsertal.",
+"liste": [
+{
+"nom": "Söllereck – Sölleralpe",
+"texte": "Boucle de 6 km (environ 2 h, 140 m de dénivelé), facile, depuis la station supérieure de la télécabine."
+},
+{
+"nom": "Schönblickweg",
+"texte": "Chemin adapté aux poussettes."
+},
+{
+"nom": "Söllereck – Riezlern",
+"texte": "Descente à pied jusqu'à Riezlern, retour par le Walserbus."
+}
+]
+}
+}
+}

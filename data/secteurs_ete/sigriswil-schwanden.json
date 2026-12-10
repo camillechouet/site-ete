@@ -1,0 +1,41 @@
+{
+"Sigriswil-Schwanden": {
+"titre": "Sigriswil et Schwanden en été : terrasse au-dessus du lac de Thoune et passerelle panoramique",
+"intro": "Schwanden est un village de la commune de Sigriswil, à environ 500 mètres au-dessus du lac de Thoune. Passerelle panoramique, sentiers avec vue sur le lac et le Niesen : la région se prête aux randonnées panoramiques.",
+"villages": [
+{
+"nom": "Sigriswil",
+"texte": "Village au-dessus du lac de Thoune. Le Panoramaweg Chumewäldli – Rotbühl part du centre.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée, Panoramabrücke, bains dans le lac de Thoune, Panorama Rundweg Thunersee.",
+"lacs": "Plusieurs lieux de baignade sur le lac de Thoune, en contrebas.",
+"cadre": "Panoramabrücke, passerelle suspendue sur le Panorama Rundweg Thunersee.",
+"vue": "Le Panoramaweg offre des vues sur le lac de Thoune et sur le Niesen."
+},
+{
+"nom": "Schwanden",
+"texte": "Village à environ 500 mètres au-dessus du lac de Thoune. Le Landgasthof Rothorn et l'hôtel Risiko s'y trouvent.",
+"pour": "Randonneurs",
+"activites": "Randonnée, ascension du Sigriswiler Rothorn."
+}
+],
+"balades": {
+"resume": "Une balade facile depuis le village, un tour jusqu'à la tour de Blueme et le classique Sigriswiler Rothorn.",
+"paysage": "Lac de Thoune, Niesen, Alpes bernoises.",
+"liste": [
+{
+"nom": "Panoramaweg Chumewäldli – Rotbühl",
+"texte": "Boucle facile de 5,9 km (environ 1 h 40), avec vue sur le lac de Thoune et le Niesen."
+},
+{
+"nom": "Tour d'observation de Blueme",
+"texte": "Randonnée par la passerelle panoramique et le Margel, avec vue sur le Sigriswilergrat, le lac de Thoune et les Préalpes ; de la tour, 45 minutes à pied jusqu'à Schwanden."
+},
+{
+"nom": "Schwanden – Sigriswiler Rothorn",
+"texte": "Randonnée exigeante de 11,9 km (4 h 45) jusqu'au Sigriswiler Rothorn (2 051 m)."
+}
+]
+}
+}
+}

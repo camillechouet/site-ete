@@ -1,0 +1,34 @@
+{
+"Niederalpl": {
+"titre": "Niederalpl en été : col du parc naturel du Mürzer Oberland et alpages de la Hochsteiermark",
+"intro": "Le Niederalpl est un col du parc naturel du Mürzer Oberland, en Hochsteiermark. Des sentiers d'alpage y partent vers Schöneben, la Hohe Veitsch ou Mariazell.",
+"villages": [
+{
+"nom": "Niederalpl",
+"texte": "Col du Naturpark Mürzer Oberland avec le Gasthof Plodererhof, point de départ de plusieurs randonnées d'alpage.",
+"activites": "Randonnée d'alpage, 7-Punkte-Weg, ascension de la Hohe Veitsch.",
+"vue": "Depuis le Herrenboden, vue sur la Hohe Veitsch.",
+"cadre": "Naturpark Mürzer Oberland ; la Wetterinalm est gérée en été.",
+"pour": "Randonneurs"
+}
+],
+"balades": {
+"resume": "Des randonnées d'alpage faciles à longues, vers Schöneben, la Hohe Veitsch ou Mariazell.",
+"paysage": "Naturpark Mürzer Oberland, Hohe Veitsch.",
+"liste": [
+{
+"nom": "Niederalpl – Schöneben",
+"texte": "Randonnée d'alpage de 10,1 km (3 h 20, 438 m de dénivelé), de niveau moyen."
+},
+{
+"nom": "7-Punkte-Weg",
+"texte": "Sentier qui relie le Niederalpl à Mariazell ; le Herrenboden offre une vue sur la Hohe Veitsch."
+},
+{
+"nom": "BergZeitReise Hochsteiermark, étape 6",
+"texte": "Du Niederalpl à Neuberg an der Mürz par la Hohe Veitsch (1 981 m) : 23,8 km, environ 8 h 35."
+}
+]
+}
+}
+}

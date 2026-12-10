@@ -1,0 +1,30 @@
+{
+"Wolzenalp": {
+"titre": "Wolzenalp en été : alpage, tourbière et vue sur le Säntis",
+"intro": "La Wolzenalp, dans le Toggenburg, est une zone de détente familiale avec vue sur le Haut-Toggenburg et l'Alpstein, avec le Säntis, les Churfirsten et le Speer. Une tourbière riche en espèces et un sentier pieds nus complètent le site.",
+"villages": [
+{
+"nom": "Wolzenalp",
+"texte": "Zone familiale du Toggenburg, accessible en télésiège depuis Krummenau. Le Bergrestaurant Wolzenalp se trouve sur place.",
+"pour": "Familles",
+"activites": "Randonnée, parcours de la tourbière, sentier pieds nus.",
+"vue": "Vue sur le Säntis, les Churfirsten et l'Alpstein.",
+"cadre": "Moorlandschaft (tourbière d'altitude) riche en espèces."
+}
+],
+"balades": {
+"resume": "Une boucle de tourbière facile et un sentier thématique vers l'Ijental.",
+"paysage": "Toggenburg, Alpstein, Churfirsten.",
+"liste": [
+{
+"nom": "Moor-Rundgang de la Wolzenalp",
+"texte": "Boucle d'environ 45 minutes dans la tourbière d'altitude."
+},
+{
+"nom": "Klimaerlebnisweg Toggenburg",
+"texte": "Sentier thématique de 7,7 km (2 h 20) qui relie la Wolzenalp à l'Ijental."
+}
+]
+}
+}
+}

@@ -1,0 +1,31 @@
+{
+"Feldberg": {
+"titre": "Feldberg en été : le plus haut sommet du Schwarzwald, son lac de cirque et son panorama alpin",
+"intro": "Le Feldberg (1 493 m) est le plus haut sommet du Schwarzwald et de Bade-Wurtemberg. Par temps clair, la vue s'étend jusqu'aux Alpes. Le Feldsee, lac de cirque au pied du massif, ne se rejoint qu'à pied.",
+"villages": [
+{
+"nom": "Feldberg",
+"texte": "Massif du haut Schwarzwald, très fréquenté (environ un million de visiteurs par an). Le Seebuck porte le Feldbergturm, tour avec plateforme panoramique.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée, Feldbergsteig, Westweg.",
+"lacs": "Le Feldsee, lac de cirque à 1 108 m, large de 360 m et profond jusqu'à 30 m, ne se rejoint qu'à pied.",
+"vue": "Vue circulaire depuis le sommet et, par temps clair, sur les Alpes.",
+"cadre": "Haut Schwarzwald, sommet et lac de cirque."
+}
+],
+"balades": {
+"resume": "Un grand tour du massif et des montées plus faciles depuis le sud.",
+"paysage": "Schwarzwald, Feldsee.",
+"liste": [
+{
+"nom": "Feldbergsteig",
+"texte": "Randonnée de 12,4 km (environ 5 h, 570 m de dénivelé), exigeante, classée parmi les plus belles du Feldberg."
+},
+{
+"nom": "Westweg",
+"texte": "L'itinéraire passe par le Feldsee et le sommet du Feldberg."
+}
+]
+}
+}
+}

@@ -1,0 +1,38 @@
+{
+"Buchensteinwand": {
+"titre": "Buchensteinwand en été : le plus beau belvédère du Pillerseetal et son Jakobskreuz",
+"intro": "La Buchensteinwand (1 456 m) est présentée comme le plus beau belvédère du Pillerseetal, dans les Alpes de Kitzbühel. Au sommet, le Jakobskreuz, haut de 30 m, est présenté comme la plus grande croix sommitale accessible du monde, avec une plateforme panoramique.",
+"villages": [
+{
+"nom": "Buchensteinwand",
+"texte": "Sommet du Pillerseetal, atteignable à pied depuis St. Jakob in Haus, Fieberbrunn et St. Ulrich. Le Jakobskreuz mesure environ 30 m et dispose d'une plateforme panoramique ; l'Alpengasthof Buchensteinwand est au sommet.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, sentier botanique (Alpenblumenpfad), visite du Jakobskreuz.",
+"vue": "Depuis le Jakobskreuz, vue sur le Wilder Kaiser, le Kitzbüheler Horn, les Loferer et Leoganger Steinberge et les Hohe Tauern.",
+"cadre": "Hoametzl-Hütte sur la montagne."
+}
+],
+"balades": {
+"resume": "Un petit tour fleuri au sommet et des traversées jusqu'à Fieberbrunn ou Saint-Ulrich.",
+"paysage": "Pillerseetal, Wilder Kaiser, Hohe Tauern.",
+"liste": [
+{
+"nom": "Blumenlehrpfad",
+"texte": "Sentier botanique en boucle sur la Buchensteinwand."
+},
+{
+"nom": "Fieberbrunn – Buchensteinwand",
+"texte": "Montée d'environ 5 km (893 m de dénivelé) jusqu'à 1 442 m."
+},
+{
+"nom": "Überquerung Buchensteinwand",
+"texte": "Randonnée de 10 km (environ 4 h), de niveau moyen, qui traverse le sommet."
+},
+{
+"nom": "WaiWi, étape 2",
+"texte": "Étape 2, environ 5 h 30, par la Buchensteinwand."
+}
+]
+}
+}
+}
