@@ -1,0 +1,34 @@
+{
+"Speikboden": {
+"titre": "Speikboden en été : Sand in Taufers, Panoramaweg et Ahrntal",
+"intro": "Le Speikboden, au-dessus de Sand in Taufers, est un domaine de randonnée estival ; l'Ahrntal compte 84 trois-mille. La cabine part du grand parking de Drittelsand.",
+"villages": [
+{
+"nom": "Sand in Taufers",
+"texte": "Bourg du Tauferer Ahrntal, au pied du Speikboden.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, escalade, via ferrata, parapente, VTT, Family Funpark Leni.",
+"vue": "Sur le Panoramaweg et sur d'autres sentiers du Speikboden, de belles vues ; en descendant par Michlreis, vue sur les Alpes du Zillertal, l'Ahrntal et le Pojen.",
+"acces": "Cabine du Speikboden depuis Drittelsand, jusqu'à 2 000 m."
+}
+],
+"balades": {
+"resume": "Des sentiers faciles en altitude et des descentes vers le village.",
+"paysage": "Ahrntal, Alpes du Zillertal.",
+"liste": [
+{
+"nom": "Daimerweg (sentier n° 27)",
+"texte": "Depuis la cabine (environ 2 000 m), descente jusqu'à Sand in Taufers."
+},
+{
+"nom": "Hühnerspiel – Trejer Alm – Purstein",
+"texte": "Itinéraire par le Hühnerspiel, la Trejer Alm, le lac Trejer Lacke et les fermes de Purstein, jusqu'à Sand in Taufers."
+},
+{
+"nom": "Descente par Michlreis",
+"texte": "Belle vue sur les Alpes du Zillertal, l'Ahrntal et le Pojen."
+}
+]
+}
+}
+}

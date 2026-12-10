@@ -1,0 +1,35 @@
+{
+"Sillian": {
+"titre": "Sillian en été : Thurntaler, trois lacs et Sillianer Hütte",
+"intro": "Sillian, dans le Hochpustertal, est considérée comme l'une des communes les plus ensoleillées d'Autriche. La remontée du Thurntaler mène à 2 100 m, dans un paradis de randonnée.",
+"villages": [
+{
+"nom": "Sillian",
+"texte": "Chef-lieu du Hochpustertal en Tyrol oriental, à la frontière avec l'Italie.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée au Thurntaler, Wichtelpark, château de Heinfels, Karnischer Höhenweg.",
+"lacs": "Trois lacs au Thurntaler, accessibles par une randonnée facile de 3 km (1 h 30).",
+"vue": "Le Thurntaler culmine à environ 2 400 m.",
+"acces": "Télécabine du Thurntaler depuis Sillian, jusqu'à environ 2 100 m."
+}
+],
+"balades": {
+"resume": "Des balades faciles au Thurntaler et des randonnées vers les hauteurs.",
+"paysage": "Thurntaler, Hochpustertal.",
+"liste": [
+{
+"nom": "Autour du Thurntaler",
+"texte": "Randonnée facile de 7 km autour du Thurntaler."
+},
+{
+"nom": "Les 3 lacs du Thurntaler",
+"texte": "Randonnée facile de 3 km (1 h 30), 170 m de montée, jusqu'à 2 270 m."
+},
+{
+"nom": "Sillianer Hütte",
+"texte": "Randonnée de 9,5 km et 1 350 m de montée jusqu'à la cabane (2 447 m)."
+}
+]
+}
+}
+}

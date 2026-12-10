@@ -1,0 +1,35 @@
+{
+"Candanchú": {
+"titre": "Candanchú en été : Paso de Aspe, Pico Aspe et lacs d'altitude",
+"intro": "Candanchú, tout en haut de la vallée de l'Aragon, ouvre l'été sur des sentiers vers le Paso de Aspe, le Pico Aspe et plusieurs lacs d'altitude de la région.",
+"villages": [
+{
+"nom": "Candanchú",
+"texte": "Station du haut de la vallée de l'Aragon, dans les Pyrénées aragonaises.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, Pico Aspe, boucles dans la vallée.",
+"lacs": "Ibones d'Anayet, objectif de randonnée de la région.",
+"vue": "Le Pico Aspe (2 645 m) est l'un des sommets les plus emblématiques de la zone.",
+"acces": "Parking de la station à 1 580 m."
+}
+],
+"balades": {
+"resume": "Un tour facile autour du Paso de Aspe, des ibones et un sommet emblématique.",
+"paysage": "Pyrénées aragonaises, haut de la vallée d'Aspe.",
+"liste": [
+{
+"nom": "Tour de la tête de la vallée d'Aspe depuis Sansanet",
+"texte": "Circuit facile en boucle depuis Sansanet, qui passe par le Paso de Aspe."
+},
+{
+"nom": "Pico Aspe (2 645 m)",
+"texte": "Sommet réputé parmi les plus emblématiques de la zone, mais exigeant."
+},
+{
+"nom": "Canfranc",
+"texte": "Gare et village de Canfranc, cités parmi les dix plus beaux villages des Pyrénées aragonaises."
+}
+]
+}
+}
+}

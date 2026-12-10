@@ -1,0 +1,35 @@
+{
+"Grindelwald": {
+"titre": "Grindelwald en été : Pfingstegg, Männlichen et glaciers",
+"intro": "Grindelwald, à environ 1 000 m, s'étend dans un cirque de hautes montagnes. La Pfingstegg, le Männlichen et la gorge du glacier offrent des balades faciles, avec vues sur l'Eiger, le Mönch et la Jungfrau.",
+"villages": [
+{
+"nom": "Grindelwald",
+"texte": "Village niché dans un cirque entre de hautes montagnes (l'« Eigerdorf »), au départ du Männlichen et de la Pfingstegg.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, gorge du glacier, piste de luge d'été à la Pfingstegg.",
+"vue": "Depuis le Männlichen, belle vue sur l'Eiger, le Mönch et la Jungfrau.",
+"cadre": "Gletscherschlucht, avec ses moulins et ses blocs de marbre.",
+"acces": "Gondole Grindelwald – Männlichen en 19 minutes ; la Pfingstegg est accessible en été par téléphérique."
+}
+],
+"balades": {
+"resume": "De la gorge du glacier au Männlichen, des balades panoramiques sur les géants de l'Oberland.",
+"paysage": "Glaciers, parois rocheuses et alpages.",
+"liste": [
+{
+"nom": "Pfingstegg – Marmorbruch – Gletscherschlucht",
+"texte": "Descente de 2,4 km (environ 1 h) depuis la Pfingstegg jusqu'à la gorge du glacier."
+},
+{
+"nom": "Pfingstegg – Bäregg",
+"texte": "Boucle de 5,2 km (environ 3 h) : hormis une auberge, on n'y rencontre que des glaciers, des rochers et des alpages."
+},
+{
+"nom": "Männlichen – Panoramaweg",
+"texte": "Depuis le Männlichen, atteint en 19 minutes de gondole, panorama sur l'Eiger, le Mönch et la Jungfrau."
+}
+]
+}
+}
+}

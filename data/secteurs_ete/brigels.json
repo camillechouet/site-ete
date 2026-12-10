@@ -1,0 +1,44 @@
+{
+"Brigels": {
+"titre": "Brigels en été : trois villages de la Surselva, panoramas et sentiers culturels",
+"intro": "Brigels, Waltensburg et Andiast forment une petite région familiale de la Surselva, dans la vallée du Rhin antérieur. Les sentiers relient les villages à travers prairies et alpages, avec des vues sur la Surselva.",
+"villages": [
+{
+"nom": "Brigels",
+"texte": "Centre de la région de vacances Brigels-Waltensburg-Andiast, dans la vallée du Rhin antérieur.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, parcours gourmand entre les trois villages.",
+"vue": "Sur la randonnée panoramique Cuolms e Pradas, vues sur la Surselva et ses alpages.",
+"acces": "Une navette relie Brigels et Andiast deux fois par jour en été."
+},
+{
+"nom": "Waltensburg",
+"texte": "Enclave protestante célèbre pour les fresques du « Maître de Waltensburg » dans l'église du village.",
+"activites": "Randonnée, sentier des trésors culturels (étape rafraîchissements)."
+},
+{
+"nom": "Andiast",
+"texte": "Étape du parcours gourmand et point de départ de la randonnée des Alpes d'Andiast.",
+"activites": "Randonnée, scierie Gneida (démonstration du travail du bois à la force de l'eau)."
+}
+],
+"balades": {
+"resume": "Des boucles reliant les trois villages, des alpages et des sites culturels.",
+"paysage": "Alpages, prairies, Surselva.",
+"liste": [
+{
+"nom": "Alpes d'Andiast",
+"texte": "Randonnée exigeante de 14,3 km à travers les Maiensäss des alpes d'Andiast et de Brigels, avec un beau panorama sur tout le parcours."
+},
+{
+"nom": "Tour des trésors culturels",
+"texte": "Itinéraire balisé reliant Brigels, Andiast et Waltensburg, avec une étape rafraîchissements dans chaque village, le mémorial Escherstein à Crest la Crusch et les fresques de Waltensburg."
+},
+{
+"nom": "Autour du Grep da Plaids",
+"texte": "Boucle de 8 km, avec des parois de roche claire (rauhwacke), des tours rocheuses insolites et une zone humide à Arblatsch."
+}
+]
+}
+}
+}

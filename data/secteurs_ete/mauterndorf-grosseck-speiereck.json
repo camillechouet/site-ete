@@ -1,0 +1,36 @@
+{
+"Mauterndorf – Grosseck-Speiereck": {
+"titre": "Mauterndorf en été : Speiereck, Trogalmseen et château du Lungau",
+"intro": "Mauterndorf, dans la réserve de biosphère de l'UNESCO du Lungau salzbourgeois, associe son château médiéval du XIIIe siècle, dix sentiers de promenade et des remontées vers le Speiereck.",
+"villages": [
+{
+"nom": "Mauterndorf",
+"alt": 1123,
+"texte": "Marché historique du Lungau, dominé par le château de Mauterndorf, qui abrite le musée du paysage du Lungau.",
+"pour": "Familles, randonneurs, cyclistes.",
+"activites": "Dix sentiers locaux dont la randonnée des lacs de Trogalm et le NaturPur-Weg (50 stations), quinze circuits VTT, chemin de fer de la Taurach.",
+"vue": "Le sommet du Speiereck (2 411 m) offre un panorama.",
+"cadre": "Réserve de biosphère de l'UNESCO du Lungau.",
+"acces": "Les remontées à cabines de 8 places depuis Mauterndorf et St. Michael conviennent aux poussettes et aux fauteuils roulants."
+}
+],
+"balades": {
+"resume": "Des promenades de village, des lacs de montagne et des sommets au départ de Mauterndorf.",
+"paysage": "Réserve de biosphère de l'UNESCO du Lungau.",
+"liste": [
+{
+"nom": "Lacs de Trogalm",
+"texte": "La Trogalm (1 808 m) est l'étape de la randonnée des lacs de Trogalm (Trogalmseen)."
+},
+{
+"nom": "Speiereck",
+"texte": "Randonnée panoramique qui passe par le Speiereck (2 411 m) et la Speiereckhütte (2 066 m)."
+},
+{
+"nom": "Château de Mauterndorf – Sonnalm (Grosseck)",
+"texte": "Boucle de 13 km (environ 4 h 15), exigeante, qui monte d'environ 1 140 m à environ 1 800 m."
+}
+]
+}
+}
+}

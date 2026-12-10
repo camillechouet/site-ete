@@ -1,0 +1,34 @@
+{
+"Port del Comte": {
+"titre": "Port del Comte en été : massif calcaire du Solsonès et Pedró dels Quatre Batlles",
+"intro": "Port del Comte est un massif calcaire du Prépyrénées catalan, au nord-ouest du Solsonès. Il offre de vastes prairies et le Pedró dels Quatre Batlles, son point culminant et celui de la comarque.",
+"villages": [
+{
+"nom": "Port del Comte",
+"texte": "Station du massif de Port del Comte, dans les Prépyrénées catalans.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, vélo (nombreux cyclistes toute l'année).",
+"vue": "Depuis le massif, vues sur les Pyrénées, le Cadí, le Pedraforca et le Solsonès.",
+"cadre": "Pentes douces et pierreuses, vastes prairies ; phénomène karstique du Forat de la Bòfia."
+}
+],
+"balades": {
+"resume": "Des randonnées de moyenne difficulté vers les sommets du massif.",
+"paysage": "Prairies d'altitude, crêtes calcaires.",
+"liste": [
+{
+"nom": "Pedró dels Quatre Batlles",
+"texte": "Plus haut sommet du massif et du Solsonès (environ 2 380 m) ; itinéraire de difficulté moyenne depuis la station, par des pentes douces et pierreuses et de vastes prairies."
+},
+{
+"nom": "Tossa Pelada (2 379 m)",
+"texte": "Autre sommet du massif de Port del Comte."
+},
+{
+"nom": "Tuixent – Sant Llorenç de Morunys (GR 7)",
+"texte": "Étape de 14,9 km du GR 7 entre Tuixent et Sant Llorenç de Morunys."
+}
+]
+}
+}
+}

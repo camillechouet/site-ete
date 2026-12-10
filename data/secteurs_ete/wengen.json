@@ -1,0 +1,35 @@
+{
+"Wengen": {
+"titre": "Wengen en été : Männlichen, Kleine Scheidegg et Lauberhorn",
+"intro": "Wengen, village sans voiture accessible par la Wengernalpbahn, est au pied de l'Eiger, du Mönch et de la Jungfrau. L'été, le téléphérique du Männlichen ouvre sur des chemins panoramiques.",
+"villages": [
+{
+"nom": "Wengen",
+"alt": 1275,
+"texte": "Village sans voiture du Lauberhorn, desservi par la Wengernalpbahn.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, Lauberhorn Trail, Sennenspielplatz au Männlichen.",
+"vue": "Depuis le Männlichen, vue sur l'Eiger, le Mönch et la Jungfrau ; la Wengernalpbahn offre de belles vues sur le Lauterbrunnental.",
+"acces": "Téléphérique Wengen–Männlichen, avec une plate-forme panoramique en été."
+}
+],
+"balades": {
+"resume": "Des chemins faciles entre Männlichen et Kleine Scheidegg, ou de beaux parcours en descente vers Wengen.",
+"paysage": "Eiger, Mönch, Jungfrau, Lauterbrunnental.",
+"liste": [
+{
+"nom": "Männlichen – Kleine Scheidegg",
+"texte": "Randonnée facile de 6,3 km (2 h) sur un chemin d'altitude, avec la face nord de l'Eiger, le Mönch et la Jungfrau en toile de fond."
+},
+{
+"nom": "Männlichen – Wengen",
+"texte": "Environ 2 h 40 (11,5 km) via la Kleine Scheidegg, en suivant la légendaire piste du Lauberhorn, avec de larges panoramas."
+},
+{
+"nom": "Wengen – Wengernalp – Kleine Scheidegg",
+"texte": "Sentier classique de 6,7 km."
+}
+]
+}
+}
+}
