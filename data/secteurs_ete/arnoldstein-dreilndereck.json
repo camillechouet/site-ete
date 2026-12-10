@@ -1,0 +1,31 @@
+{
+"Arnoldstein – Dreiländereck": {
+"titre": "Arnoldstein en été : le Dreiländereck, sommet aux trois frontières",
+"intro": "Arnoldstein, au sud de la Carinthe, se trouve à la jonction de l'Autriche, de l'Italie et de la Slovénie. Le Dreiländereck, sa montagne, est le point de jonction des trois pays ; l'été, il attire les randonneurs, et la commune est traversée par la piste cyclable Alpe-Adria.",
+"villages": [
+{
+"nom": "Arnoldstein",
+"texte": "Marché de la basse vallée du Gail, au pied du Dreiländereck. Les remontées mécaniques des Bergbahnen Dreiländereck, à Seltschach, desservent la montagne ; la ruine du monastère bénédictin domine la ville.",
+"pour": "Randonneurs et cyclistes",
+"activites": "Randonnée au Dreiländereck, piste cyclable Alpe-Adria, tour des trois pays.",
+"vue": "Au sommet, monuments, émetteur, bancs et nombreux points de vue ; la ruine du monastère domine le point de rencontre de l'Autriche, de l'Italie et de la Slovénie.",
+"cadre": "Chaîne des Karawanken, à la frontière des trois pays.",
+"acces": "Gare de banlieue d'Arnoldstein, puis bus jusqu'à la station de départ de la télécabine."
+}
+],
+"balades": {
+"resume": "La montée au Dreiländereck et les tours le long de la crête-frontière.",
+"paysage": "Karawanken, Alpes juliennes, Gailtal.",
+"liste": [
+{
+"nom": "Rundtour zum Dreiländereck",
+"texte": "Boucle exigeante au départ de Seltschach, par la crête-frontière jusqu'au Dreiländereck, avec retour par le Monte Comizza."
+},
+{
+"nom": "Dobratsch Runde, étape 4",
+"texte": "Étape de 16,5 km et 971 m de montée jusqu'au Dreiländereck et au Monte Comizza, avant la descente vers Arnoldstein."
+}
+]
+}
+}
+}

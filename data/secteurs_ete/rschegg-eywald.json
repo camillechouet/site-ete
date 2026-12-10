@@ -1,0 +1,34 @@
+{
+"Rüschegg-Eywald": {
+"titre": "Rüschegg-Eywald en été : forêts, alpages et vue sur la chaîne du Gantrisch",
+"intro": "La commune de Rüschegg, dans le parc naturel du Gantrisch, se situe au nord des sommets de l'Ochsen, du Gantrisch et du Bürglen. Forêts, pâturages et 14 bas-marais d'importance nationale y dessinent un paysage rural, avec le parc des étoiles du Gantrisch pour les soirées.",
+"villages": [
+{
+"nom": "Eywald",
+"texte": "Village de vacances installé dans les alpages boisés de l'Eywald, en situation pré-alpine tranquille selon l'office de tourisme. Les clairières ouvrent des vues sur la chaîne du Gantrisch et sur le Jura.",
+"pour": "Familles",
+"activites": "Randonnée, Gäggersteg, Gantrisch Panoramaweg.",
+"vue": "Depuis les clairières de l'Eywald, vue sur la chaîne du Gantrisch et le Jura ; sur la descente par un ancien chemin de bétail, l'église de Rüschegg se découvre sur le versant opposé.",
+"cadre": "Parc naturel du Gantrisch et son parc des étoiles."
+}
+],
+"balades": {
+"resume": "Un sentier familial sur passerelle, une grande crête panoramique et des boucles en forêt.",
+"paysage": "Gantrisch, Jura, forêts de l'Eywald.",
+"liste": [
+{
+"nom": "Gäggersteg",
+"texte": "Sentier familial et thématique de 2,9 km, facile, sur passerelle ; il fait aussi partie du Gantrisch Panoramaweg."
+},
+{
+"nom": "Gantrisch Panoramaweg",
+"texte": "Itinéraire de crête avec le Gäggersteg parmi ses points forts, dans le parc naturel du Gantrisch."
+},
+{
+"nom": "Forêts de l'Eywald",
+"texte": "Descente par un ancien chemin de bétail à travers la forêt, avec vue sur l'église de Rüschegg."
+}
+]
+}
+}
+}

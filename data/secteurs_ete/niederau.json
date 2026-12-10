@@ -1,0 +1,36 @@
+{
+"Niederau": {
+"titre": "Niederau en été : porte d'entrée de la Wildschönau, Markbachjoch et lac d'altitude",
+"intro": "Niederau est la première commune que l'on rencontre en arrivant dans la Wildschönau par l'est, dans les Alpes de Kitzbühel. La télécabine du Markbachjoch ouvre la montagne aux randonneurs, avec un lac de retenue ponctué de sculptures et le départ du Wildschönauer Höhenweg.",
+"villages": [
+{
+"nom": "Niederau",
+"alt": 826,
+"texte": "Village de la Wildschönau, en fond de vallée, avec la télécabine du Markbachjoch au départ de la commune. Bus et « Bummelbahn » desservent l'arrêt Niederau Berglift.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, parcours sur sentier thématique de l'Auenweg, télécabine du Markbachjoch.",
+"lacs": "Au Mittermoosenalm, un lac de retenue entouré de sculptures métalliques, à une trentaine de minutes à pied de la gare de la télécabine.",
+"vue": "Randonnée panoramique du Markbachjoch à Niederau sur des chemins faciles, en passant par le parc de sculptures.",
+"cadre": "Haute vallée des Alpes de Kitzbühel."
+}
+],
+"balades": {
+"resume": "Une descente panoramique depuis le Markbachjoch, un sentier de plaine en boucle et le grand Höhenweg.",
+"paysage": "Alpes de Kitzbühel, Wildschönau.",
+"liste": [
+{
+"nom": "Markbachjoch – lac de retenue – Niederau",
+"texte": "Randonnée de 6,7 km (1 h 30), de la télécabine à Niederau, par le parc de sculptures."
+},
+{
+"nom": "Auenweg de Niederau",
+"texte": "Boucle familiale au départ de la télécabine du Markbachjoch (point haut à 954 m), adaptée aux fauteuils roulants en été."
+},
+{
+"nom": "Wildschönauer Höhenweg",
+"texte": "Itinéraire de crête qui part du Markbachjoch, enchaîne quatre sommets et mène à la Schönangeralm."
+}
+]
+}
+}
+}

@@ -1,0 +1,26 @@
+{
+"Springenboden": {
+"titre": "Springenboden en été : la terrasse ensoleillée du Diemtigtal",
+"intro": "Springenboden est une terrasse sur le versant ensoleillé du Diemtigtal, dans le parc naturel du même nom, entourée de sommets. En été, c'est un point de départ pour la randonnée avec des aires de grillades et un point de vue facile d'accès.",
+"villages": [
+{
+"nom": "Springenboden",
+"texte": "Lieu-dit en hauteur du Diemtigtal, atteint par une route étroite qui monte de la vallée. Deux restaurants sur place.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, grillades, Schwingerweg, sentiers sur un réseau de 7 km.",
+"vue": "Vue sur le Diemtigtal depuis la « terrasse ensoleillée » ; la place de feu du Schwingerweg, ouverte de mai à octobre, offre aussi un point de vue.",
+"cadre": "Parc naturel du Diemtigtal, paysage d'alpages sans foule."
+}
+],
+"balades": {
+"resume": "Un réseau de sentiers sur la terrasse, avec un parcours thématique sur la lutte suisse.",
+"paysage": "Diemtigtal.",
+"liste": [
+{
+"nom": "Schwingerweg",
+"texte": "Sentier thématique consacré à la lutte suisse, avec place de feu et vue sur la vallée."
+}
+]
+}
+}
+}

@@ -1,0 +1,31 @@
+{
+"Oberjoch": {
+"titre": "Oberjoch en été : le plus haut village alpin d'Allemagne, entre Allgäu et Tannheimer Tal",
+"intro": "Oberjoch, quartier de Bad Hindelang, est présenté comme le plus haut village alpin d'Allemagne. En été, l'Iselerbahn et les sentiers autour du col ouvrent des randonnées vers l'Iseler et le Spieser, avec une petite baignade dans le Hochmoor.",
+"villages": [
+{
+"nom": "Oberjoch",
+"texte": "Village de montagne de la commune de Bad Hindelang, au col d'Oberjoch.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée, baignade au Hochmoor, Iselerbahn.",
+"lacs": "Baignade gratuite à la Badestelle Hochmoor Oberjoch.",
+"vue": "Depuis la station supérieure de l'Iselerbahn, un chemin fleuri mène au sommet de l'Iseler.",
+"cadre": "Anciens chemins de contrebandiers au départ de l'Oberjochpass."
+}
+],
+"balades": {
+"resume": "Des sentiers au départ du col et des ascensions vers l'Iseler et le Spieser.",
+"paysage": "Allgäuer Alpen, Tannheimer Tal.",
+"liste": [
+{
+"nom": "Spieser – Hirschalpe",
+"texte": "Boucle de 9,6 km (environ 3 h 20, 510 m de dénivelé) au départ d'Oberjoch, par le sommet du Spieser et la Hirschalpe."
+},
+{
+"nom": "Oberjochpass et Hochmoor",
+"texte": "Sortie facile, adaptée à une première randonnée, qui passe par le Hochmoor d'Oberjoch."
+}
+]
+}
+}
+}

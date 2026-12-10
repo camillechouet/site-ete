@@ -1,0 +1,41 @@
+{
+"Pertisau – Karwendel": {
+"titre": "Pertisau en été : lac d'Achensee et crêtes du parc naturel du Karwendel",
+"intro": "Pertisau, sur la rive ouest de l'Achensee, est le point de départ du parc naturel du Karwendel, présenté comme la plus vaste réserve naturelle d'Europe. Entre plages du lac et sommets comme la Seebergspitze (2 085 m), l'été se partage entre baignade, bateau et randonnée.",
+"villages": [
+{
+"nom": "Pertisau",
+"alt": 952,
+"texte": "Village de l'Achensee, avec l'embarcadère principal de la compagnie de bateaux du lac et la télécabine Karwendel-Bergbahn qui monte au Zwölferkopf.",
+"pour": "Familles, randonneurs et amateurs de lac",
+"activites": "Randonnée, bateau, baignade, ascension de la Seebergspitze.",
+"lacs": "Plage de Pertisau (Strandbad) sur l'Achensee ; des bateaux relient Pertisau à Achenkirch et à la Gaisalm.",
+"vue": "Depuis la Seebergspitze (2 085 m), vue sur le Karwendel, le Rofan et l'Achensee.",
+"cadre": "Parc naturel du Karwendel ; le Zwölferkopf (950–1 500 m) est accessible en télécabine depuis Pertisau.",
+"acces": "Bus régional jusqu'à l'arrêt Pertisau Karwendellift, au pied de la télécabine."
+}
+],
+"balades": {
+"resume": "Un sentier de lac, des tours depuis le Zwölferkopf et un grand sommet panoramique.",
+"paysage": "Achensee, Karwendel, Rofan.",
+"liste": [
+{
+"nom": "Pertisau – Gaisalm – Achenkirch",
+"texte": "Sentier de 9 km le long du lac, en partie taillé dans la roche, avec retour possible en bateau depuis la Gaisalm."
+},
+{
+"nom": "Pertisau – Seebergspitze",
+"texte": "Randonnée exigeante de 4,7 km, environ 3 h, 1 148 m de dénivelé positif, jusqu'au sommet à 2 085 m."
+},
+{
+"nom": "Stanser Joch depuis le Zwölferkopf",
+"texte": "Boucle de 10,2 km (environ 5 h, 700 m de dénivelé) depuis la station supérieure de la Karwendel-Bergbahn jusqu'à 2 102 m."
+},
+{
+"nom": "Weißenbachsattel",
+"texte": "Tour en boucle depuis Pertisau par le Zwölferkopf, via le col du Weißenbachsattel à 1 695 m."
+}
+]
+}
+}
+}

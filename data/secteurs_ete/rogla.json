@@ -1,0 +1,32 @@
+{
+"Rogla": {
+"titre": "Rogla en été : forêts, tourbière et lacs du Pohorje",
+"intro": "Rogla est une station du Pohorje, à proximité de Zreče. La destination Rogla-Pohorje est décrite comme un monde de vastes forêts, de tourbières et de lacs, avec des sentiers qui relient Rogla à Zreče et à ses eaux thermales.",
+"villages": [
+{
+"nom": "Rogla",
+"texte": "Station de montagne du Pohorje. L'arrêt de bus de Rogla est proche de l'Hotel Planja, du départ des sentiers et du Treetop Walk.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, vélo, Park Mašinžaga avec toboggan volant, parcours pédagogique du Škrat, sentier sensoriel, Pohorska vasica.",
+"lacs": "Les Lovrenc Lakes, mares de tourbière dans le Pohorje.",
+"vue": "Tour d'observation de Rogla, avec toboggan en tunnel à l'intérieur de la tour.",
+"cadre": "Forêts, tourbière et lacs ; la réserve forestière de Greben Rogle ; Terme Zreče à proximité.",
+"acces": "Bus Nomago depuis Celje avec un changement à Zreče, et navette Rogla-Pohorje."
+}
+],
+"balades": {
+"resume": "Des sentiers thématiques autour de Rogla et des itinéraires vers les tourbières.",
+"paysage": "Forêts du Pohorje, tourbière, lacs.",
+"liste": [
+{
+"nom": "Rogla – Zreče",
+"texte": "Des sentiers relient Rogla à Zreče et à son centre thermal."
+},
+{
+"nom": "Lovrenc Lakes",
+"texte": "Visite des mares de tourbière des Lovrenc Lakes, dans le Pohorje."
+}
+]
+}
+}
+}

@@ -1,0 +1,46 @@
+{
+"Unken – Heutal": {
+"titre": "Unken et Heutal en été : village de randonnée du Saalachtal et haute vallée d'alpages",
+"intro": "Unken, porte du Pinzgau, porte le label autrichien de village de randonnée. Au nord du village, le Heutal est une haute vallée d'alpages qui sert de point de départ à des tours aux panoramas sur la vallée et les montagnes de part et d'autre de la frontière.",
+"villages": [
+{
+"nom": "Unken",
+"texte": "Village du Salzburger Saalachtal, accessible par la ligne de bus 260 ; une navette dessert le Heutal depuis le centre.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée, baignade, canyoning, rafting et paddle en eaux vives sur la Saalach.",
+"lacs": "La Saalach, rivière de montagne à l'eau claire, offre baignade et activités d'eaux vives.",
+"cadre": "Label de village de randonnée autrichien (Wandergütesiegel)."
+},
+{
+"nom": "Heutal",
+"texte": "Haute vallée au nord d'Unken, jalonnée de chalets et d'alpages, avec l'Alpengasthof Almrose et la Wildalm comme étapes.",
+"pour": "Randonneurs",
+"activites": "Randonnée, tours d'alpage vers la Wildalm et la Hochalm.",
+"vue": "Sur la boucle Heutal – Winklmoosalm – Moarlack, panoramas sur le Heutal et les montagnes autrichiennes et allemandes ; fin juin et début juillet, belle flore dans les prairies.",
+"acces": "Route du Heutal depuis Unken, ou navette depuis le centre d'Unken."
+}
+],
+"balades": {
+"resume": "Des tours d'alpage faciles et des boucles plus longues autour du Heutal.",
+"paysage": "Saalachtal, Heutal, côté allemand voisin.",
+"liste": [
+{
+"nom": "Heutal – Wildalm",
+"texte": "Boucle de 6,8 km (environ 1 h 45, 300 m de dénivelé) jusqu'à la Wildalm, en montant par le Wildalmsteig."
+},
+{
+"nom": "Heutal – Winklmoosalm – Moarlack",
+"texte": "Boucle de 16,3 km avec panoramas sur le Heutal et les montagnes voisines."
+},
+{
+"nom": "Hochalm et Peitingköpfl",
+"texte": "Tour de 8,6 km (environ 4 h, 700 m de dénivelé) jusqu'à la Hochalm et au sommet du Peitingköpfl."
+},
+{
+"nom": "Rund um den Achberg",
+"texte": "Boucle de 23,8 km (environ 6 h) qui traverse l'Aschauerklamm et l'Innersbachklamm avant de regagner Unken."
+}
+]
+}
+}
+}
