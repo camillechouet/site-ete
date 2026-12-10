@@ -1,0 +1,36 @@
+{
+"Planneralm": {
+"titre": "Planneralm en été : Plannersee, Plannerkessel et crêtes des Schladminger Tauern",
+"intro": "La Planneralm est un village de montagne à 1 600 m, dans les Schladminger Tauern. L'été, le Plannersee en fait un but de promenade pour les familles, et les crêtes du Plannerkessel offrent un beau panorama.",
+"villages": [
+{
+"nom": "Planneralm",
+"alt": 1600,
+"texte": "Village de montagne accessible par une route de montagne de 12 km, sans péage, depuis Donnersbach. Le stationnement y est gratuit.",
+"pour": "Familles et marcheurs",
+"activites": "Randonnées et courses de montagne autour du Plannerkessel, trail, tir à l'arc 3D, Motorikpark avec éléments d'entraînement, d'escalade et d'équilibre, distillerie de pin des montagnes (Latschenbrennerei).",
+"lacs": "Le Plannersee est un but de randonnée apprécié des familles avec enfants en été.",
+"vue": "Sur la crête, panorama sur les sommets du Plannerkessel.",
+"acces": "Depuis la B320 au rond-point de Trautenfels, direction Irdning, Donnersbach et Donnersbachwald, puis la route de montagne."
+}
+],
+"balades": {
+"resume": "Promenade facile jusqu'au Plannersee et itinéraires de crête autour du Plannerkessel.",
+"paysage": "Plannerkessel et Schladminger Tauern.",
+"liste": [
+{
+"nom": "Plannerseeweg",
+"texte": "Promenade jusqu'au Plannersee, avec possibilité de poursuivre vers la crête, par le Alten Plannerkreuz ou en montant au Plannerknot."
+},
+{
+"nom": "Gratwanderung hoch über der Planneralm",
+"texte": "Circuit alpin de 8,6 km (4 h, 720 m de dénivelé, 2 037 m au point le plus haut), de difficulté moyenne : sentier étroit sur la crête, plusieurs sommets du Plannerkessel et retour par la Goldbachscharte et un cirque riche en eau."
+},
+{
+"nom": "Panoramaseeweg",
+"texte": "Itinéraire panoramique ; un détour par le Neues Plannerkreuz vaut le coup."
+}
+]
+}
+}
+}

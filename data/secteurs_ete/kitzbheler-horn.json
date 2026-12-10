@@ -1,0 +1,37 @@
+{
+"Kitzbüheler Horn": {
+"titre": "Kitzbüheler Horn en été : panorama à 360° et jardin alpin",
+"intro": "Le Kitzbüheler Horn (1 996 m) est un belvédère à 360° sur le Wilder Kaiser, les Kitzbüheler Alpen et les Loferer et Leoganger Steinberge. Son jardin de fleurs alpines rassemble plus de 400 espèces.",
+"villages": [
+{
+"nom": "Kitzbüheler Horn",
+"alt": 1996,
+"texte": "Montagne de Kitzbühel et de St. Johann in Tirol, couronnée d'un émetteur et d'une croix sommitale. La Horn Gipfelbahn mène au Gipfelhaus ; la route panoramique conduit directement à l'Alpenhaus.",
+"pour": "Familles et marcheurs",
+"activites": "Jardin de fleurs alpines, sentier d'escalade pour enfants, sentier karstique de 2,4 km, deux via ferratas.",
+"lacs": "Le Hornköpflsee sur la boucle Alpenblumen Panorama.",
+"vue": "Rundumblick à 360° : Wilder Kaiser, Kitzbüheler Alpen, Loferer et Leoganger Steinberge.",
+"cadre": "L'Alpenblumengarten couvre environ 20 000 m² et présente plus de 400 plantes, locales ou venues d'autres massifs européens et de l'Himalaya.",
+"acces": "Hornbahn I et Horn Gipfelbahn depuis Kitzbühel ; aire de jeux près de l'Alpenhaus."
+}
+],
+"balades": {
+"resume": "Promenade en famille dans le jardin alpin, circuit panoramique et Höhenweg autour du sommet.",
+"paysage": "Wilder Kaiser, Kitzbüheler Alpen, Loferer et Leoganger Steinberge.",
+"liste": [
+{
+"nom": "Alpenblumengarten",
+"texte": "Promenade familiale de 2 km (1 h, 320 m de descente) entre la station haute du Horn et l'Alpenhaus, à travers le jardin de fleurs alpines."
+},
+{
+"nom": "Alpenblumen Panorama",
+"texte": "Circuit de 8,5 km (4 h), difficulté moyenne, par la Hornkapelle, le sentier d'escalade des enfants, l'Alpenblumengarten et le Hornköpflsee."
+},
+{
+"nom": "Horn-Gipfel-Höhenweg",
+"texte": "Boucle de 5 km (3 h) depuis le côté de St. Johann in Tirol, par un portail rocheux, des alpages et une chapelle jusqu'au sommet, avec une vue sur le Wilder Kaiser."
+}
+]
+}
+}
+}

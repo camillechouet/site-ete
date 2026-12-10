@@ -1,0 +1,49 @@
+{
+"Hinterstoder – Höss": {
+"titre": "Hinterstoder – Höss en été : alpages, lac de montagne et Totes Gebirge",
+"intro": "À Hinterstoder, la gondole monte aux Hutterer Böden (1 357 m), puis le Höss Express mène au plateau de la Hutterer Höss. De là partent des randonnées d'alpage en famille ou plus alpines, avec un tour d'horizon grandiose sur les montagnes de la vallée de la Stoder.",
+"villages": [
+{
+"nom": "Hinterstoder",
+"texte": "Village du fond de la vallée de la Stoder, dans la région Pyhrn-Priel. Le centre du village est le point de départ de la gondole et du Höss Express.",
+"pour": "Familles et marcheurs",
+"activites": "Randonnées sur le réseau RundWanderWelt Hinterstoder.",
+"lacs": "Le Schafkogelsee brille au milieu du plateau de la Höss.",
+"vue": "Depuis la Hutterer Höss, tour d'horizon grandiose sur les montagnes de la vallée de la Stoder.",
+"cadre": "Le Weißenbachtal est un vallon latéral de la Stoder décrit comme particulièrement romantique."
+},
+{
+"nom": "Hutterer Böden",
+"alt": 1357,
+"texte": "Station intermédiaire à l'arrivée de la gondole, point de départ de la Hutterer Almen-Runde et du chemin vers la Hutterer Höss.",
+"pour": "Familles",
+"activites": "Promenade d'une demi-heure jusqu'au Hutterer See ; une aire de jeux avec bac à sable, balançoires et toboggan est proche.",
+"lacs": "Hutterer See."
+},
+{
+"nom": "Hutterer Höss",
+"texte": "Le Berggasthof Hutterer Höss propose une cuisine traditionnelle et une grande terrasse ensoleillée, juste sous la station haute du Höss Express.",
+"pour": "Familles et marcheurs",
+"vue": "Tour d'horizon grandiose sur la montagne de la vallée de la Stoder."
+}
+],
+"balades": {
+"resume": "Boucles d'alpage au départ des Hutterer Böden et de la Hutterer Höss, du plateau familial aux itinéraires plus longs.",
+"paysage": "Totes Gebirge, plateau de la Höss et vallée de la Stoder.",
+"liste": [
+{
+"nom": "Höss-Runde",
+"texte": "Petite randonnée d'alpage, particulièrement adaptée aux familles, sur le plateau de la Höss avec son lac de montagne au milieu ; retour par la digue du Schafkogelsee et une petite chapelle."
+},
+{
+"nom": "Hutterer Almen-Runde",
+"texte": "Circuit de difficulté moyenne avec un beau panorama, depuis les Hutterer Böden, par la Hutterer Alm, le Hutterer See et les pentes de la Höss jusqu'à l'Edtbauernalm (environ 3 h)."
+},
+{
+"nom": "Hutterer Böden – Hutterer Höss",
+"texte": "Environ 3,8 km sur chemins et pistes en gravier, par les étangs d'altitude, jusqu'au Berggasthaus et à la station haute du Höss Express."
+}
+]
+}
+}
+}

@@ -1,0 +1,42 @@
+{
+"Zell am See": {
+"titre": "Zell am See en été : lac, Schmittenhöhe et panorama sur les Hohe Tauern",
+"intro": "Zell am See est entourée par le lac, les pentes vertes de la Schmittenhöhe et le glacier du Kitzsteinhorn. L'été, le lac sert aux baignades et à la voile, tandis que la Schmittenhöhe, montagne-belvédère de 2 000 m, ouvre sur la chaîne des Hohe Tauern.",
+"villages": [
+{
+"nom": "Zell am See",
+"texte": "Chef-lieu de district d'environ 10 000 habitants, bâti sur un delta qui avance dans le lac.",
+"pour": "Familles, baigneurs et marcheurs",
+"activites": "Baignade, voile, kayak, paddle, croisières sur le Zeller See, golf à Zell am See-Kaprun, randonnées sur la Schmittenhöhe.",
+"lacs": "Le Zeller See, au pied de la Schmittenhöhe, se prête aux sports nautiques ; une croisière donne des vues sur la vieille ville, le Kitzsteinhorn et la Schmittenhöhe.",
+"vue": "De la station haute de la Schmittenhöhe, vue sur les Hohe Tauern avec le Kitzsteinhorn au sud, le Steinernes Meer au nord et le Zeller See dans la vallée.",
+"acces": "Bus n° 71 depuis le Postplatz jusqu'à la station de vallée de la Schmittenhöhe."
+},
+{
+"nom": "Schmittenhöhe",
+"alt": 2000,
+"texte": "Montagne de Zell am See, présentée comme montagne-panorama et montagne familiale, avec la plateforme panoramique « Kaiserblick », un univers d'aventure pour enfants (Schmidolins Erlebniswelt) et des sculptures en plein air.",
+"pour": "Familles et marcheurs",
+"vue": "Vue sur 30 sommets de plus de 3 000 m."
+}
+],
+"balades": {
+"resume": "Chemins d'altitude ensoleillés sur la Schmittenhöhe, avec vue sur le lac, et itinéraires de crête vers Saalbach.",
+"paysage": "Hohe Tauern, Kitzsteinhorn, Steinernes Meer et Zeller See.",
+"liste": [
+{
+"nom": "Schmittenhöhe Panoramaweg",
+"texte": "Chemins d'altitude ensoleillés, vues sur Zell am See et nombreuses haltes pour se restaurer ; départ à la station de vallée Schmittenhöhebahn / Sonnalmbahn, arrivée au centre de Zell am See."
+},
+{
+"nom": "Höhenrundweg Schmittenhöhe",
+"texte": "Chemin d'altitude vers l'ouest, avec une vue sur les Hohe Tauern au sud."
+},
+{
+"nom": "Pinzgauer Spaziergang",
+"texte": "Randonnée d'altitude de difficulté moyenne de la Schmittenhöhe au Schattberg Ostgipfel, à Saalbach-Hinterglemm, avec le Kitzsteinhorn presque toujours en vue."
+}
+]
+}
+}
+}

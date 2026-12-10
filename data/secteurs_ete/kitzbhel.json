@@ -1,0 +1,36 @@
+{
+"Kitzbühel": {
+"titre": "Kitzbühel en été : Hahnenkamm, Schwarzsee et Südberge",
+"intro": "Au pied du Hahnenkamm (1 712 m), Kitzbühel offre en été des alpages fleuris et un panorama direct sur le Wilder Kaiser. Le Schwarzsee, lac de baignade naturel tout proche, complète le tableau.",
+"villages": [
+{
+"nom": "Kitzbühel",
+"alt": 761,
+"texte": "Ville des Kitzbüheler Alpen, traversée par la Kitzbüheler Ache. Chaque sommet voisin a son caractère : les doux Südberge, le Kitzbüheler Horn et le Hahnenkamm.",
+"pour": "Marcheurs, cyclistes et familles",
+"activites": "Remontée en Hahnenkammbahn, randonnées en altitude, Streif Adventure Trail sur le Hahnenkamm pour les familles, KAT Walk (sentier de longue randonnée Kitzbüheler Alpen Trail), VTT.",
+"lacs": "Le Schwarzsee passe pour le lac de tourbière le plus chaud du Tyrol ; c'est un lac de baignade naturel très apprécié, dont l'eau peut atteindre 27 °C. Le Waldbad Gieringer Weiher est un autre lieu de baignade.",
+"vue": "De la station haute du Hahnenkamm, vue sur Kitzbühel, le Wilder Kaiser et le Schwarzsee.",
+"cadre": "Les Südberge sont décrits comme doux."
+}
+],
+"balades": {
+"resume": "Randonnées panoramiques sur le Hahnenkamm, tour du Schwarzsee et circuits plus calmes sur les Südberge.",
+"paysage": "Wilder Kaiser, Kaisergebirge et chaîne sud des Kitzbüheler Alpen.",
+"liste": [
+{
+"nom": "Tour du Schwarzsee",
+"texte": "Boucle facile de 4,5 km (1 h, 76 m de montée) avec vue sur le Hahnenkamm, Kitzbühel et le Kaisergebirge ; selon la lumière, certaines montagnes se reflètent dans le lac."
+},
+{
+"nom": "4-Seen-Wanderung",
+"texte": "Randonnée panoramique du Hahnenkamm au Pengelstein par le Panoramaweg, l'Ehrenbachhöhe et la Jufenalm, 4 à 4 h 30 et 550 m de dénivelé."
+},
+{
+"nom": "Lebenbergrunde",
+"texte": "Retour par le Lebenbergweg et son château, avec un panorama sur la ville, ses clochers et les Südberge."
+}
+]
+}
+}
+}

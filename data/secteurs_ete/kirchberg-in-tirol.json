@@ -1,0 +1,36 @@
+{
+"Kirchberg in Tirol": {
+"titre": "Kirchberg in Tirol en été : Gaisberg, alpages et doux sommets herbeux",
+"intro": "À Kirchberg, les remontées d'été du Brixental mènent sur les doux sommets herbeux des Kitzbüheler Alpen. Le Gaisberg, à quelques minutes du centre, offre une belle vue sur le village et ses environs.",
+"villages": [
+{
+"nom": "Kirchberg in Tirol",
+"alt": 816,
+"texte": "Village du Brixental, d'où part le télésiège du Gaisberg. Les marcheurs rejoignent des cabanes d'alpage et des points de vue depuis le village.",
+"pour": "Marcheurs, cyclistes et familles",
+"activites": "Randonnées faciles à moyennes vers des cabanes et des belvédères, VTT sur le Gaisberg, rando-énigmes GOASberg pour les enfants, randonnées guidées entre la Hohe Salve et le Kitzbüheler Horn.",
+"vue": "Du Gaisberg, vue sur Kirchberg et la région environnante.",
+"cadre": "Chapelle du Kirchanger sur le chemin de montée vers le Gaisberg.",
+"acces": "Le télésiège 4 places du Gaisberg part à quelques minutes du centre du village."
+}
+],
+"balades": {
+"resume": "Sentiers de crête, circuits d'alpage et jeux de piste autour du Gaisberg.",
+"paysage": "Doux sommets herbeux des Kitzbüheler Alpen, avec vue sur Kirchberg.",
+"liste": [
+{
+"nom": "Gaisbergrunde",
+"texte": "Boucle de 9 km depuis le village, par le Kirchangerweg et la chapelle du Kirchanger, puis sous le télésiège jusqu'à la station haute, près de la Gaisbergalm."
+},
+{
+"nom": "GOASberg Rätseltour",
+"texte": "Randonnée-énigmes pour les enfants, avec une mascotte nommée Bertl ; deux auberges d'altitude jalonnent le parcours."
+},
+{
+"nom": "Crête du Gaisberg",
+"texte": "La randonnée de crête sur le Gaisberg est qualifiée d'imposante par l'office du tourisme du Tyrol."
+}
+]
+}
+}
+}

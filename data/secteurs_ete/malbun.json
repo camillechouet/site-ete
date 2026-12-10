@@ -1,0 +1,34 @@
+{
+"Malbun": {
+"titre": "Malbun en été : Fürstin-Gina-Weg, Augstenberg et Panoramaweg",
+"intro": "Petit village de montagne du Liechtenstein, Malbun est le point de départ du Fürstin-Gina-Weg et de l'étape 1 du Liechtensteiner Panoramaweg. Depuis le Sareiserjoch (2 000 m), la vue s'ouvre sur le Rheintal et les montagnes voisines.",
+"villages": [
+{
+"nom": "Malbun",
+"texte": "Village de montagne de Triesenberg, à environ 13 km de Vaduz, avec quelques hôtels et pensions. Tout l'espace alpin du pays, hors pâturages, a été déclaré zone de protection des plantes en 1989.",
+"pour": "Marcheurs",
+"activites": "Remontée en télésiège de Sareis jusqu'au Sareiserjoch, Fürstin-Gina-Weg, Liechtensteiner Panoramaweg, parcours de balançoires panoramiques.",
+"vue": "Du Sareiserjoch, vue sur le Nenzinger Himmel voisin ; sur la crête, vues sur le Rheintal et sur le massif de l'Alpstein avec le Säntis.",
+"acces": "Le télésiège de Sareis part du village et dépose au Sareiserjoch, à 2 000 m."
+}
+],
+"balades": {
+"resume": "Randonnées de crête au départ de Sareis, avec la possibilité de prolonger vers l'Augstenberg et la Pfälzerhütte.",
+"paysage": "Rheintal, Alpstein, Rätikon et Nenzinger Himmel.",
+"liste": [
+{
+"nom": "Fürstin-Gina-Weg",
+"texte": "Itinéraire d'environ 12 km (4 h 45) : la crête mène au Sareiserjoch, puis au sommet de l'Augstenberg et à sa grande croix, à la Pfälzerhütte et au retour à Malbun. Le sentier devient plus exigeant après le Sareiserjoch ; certains passages exposés sont équipés de câbles."
+},
+{
+"nom": "Liechtensteiner Panoramaweg, étape 1",
+"texte": "Itinéraire de crête classique depuis Malbun par l'Augstenberg, avec de superbes vues, puis vers le nord, au pied du Rappastein, en direction de la Sücka."
+},
+{
+"nom": "Rundweg Malbun",
+"texte": "Boucle à travers le village de montagne ; on peut rejoindre Sareis à pied en environ une heure ou prendre le télésiège."
+}
+]
+}
+}
+}

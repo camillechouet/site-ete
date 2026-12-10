@@ -1,0 +1,35 @@
+{
+"Sappada": {
+"titre": "Sappada en été : borgate, sources du Piave et Val Sesis",
+"intro": "Sappada, aux sources du Piave, s'étend sur environ 5 km le long de la vallée, au pied des Dolomites du Comelico et de Sappada. Quinze borgate se partagent un village de montagne orienté est-ouest, baigné de soleil toute la journée.",
+"villages": [
+{
+"nom": "Cima Sappada",
+"alt": 1292,
+"texte": "Dernière borgata de Sappada avant la Carnia, avec l'église Sant'Osvaldo (1732) et le musée ethnographique, historique et naturaliste Giuseppe Fontana. C'est le point de départ des sentiers vers la Val Sesis.",
+"pour": "Familles et randonneurs",
+"activites": "Sentier naturaliste Piave – Val Sesis, tour du Peralba, excursion aux lacs d'Olbe.",
+"vue": "Le tour du Peralba (2 653 m) traverse la vallée d'Oregone, avec vue sur ses parois nord de 700 m.",
+"cadre": "Les borgate de Sappada Vecchia conservent leur double nom, italien et local, comme Cretta / Krètte ou Cima Sappada / Zepodn."
+}
+],
+"balades": {
+"resume": "Promenades dans la Val Sesis vers les sources du Piave, circuits autour du Peralba et excursions vers les lacs d'Olbe.",
+"paysage": "Dolomites du Comelico et de Sappada, Alpes carniques, Val Sesis.",
+"liste": [
+{
+"nom": "Cima Sappada – Piani del Cristo",
+"texte": "L'une des promenades les plus agréables et les plus accessibles de la région, idéale même pour les marcheurs peu entraînés et les familles ; on quitte la route asphaltée au bout d'un kilomètre environ pour suivre le chemin signalé « Sorgenti del Piave – Val Sesis »."
+},
+{
+"nom": "Sorgenti del Piave",
+"texte": "Facile excursion dans la Val Sesis le long du Piave jusqu'à ses sources, à environ 1 800 m ; le rifugio Sorgenti del Piave, sur un large plateau herbeux, offre une cuisine traditionnelle de Sappada."
+},
+{
+"nom": "Laghi d'Olbe",
+"texte": "Excursion dans le groupe du Peralba, près des sources du Piave ; on y accède depuis le monte de Sappada, commodément avec les remontées de Sappada 2000, ou par une randonnée plus engagée depuis le village."
+}
+]
+}
+}
+}
