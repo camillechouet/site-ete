@@ -1,0 +1,33 @@
+{
+"St. Lambrecht – Grebenzen": {
+"titre": "St. Lambrecht – Grebenzen en été : abbaye, fleurs calcaires et vue sur le village",
+"intro": "Au-dessus de l'abbaye bénédictine de St. Lambrecht, la Grebenzen culmine à 1 870 m. Son nom, d'origine slave, signifie « crête de coq », en référence à ses trois sommets. La gondole d'été à 10 places permet de randonner, de faire du VTT et de se promener avec une poussette.",
+"villages": [
+{
+"nom": "St. Lambrecht",
+"alt": 1023,
+"texte": "Village de la région de Murau, centré sur le Benediktinerstift, point de départ de plusieurs randonnées vers la Grebenzen.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées, VTT, gondole d'été de la Grebenzen, tour des quatre lacs, étang du village.",
+"lacs": "L'Auerlingsee, sur le chemin de la Grebenzen.",
+"vue": "De la 1re Grebenzenhöhe, vue sur St. Lambrecht.",
+"cadre": "Jardins de fleurs et orchidées de la flore calcaire selon la saison, en été.",
+"acces": "Gondole de la Grebenzen depuis St. Lambrecht."
+}
+],
+"balades": {
+"resume": "Boucle en montagne au départ de l'abbaye, avec cabanes d'alpage et fleurs.",
+"paysage": "Région de Murau, Grebenzen.",
+"liste": [
+{
+"nom": "Grebenzen-Runde",
+"texte": "Boucle de 13,6 km (4 h 30, 851 m de dénivelé) via le Pfaffentritt, la Dreiwiesenhütte et la 1re Grebenzenhöhe, retour par Maria Schönanger et le chemin de croix ; de mai à septembre."
+},
+{
+"nom": "Auerlingsee et Grebenzen",
+"texte": "Randonnée panoramique de 15,8 km (5 h 10) depuis l'abbaye, par l'Auerlingsee et le Kärntnerriegel jusqu'à la Dreiwiesenhütte."
+}
+]
+}
+}
+}

@@ -1,0 +1,27 @@
+{
+"Spital am Pyhrn – Wurzeralm": {
+"titre": "Wurzeralm en été : hauts-marais, lacs et Nationalpark Kalkalpen",
+"intro": "La funiculaire de la Wurzeralm monte en quelques minutes à 1 400 m. Là commence un sentier thématique autour du plus grand marais de basse et de haute altitude de l'est des Alpes calcaires, ainsi que des randonnées faciles ou exigeantes.",
+"villages": [
+{
+"nom": "Wurzeralm",
+"alt": 1400,
+"texte": "Alpage de la Wurzeralm, accessible en funiculaire, point de départ de randonnées faciles ou exigeantes. Les animaux de compagnie y sont bienvenus.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées, sentier thématique, tour d'observation, singletrail de VTT de 4,5 km de la station haute à la station basse.",
+"vue": "Tour d'observation sur le sentier thématique.",
+"acces": "Funiculaire de la Wurzeralm depuis Spital am Pyhrn."
+}
+],
+"balades": {
+"resume": "Un sentier en boucle autour du marais et des randonnées plus longues vers les sommets.",
+"paysage": "Nationalpark Kalkalpen, hauts-marais, Pyhrn-Priel.",
+"liste": [
+{
+"nom": "2 millions d'années en 2 heures",
+"texte": "Sentier en boucle autour du plus grand marais de basse et de haute altitude de l'est des Alpes calcaires."
+}
+]
+}
+}
+}

@@ -1,0 +1,31 @@
+{
+"Les Mosses": {
+"titre": "Les Mosses en été : lacs d'alpage et Alpes vaudoises",
+"intro": "Les Mosses, dans les Alpes vaudoises, ont pour grand classique d'été le lac Lioson (1 848 m), surnommé la perle des lacs alpins. Des marais d'altitude et des alpages à fromage complètent un paysage de lacs et de prairies humides.",
+"villages": [
+{
+"nom": "Les Mosses",
+"texte": "Village du col des Mosses, d'où part la balade vers le lac Lioson, à environ 1 h 30 de montée. Des produits fermiers se trouvent sur le trajet, à Lioson d'en Bas et à Pra Cornet.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées, pêche au lac Lioson, pédalos en été, petit parc animalier.",
+"lacs": "Le lac Lioson, d'origine glaciaire, avec buvette-restaurant sur ses rives ; on y pêche l'omble chevalier et la truite arc-en-ciel.",
+"vue": "Belles vues sur les Alpes vaudoises depuis le trajet.",
+"cadre": "Lacs et prairies humides, alpages de l'appellation fromagère."
+}
+],
+"balades": {
+"resume": "Des balades familiales au lac Lioson et des boucles plus soutenues par les crêtes.",
+"paysage": "Alpes vaudoises, lacs et prairies humides.",
+"liste": [
+{
+"nom": "Lac Lioson en boucle",
+"texte": "Boucle de 9,35 km, environ 4 h, 507 m de dénivelé, au départ du parking des Mosses."
+},
+{
+"nom": "Lacs et prairies humides des Mosses",
+"texte": "Itinéraire de 9,8 km (3 h 30), de randonnée de montagne T2 et familial, du col des Mosses à La Lécherette en passant par le lac Lioson."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Monte Pora": {
+"titre": "Monte Pora en été : pâturages verts et vues sur le lac d'Iseo",
+"intro": "En été, les pentes du Monte Pora, dans les Orobie, laissent place à des pâturages verts. On y marche et on y roule en VTT sur des itinéraires de tous niveaux, avec en point d'orgue le sentier panoramique qui mène au Monte Alto et au lac d'Iseo.",
+"villages": [
+{
+"nom": "Monte Pora",
+"texte": "Station du haut Val Seriana, qui vise une offre toute l'année pour les familles et les amoureux de la nature.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, VTT, Pora Beach (plage d'altitude à 1 630 m avec ponton flottant), quad au Pian del Termen.",
+"lacs": "Le Pora Beach, plan d'eau aménagé à 1 630 m.",
+"vue": "Du Monte Alto, on admire le lac d'Iseo.",
+"acces": "Par Bratto – Dorga, en suivant les indications pour Monte Pora."
+}
+],
+"balades": {
+"resume": "Un sentier panoramique plat mène au Monte Alto ; d'autres itinéraires vont vers la Cima Pora.",
+"paysage": "Orobie, Val Seriana, lac d'Iseo, Presolana.",
+"liste": [
+{
+"nom": "Rifugio Magnolini et Monte Alto",
+"texte": "Excursion du CAI Bergame vers la Malga Alta di Pora, le Rifugio Magnolini et le Monte Alto, sur un parcours de panorama."
+},
+{
+"nom": "Cima Pora",
+"texte": "Itinéraire jusqu'à la Cima Pora et son refuge."
+},
+{
+"nom": "Anello del Monte Colombina",
+"texte": "Boucle de sentiers et de mulattiere sur le versant sud du Monte Pora, avec vue sur le lac d'Iseo."
+}
+]
+}
+}
+}

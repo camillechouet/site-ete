@@ -1,0 +1,31 @@
+{
+"Forstau – Fageralm": {
+"titre": "Forstau – Fageralm en été : alpages calmes et vues sur le Dachstein",
+"intro": "La Fageralm, au-dessus de Forstau, propose en été des sentiers tranquilles à travers forêts et alpages, avec de belles vues sur les montagnes alentour. Depuis la vallée, plusieurs chemins mènent aux Fageralmen puis à la Trinkeralm, à 1 885 m.",
+"villages": [
+{
+"nom": "Forstau",
+"texte": "Village d'une haute vallée entre Radstadt et Schladming, à 8 km de Radstadt et 10 km de Schladming, à l'écart des grands axes. Il compte plus de 50 km de sentiers de randonnée en été.",
+"pour": "Marcheurs et familles",
+"activites": "Randonnée, Nordic Walking, VTT, Forsti le Wanderzwerg (parcours de fitness), Salzburger Almenweg.",
+"vue": "Depuis la Trinkeralm : vue sur le Dachstein, la Bischofsmütze, le Gosaukamm et l'Ennstal.",
+"cadre": "Paysage naturel intact ; les promeneurs de la ville de Salzbourg y viennent pour se ressourcer.",
+"acces": "Le sentier vers les Fageralmen part du centre de Forstau, à environ 500 m le long de la route vers Radstadt."
+}
+],
+"balades": {
+"resume": "Alpages et cabanes à atteindre à pied depuis le village, avec le Dachstein pour horizon.",
+"paysage": "Dachstein, Bischofsmütze, Gosaukamm, Ennstal.",
+"liste": [
+{
+"nom": "Fageralmen : Lechneralm et Trinkeralm",
+"texte": "Randonnée jusqu'aux alpages de la Fageralm, avec une chapelle à la Trinkeralm."
+},
+{
+"nom": "Vögeialm – Oberhütte – Oberhüttensee",
+"texte": "Boucle dans le Forstau-Winkl, jusqu'à la Oberhütte au bord de son petit lac."
+}
+]
+}
+}
+}

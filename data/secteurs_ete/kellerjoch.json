@@ -1,0 +1,34 @@
+{
+"Kellerjoch": {
+"titre": "Kellerjoch en été : la montagne de Schwaz, entre vallée de l'Inn et Tuxer Alpen",
+"intro": "Le Kellerjoch est la montagne-maison de Schwaz, dans les Tuxer Alpen. La Kellerjochbahn y monte de 545 m jusqu'à 1 887 m, et la Kellerjochhütte (2 237 m) offre un panorama sur le Karwendel, le Rofan et le Wetterstein.",
+"villages": [
+{
+"nom": "Schwaz",
+"texte": "Ville de la vallée de l'Inn, au pied du Kellerjoch, dont elle est la montagne-maison.",
+"pour": "Familles et marcheurs",
+"activites": "Randonnées en boucle autour du Kellerjoch, accès à la Kellerjochhütte.",
+"vue": "De la Kellerjochhütte, on voit les Tuxer Alpen, les Alpes de Stubai, le Karwendel, le Rofan et le Wetterstein ; par beau temps, jusqu'à la Zugspitze et au Großglockner.",
+"acces": "Kellerjochbahn, de 545 m à 1 887 m."
+}
+],
+"balades": {
+"resume": "Depuis la station haute, la cabane est à environ une heure ; plusieurs boucles balisées entourent le sommet.",
+"paysage": "Tuxer Alpen, Karwendel, Rofan, Wetterstein.",
+"liste": [
+{
+"nom": "Du Hecherhaus à la Kellerjochhütte",
+"texte": "Montée de 2,2 km (1 h, 340 m de dénivelé) depuis la station haute de la Kellerjochbahn jusqu'à la cabane à 2 237 m."
+},
+{
+"nom": "Kellerjoch (2 344 m)",
+"texte": "Depuis la cabane, un sentier de crête, en partie assuré, mène à la chapelle du sommet, élue plus beau lieu du Tyrol en 2025 dans un concours de l'ORF."
+},
+{
+"nom": "Du Loassattel via le plateau",
+"texte": "Randonnée d'alpage sur un large plateau avec de belles vues sur la vallée de l'Inn, particulièrement agréable à la floraison des rhododendrons des Alpes."
+}
+]
+}
+}
+}

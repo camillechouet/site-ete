@@ -1,0 +1,34 @@
+{
+"Weinebene": {
+"titre": "Weinebene en été : crêtes de la Koralpe et Lavanttaler Höhenweg",
+"intro": "La Weinebene est un col d'alpage de la Koralpe, point de passage de plusieurs étapes du Lavanttaler Höhenweg, avec de grands panoramas sur les montagnes du Lavanttal.",
+"villages": [
+{
+"nom": "Weinebene",
+"texte": "Col d'alpage avec un grand parking de randonnée et la Gösler Hütte pour la halte. C'est un point d'étape du Lavanttaler Höhenweg et du Koralm Kristall Trail.",
+"pour": "Randonneurs",
+"activites": "Randonnée en boucle, Lavanttaler Höhenweg, Koralm Kristall Trail.",
+"vue": "Panorama sur les Lavanttaler Alpen et sur le Lavanttal.",
+"cadre": "Prairies d'alpage douces de la Koralpe."
+}
+],
+"balades": {
+"resume": "Prairies d'alpage, sommets de la Koralpe et panoramas sur le Lavanttal.",
+"paysage": "Koralpe, Lavanttaler Alpen, Lavanttal.",
+"liste": [
+{
+"nom": "Rundwanderung Weinebene",
+"texte": "Boucle de 8,7 km (3 h 30) depuis le parking, avec retour à la Gösler Hütte."
+},
+{
+"nom": "Lavanttaler Höhenweg, étape 2 : Stiftshütte – Weinebene",
+"texte": "Étape de moyenne difficulté de 16,8 km, sur de doux alpages et par le Großer Speikkogel, avec un beau panorama sur la Koralpe."
+},
+{
+"nom": "Lavanttaler Höhenweg, étape 3 : Weinebene – Packsattel",
+"texte": "Étape de 18,2 km en descente régulière vers le Packer Stausee, avec un panorama sur les montagnes et les villages du Lavanttal."
+}
+]
+}
+}
+}

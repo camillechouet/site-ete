@@ -1,0 +1,40 @@
+{
+"Maurach – Rofan": {
+"titre": "Maurach – Rofan en été : de l'Achensee aux sommets du Rofan",
+"intro": "Au départ de Maurach, la Rofan Seilbahn conduit sans obstacle à la station haute, à 1 840 m. C'est le point de départ de nombreuses randonnées dans les montagnes du Rofan, avec l'Achensee et le Karwendel en face.",
+"villages": [
+{
+"nom": "Maurach am Achensee",
+"alt": 976,
+"texte": "Village de la commune d'Eben, sur un plateau ensoleillé, présenté comme un lieu idyllique pour les vacances en famille.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées, parcours en hauteur AIRROFAN (tyrolienne), Naturlehrpfad Rofan, Genussweg am Rofan, Rofanrunde.",
+"lacs": "L'Achensee, entre les massifs du Rofan et du Karwendel.",
+"vue": "Depuis la Dalfazalm (1 693 m), vue sur l'Achensee et le Karwendel.",
+"acces": "Rofan Seilbahn depuis Maurach."
+}
+],
+"balades": {
+"resume": "Boucles faciles autour des alpages et grandes randonnées vers les cabanes et sommets du Rofan.",
+"paysage": "Rofan, Karwendel, Achensee.",
+"liste": [
+{
+"nom": "Buchauer Alm",
+"texte": "Boucle facile de 5,7 km (2 h), adaptée aux familles, jusqu'à l'alpage où l'on voit vaches, moutons et petits animaux."
+},
+{
+"nom": "Dalfazalm",
+"texte": "Randonnée de 10,5 km (4 h 30) avec la cascade de Dalfaz jusqu'à l'alpage (1 693 m)."
+},
+{
+"nom": "Genussweg am Rofan",
+"texte": "Boucle de 12,4 km (5 h), 695 m de dénivelé, au départ de l'Atoll Achensee ; elle convient aux familles."
+},
+{
+"nom": "Rofanspitze",
+"texte": "Randonnée de montagne de 3 h 30 aller-retour depuis la station haute, jusqu'à 2 259 m."
+}
+]
+}
+}
+}
