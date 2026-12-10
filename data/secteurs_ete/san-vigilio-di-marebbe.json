@@ -1,0 +1,34 @@
+{
+"San Vigilio di Marebbe": {
+"titre": "San Vigilio di Marebbe en été : parc Fanes-Sennes-Braies et Plan de Corones",
+"intro": "San Vigilio di Marebbe, au pied du Plan de Corones, est l'une des portes du parc naturel Fanes-Sennes-Braies, classé au patrimoine mondial de l'UNESCO depuis 2009. Alpages, refuges et sentiers à thème s'y découvrent à pied.",
+"villages": [
+{
+"nom": "San Vigilio di Marebbe",
+"texte": "Village de la Val Badia, aux portes du parc naturel Fanes-Sennes-Braies, où se trouve le centre d'accueil du parc.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, sentier à thème Tru dles Liondes, visite du centre du parc, Piz de Plaies.",
+"cadre": "Parc Fanes-Sennes-Braies, 25 400 ha, patrimoine mondial de l'UNESCO depuis 2009.",
+"acces": "Télécabine pour le Piz de Plaies ; télécabine du Plan de Corones pour le sentier panoramique Concordia."
+}
+],
+"balades": {
+"resume": "Du plateau de Sennes aux alpages de Fodara Vedla, des itinéraires pour tous niveaux.",
+"paysage": "Parc Fanes-Sennes-Braies, Dolomites.",
+"liste": [
+{
+"nom": "Boucle Pederü – Fodara Vedla – Sennes",
+"texte": "Itinéraire classique en boucle depuis le refuge Pederü jusqu'aux refuges de Fodara Vedla et de Sennes."
+},
+{
+"nom": "Alpe de Sennes et Rifugio Biella",
+"texte": "Randonnée de niveau intermédiaire d'environ 3 h, avec 865 m de montée."
+},
+{
+"nom": "Sentier Tru dles Liondes",
+"texte": "Parcours à thème facile d'environ 45 minutes."
+}
+]
+}
+}
+}

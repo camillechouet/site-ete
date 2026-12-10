@@ -1,0 +1,35 @@
+{
+"Rothwald": {
+"titre": "Rothwald en été : Simplon, Gantertal et refuge de Bortel",
+"intro": "Rothwald, sur la route du Simplon à mi-chemin entre Brigue et le col, est le point de départ de randonnées vers la Wasenalp, la Ganterbrücke et la Bortelhütte, avec de grands panoramas sur le Gantertal.",
+"villages": [
+{
+"nom": "Rothwald",
+"texte": "Hameau du Simplon, au-dessus de Ried-Brig.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, Alpenpässeweg n° 6, Stockalperweg.",
+"vue": "Depuis la Bortelhütte, vue dégagée sur le Gantertal, la Ganterbrücke et le Glishorn.",
+"cadre": "Forêts de mélèzes et pâturages alpins à moutons autour du Glishorn.",
+"acces": "Accessible en bus depuis Brigue."
+}
+],
+"balades": {
+"resume": "Des randonnées en boucle vers la Wasenalp et jusqu'aux crêtes du Simplon.",
+"paysage": "Gantertal, Alpes valaisannes.",
+"liste": [
+{
+"nom": "Berisal – Rothwald",
+"texte": "Randonnée facile de 8 km (environ 3 h)."
+},
+{
+"nom": "Rothwald – Furggubäumlicka – Berisal",
+"texte": "Boucle de 14,7 km (5 h 45) de niveau moyen avec un grand panorama."
+},
+{
+"nom": "Chemin du Gantertal (Stockalperweg)",
+"texte": "Itinéraire historique du Simplon qui passe par la Ganterbrücke."
+}
+]
+}
+}
+}

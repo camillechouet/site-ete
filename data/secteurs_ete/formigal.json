@@ -1,0 +1,35 @@
+{
+"Formigal": {
+"titre": "Formigal en été : ibones d'Anayet, GR-11 et panoramas de la vallée de Tena",
+"intro": "Formigal, dans la vallée de Tena, est en été un point de départ pour de nombreuses randonnées, dont certaines suivent le GR-11, le sentier pyrénéen. Les ibones d'Anayet, lacs glaciaires dominés par le pic d'Anayet, sont la plus célèbre sortie de la vallée.",
+"villages": [
+{
+"nom": "Formigal",
+"texte": "Station de la vallée de Tena, en Aragon.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, GR-11, excursion à l'Ibón de Espelunciecha et à l'Anayet.",
+"lacs": "Les deux ibones d'Anayet, vers 2 230 m ; l'Ibón de Espelunciecha, proche du domaine skiable.",
+"vue": "Vues sur le pic d'Anayet et, depuis les ibones, sur le Midi d'Ossau.",
+"cadre": "Réseau de sentiers dans la vallée de Tena."
+}
+],
+"balades": {
+"resume": "Les ibones d'Anayet et des sorties jusqu'à la Canal Roya.",
+"paysage": "Vallée de Tena, Anayet, ibones glaciaires.",
+"liste": [
+{
+"nom": "Ibones d'Anayet",
+"texte": "Itinéraire d'environ 11,4 km aller-retour (4 h) depuis Formigal, qui part du parking du Corral de las Mulas."
+},
+{
+"nom": "Ibón de Espelunciecha",
+"texte": "Lac proche du domaine skiable de Formigal, avec de belles vues."
+},
+{
+"nom": "Salto de Sallent de Gállego",
+"texte": "Excursion au départ de Sallent de Gállego, à dix minutes en voiture de Formigal."
+}
+]
+}
+}
+}

@@ -1,0 +1,34 @@
+{
+"Hochoetz": {
+"titre": "Hochoetz en été : alpages d'Oetz et Piburger See, le lac le plus chaud du Tyrol",
+"intro": "Hochoetz, au-dessus d'Oetz dans l'Ötztal, s'atteint par la télécabine Acherkogelbahn, qui mène au cœur de vastes pâturages. Au pied, le Piburger See est considéré comme le lac naturel de baignade le plus chaud du Tyrol, jusqu'à 24 °C.",
+"villages": [
+{
+"nom": "Oetz / Hochoetz",
+"texte": "Village de l'Ötztal, au pied de Hochoetz.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, sentiers à thème (chemin des sens, chasse au trésor), sentier des mineurs vers le Wetterkreuzkogel.",
+"lacs": "Piburger See, le lac naturel de baignade le plus chaud du Tyrol, jusqu'à 24 °C, dans une réserve naturelle.",
+"acces": "Télécabine Acherkogelbahn jusqu'aux alpages de Hochoetz."
+}
+],
+"balades": {
+"resume": "Un tour du Piburger See facile et une randonnée thématique en altitude.",
+"paysage": "Ötztaler Alpen, Piburger See.",
+"liste": [
+{
+"nom": "Oetz – Piburger See – Oetz",
+"texte": "Randonnée facile de 7 km (environ 2 h 30) jusqu'au lac."
+},
+{
+"nom": "Sentier des mineurs et Wetterkreuzkogel",
+"texte": "Randonnée de niveau intermédiaire de 11 km (environ 6 h, 890 m de montée) qui part de la station supérieure de l'Acherkogelbahn et monte à 2 592 m."
+},
+{
+"nom": "Sentier thématique du Piburger See",
+"texte": "Sentier facile de 9,2 km (environ 3 h) autour du lac, dans la réserve naturelle."
+}
+]
+}
+}
+}

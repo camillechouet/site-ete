@@ -1,0 +1,35 @@
+{
+"Aprica": {
+"titre": "Aprica en été : col entre Valteline et Val Camonica, Orobie et Baradello",
+"intro": "Aprica s'étend sur des prairies cernées de forêts de conifères, sur le col qui relie la Valteline à la Val Camonica, au cœur des Alpes Orobie. L'été, les remontées donnent accès à des itinéraires très panoramiques, notamment sur le Baradello.",
+"villages": [
+{
+"nom": "Aprica",
+"texte": "Station de villégiature sur le col entre Valteline et Val Camonica, aux portes du Parc des Orobie valtelliniennes.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, Superpanoramica del Baradello, Baradello Wild Park, minigolf, tennis, tir à l'arc, pêche.",
+"vue": "Sur la Superpanoramica du Baradello, plus de 6 km de parcours qui partent de près de 2 000 m avec vue sur la Valteline.",
+"cadre": "Prairies entourées de forêts de conifères ; départ de la Gran Via delle Orobie ; réserve naturelle de Pian di Gembro ; Parc des Orobie valtelliniennes.",
+"acces": "Remontées vers Magnolta, Palabione et Baradello, avec refuges et restaurants d'altitude."
+}
+],
+"balades": {
+"resume": "Des itinéraires panoramiques accessibles en remontée et des vallées plus sauvages dans le parc.",
+"paysage": "Orobie, Valteline.",
+"liste": [
+{
+"nom": "Superpanoramica del Baradello",
+"texte": "Itinéraire de plus de 6 km qui part de près de 2 000 m pour offrir un large panorama sans effort excessif."
+},
+{
+"nom": "Val Caronella",
+"texte": "Vallée du parc des Orobie, avec une cascade et des vues sur la moyenne Valteline."
+},
+{
+"nom": "Val Belviso et lacs de Torena",
+"texte": "Vallée du parc des Orobie valtelliniennes, avec les lacs de Torena."
+}
+]
+}
+}
+}

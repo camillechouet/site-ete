@@ -1,0 +1,35 @@
+{
+"Toggenburg Chäserrugg": {
+"titre": "Chäserrugg en été : Churfirsten, Hinterrugg et vue sur le Säntis",
+"intro": "Le Chäserrugg (2 262 m), le plus oriental des sept sommets des Churfirsten, domine le Walensee. Un funiculaire et un téléphérique depuis Unterwasser mènent au sommet, d'où la vue embrasse le haut Toggenburg, le Säntis et le Walensee.",
+"villages": [
+{
+"nom": "Unterwasser (Toggenburg)",
+"texte": "Village du Toggenburg, point de départ du funiculaire et du téléphérique du Chäserrugg.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, Blumenweg, Sagenweg, bâtiment sommital signé Herzog & de Meuron.",
+"vue": "Depuis le Chäserrugg : haut Toggenburg, Säntis, Walensee, Glärnisch.",
+"cadre": "Zone du Chäserrugg classée à l'inventaire fédéral des paysages et monuments naturels.",
+"acces": "Funiculaire jusqu'à Iltios, puis téléphérique jusqu'au Chäserrugg."
+}
+],
+"balades": {
+"resume": "Des chemins faciles au sommet et des itinéraires de crête vers le Hinterrugg.",
+"paysage": "Churfirsten, Walensee, Säntis.",
+"liste": [
+{
+"nom": "Blumenweg",
+"texte": "Sentier facile de 1,5 km (environ 45 minutes) sur le haut plateau du Chäserrugg."
+},
+{
+"nom": "Chäserrugg – Hinterrugg",
+"texte": "Courte randonnée de 1 km (environ 20 minutes) vers le Hinterrugg, le plus haut sommet des Churfirsten (2 306 m)."
+},
+{
+"nom": "Chäserrugg – Gamsalp",
+"texte": "Courte randonnée du sommet jusqu'à la Gamsalp, qui rejoint le télésiège de Wildhaus."
+}
+]
+}
+}
+}

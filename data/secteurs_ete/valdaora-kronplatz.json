@@ -1,0 +1,34 @@
+{
+"Valdaora – Kronplatz": {
+"titre": "Valdaora en été : au pied du Kronplatz, face au parc Fanes-Sennes-Braies",
+"intro": "Valdaora (Olang) est un village du Val Pusteria au pied du Plan de Corones, face au parc naturel Fanes-Sennes-Braies de l'autre côté de la Rienza. La télécabine Olang 1+2 mène au sommet, d'où la vue porte jusqu'aux glaciers de la crête principale des Alpes.",
+"villages": [
+{
+"nom": "Valdaora (Olang)",
+"texte": "Village du Val Pusteria au pied du Plan de Corones.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée vers le Kronplatz, chemin panoramique vers Brunico, balades en famille.",
+"vue": "Depuis la croix sommitale du Plan de Corones, vue sur Brunico, le Val Pusteria et la vallée de l'Ahrntal jusqu'à la crête principale et ses glaciers.",
+"acces": "Télécabine Olang 1+2 jusqu'au sommet."
+}
+],
+"balades": {
+"resume": "Des balades faciles dans la vallée et des montées au Kronplatz.",
+"paysage": "Val Pusteria, Plan de Corones.",
+"liste": [
+{
+"nom": "Chemin panoramique Valdaora – Brunico",
+"texte": "Randonnée familiale facile de 8,5 km (environ 2 h, 200 m de dénivelé) entre Valdaora et Brunico."
+},
+{
+"nom": "Du col de Furkel au Kronplatz",
+"texte": "Montée panoramique vers le Kronplatz depuis le col de Furkel, à environ 1 750 m."
+},
+{
+"nom": "Geiselsberg – Kronplatz",
+"texte": "Randonnée exigeante d'environ 3 h 20, avec 1 106 m de dénivelé."
+}
+]
+}
+}
+}

@@ -1,0 +1,34 @@
+{
+"Vichères-Liddes": {
+"titre": "Vichères-Liddes en été : villages du Val d'Entremont et Combe de l'A",
+"intro": "Vichères-Liddes, sur un plateau très ensoleillé de l'axe du Grand-Saint-Bernard, se découvre à pied : villages historiques bien conservés, crête du Bavon et Combe de l'A, vallon resté dans son état d'origine.",
+"villages": [
+{
+"nom": "Vichères-Liddes",
+"texte": "Village sur un plateau ensoleillé du Val d'Entremont, sur la route du Grand-Saint-Bernard.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, chemin des villages et hameaux d'Entremont, sentiers de crête.",
+"vue": "Panoramas sur le Val d'Entremont et le massif du Mont Blanc ; depuis l'arête du Bavon, vue à 360° entre les Combins et le Dolent.",
+"acces": "Télésiège de Vichères."
+}
+],
+"balades": {
+"resume": "Un chemin de villages facile et des itinéraires de crête.",
+"paysage": "Val d'Entremont, Combe de l'A, Combins.",
+"liste": [
+{
+"nom": "Chemin des villages et hameaux d'Entremont",
+"texte": "Randonnée facile de 13,9 km (environ 4 h) qui traverse Liddes, Chandonne, Commeire, La Rosière, Chamoille et La Douay."
+},
+{
+"nom": "Combe de l'A",
+"texte": "Randonnée exigeante de 21 km (7 h 30) dans l'un des vallons les plus authentiques et sauvages du Valais."
+},
+{
+"nom": "Arête du Bavon",
+"texte": "Arête qui marque la limite entre le Val Ferret et le Val d'Entremont, avec un panorama étendu."
+}
+]
+}
+}
+}
