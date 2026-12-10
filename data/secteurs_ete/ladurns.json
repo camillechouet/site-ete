@@ -1,0 +1,39 @@
+{
+"Ladurns": {
+"titre": "Ladurns en été : la Val di Fleres au-dessus de Colle Isarco",
+"intro": "Ladurns se trouve dans la Val di Fleres, entre Vipiteno et le Brenner. L'été, la zone est présentée comme un terrain de randonnée de premier ordre, avec des sentiers faciles pour les familles.",
+"villages": [
+{
+"nom": "Ladurns (Colle Isarco)",
+"texte": "Domaine de ski et de randonnée de la Val di Fleres, près de Colle Isarco, entre Vipiteno et le Brenner. La vallée est surnommée « Valle dell'Argento » en souvenir de son passé minier.",
+"pour": "Familles, randonneurs",
+"activites": "Randonnée, mountain carts, VTT, sentiers à thème pour enfants",
+"vue": "Montagnes de la Val di Fleres, dans les Alpes de Stubai",
+"cadre": "Val di Fleres, vallée latérale de l'Alta Valle Isarco",
+"acces": "Bus 313 Brennero/Fleres – Colle Isarco – Vipiteno, puis environ 4,5 km dans la vallée jusqu'aux remontées de Ladurns"
+}
+],
+"balades": {
+"resume": "Promenades faciles dans la vallée, circuits d'alpages et sentiers à thème au départ de Colle Isarco.",
+"paysage": "Prairies, alpages et montagnes de la Val di Fleres.",
+"liste": [
+{
+"nom": "Da Ladurns a S. Antonio",
+"texte": "Promenade facile le long de la Val di Fleres, par les prés, qui évite la route principale (8,8 km, environ 2 h 20)."
+},
+{
+"nom": "Sentiero delle tre malghe",
+"texte": "Itinéraire d'alpages de niveau intermédiaire, au départ de Ladurns."
+},
+{
+"nom": "Sulle tracce dell'acqua",
+"texte": "Sentier d'aventure facile à faire en famille, à Colle Isarco."
+},
+{
+"nom": "Sentiero della cascata",
+"texte": "Chemin facile qui mène à une cascade, à Colle Isarco."
+}
+]
+}
+}
+}

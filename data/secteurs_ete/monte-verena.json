@@ -1,0 +1,31 @@
+{
+"Monte Verena": {
+"titre": "Monte Verena en été : le fort et le panorama de l'Altopiano di Asiago",
+"intro": "Monte Verena (2 020 m), au nord-ouest d'Asiago, porte le Forte Verena, fort de la Première Guerre mondiale appelé « l'œil de l'Altopiano ». Le panorama à 360° s'étend des Alpes à la plaine du Pô.",
+"villages": [
+{
+"nom": "Monte Verena",
+"texte": "Sommet de l'Altopiano dei Sette Comuni, accessible depuis Mezzaselva di Roana. On y trouve le Forte Verena et le refuge du même nom.",
+"pour": "Familles, randonneurs, amateurs d'histoire",
+"activites": "Randonnée jusqu'au fort, visite du Forte Verena, VTT",
+"vue": "Panorama à 360°, des Alpes à la plaine du Pô ; vues vers Cima Portule et Cima Vezzena",
+"cadre": "Altopiano di Asiago, pâturages, forêts de sapins et malghe",
+"acces": "Départ habituel de Mezzaselva di Roana (piazzale Verenetta)"
+}
+],
+"balades": {
+"resume": "Une randonnée classique d'été sur l'Altopiano, jusqu'au fort et à son panorama.",
+"paysage": "Prairies d'altitude, malghe et sapinières de l'Altopiano di Asiago.",
+"liste": [
+{
+"nom": "Forte Verena",
+"texte": "Randonnée jusqu'au sommet et au fort de la Première Guerre mondiale qui dominait tout l'Altopiano ; itinéraire décrit comme pas particulièrement exigeant, avec un refuge au sommet."
+},
+{
+"nom": "Malghe et sentiers de guerre",
+"texte": "On peut aussi rejoindre le sommet en passant par des malghe et d'anciens sentiers de la Grande Guerre."
+}
+]
+}
+}
+}

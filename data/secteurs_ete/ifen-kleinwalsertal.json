@@ -1,0 +1,35 @@
+{
+"Ifen (Kleinwalsertal)": {
+"titre": "Ifen (Kleinwalsertal) en été : le Hoher Ifen et le Gottesackerplateau",
+"intro": "Le Hoher Ifen (2 230 m) domine le Kleinwalsertal. À ses pieds s'étend le Gottesackerplateau, paysage karstique protégé, remarquable sur le plan géologique et botanique.",
+"villages": [
+{
+"nom": "Hirschegg (Ifenbahn)",
+"texte": "Les itinéraires du Hoher Ifen partent de la station de vallée de la télécabine Ifen, à Hirschegg, avec l'Ifenhütte en point d'étape.",
+"pour": "Randonneurs, familles (parcours faciles sous l'Ifen), randonneurs expérimentés",
+"activites": "Randonnée, découverte du plateau karstique",
+"vue": "Depuis le sommet, panorama sur les Alpes d'Allgäu, le Großer Widderstein, le Gottesackerplateau et une partie des Alpes suisses",
+"cadre": "Kleinwalsertal, réserve naturelle du Hoher Ifen",
+"acces": "Télécabine Ifen depuis Hirschegg"
+}
+],
+"balades": {
+"resume": "Des sentiers faciles sous l'Ifen aux circuits alpins pour randonneurs expérimentés.",
+"paysage": "Falaises du Hoher Ifen, karst du Gottesackerplateau, alpages du Kleinwalsertal.",
+"liste": [
+{
+"nom": "Hahnenköpfle",
+"texte": "Itinéraire de montagne facile, façonné par les parois nord du Hoher Ifen, qui conduit à un sommet panoramique."
+},
+{
+"nom": "Gottesackerplateau",
+"texte": "Parcours de montagne de niveau moyen sur un paysage karstique exceptionnel. Le plateau ne se parcourt que par temps dégagé, car le brouillard fait vite perdre l'orientation."
+},
+{
+"nom": "Hoher Ifen",
+"texte": "Circuit alpin difficile, réservé aux randonneurs expérimentés, qui passe par l'Ifenmulde puis par des passages sécurisés par des cordes avant le plateau sommital."
+}
+]
+}
+}
+}

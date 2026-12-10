@@ -1,0 +1,58 @@
+{
+"Wildschönau": {
+"titre": "Wildschönau en été : un haut vallon des Alpes de Kitzbühel",
+"intro": "La Wildschönau est un haut vallon des Alpes de Kitzbühel, avec quatre villages : Niederau, Oberau, Auffach et Thierbach. Les remontées du Markbachjoch et du Schatzberg ouvrent des vues à 360° sur les Alpes de Kitzbühel, le Rofan et le Wilder Kaiser.",
+"villages": [
+{
+"nom": "Niederau",
+"texte": "Premier village que l'on atteint en montant dans le vallon, à environ 10 km de la sortie d'autoroute A12. Le Markbachjoch, desservi par une remontée d'été, le domine (itinéraire forestier Markbachjoch – Niederau).",
+"pour": "Randonneurs, vététistes, parapentistes",
+"activites": "Randonnée, VTT, parapente depuis le Markbachjoch",
+"vue": "Vues à 360° depuis le Markbachjoch sur les Alpes de Kitzbühel, le Rofan et le Wilder Kaiser",
+"cadre": "Haut vallon des Alpes de Kitzbühel"
+},
+{
+"nom": "Oberau",
+"texte": "Village à l'église paroissiale baroque, surnommée « Dom des Tiroler Unterlandes », et au musée paysan z'Bach.",
+"pour": "Familles, curieux d'histoire locale",
+"activites": "Randonnée, visite de l'église et du musée"
+},
+{
+"nom": "Auffach",
+"texte": "Village au départ de la Schatzbergbahn, vers le sommet du Schatzberg.",
+"pour": "Randonneurs, familles",
+"activites": "Randonnée au Schatzberg, musée du bois tyrolien",
+"vue": "Vues à 360° depuis le Schatzberg sur les Alpes de Kitzbühel, le Rofan et le Wilder Kaiser"
+},
+{
+"nom": "Thierbach",
+"texte": "Le plus petit des quatre villages, atteint à pied depuis le Schatzberg par un chemin forestier facile ; une aire de jeux en forêt se trouve à proximité.",
+"pour": "Familles",
+"activites": "Randonnée facile, aire de jeux en forêt",
+"acces": "Bus randonneurs d'été vers Thierbach et la Schönangeralm"
+}
+],
+"balades": {
+"resume": "Des promenades faciles depuis les gares supérieures aux traversées d'alpages et au Höhenweg.",
+"paysage": "Collines douces, alpages et fermes aux clochetons, dans l'une des régions les plus riches en alpages d'Autriche.",
+"liste": [
+{
+"nom": "Schatzberg – Thierbach",
+"texte": "Descente facile de 5 km (environ 1 h 50) par un chemin forestier, depuis la station supérieure du Schatzberg jusqu'à Thierbach ; adaptée aux familles."
+},
+{
+"nom": "Markbachjoch – Roßkopf – Oberau",
+"texte": "Demi-journée facile qui passe par le doux sommet herbeux du Roßkopf et la Rosskopfhütte, avec des vues régulières sur le vallon."
+},
+{
+"nom": "Wildschönauer Höhenweg",
+"texte": "Itinéraire en altitude qui relie quatre sommets au départ du Markbachjoch."
+},
+{
+"nom": "Kundler Klamm",
+"texte": "Gorge citée parmi les sorties de la région."
+}
+]
+}
+}
+}

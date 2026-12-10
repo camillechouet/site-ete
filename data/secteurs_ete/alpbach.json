@@ -1,0 +1,35 @@
+{
+"Alpbach": {
+"titre": "Alpbach en été : le Wiedersbergerhorn et ses panoramas",
+"intro": "Alpbach, dans le Alpbachtal tyrolien entre Kufstein et Innsbruck, s'appuie sur le Wiedersbergerhorn (2 127 m). La télécabine mène à un Panoramaweg facile et à des alpages.",
+"villages": [
+{
+"nom": "Alpbach",
+"texte": "Village d'environ 2 500 habitants du Alpbachtal, desservi en été par la Wiedersbergerhornbahn, dont la station de vallée se trouve juste avant le village.",
+"pour": "Familles, randonneurs, promeneurs",
+"activites": "Randonnée, gorge de la Tiefenbachklamm, chemins d'alpages",
+"vue": "Panoramaweg du Wiedersberger Horn ; depuis le sommet, vues vers le Zillertal, le Alpbachtal et la vallée de l'Inn",
+"cadre": "Alpbachtal, entre Rofan et Alpes de Kitzbühel",
+"acces": "Wiedersbergerhornbahn, station de vallée juste avant Alpbach ; sortie A12 Kramsach/Brixlegg"
+}
+],
+"balades": {
+"resume": "Des promenades faciles autour de la station supérieure et des alpages à rejoindre à pied.",
+"paysage": "Alpages et crêtes du Alpbachtal, entre Rofan et Alpes de Kitzbühel.",
+"liste": [
+{
+"nom": "Panoramaweg Wiedersberger Horn",
+"texte": "Boucle facile de 4,07 km (environ 1 h 30) au départ de la station supérieure de la Wiedersbergerhornbahn, avec de larges vues sur les environs d'Alpbach."
+},
+{
+"nom": "Top of Alpbachtal",
+"texte": "Belvédère à 2 025 m, sur un parcours facile de 3,66 km ; la Dauerstoa Alm (1 851 m) fait une halte possible."
+},
+{
+"nom": "Alpbachtaler Almerlebniswanderung",
+"texte": "Itinéraire d'alpage entre la station supérieure de la Reitherkogelbahn (Reith im Alpbachtal) et celle de la Wiedersbergerhornbahn, avec un point culminant à 1 844 m."
+}
+]
+}
+}
+}

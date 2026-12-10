@@ -1,0 +1,36 @@
+{
+"Gressoney-Saint-Jean": {
+"titre": "Gressoney-Saint-Jean en été : au pied du Monte Rosa",
+"intro": "Gressoney-Saint-Jean est une station élégante à 1 385 m dans la vallée du Lys, avec vue sur le glacier du Lyskamm et le massif du Monte Rosa. Un petit lac, un château royal et la culture walser rythment les promenades.",
+"villages": [
+{
+"nom": "Gressoney-Saint-Jean",
+"alt": 1385,
+"texte": "Station de la vallée du Lys, labellisée Bandiera Arancione par le Touring Club Italiano, au pied du Monte Rosa. La culture walser s'y lit dans l'architecture et les fêtes populaires. La Villa Margherita abrite la mairie et le centre culturel walser.",
+"pour": "Promeneurs, randonneurs, familles",
+"activites": "Randonnée, pêche et pique-nique au lac Gover, visite du château Savoie",
+"lacs": "Lac Gover, retenue artificielle bordée de pins et de sapins, à quelques pas du centre ; panorama sur le Monte Rosa",
+"vue": "Glacier du Lyskamm et massif du Monte Rosa",
+"cadre": "Plateau de la vallée du Lys, au pied du Monte Rosa, culture walser"
+}
+],
+"balades": {
+"resume": "Des promenades de tous niveaux au départ du village, et des grands itinéraires vers les vallons voisins.",
+"paysage": "Vallée du Lys, Monte Rosa, lac Gover et forêts de conifères.",
+"liste": [
+{
+"nom": "Anello Regina Margherita",
+"texte": "Boucle facile d'environ 1 h 26 depuis le hameau de Lommattò, qui passe près de la Villa Margherita et de l'Alpenfaunamuseum."
+},
+{
+"nom": "Valle dei Principi, vallone di Loo et Colle della Ranzola",
+"texte": "Promenades de niveaux variés citées par l'office de tourisme de la Vallée d'Aoste au départ de Gressoney-Saint-Jean."
+},
+{
+"nom": "Lac Gabiet",
+"texte": "Depuis Gressoney-La-Trinité, de Punta Jolanda (2 238 m), un sentier monte jusqu'au lac Gabiet (2 370 m) et au refuge Gabiet."
+}
+]
+}
+}
+}

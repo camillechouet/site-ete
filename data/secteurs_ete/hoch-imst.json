@@ -1,0 +1,36 @@
+{
+"Hoch-Imst": {
+"titre": "Hoch-Imst en été : cabanes, belvédères et Alpine Coaster",
+"intro": "Au-dessus d'Imst, dans les Alpes du Lechtal, Hoch-Imst se rejoint par deux télécabines de dix places jusqu'à l'Untermarkter Alm. De là partent des sentiers vers trois cabanes d'alpage et des plateformes panoramiques.",
+"villages": [
+{
+"nom": "Hoch-Imst",
+"texte": "Domaine de randonnée au-dessus d'Imst. L'Untermarkter Alm se trouve à la station intermédiaire des deux télécabines, à 1 491 m, juste à côté de l'entrée de l'Alpine Coaster.",
+"pour": "Familles, randonneurs",
+"activites": "Randonnée, Drei-Hütten-Tour, tour d'escalade de 35 voies, Alpine Coaster (le plus long toboggan alpin du monde, 3,5 km)",
+"lacs": "Un petit lac de baignade (Badesee) se trouve au bas de l'Imster Almenrunde",
+"vue": "Plateformes panoramiques Adlerhorst (passerelle de plus de 13 m) et SunOrama, près de la station Alpjoch",
+"cadre": "Alpes du Lechtal, au-dessus d'Imst",
+"acces": "Deux télécabines de dix places jusqu'à l'Untermarkter Alm"
+}
+],
+"balades": {
+"resume": "Un tour de trois cabanes d'alpage avec panorama, des circuits d'alpage et un retour possible en Alpine Coaster.",
+"paysage": "Alpages et vues sur les montagnes du Lechtal.",
+"liste": [
+{
+"nom": "Drei-Hütten-Tour",
+"texte": "Trois étapes d'alpage : la Muttekopfhütte (1 934 m), la Latschenhütte (1 623 m) et l'Untermarkter Alm, avec un beau panorama de montagne le long du Drischlsteig. Il faut être sûr de son pied et sans vertige, et l'on peut conclure par la descente en Alpine Coaster."
+},
+{
+"nom": "Imster Almenrunde (n° 615)",
+"texte": "Circuit de 12,5 km entre l'Untermarkter Alm et la Latschenhütte, avec le lac de baignade au bas de la boucle."
+},
+{
+"nom": "Rosengartenschlucht",
+"texte": "Gorge naturelle d'Imst, à visiter en complément d'une journée en montagne."
+}
+]
+}
+}
+}
