@@ -1,0 +1,33 @@
+{
+"Foppolo": {
+"titre": "Foppolo, lacs et refuges au-dessus de 2 000 m",
+"intro": "Foppolo est la commune la plus haute de l'Alta Val Brembana. L'été, elle sert de point de départ à des randonnées au-dessus de 2 000 m, des plus simples aux plus engagées.",
+"villages": [
+{
+"nom": "Foppolo",
+"texte": "Son nom viendrait du dialecte bergamasque « foppa », la petite cuvette. L'église paroissiale Santa Maria Assunta se visite.",
+"activites": "Randonnée et trekking au-dessus de 2 000 m. Le début de l'itinéraire vers le refuge Montebello peut se faire en remontée mécanique.",
+"lacs": "Le Lago Moro, à 2 235 m, se rejoint depuis le refuge Montebello. Le Lago delle Trote est un but d'excursion.",
+"vue": "Le refuge Montebello, à environ 2 100 m, a une terrasse, la Terrazza Salomon."
+}
+],
+"balades": {
+"resume": "Les randonnées de Foppolo mènent aux lacs d'altitude, aux refuges et aux cols à la frontière avec la Valteline.",
+"paysage": "Lacs d'altitude et sommets des Orobie.",
+"liste": [
+{
+"nom": "Lago Moro et Corno Stella",
+"texte": "Depuis le parking de l'école de ski, on monte au refuge Montebello puis au Lago Moro. Le Corno Stella (2 620 m) demande environ 3 h et 1 000 m de dénivelé depuis là."
+},
+{
+"nom": "Giro dei laghi di Foppolo",
+"texte": "Boucle d'environ 11,3 km et 794 m de dénivelé depuis le hameau de Rovera, qui passe par des lacs d'altitude sous la Cima di Val Cervia."
+},
+{
+"nom": "Rifugio Dordona",
+"texte": "Le refuge, à 1 960 m, se trouve au col Dordona, frontière entre le Val Brembana et la Valteline. Un retour en boucle panoramique passe par le refuge Montebello."
+}
+]
+}
+}
+}

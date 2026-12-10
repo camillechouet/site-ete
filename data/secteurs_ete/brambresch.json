@@ -1,0 +1,37 @@
+{
+"Brambrüesch": {
+"titre": "Brambrüesch, la montagne de Coire et le plateau du Dreibündenstein",
+"intro": "Brambrüesch est le Hausberg de Coire. Selon Graubünden, Coire est la seule ville de Suisse à posséder sa propre zone de sports d'été et d'hiver, accessible directement depuis le centre-ville.",
+"villages": [
+{
+"nom": "Brambrüesch",
+"texte": "La remontée mécanique Chur-Dreibündenstein mène directement du centre de Coire à Brambrüesch.",
+"activites": "Randonnée, trottinette de descente, VTT, parapente, luge, parcours de marais, cross golf et tyrolienne.",
+"vue": "Le plateau du Dreibündenstein offre de grandes vues circulaires sur les montagnes alentour. Depuis la remontée, la vue porte sur Coire et la vallée du Rhin.",
+"acces": "La télécabine relie Coire à la station supérieure de Brambrüesch."
+}
+],
+"balades": {
+"resume": "Le plateau du Dreibündenstein relie par plusieurs sentiers les trois remontées de Brambrüesch, de Feldis et de Pradaschier, avec des restaurants de montagne dans chaque secteur.",
+"paysage": "Plateau fleuri et rondes vues sur les montagnes autour de Coire.",
+"liste": [
+{
+"nom": "Brambrüesch – Dreibündenstein – Feldis",
+"texte": "Randonnée d'environ 12 km, 4 h, qui traverse une flore alpine et offre de grandes vues. L'office du tourisme propose un billet circulaire avec retour en train ou en bus."
+},
+{
+"nom": "Boucle du Dreibündenstein",
+"texte": "Boucle de 12,5 km, environ 5 h 10, point culminant à 2 172 m, par la Galtialp. Le Dreibündenstein (2 160 m), marqué par une borne bien visible, fut autrefois le point triple de l'État des Trois Ligues."
+},
+{
+"nom": "Brambiweg",
+"texte": "Sentier balisé pour les familles, au départ de Brambrüesch."
+},
+{
+"nom": "Luge de Pradaschier",
+"texte": "Descente en luge à Pradaschier pour terminer la randonnée."
+}
+]
+}
+}
+}

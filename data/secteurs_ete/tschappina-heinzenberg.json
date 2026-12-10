@@ -1,0 +1,38 @@
+{
+"Tschappina Heinzenberg": {
+"titre": "Tschappina, village walser sur l'Heinzenberg",
+"intro": "Tschappina est la commune la plus haute de l'Heinzenberg, dans les Grisons. Selon MySwitzerland, ses fermes dispersées se trouvent entre 1 400 et 1 850 m, et la communauté walser s'étend du Glaspass jusqu'à la vallée de Safien.",
+"villages": [
+{
+"nom": "Tschappina",
+"texte": "Seule commune walser de l'Heinzenberg, Tschappina est un habitat dispersé qui regroupe Obertschappina, Untertschappina, Obergmeind, Innerglas et Ausserglas. Des Walser venus de la vallée de Safien s'y sont installés au XIVe siècle.",
+"cadre": "Fermes éparses entre 1 400 et 1 850 m, autour du Glaspass, dans le parc naturel Beverin.",
+"vue": "Au Berggasthaus Beverin, près du Glaspass, la vue porte au loin sur les sommets alentour. En montant vers le Glaser Grat, on découvre le Piz Beverin et le Val Schons.",
+"lacs": "Le Patrutgsee, équipé d'un foyer de grillade et d'une fontaine, est l'un des lacs de l'Heinzenberg. Le Lüschersee se rejoint depuis le Glaspass.",
+"acces": "Depuis l'autoroute A13, sortie 21 Thusis-Nord, il faut suivre la direction de l'Heinzenberg puis de Tschappina."
+}
+],
+"balades": {
+"resume": "Les boucles de Tschappina et du Glaspass passent par des crêtes, des lacs et des alpages, avec le Piz Beverin en toile de fond.",
+"paysage": "Crêtes et lacs de l'Heinzenberg, vue sur le Piz Beverin et le Val Schons.",
+"liste": [
+{
+"nom": "Glaspass – Glaser Grat – Lüschersee",
+"texte": "Boucle de 5,6 km, environ 1 h 55 de marche, de niveau T2 selon Wegwandern. Après les prairies, la crête offre une belle vue sur le Piz Beverin et le Val Schons, puis le sentier longe le lac."
+},
+{
+"nom": "Rundtour Tschappina",
+"texte": "Belle boucle au-dessus de Tschappina. Elle part d'Obertschappina et monte jusqu'à la bifurcation de Bruneir. Le parking est gratuit au départ."
+},
+{
+"nom": "Lacs de l'Heinzenberg",
+"texte": "Circuit de 12,9 km, environ 4 h, dont le point culminant est à 1 996 m, d'après Bergwelten."
+},
+{
+"nom": "Heinzenberger Gratweg",
+"texte": "Itinéraire de crête de 15 km, environ 5 h 25, de difficulté moyenne selon Viamala Tourismus, entre la Präzer Höhi et Tguma."
+}
+]
+}
+}
+}

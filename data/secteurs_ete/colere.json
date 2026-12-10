@@ -1,0 +1,29 @@
+{
+"Colere": {
+"titre": "Colere, au pied de la face nord de la Presolana",
+"intro": "Colere est un village du Val di Scalve, sous la paroi nord de la Presolana. Le refuge Albani, à 1 939 m, se trouve dans le parc régional des Orobie bergamasques.",
+"villages": [
+{
+"nom": "Colere",
+"texte": "Selon PeakVisor, le village s'étend sous la paroi nord de la Presolana. Le refuge Albani se situe juste au pied de la montagne que l'on surnomme la « Reine des Orobie ».",
+"vue": "Le Val di Scalve offre de belles vues sur la Presolana et sur le massif de l'Adamello.",
+"activites": "Randonnée vers le refuge Albani, depuis le hameau de Carbonera.",
+"acces": "Depuis le col de la Presolana, on descend dans le Val di Scalve jusqu'à Colere, puis jusqu'au hameau de Carbonera."
+}
+],
+"balades": {
+"resume": "La grande randonnée de Colere monte au refuge Albani, en face de la paroi nord de la Presolana.",
+"paysage": "Paroi nord de la Presolana et conque du Polzone.",
+"liste": [
+{
+"nom": "Rifugio Albani",
+"texte": "Départ de Carbonera (1 063 m), arrivée au refuge à 1 939 m, soit 885 m de dénivelé et environ 5 h aller-retour, niveau E, d'après Montagna.tv. Le panorama est grandiose, surtout sur la dernière partie et depuis la plaine du refuge. On croise d'anciens wagons en chemin. Le retour se fait par le même sentier (CAI 403)."
+},
+{
+"nom": "Passo di Scagne",
+"texte": "Juste après le refuge, ce col à 2 080 m offre une belle vue sur l'ouest de la Presolana. Les restes d'une mine de fluorite jalonnent l'itinéraire."
+}
+]
+}
+}
+}

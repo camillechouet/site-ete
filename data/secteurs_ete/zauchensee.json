@@ -1,0 +1,42 @@
+{
+"Zauchensee": {
+"titre": "Zauchensee, lac de baignade et belvédères du Pongau",
+"intro": "Zauchensee se trouve dans le Salzburger Land, à environ 10 km d'Altenmarkt. L'été, le lac invite à la baignade, à la pêche et au paddle, et les sentiers montent vers des alpages et des sommets.",
+"villages": [
+{
+"nom": "Zauchensee",
+"texte": "Altenmarkt-Zauchensee est un village de randonnée certifié (Wanderdorf), à 70 km au sud de Salzbourg.",
+"lacs": "Le Zauchensee se prête à la baignade, à la pêche et au paddle.",
+"activites": "La Gamskogelbahn permet de randonner en remontée mécanique. La Gamskogelhütte dispose d'une grande aire de jeux.",
+"vue": "Le chemin en hauteur offre une très belle vue sur le lac.",
+"acces": "Depuis l'A10, sortie Altenmarkt, il faut compter environ 10 km par la Zauchenseestraße."
+}
+],
+"balades": {
+"resume": "Du lac aux sommets, les randonnées de Zauchensee vont de la promenade facile au belvédère alpin.",
+"paysage": "Lac, alpages et belvédères du Pongau.",
+"liste": [
+{
+"nom": "Tour du Zauchensee",
+"texte": "Promenade autour du lac, avec départ et arrivée à Zauchensee."
+},
+{
+"nom": "Steinfeldspitze",
+"texte": "Montée plus alpine jusqu'à 2 344 m, pour les randonneurs qui veulent de l'altitude."
+},
+{
+"nom": "Rossbrand",
+"texte": "Tour panoramique de niveau moyen vers le Rossbrand (1 770 m), cité par l'office du tourisme parmi les plus beaux belvédères."
+},
+{
+"nom": "Hakopf",
+"texte": "La montée dure environ 3,7 km avant un replat, puis atteint le Hakopf (environ 4,8 km), à côté duquel se trouve l'aire protégée de l'Hakarsee."
+},
+{
+"nom": "Sonnalm",
+"texte": "Terrasse ensoleillée avec belle vue, spécialités maison et animaux d'alpage pour les enfants."
+}
+]
+}
+}
+}

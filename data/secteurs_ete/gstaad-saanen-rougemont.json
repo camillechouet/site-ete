@@ -1,0 +1,48 @@
+{
+"Gstaad – Saanen – Rougemont": {
+"titre": "Gstaad, Saanen et Rougemont, lacs de montagne et panoramas",
+"intro": "Autour de Gstaad, Saanen et Rougemont, l'été se vit autour des lacs de montagne (Lauenensee, Arnensee) et sur des crêtes qui offrent de belles vues sur les Alpes bernoises.",
+"villages": [
+{
+"nom": "Gstaad",
+"texte": "Gstaad Saanenland Tourismus propose des randonnées autour des lacs de montagne et des sommets du Saanenland.",
+"activites": "Une randonnée en altitude relie le Horneggli au Rinderberg (2 079 m), avec un panorama sur l'Oberland bernois. Le télésiège mène de Schönried au Horneggli.",
+"lacs": "L'Arnensee, à 1 542 m, est surnommé « la perle du Saanenland » par MySwitzerland. Il se parcourt en boucle facile, environ 1 h. Le Lac Retaud se trouve sur l'itinéraire depuis le col du Pillon."
+},
+{
+"nom": "Rougemont",
+"alt": 992,
+"texte": "Depuis Rougemont, la télécabine monte à La Videmanette.",
+"vue": "La station supérieure de La Videmanette offre une vue plongeante sur Rougemont et le Pays-d'Enhaut."
+},
+{
+"nom": "Lauenen",
+"texte": "Le Lauenensee compte, selon Interlaken.swiss, parmi les plus beaux et les plus célèbres lacs de montagne de Suisse. Il se trouve dans la réserve naturelle de Gelten-Iffigen, avec les cascades du Geltenschuss et du Tungelschuss.",
+"lacs": "Le Lauenensee est un paradis pour les oiseaux aquatiques. Un sentier de sculptures d'animaux en bois y monte depuis Lauenen.",
+"activites": "Une boucle facile de 3,1 km en 45 min fait le tour du lac."
+}
+],
+"balades": {
+"resume": "Les randonnées de la région de Gstaad relient lacs de montagne, crêtes et belvédères sur les Alpes bernoises.",
+"paysage": "Lacs bordés de forêts, cascades et vue sur les Alpes bernoises.",
+"liste": [
+{
+"nom": "Wispile – Lauenensee",
+"texte": "Depuis le Berghaus Wispile (1 907 m), accessible en téléphérique, une randonnée de 9,53 km, environ 3 h, de difficulté moyenne selon BLS, conduit jusqu'au lac de Lauenen."
+},
+{
+"nom": "Col du Pillon – Lac Retaud – Arnensee – Feutersoey",
+"texte": "Randonnée entre deux lacs : on peut s'arrêter pour se baigner, puis se restaurer au restaurant Huus am Arnensee, selon Gstaad Saanenland Tourismus."
+},
+{
+"nom": "Rinderberg – Horneggli",
+"texte": "Randonnée en altitude de 1,9 km, environ 45 min, qui offre de superbes vues sur les Alpes bernoises, sans trop d'effort."
+},
+{
+"nom": "La Videmanette",
+"texte": "Circuit de randonnée au départ de la télécabine de Rougemont."
+}
+]
+}
+}
+}

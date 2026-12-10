@@ -1,0 +1,28 @@
+{
+"La Fouly": {
+"titre": "La Fouly, au pied du Mont Dolent dans le Val Ferret",
+"intro": "La Fouly est un village du Val Ferret, en Valais, au pied du Mont Dolent (3 823 m) et de la Tour Noire (3 836 m), dans le massif du Mont-Blanc. Face au village s'étendent les glaciers de l'A Neuve et du Dolent.",
+"villages": [
+{
+"nom": "La Fouly",
+"texte": "Le village est une étape du Tour du Mont-Blanc et de l'Ultra-Trail du Mont-Blanc.",
+"activites": "Randonnée, escalade et via ferrata.",
+"vue": "Le parcours du Val Ferret au départ du village offre une vue sur la vallée italo-suisse et sur les montagnes pointues qui la dominent."
+}
+],
+"balades": {
+"resume": "Depuis La Fouly, les randonnées suivent le Val Ferret vers Champex-Lac ou montent vers les cols de Ferret.",
+"paysage": "Val Ferret, alpages, forêts et glaciers du massif du Mont-Blanc.",
+"liste": [
+{
+"nom": "La Fouly – Champex-Lac (Tour du Mont-Blanc)",
+"texte": "Étape de 15 km environ, 4 h 30, à travers pâturages et forêts le long du Val Ferret. Techniquement facile, elle est de niveau physique moyen selon MySwitzerland."
+},
+{
+"nom": "Val Ferret depuis La Fouly",
+"texte": "Un parcours d'environ 21 km de niveau moyen, qui passe par le Petit Col Ferret, côté italien, puis par le Grand Col Ferret et redescend par l'alpage de la Peule, sur la route célèbre du Tour du Mont-Blanc."
+}
+]
+}
+}
+}

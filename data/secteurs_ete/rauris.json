@@ -1,0 +1,41 @@
+{
+"Rauris": {
+"titre": "Rauris, forêt primaire et orpaillage dans les Hohe Tauern",
+"intro": "Rauris se trouve dans le parc national des Hohe Tauern. Le Salzburger Land le présente comme un joyau secret, et plus de 295 km de sentiers balisés y invitent à la randonnée l'été.",
+"villages": [
+{
+"nom": "Rauris",
+"texte": "Rauris est la plus grande commune du parc national des Hohe Tauern, entourée de sommets de plus de 3 000 m.",
+"activites": "Randonnée, orpaillage et VTT. À la Rauriser Hochalm, une montagne d'excursion pour les familles, on assiste à un spectacle de rapaces.",
+"cadre": "Vallée au cœur du parc national des Hohe Tauern, dans la Goldberggruppe."
+},
+{
+"nom": "Kolm Saigurn",
+"texte": "Au fond de la vallée, le village de mineurs de Kolm Saigurn montre le parc national dans son état originel, selon l'office du tourisme.",
+"activites": "Rauriser Urwald, Wasserfallweg, Tauerngold Lehrweg et Tauerngold Erlebnisweg, qui rappellent le passé minier de la région. Hébergement possible à la Naturfreundehaus."
+}
+],
+"balades": {
+"resume": "Les randonnées de Rauris mènent de la forêt primaire aux cascades et aux alpages de la Goldberggruppe.",
+"paysage": "Forêts anciennes, cascades, alpages et sommets des Hohe Tauern.",
+"liste": [
+{
+"nom": "Rauriser Urwald",
+"texte": "Sentier didactique facile de plus de 3 km au milieu de vieux arbres, de petits étangs, de mousses et de clairières. Depuis 2014, il compte parmi les 33 meilleurs sentiers didactiques d'Autriche, et fut le premier équipement d'accueil du parc national."
+},
+{
+"nom": "Wasserfallweg à Kolm Saigurn",
+"texte": "Un parcours pour découvrir, au fond de la vallée, une grande partie de ce que le parc national a à offrir, au bord d'un torrent."
+},
+{
+"nom": "Rauriser Hochalm",
+"texte": "On y monte en remontée mécanique. L'alpage devient en été un lieu d'excursion pour les familles, avec un spectacle de rapaces."
+},
+{
+"nom": "Kitzlochklamm et Rauriser UrQuell",
+"texte": "Deux sites d'eau où les enfants peuvent barboter, selon Bergwelten."
+}
+]
+}
+}
+}
