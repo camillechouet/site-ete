@@ -1,0 +1,31 @@
+{
+"Lavarone": {
+"titre": "Lavarone en été : plateau cimbre, lac de baignade et sentiers de hameau en hameau",
+"intro": "Lavarone est un plateau de 25 km² au cœur de l'Alpe Cimbra, composé de 18 hameaux issus des anciennes fermes fondées par les colons cimbres. L'été, on y vient pour le lac, les sentiers et les forts de la Grande Guerre.",
+"villages": [
+{
+"nom": "Lavarone",
+"texte": "Plateau de l'Alpe Cimbra, avec le lac de Lavarone et de nombreux hameaux.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, VTT, parc Palù pour enfants, sentier de l'Immaginario pour les familles, Forte Belvedere.",
+"lacs": "Le lac de Lavarone (environ 1 080 m), d'origine naturelle et entouré de bois, est balnéable l'été ; des établissements de plage louent transats, pédalos et canoës.",
+"vue": "À proximité du lac, le Drago di Vaia est accessible par une courte promenade, avec des panoramas sur l'Alpe.",
+"cadre": "Forêts et petits hameaux ; culture cimbre toujours vivante dans l'Alpe Cimbra."
+}
+],
+"balades": {
+"resume": "Un grand tour circulaire relie les hameaux, et de courtes promenades mènent au lac.",
+"paysage": "Alpe Cimbra, forêts de l'altopiano.",
+"liste": [
+{
+"nom": "Lavarone Trekking",
+"texte": "Sentier circulaire de 15 km (4 h 20, environ 480 m de dénivelé) qui relie les hameaux entre eux et aux villages du centre."
+},
+{
+"nom": "Drago di Vaia",
+"texte": "Courte promenade accessible à tous, au milieu des bois, près du lac."
+}
+]
+}
+}
+}

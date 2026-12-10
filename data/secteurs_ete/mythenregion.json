@@ -1,0 +1,36 @@
+{
+"Mythenregion": {
+"titre": "Mythenregion en été : alpages et marais entre Schwytz et Einsiedeln",
+"intro": "La Mythenregion se situe entre Schwytz et Einsiedeln, au cœur de la Suisse centrale. Elle réunit Brunni-Haggenegg, Holzegg, Handgruobi-Rotenfluh et Ibergeregg et séduit les amoureux de nature en été.",
+"villages": [
+{
+"nom": "Ibergeregg",
+"texte": "Col aux forêts de marais, distingué comme paysage de l'année 2019 par la Fondation suisse pour la protection et l'aménagement du paysage ; en été, un bus relie Ibergeregg à Oberiberg et à Schwytz.",
+"pour": "Randonneurs",
+"activites": "Randonnée dans les forêts de marais (8 km, facile), départ du Ybriger 7-Egg-Wanderweg.",
+"cadre": "Les forêts de marais de l'Ibergeregg comptent parmi les milieux devenus rares du pays."
+},
+{
+"nom": "Haggenegg",
+"texte": "Col au pied des Mythen, avec un restaurant ; un chemin descend de là vers Alpthal.",
+"pour": "Randonneurs",
+"activites": "Randonnée, Schwyzer Höhenweg.",
+"vue": "Vue sur le lac de Lauerz, le lac des Quatre-Cantons et le Rigi."
+}
+],
+"balades": {
+"resume": "Des crêtes et des « Egg » (cols) au pied des Mythen.",
+"paysage": "Grand et Petit Mythen, Haggenspitz, lac de Lauerz.",
+"liste": [
+{
+"nom": "Ybriger 7-Egg-Wanderweg",
+"texte": "Randonnée de 10,6 km (5 h), de difficulté moyenne, de l'Ibergeregg à Holzegg par Müsliegg et Stäglerenegg, au pied du Grand Mythen."
+},
+{
+"nom": "Schwyzer Höhenweg, étape 5",
+"texte": "De Haggenegg à Einsiedeln : 22 km (7 h 30) sur le chemin souvent appelé Schweizer Panoramaweg, qui traverse Rigi, Rossberg et Mythen."
+}
+]
+}
+}
+}

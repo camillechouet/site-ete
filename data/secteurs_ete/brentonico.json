@@ -1,0 +1,30 @@
+{
+"Brentonico": {
+"titre": "Brentonico en été : plateau du Monte Baldo entre lac de Garde et Vallagarina",
+"intro": "Brentonico est un bourg de montagne sur un plateau suspendu entre le lac de Garde et la Vallagarina, au pied nord du Monte Baldo. En plusieurs endroits, la vue porte sur le lac, les sommets préalpins et la plaine.",
+"villages": [
+{
+"nom": "Brentonico",
+"texte": "Bourg du plateau, avec un jardin botanique et un musée des fossiles. San Valentino, San Giacomo et Polsa sont les trois villages les plus hauts.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée, VTT, parc d'aventure de Polsa.",
+"vue": "Du Monte Altissimo (2 079 m), vue sur le lac de Garde, l'Adamello et les Dolomites de Brenta.",
+"cadre": "Parc naturel local du Monte Baldo, connu des botanistes pour sa flore variée."
+}
+],
+"balades": {
+"resume": "Des boucles autour des refuges et la montée au Monte Altissimo.",
+"paysage": "Monte Baldo, lac de Garde, Vallagarina.",
+"liste": [
+{
+"nom": "Monte Altissimo",
+"texte": "Sommet le plus au nord et le plus élevé du Monte Baldo ; le sentier 651 suit la crête entre le plateau de Brentonico et le lac de Garde."
+},
+{
+"nom": "Boucle du Rifugio Graziani",
+"texte": "Boucle de 5 h (700 m de dénivélé) par le Rifugio Altissimo, la Val Parol et la Malga Campei, avec un panorama sur Rovereto."
+}
+]
+}
+}
+}

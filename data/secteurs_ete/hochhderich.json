@@ -1,0 +1,30 @@
+{
+"Hochhäderich": {
+"titre": "Hochhäderich en été : belvédère de la Nagelfluhkette entre Allgäu et Bregenzerwald",
+"intro": "Le Hochhäderich est le sommet le plus à l'ouest de la Nagelfluhkette, au-dessus de Hittisau, dans le Bregenzerwald. De là-haut, la vue porte vers le nord sur l'Allgäu et vers le sud sur le Bregenzerwald.",
+"villages": [
+{
+"nom": "Hittisau",
+"texte": "Village du Bregenzerwald au pied du Hochhäderich. Une route de montagne de 6 km, sans péage, mène à l'Almhotel Hochhäderich, qui a son parking.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée, VTT vers le sommet, balades en famille sur chemin forestier.",
+"vue": "Depuis le sommet, la vue s'étend sur l'Allgäu, le Bregenzerwald et le lac de Constance ; le Berggasthaus, ouvert seulement l'été, permet de voir le coucher de soleil sur le lac et le lever de soleil derrière le Hochgrat.",
+"cadre": "Grandes parois de nagelfluh, roche typique du Naturpark Nagelfluhkette."
+}
+],
+"balades": {
+"resume": "Une boucle au départ de Hittisau et un tour familial sur chemin forestier.",
+"paysage": "Nagelfluhkette, Allgäu, Bregenzerwald.",
+"liste": [
+{
+"nom": "Hittisau – Hochhäderich",
+"texte": "Boucle de 9 km (3 h 20, 735 m de dénivelé), de difficulté moyenne, le long des parois de nagelfluh, avec le Berggasthof Hochhäderich sous le sommet."
+},
+{
+"nom": "Boucle transfrontalière Hittisau – Riefensberg",
+"texte": "Randonnée sur chemin forestier, praticable avec une poussette tout-terrain."
+}
+]
+}
+}
+}

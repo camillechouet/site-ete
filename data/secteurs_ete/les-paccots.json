@@ -1,0 +1,39 @@
+{
+"Les Paccots": {
+"titre": "Les Paccots en été : Préalpes fribourgeoises, Niremont et sentiers pour les familles",
+"intro": "Les Paccots (1 061 m), au-dessus de Châtel-Saint-Denis, et la région de la Veveyse offrent plus de 150 km de sentiers balisés pour tous les niveaux. Le paysage typique des Préalpes, avec ses forêts, pâturages et chalets d'alpage, s'y découvre aussi bien en promenade qu'en grande boucle.",
+"villages": [
+{
+"nom": "Les Paccots",
+"alt": 1061,
+"texte": "Village de la Veveyse, avec un point info touristique. Des bus TPF desservent l'arrêt des Rosalys.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, sentier des Lutins, sentier botanique à Châtel-Saint-Denis, sentiers gourmands.",
+"vue": "Les randonnées du Niremont, du Pralet et du Panoramique sont classées panoramiques.",
+"cadre": "Forêts, pâturages et chalets d'alpage typiques des Préalpes."
+}
+],
+"balades": {
+"resume": "Du petit sentier pour enfants à la grande boucle de 19 km.",
+"paysage": "Préalpes fribourgeoises, Niremont, Dent de Lys.",
+"liste": [
+{
+"nom": "Randonnée au Niremont",
+"texte": "Boucle familiale de 6 km (2 h, environ 340 m de dénivelé) au départ du parking de la station de Rathvel ; le Niremont culmine à 1 513 m."
+},
+{
+"nom": "Le Tour du Niremont",
+"texte": "Boucle de 10 km (3 h 15, 573 m de dénivelé), de difficulté moyenne."
+},
+{
+"nom": "Le Pralet",
+"texte": "Boucle panoramique de 10 km (4 h, 800 m de dénivelé), entre 1 196 et 1 781 m, au départ du parking des Vérollys."
+},
+{
+"nom": "Sentier des Lutins",
+"texte": "Promenade familiale d'un kilomètre en forêt (30 minutes), décorée selon les saisons."
+}
+]
+}
+}
+}

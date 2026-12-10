@@ -1,0 +1,34 @@
+{
+"Filzmoos": {
+"titre": "Filzmoos en été : au pied de la Bischofsmütze et du Gosaukamm",
+"intro": "Filzmoos, petit village de montagne du Pongau, se niche au pied de la Bischofsmütze, plus haut sommet du Gosaukamm (2 458 m). Entre le Dachstein et la Bischofsmütze, environ 250 km de sentiers attendent les randonneurs.",
+"villages": [
+{
+"nom": "Filzmoos",
+"texte": "Village du Salzburger Land, d'où partent des randonnées vers la Bischofsmütze et le Gosaukamm. Un bus de randonnée d'été (Fidibus Sommer) relie Neuberg à Filzmoos.",
+"pour": "Randonneurs",
+"activites": "Randonnée, escalade, VTT, Salzburger Gipfelspiel.",
+"vue": "À la Sulzenschneid (1 990 m), vue circulaire sur le Gosaukamm, la Bischofsmütze et le massif du Dachstein.",
+"cadre": "Nature préservée, alpages traditionnellement exploités au sud de la Bischofsmütze."
+}
+],
+"balades": {
+"resume": "Du tour à la journée à la grande traversée de trois jours autour de la Bischofsmütze.",
+"paysage": "Bischofsmütze, Gosaukamm, Dachstein.",
+"liste": [
+{
+"nom": "Sulzenalm – Sulzenschneid",
+"texte": "Itinéraire via la Sulzenalm jusqu'à la Sulzenschneid, retour par l'Aualm."
+},
+{
+"nom": "Hofpürglhütte",
+"texte": "Refuge à 1 705 m, sous la Bischofsmütze ; accessible par la 28e étape du Salzburger Almwanderweg."
+},
+{
+"nom": "Rund um die Bischofsmütze",
+"texte": "Tour de trois jours autour de la Bischofsmütze, avec des cabanes dont la Gablonzerhütte."
+}
+]
+}
+}
+}

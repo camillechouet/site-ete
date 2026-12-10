@@ -1,0 +1,35 @@
+{
+"Spitzingsee": {
+"titre": "Spitzingsee en été : lac de montagne et Rotwand, le sommet des Munichois",
+"intro": "Le Spitzingsee se trouve dans les Alpes bavaroises, entre Schliersee et le Mangfallgebirge. La Rotwand (1 884 m), plus haut sommet du secteur, est surnommée la montagne des Munichois.",
+"villages": [
+{
+"nom": "Spitzingsee",
+"texte": "Village au bord du lac, accessible depuis Schliersee par le bus 9562 ; le DAV-Haus Spitzingsee se trouve à 100 m du lac.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée, télécabine du Taubenstein (en service l'été).",
+"lacs": "Le Spitzingsee, que l'on longe à pied au retour de certaines boucles.",
+"vue": "Depuis le Rotwandhaus, par temps clair, la vue porte jusqu'au Grossglockner et à la Zugspitze.",
+"cadre": "Chaîne de montagne à l'ouest et au sud du lac, avec des alpages exploités et des sommets panoramiques."
+}
+],
+"balades": {
+"resume": "Les classiques de la Rotwand et des promenades plus calmes de l'autre côté du lac.",
+"paysage": "Rotwand, Stümpfling, Brecherspitz, Tegernsee.",
+"liste": [
+{
+"nom": "Spitzingsee – Rotwandhaus",
+"texte": "Randonnée de 6,3 km (2 h 25) du bord du lac au Rotwandhaus (1 737 m)."
+},
+{
+"nom": "Rotwand",
+"texte": "Itinéraire classique vers le plus haut sommet du secteur (1 884 m)."
+},
+{
+"nom": "Stümpfling et Roßkopf",
+"texte": "Boucle facile de 5,9 km (2 h 15) sur un versant plus tranquille que celui de la Rotwand."
+}
+]
+}
+}
+}

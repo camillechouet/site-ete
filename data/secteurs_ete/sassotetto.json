@@ -1,0 +1,25 @@
+{
+"Sassotetto": {
+"titre": "Sassotetto en été : col de Santa Maria Maddalena et parc des Monts Sibyllins",
+"intro": "Sassotetto – Santa Maria Maddalena se trouve dans le parc national des Monts Sibyllins, dans la province de Macerata, dans les Marches.",
+"villages": [
+{
+"nom": "Sassotetto – Santa Maria Maddalena",
+"texte": "Col du parc national des Monts Sibyllins. La route provinciale SP 5 relie le lac de Fiastra au col de Santa Maria Maddalena et à l'immense plateau des Piani di Ragnolo.",
+"pour": "Randonneurs",
+"activites": "Randonnée.",
+"cadre": "Aux Piani di Ragnolo, au début de l'été, fleurs d'astragale rose et de bleuet."
+}
+],
+"balades": {
+"resume": "Des balades faciles au col et sur le plateau.",
+"paysage": "Monts Sibyllins, Piani di Ragnolo.",
+"liste": [
+{
+"nom": "Depuis le col de Santa Maria Maddalena",
+"texte": "Itinéraires de randonnée faciles au départ du col, où l'on peut garer la voiture."
+}
+]
+}
+}
+}
