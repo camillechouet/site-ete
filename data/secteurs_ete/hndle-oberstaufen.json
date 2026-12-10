@@ -1,0 +1,34 @@
+{
+"Hündle (Oberstaufen)": {
+"titre": "Hündle en été : montagne familiale du Naturpark Nagelfluhkette",
+"intro": "Le Hündle, près d'Oberstaufen, est une montagne de randonnée et de loisirs pour les familles, dans le Naturpark Nagelfluhkette. Une télécabine permet de rejoindre le Hündlekopf, d'où partent des itinéraires faciles à plus exigeants.",
+"villages": [
+{
+"nom": "Hündle",
+"texte": "Région de randonnée et de loisirs directement sur la B308, près d'Oberstaufen. La Hündlebahn facilite la montée au Hündlekopf.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, luge d'été, mini-golf, sentiers à thème MounTeens, aires de jeux.",
+"vue": "Depuis la terrasse ensoleillée, à plus de 1 000 m, la vue porte sur les sommets de la Nagelfluhkette, le Bregenzerwald proche et jusqu'en Suisse.",
+"cadre": "Naturpark Nagelfluhkette, Alpes d'Allgäu, alpages comme l'Obere Hündle."
+}
+],
+"balades": {
+"resume": "Boucles au départ de la station supérieure et vers les chutes de Buchenegg.",
+"paysage": "Nagelfluhkette, Bregenzerwald.",
+"liste": [
+{
+"nom": "Hündle-Runde",
+"texte": "Boucle avec passage à la chapelle de Buchenegg, du 18e siècle, et à l'alpage Obere Hündle."
+},
+{
+"nom": "Hündlekopf – chutes de Buchenegg",
+"texte": "Randonnée en boucle de 10,8 km (4 h 25), de difficulté moyenne, entre les hauteurs du Hündle et la Weißbachschlucht."
+},
+{
+"nom": "MounTeens Detektivweg",
+"texte": "Parcours d'enquête pour enfants : les petits détectives démasquent un braconnier."
+}
+]
+}
+}
+}

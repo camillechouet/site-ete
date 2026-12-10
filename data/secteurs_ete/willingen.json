@@ -1,0 +1,35 @@
+{
+"Willingen": {
+"titre": "Willingen en été : Ettelsberg, Hochheide et Skywalk",
+"intro": "Willingen, dans le parc naturel de Diemelsee, est dominée par l'Ettelsberg (838 m) et sa lande de bruyère, la Hochheide, avec son tour panoramique et son lac de retenue. Le Skywalk, pont suspendu le plus long d'Allemagne, y a aussi son point de départ.",
+"villages": [
+{
+"nom": "Willingen",
+"texte": "Station de Hesse, desservie par bus et train jusqu'à la gare de Willingen. La télécabine de l'Ettelsberg, longue de 1,4 km, monte au sommet.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, VTT (Bikepark Willingen), Skywalk, parc de loisirs au sommet.",
+"lacs": "Un lac de retenue au sommet de l'Ettelsberg se contourne à pied en été.",
+"vue": "Le Hochheideturm offre une vue sur Willingen et les environs ; à la fin de l'été, la bruyère de la Hochheide pourpre le paysage.",
+"cadre": "Naturpark Diemelsee, lande de bruyère avec myrtilles et airelles."
+}
+],
+"balades": {
+"resume": "Promenades faciles sur l'Ettelsberg et boucles dans la Hochheide.",
+"paysage": "Hochheide, Rothaargebirge, naturpark Diemelsee.",
+"liste": [
+{
+"nom": "Rundweg Skywalk / Schanze – Ettelsberg",
+"texte": "Boucle facile de 4,1 km."
+},
+{
+"nom": "Willinger Rundwanderweg W6",
+"texte": "Boucle au départ du centre d'information, qui traverse la Hochheide de l'Ettelsberg."
+},
+{
+"nom": "Willingen – Hochheide du Neuer Hagen",
+"texte": "Randonnée facile de 14,6 km (3 h 35) dans la Niedersfelder Hochheide, réserve naturelle voisine."
+}
+]
+}
+}
+}

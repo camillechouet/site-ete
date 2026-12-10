@@ -1,0 +1,35 @@
+{
+"Atzmännig": {
+"titre": "Atzmännig en été : montagne familiale entre Zurich et Toggenbourg",
+"intro": "L'Atzmännig, aux portes de l'Oberland zurichois, est un but d'excursion pour les familles, à moins d'une heure de Zurich. Un télésiège monte à 1 200 m, d'où partent de nombreux sentiers panoramiques.",
+"villages": [
+{
+"nom": "Atzmännig",
+"texte": "Domaine de Goldingen, à la frontière de l'Oberland zurichois, dans les Préalpes. Un télésiège mène à environ 1 200 m.",
+"pour": "Familles avec enfants",
+"activites": "Randonnée, sentiers pour enfants, parc de loisirs, luge d'été, parc de cordes.",
+"vue": "Du haut du télésiège, on profite du panorama depuis de nombreux sentiers.",
+"cadre": "Préalpes.",
+"acces": "Bus jusqu'à l'arrêt Atzmännig, Schutt, avec correspondance depuis Rapperswil, Rüti ou Wald."
+}
+],
+"balades": {
+"resume": "Un sentier d'aventure pour les familles et des liaisons vers le Chrüzegg.",
+"paysage": "Préalpes, Oberland zurichois, Toggenbourg.",
+"liste": [
+{
+"nom": "Spatz-Männi-Erlebnisweg",
+"texte": "Sentier d'aventure de 2,3 km, recommandé aux familles, au départ de la station supérieure."
+},
+{
+"nom": "Atzmännig – Chrüzegg",
+"texte": "Environ 3 h 30 en continuant vers l'Oberland zurichois, ou 2 h 30 vers le Toggenbourg."
+},
+{
+"nom": "Atzmännig – Goldingen ou Sankt Gallenkappel",
+"texte": "Environ 2 h de marche."
+}
+]
+}
+}
+}

@@ -1,0 +1,30 @@
+{
+"Wurmberg (Braunlage)": {
+"titre": "Wurmberg en été : le plus haut sommet de Basse-Saxe",
+"intro": "Le Wurmberg (971 m) est le point culminant de la Basse-Saxe. Il domine Braunlage, au cœur du Parc national du Harz, et offre une vue vers le Brocken.",
+"villages": [
+{
+"nom": "Braunlage",
+"texte": "Ville climatique au pied du Wurmberg, à 3 km au sud du sommet. Le parc national du Harz l'entoure.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnée, VTT (bike park), descente de 4,5 km en VTT ou en trottinette de descente.",
+"vue": "Du sommet, la vue porte sur le parc national du Harz et le Brocken (1 141 m), seul sommet du Harz plus haut que le Wurmberg.",
+"cadre": "Parc national du Harz, vallée de la Bode."
+}
+],
+"balades": {
+"resume": "Ascension du Wurmberg par la vallée de la Bode et balades vers l'Achtermannshöhe.",
+"paysage": "Harz, Brocken.",
+"liste": [
+{
+"nom": "Wurmberg-Gipfeltour",
+"texte": "Boucle de 12,5 km (3 h 42), de difficulté moyenne, par la vallée de la Bode et ses deux chutes (Bodefälle)."
+},
+{
+"nom": "Achtermannshöhe",
+"texte": "Sommet sans arbres à 925 m, avec une vue étendue sur le Harz, sur le chemin de l'Oderteich."
+}
+]
+}
+}
+}

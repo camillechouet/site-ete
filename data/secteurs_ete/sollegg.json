@@ -1,0 +1,25 @@
+{
+"Sollegg": {
+"titre": "Sollegg en été : belvédère au-dessus d'Appenzell",
+"intro": "Sollegg est un point de vue au-dessus d'Appenzell, sur le chemin qui descend du Kronberg vers le village. Le parking sert de départ à des randonnées vers le Kronberg.",
+"villages": [
+{
+"nom": "Sollegg",
+"texte": "Lieu-dit au-dessus d'Appenzell. Le parking de Sollegg est un bon point de départ pour le Chlosterspitz, le Wasserschaffen et le Kronberg.",
+"activites": "Randonnée, itinéraires vers le Kronberg.",
+"vue": "Sollegg est recommandé comme point de vue ; depuis le Kronberg voisin, la vue porte sur le Hoher Kasten, le Säntis, le Lütispitz, le Speer et le Glärnisch.",
+"cadre": "Haut-marais d'importance nationale de Herren/Helchen sur la crête voisine."
+}
+],
+"balades": {
+"resume": "Itinéraire en crête vers le Kronberg et descente vers Appenzell.",
+"paysage": "Säntis, Hoher Kasten, Kronberg.",
+"liste": [
+{
+"nom": "Schwägalp – Kronberg – Appenzell",
+"texte": "Randonnée qui passe par le Kronberg (1 648 m), le haut-marais d'importance nationale de Herren/Helchen, puis Weberen et Sollegg avant de descendre à Appenzell."
+}
+]
+}
+}
+}

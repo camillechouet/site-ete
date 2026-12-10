@@ -1,0 +1,35 @@
+{
+"Kreuzberg (Rhön)": {
+"titre": "Kreuzberg en été : la montagne sainte des Franconiens",
+"intro": "Le Kreuzberg (928 m) est la plus haute montagne de la Rhön bavaroise après le Dammersfeld et la destination la plus visitée de la région. Le monastère franciscain, les trois croix du sommet et la vue sur la Rhön en font un but de randonnée populaire.",
+"villages": [
+{
+"nom": "Kreuzberg",
+"alt": 928,
+"texte": "Montagne près de Bischofsheim, dans le parc naturel de la Rhön bavaroise. Le monastère franciscain a été fondé en 1692 ; les croix de Golgotha, érigées dès 1582, ont donné son nom à la montagne.",
+"pour": "Randonneurs et pèlerins",
+"activites": "Randonnée, brasserie du monastère, chemin de croix, aire de jeux.",
+"vue": "Du sommet, la vue porte sur la Rhön, la forêt de Thuringe et le Spessart.",
+"cadre": "Parc naturel de la Rhön bavaroise et réserve de biosphère Rhön."
+}
+],
+"balades": {
+"resume": "Une promenade facile autour du monastère et une boucle plus sportive.",
+"paysage": "Rhön, Thüringer Wald, Spessart.",
+"liste": [
+{
+"nom": "Extratour Kreuzbergtour",
+"texte": "Boucle de 13 km (4 h, 490 m de montée) autour du Kreuzberg, par le Hochrhöner."
+},
+{
+"nom": "Kreuzberg et Neustädter Haus",
+"texte": "Promenade facile de 6 km (1 h 40, 175 m de montée) à travers la forêt."
+},
+{
+"nom": "Du Guckaspass au Kreuzberg",
+"texte": "Montée depuis le col (662 m) jusqu'au monastère, en boucle de 13,3 km."
+}
+]
+}
+}
+}
