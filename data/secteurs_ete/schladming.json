@@ -1,0 +1,36 @@
+{
+"Schladming": {
+"titre": "Schladming en été : Planai, lacs des Schladminger Tauern et panoramas",
+"intro": "Schladming s'étend au pied de la Planai, face aux Schladminger Tauern et au Dachstein. Des centaines de kilomètres de sentiers mènent à des lacs de montagne et à des sommets.",
+"villages": [
+{
+"nom": "Schladming",
+"alt": 740,
+"texte": "Ville de la vallée de l'Enns. Un Citybus circule dans la ville et des lignes relient Rohrmoos à la Planai.",
+"pour": "Marcheurs et familles",
+"activites": "Planai Panorama-Rundweg, Hopsiland pour les enfants, Schladming Water Park, mini-golf et kart de montagne sur la Hochwurzen.",
+"lacs": "Le Planaisee, petit lac sur la boucle de la Planai ; les Schladminger Tauern concentrent une grande partie des quelque 300 lacs de montagne des Niedere Tauern.",
+"vue": "Depuis la Planai, vue sur l'Ennstal, les Schladminger et Hohe Tauern, le Dachstein et le plateau de Ramsau.",
+"cadre": "Près du Planaisee, une sculpture de bois en forme de croix (34 m × 17 m) surplombe l'eau : la « Place de la réflexion »."
+}
+],
+"balades": {
+"resume": "Promenades faciles autour de la Planai et de la Hochwurzen, et grands itinéraires d'altitude dans les Schladminger Tauern.",
+"paysage": "Schladminger Tauern, Dachstein et Ennstal.",
+"liste": [
+{
+"nom": "Planai Panorama-Rundweg",
+"texte": "Boucle presque plate de 2,3 km (40 min) autour du sommet de la Planai, sur chemin gravillonné adapté aux poussettes et aux fauteuils."
+},
+{
+"nom": "Roßfeld-Naturweg",
+"texte": "Sentier thématique de 3,8 km (1 h 45) au départ du sommet de la Hochwurzen."
+},
+{
+"nom": "Schladminger Tauern Höhenweg",
+"texte": "Itinéraire de plusieurs jours en 5 étapes, avec nuits en refuge, à travers les Schladminger Tauern, leurs lacs et leurs cascades."
+}
+]
+}
+}
+}

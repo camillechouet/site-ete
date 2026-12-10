@@ -1,0 +1,35 @@
+{
+"Nassfeld": {
+"titre": "Nassfeld en été : Gartnerkofel, Garnitzenklamm et Alpes carniques",
+"intro": "Au Nassfeld, dans les Alpes carniques, le Gartnerkofel (2 195 m) domine la région, avec un tour d'horizon depuis la station haute de sa remontée. La Garnitzenklamm, monument naturel, compte parmi les plus célèbres beautés naturelles de Carinthie.",
+"villages": [
+{
+"nom": "Sonnenalpe Nassfeld",
+"texte": "Station née du tourisme, rattachée à la commune de Hermagor-Pressegger See. L'été, la région invite à des randonnées et à de larges panoramas sur les Alpes carniques.",
+"pour": "Marcheurs et familles",
+"activites": "Randonnées vers le Gartnerkofel, géotrail du Nassfeld, mountain bike (160 km de parcours balisés dans la région).",
+"lacs": "Le Nassfeld See se trouve près du col ; le Pressegger See donne son nom à la région, qui compte aussi le Weissensee et son parc naturel.",
+"vue": "Le tour d'horizon depuis la station haute de la remontée du Gartnerkofel est cité comme unique.",
+"cadre": "La Watschiger Alm, alpage avec un petit étang aménagé."
+}
+],
+"balades": {
+"resume": "Randonnées vers le Gartnerkofel et ses alpages, et promenade géologique dans la Garnitzenklamm.",
+"paysage": "Alpes carniques ; trois sommets dessinent l'horizon : Gartnerkofel (2 195 m), Trogkofel (2 280 m) et Rosskofel (2 240 m).",
+"liste": [
+{
+"nom": "Tour du Gartnerkofel",
+"texte": "4 h 30 environ, 763 m de dénivelé, autour du monument rocheux en passant par le Kühweger Törl, la Kühweger Alm et la Garnitzenalm."
+},
+{
+"nom": "Watschiger Alm et Gartnerkofel",
+"texte": "Boucle de 8 km depuis le col du Nassfeld, par la Watschiger Alm et son étang, avec de belles vues."
+},
+{
+"nom": "Garnitzenklamm",
+"texte": "Géotrail en boucle de 6,6 km, avec plus de 370 m de montée, à travers la gorge."
+}
+]
+}
+}
+}

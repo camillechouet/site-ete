@@ -1,0 +1,39 @@
+{
+"Haus im Ennstal": {
+"titre": "Haus im Ennstal en été : village fleuri, Hauser Kaibling et vue sur le Dachstein",
+"intro": "Haus im Ennstal a été désigné plus beau village d'Europe en 2014 au concours européen de fleurissement et de qualité de vie. L'été, il ouvre sur les Schladminger Tauern et le massif du Dachstein, et le Hauser Kaibling offre un panorama à 360° sur la vallée de l'Enns.",
+"villages": [
+{
+"nom": "Haus im Ennstal",
+"texte": "Village de la vallée de l'Enns, connu pour ses fermes traditionnelles fleuries.",
+"pour": "Marcheurs, cyclistes et familles",
+"activites": "Randonnée dans les Schladminger Tauern et au Dachstein, vélo sur l'Ennsradweg, tir à l'arc, trail et golf au Schladming-Dachstein Golfplatz.",
+"lacs": "Le Steirischer Bodensee est cité parmi les points forts de l'été à Haus et Aich.",
+"vue": "Depuis le Hauser Kaibling, panorama à 360° sur l'Ennstal, le massif du Dachstein et les Schladminger Tauern.",
+"cadre": "Fermes traditionnelles fleuries.",
+"acces": "Les remontées Schladminger Tauern Seilbahn (au-dessus de l'église) et Hauser Kaibling (le long de la route principale) partent du village."
+},
+{
+"nom": "Hauser Kaibling",
+"alt": 2015,
+"texte": "Le Hauser Kaibling est le point culminant du domaine des 4 montagnes de Schladming. L'été, environ 800 moutons accompagnent les marcheurs ; on y trouve aussi un zoo de contact, un E-Trial Park et un disc-golf.",
+"pour": "Familles et marcheurs",
+"vue": "Panorama sur l'Ennstal, le Dachstein et les Schladminger Tauern."
+}
+],
+"balades": {
+"resume": "Sentiers balisés depuis le village vers le Hauser Kaibling, boucle autour du bourg et circuits dans les Schladminger Tauern.",
+"paysage": "Vallée de l'Enns, massif du Dachstein et Schladminger Tauern.",
+"liste": [
+{
+"nom": "Hauser Kaibling (2 015 m)",
+"texte": "Randonnée de difficulté moyenne vers un panorama à 360°. Depuis la station haute, le sentier n° 44 mène au sommet en une demi-heure environ."
+},
+{
+"nom": "Haus easy",
+"texte": "Boucle de 10,1 km (3 h 15) : Markt Haus, Oberhaus, Lehen, Birnberg, retour au bourg."
+}
+]
+}
+}
+}

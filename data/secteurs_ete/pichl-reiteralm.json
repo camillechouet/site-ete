@@ -1,0 +1,35 @@
+{
+"Pichl – Reiteralm": {
+"titre": "Pichl – Reiteralm en été : Spiegelsee, lacs d'altitude et Dachstein en face",
+"intro": "À Pichl, la Reiteralm, montagne du village, se rejoint en télécabine. Elle offre un panorama direct sur le massif du Dachstein, le Spiegelsee et de nombreux lacs de montagne.",
+"villages": [
+{
+"nom": "Pichl",
+"texte": "Village de la vallée de l'Enns, à 4 km à l'ouest de Schladming. La Reiteralm est sa montagne.",
+"pour": "Marcheurs et familles",
+"activites": "Randonnée depuis la station haute du Preunegg-Jet, pistes de VTT Reiteralm Trails, univers enfants avec toboggans, tour de jeu en forme de chèvre et XL-Jump.",
+"lacs": "Lac de baignade de Pichl dans la vallée ; en altitude, le Spiegelsee et les Gasselseen.",
+"vue": "Panorama direct sur le massif du Dachstein ; en descendant, vue sur le plateau de Ramsau et l'Ennstal.",
+"acces": "Quitter la B320 à Pichl, puis suivre la Preuneggstraße jusqu'à la station de vallée du Preunegg-Jet."
+}
+],
+"balades": {
+"resume": "Boucles d'altitude autour des lacs et grande descente à pied jusqu'à Pichl.",
+"paysage": "Dachstein, plateau de Ramsau et Ennstal.",
+"liste": [
+{
+"nom": "Spiegelsee",
+"texte": "L'une des randonnées les plus populaires de la Reiteralm, avec un panorama sur le Dachstein Dreigestein."
+},
+{
+"nom": "De la Reiteralm à Pichl",
+"texte": "7,3 km (2 h 30), difficulté moyenne, 975 m de descente par le sentier n° 772, du Reiteralmsee à Pichl en traversant forêts et alpages."
+},
+{
+"nom": "Reiteralm Höhen-Rundweg",
+"texte": "Circuit passant par la Gasselhöhe, le Rippetegg (2 126 m) et les Gasselseen. Le sentier est étroit, caillouteux et raide, avec quelques gros blocs avant le sommet."
+}
+]
+}
+}
+}

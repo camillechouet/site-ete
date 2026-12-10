@@ -1,0 +1,40 @@
+{
+"Betelberg (Lenk)": {
+"titre": "Betelberg (Lenk) en été : Wildstrubel, lacs et crêtes d'altitude",
+"intro": "Depuis Lenk, la télécabine du Betelberg mène à Leiterli, d'où la vue donne sur le Wildstrubel, qui ferme majestueusement la vallée. Les randonnées d'altitude relient lacs, crêtes et pâturages.",
+"villages": [
+{
+"nom": "Lenk",
+"texte": "Village du Simmental, au fond d'une large vallée dominée par le Wildstrubel. Les hôtes séjournant sur place bénéficient de la Simmental Card, qui permet d'utiliser le bus gratuitement.",
+"pour": "Marcheurs",
+"activites": "Randonnées au départ de Leiterli : Höhenrundweg Gryden, Wasserngrat, Iffigsee.",
+"lacs": "Iffigsee sur la randonnée entre Leiterli et Iffigenalp.",
+"vue": "À la station haute, belle vue sur le Wildstrubel ; vers le Wasserngrat, les sommets de plus de 3 000 m du Simmental et du Saanenland, dont le Wildhorn.",
+"cadre": "À Leiterli, rhododendrons rouillés en fleur en plein été.",
+"acces": "Depuis la gare de Lenk, bus local ou marche jusqu'à la station de vallée, puis télécabine du Betelberg jusqu'à Leiterli."
+}
+],
+"balades": {
+"resume": "Itinéraires d'altitude depuis Leiterli : crêtes panoramiques, paysages de cratères, lacs et alpages.",
+"paysage": "Wildstrubel, Wildhorn et sommets de plus de 3 000 m du Simmental et du Saanenland.",
+"liste": [
+{
+"nom": "Höhenrundweg Gryden",
+"texte": "De Leiterli au Trütlisbergpass puis jusqu'à Lenk, avec un panorama de premier plan sur le fond de vallée dominé par le Wildstrubel."
+},
+{
+"nom": "Leiterli – Iffigenalp",
+"texte": "12,9 km (5 h) par le Stüblenipass, le Tungelpass et l'Iffigsee, jusqu'à Iffigenalp où un bus ramène à Lenk."
+},
+{
+"nom": "Wasserngrat",
+"texte": "Randonnée de 10,9 km (4 h) entre Leiterli et le Wasserngrat, dont le point culminant est à 2 203 m, avec des vues sur le Wildstrubel et le Wildhorn."
+},
+{
+"nom": "Siebenbrünnen",
+"texte": "Sept sources qui, en été, déversent jusqu'à 2 800 litres par seconde, sur le chemin du pied du Wildstrubel."
+}
+]
+}
+}
+}

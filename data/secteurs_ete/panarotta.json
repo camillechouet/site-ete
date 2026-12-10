@@ -1,0 +1,34 @@
+{
+"Panarotta": {
+"titre": "Panarotta en été : panorama sur les lacs de Caldonazzo et de Levico",
+"intro": "Le Monte Panarotta (2 002 m) domine la Valsugana. Du sommet, la vue embrasse la vallée et les lacs de Caldonazzo et de Levico, que l'on peut rejoindre pour se baigner.",
+"villages": [
+{
+"nom": "Vetriolo Terme",
+"texte": "Petite station thermale de montagne au-dessus de Levico Terme, point de départ de la boucle de la Panarotta et de Malga Masi.",
+"pour": "Marcheurs",
+"activites": "Randonnée vers la Cima Panarotta, tranchées de la Grande Guerre et croix commémorative des Kaiserjäger sur le chemin."
+},
+{
+"nom": "Lacs de Caldonazzo et de Levico",
+"texte": "Les deux lacs de la Valsugana ont reçu le label Pavillon bleu. Le lac de Levico, d'une profondeur maximale de 38 m, est considéré comme l'un des lacs les plus chauds du sud de l'Europe, et un sentier en fait le tour.",
+"lacs": "Caldonazzo est le seul lac du Trentin où l'on peut pratiquer le ski nautique.",
+"pour": "Familles et baigneurs"
+}
+],
+"balades": {
+"resume": "Sentiers en forêt et boucle jusqu'au sommet, avec une vue sur les deux lacs.",
+"paysage": "Valsugana, Becco di Filadonna, Valle dei Mocheni et lacs de Levico et de Caldonazzo.",
+"liste": [
+{
+"nom": "Cima Panarotta depuis Vetriolo",
+"texte": "Boucle de difficulté moyenne vers le sommet, qui offre un panorama sur la Valsugana, le Becco di Filadonna et la Valle dei Mocheni."
+},
+{
+"nom": "Tour du lac de Levico",
+"texte": "Sentier panoramique qui contourne le lac."
+}
+]
+}
+}
+}

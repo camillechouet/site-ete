@@ -1,0 +1,36 @@
+{
+"Brand – Brandnertal": {
+"titre": "Brand – Brandnertal en été : Lünersee, Schesaplana et Rätikon",
+"intro": "Brand, à environ 1 000 m, se blottit au pied de la Schesaplana (2 965 m), plus haut sommet du Rätikon. Au fond de la vallée, le Lünersee (1 970 m) est l'une des plus belles excursions de la région.",
+"villages": [
+{
+"nom": "Brand",
+"texte": "Village du Brandnertal, au pied de la Schesaplana, avec un village walser de 800 ans à découvrir à pied. La Dorfbahn, la Panoramabahn et l'Einhornbahn II mènent à la zone de randonnée.",
+"pour": "Marcheurs et familles",
+"activites": "Randonnées à Brand et Bürserberg, chemin pieds nus, Natursprünge-Weg, sentier des animaux, parc d'accrobranche.",
+"lacs": "Le Lünersee (1 970 m), à l'extrémité de la vallée.",
+"vue": "Sur le tour du Lünersee, vues sur le lac et les sommets du Rätikon.",
+"cadre": "Sarotlahütte dans le cirque au pied de la Zimba.",
+"acces": "Bus 580, arrêt Lünerseebahn, pour la télécabine du Lünersee."
+}
+],
+"balades": {
+"resume": "Du tour de lac facile aux itinéraires de montagne vers la Zimba et la Schesaplana, au cœur du Rätikon.",
+"paysage": "Rätikon, Schesaplana, Zimba et Lünersee.",
+"liste": [
+{
+"nom": "Tour du Lünersee",
+"texte": "Boucle facile de 6,1 km (1 h 45), 80 m de montée, idéale en famille ; dans le sens antihoraire, elle convient aux poussettes jusqu'à l'Alpe Lünersee."
+},
+{
+"nom": "Par le Zimbajoch jusqu'au Lünersee",
+"texte": "Itinéraire de montagne exigeant par la vallée de Sarotla et le Zimbajoch, avec passages équipés."
+},
+{
+"nom": "Du Lünersee à la Lindauer Hütte",
+"texte": "Itinéraire de montagne qui longe le lac par le Verajöchle et le Schweizer Tor jusqu'au Montafon."
+}
+]
+}
+}
+}

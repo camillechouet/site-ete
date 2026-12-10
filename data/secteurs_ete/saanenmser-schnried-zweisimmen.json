@@ -1,0 +1,48 @@
+{
+"Saanenmöser – Schönried – Zweisimmen": {
+"titre": "Saanenmöser – Schönried – Zweisimmen en été : alpages et Alpes bernoises",
+"intro": "Entre Saanenland et Simmental, trois villages de chalets servent de départ à des randonnées d'alpage avec vue sur les Alpes bernoises. Le Rinderberg se rejoint en télécabine depuis Zweisimmen et le Horneggli en télésiège depuis Schönried.",
+"villages": [
+{
+"nom": "Saanenmöser",
+"alt": 1270,
+"texte": "Charmant village de chalets qui relie le Saanenland et le Simmental, sur la ligne de partage des eaux entre la Saane et la Simme.",
+"pour": "Marcheurs",
+"activites": "Boucle du Rellerli, chemin vers Schönried à travers le plateau du Saanenmöser Moos.",
+"cadre": "Sur le plateau du Saanenmöser Moos, végétation verte et sauvage, ambiance paisible.",
+"acces": "Village bien desservi par le train."
+},
+{
+"nom": "Schönried",
+"alt": 1231,
+"texte": "Village de chalets d'où un télésiège monte au Horneggli (1 770 m). La randonnée du Rellerli depuis Saanenmöser y descend.",
+"pour": "Marcheurs"
+},
+{
+"nom": "Zweisimmen",
+"alt": 948,
+"texte": "Point de départ de la télécabine du Rinderberg (2 004 m), sur la ligne de train venant de Spiez.",
+"pour": "Marcheurs",
+"acces": "Accessible en train depuis Spiez."
+}
+],
+"balades": {
+"resume": "Randonnées d'alpage sur les crêtes et les pâturages entre Rinderberg, Hornberg et Horneggli, et chemins faciles entre les villages.",
+"paysage": "Alpes bernoises et collines vallonnées du Saanenland.",
+"liste": [
+{
+"nom": "Rinderberg – Hornberg – Horneggli",
+"texte": "Environ 6 km (2 h) : montée en télécabine à Zweisimmen, puis crête par le Gandlouenegrat, l'alpage de Parwenge et le Hornberg, avec une belle vue sur les Alpes bernoises. Retour possible en télésiège jusqu'à Schönried."
+},
+{
+"nom": "Rellerli",
+"texte": "Boucle de 9,6 km (3 h 30) entre Saanenmöser et Schönried par le Rellerligrat et la cabane d'alpage Unders Rellerli."
+},
+{
+"nom": "Saanenmöser – Schönried",
+"texte": "Chemin de 3 km (40 min) à travers le plateau du Saanenmöser Moos."
+}
+]
+}
+}
+}
