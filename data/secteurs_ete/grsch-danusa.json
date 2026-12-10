@@ -1,0 +1,32 @@
+{
+"Grüsch Danusa": {
+"titre": "Grüsch-Danusa en été : plateau ensoleillé à 1 800 m au-dessus du Prättigau",
+"intro": "Grüsch-Danusa est un haut plateau ensoleillé du Prättigau, que la télécabine de Grüsch atteint en peu de temps. L'été, il propose randonnées, vélo, détente et un panorama à 360°.",
+"villages": [
+{
+"nom": "Grüsch-Danusa",
+"alt": 1800,
+"texte": "Domaine familial au-dessus de Grüsch ; la station basse est à 600 m, la station haute de Schwänzelegg à environ 1 800 m, avec le Berghaus Schwänzelegg.",
+"pour": "Familles",
+"activites": "Randonnée, vélo, aire de jeux avec château gonflable et trampoline, chasse au trésor, sentier d'aventure Danusa-Fuchs.",
+"vue": "Panorama à 360° depuis la terrasse du restaurant ; vues sur la vallée du Rhin et le Prättigau, jusqu'à Klosters et le Rätikon.",
+"cadre": "Plateau doucement vallonné.",
+"acces": "Télécabine depuis Grüsch ; à 15 minutes à pied de la gare de Grüsch."
+}
+],
+"balades": {
+"resume": "Une boucle facile sur le plateau, avec des vues sur la vallée du Rhin et le Prättigau.",
+"paysage": "Plateau de Danusa, vallée du Rhin, Rätikon.",
+"liste": [
+{
+"nom": "Danusa Rundtrail",
+"texte": "Boucle de 6 km (2 h 55) jusqu'au Höhsäss, avec des vues vers la vallée du Rhin, le Prättigau, le Calanda et la Surselva."
+},
+{
+"nom": "Danusa-Fuchs",
+"texte": "Sentier d'aventure pour enfants, une histoire d'amitié et d'entraide."
+}
+]
+}
+}
+}

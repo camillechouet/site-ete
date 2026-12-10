@@ -1,0 +1,32 @@
+{
+"Vogel": {
+"titre": "Vogel en été : balcon sur le lac de Bohinj et les Alpes juliennes",
+"intro": "Le Vogel domine le lac de Bohinj depuis les Alpes juliennes. La télécabine, qui fonctionne toute l'année, mène à environ 1 535 m, à un belvédère sur le bassin de Bohinj.",
+"villages": [
+{
+"nom": "Vogel",
+"alt": 1535,
+"texte": "Haut plateau de montagne au sud du lac de Bohinj, dans le Parc national du Triglav. Les auberges et le refuge Merjasec y sont ouverts.",
+"pour": "Randonneurs",
+"activites": "Randonnée, découverte d'une forêt primaire (Lopata), télésiège vers l'Orlove glave.",
+"lacs": "Vue sur le lac de Bohinj, un millier de mètres plus bas.",
+"vue": "Du belvédère, vue sur le bassin de Bohinj et son lac ; de l'Orlove glave, belles vues sur les Alpes juliennes.",
+"acces": "Télécabine depuis Ukanc, au bord du lac."
+}
+],
+"balades": {
+"resume": "Un balcon facile à la station haute et des boucles vers le sommet.",
+"paysage": "Lac de Bohinj, Alpes juliennes, Triglav.",
+"liste": [
+{
+"nom": "Belvédère de la station haute",
+"texte": "Point de vue à 1 535 m, à environ 1 000 m au-dessus du lac de Bohinj."
+},
+{
+"nom": "Sommet du Vogel",
+"texte": "Boucle de 10,7 km (environ 4 h 35), 620 m de dénivelé, avec vue sur le Triglav, difficile."
+}
+]
+}
+}
+}

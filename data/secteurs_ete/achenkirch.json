@@ -1,0 +1,37 @@
+{
+"Achenkirch": {
+"titre": "Achenkirch en été : bord de l'Achensee, Panoramaweg et randonnées du Karwendel",
+"intro": "Achenkirch est l'un des trois villages principaux de l'Achensee, au Tyrol, entre le Karwendel et le Rofan. L'été, on y marche au bord du lac, par des chemins panoramiques et vers les alpages.",
+"villages": [
+{
+"nom": "Achenkirch",
+"alt": 916,
+"texte": "Village du nord de l'Achensee, avec les Wanderwege d'Achenkirch à partir de 916 m. Les deux autres villages sont Eben/Maurach et Pertisau.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, voile, baignade, escalade, Abenteuerpark Achensee, Wunderweg, chutes d'eau (Kranz, Seehof).",
+"lacs": "L'Achensee, long de 9 km, large de 1,3 km et profond jusqu'à 133 m, au paysage de fjord.",
+"vue": "Le Sonnberg-Panoramaweg (6,8 km, facile) offre un parcours panoramique.",
+"cadre": "Entre Karwendel et Rofangebirge.",
+"acces": "Bus régional 4080 ou 390 jusqu'à Achenkirch."
+}
+],
+"balades": {
+"resume": "Des promenades faciles autour du village et au bord du lac, et des randonnées plus longues vers les crêtes.",
+"paysage": "Achensee, Rofan, Karwendel.",
+"liste": [
+{
+"nom": "Sonnberg-Panoramaweg",
+"texte": "Boucle facile de 6,8 km (2 h) avec un beau panorama."
+},
+{
+"nom": "Achenkirch – Maurach le long de l'Achensee",
+"texte": "Marche de 13,4 km au bord du lac, d'environ 3 h 50, sans grand dénivelé."
+},
+{
+"nom": "Du lac au Steinernes Tor",
+"texte": "Randonnée au départ d'Achenkirch, prolongeable jusqu'à la Seekarspitze (2 053 m) et la Seekaralm."
+}
+]
+}
+}
+}

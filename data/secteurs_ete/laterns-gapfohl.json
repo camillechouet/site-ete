@@ -1,0 +1,35 @@
+{
+"Laterns – Gapfohl": {
+"titre": "Laterns en été : alpages du Laternsertal et sentiers vers le Hoher Freschen",
+"intro": "Laterns s'étire sur environ 10 km dans le Laternsertal, au Vorarlberg. Le télésiège de Gapfohl mène au cœur d'un domaine de randonnée d'alpages, où l'on découvre de près l'économie alpestre du Vorarlberg.",
+"villages": [
+{
+"nom": "Laterns",
+"texte": "Commune du Laternsertal, drainé par la Frutz qui se jette dans le Rhin. Le télésiège de Gapfohl part de Kühboden.",
+"pour": "Familles",
+"activites": "Randonnées d'alpage, luge d'été, VTT, Netschelweg, gorge Üble Schlucht.",
+"vue": "Depuis la Gapfohl Falba, belle vue sur le Laternsertal.",
+"cadre": "Paysage rural façonné par les paysans, alpages dans le fond de la vallée.",
+"acces": "Depuis l'autoroute du Rhin, sortie Rankweil, puis route du Laternsertal jusqu'à la station basse de Kühboden ; parking sur place."
+}
+],
+"balades": {
+"resume": "Des tours d'alpage autour de Gapfohl et des départs pour le Hoher Freschen.",
+"paysage": "Laternsertal, Hoher Freschen, alpages de Gapfohl.",
+"liste": [
+{
+"nom": "Alpwanderung autour de la Falben",
+"texte": "Boucle depuis Kühboden qui passe devant plusieurs alpages du fond de la vallée."
+},
+{
+"nom": "Gapfohler Falba",
+"texte": "Boucle de 3,5 km (1 h 20, 210 m de dénivelé) depuis la Gapfohl Alpe, avec sommet panoramique."
+},
+{
+"nom": "Gehrenfalben",
+"texte": "Boucle de 11,2 km depuis Bad Laterns, parmi les alpages et les bois."
+}
+]
+}
+}
+}

@@ -1,0 +1,37 @@
+{
+"Muttereralm": {
+"titre": "Muttereralm en été : belvédère sur Innsbruck et le Karwendel, à 20 minutes de la ville",
+"intro": "La Muttereralm est la montagne d'aventure de Mutters, un village au sud d'Innsbruck. Une télécabine mène en quelques minutes à un domaine d'alpages avec un restaurant offrant une vue sur Innsbruck et le Karwendel.",
+"villages": [
+{
+"nom": "Mutters",
+"alt": 830,
+"texte": "Village au sud d'Innsbruck, déjà deux fois élu « plus beau village du Tyrol » selon Innsbruck Tourismus. La Stubaitalbahn (tram) le relie au centre d'Innsbruck.",
+"pour": "Familles, cyclistes et randonneurs",
+"activites": "Randonnée (Innsbrucker Almenweg), aire de jeux alpine, mountain carts, Bikepark Innsbruck.",
+"lacs": "Le Panoramasee, près de la station haute, à côté de l'aire de jeux.",
+"vue": "Restaurant d'altitude avec grande terrasse, vue sur Innsbruck et le Karwendel.",
+"cadre": "Cabanes d'alpage et restaurants de montagne ouverts toute l'année.",
+"acces": "Télécabine à 8 places Muttereralmbahn depuis Mutters ; arrêt de tram « Nockhofweg/Muttereralm Bahn »."
+}
+],
+"balades": {
+"resume": "Un chemin d'alpage accessible et des boucles vers les cabanes.",
+"paysage": "Innsbruck, Karwendel, alpages de Mutters.",
+"liste": [
+{
+"nom": "Mutterer Almweg (510)",
+"texte": "Montée de 4,5 km par un chemin forestier, 653 m de dénivelé, en 2 h environ."
+},
+{
+"nom": "Birgitzer Alm",
+"texte": "Randonnée familiale de 6,8 km aller-retour depuis la station haute, avec une halte à l'alpage."
+},
+{
+"nom": "Chemin vers la Götzner Alm",
+"texte": "Chemin accessible aux personnes à mobilité réduite."
+}
+]
+}
+}
+}

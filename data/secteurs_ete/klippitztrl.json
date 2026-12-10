@@ -1,0 +1,35 @@
+{
+"Klippitztörl": {
+"titre": "Klippitztörl en été : Almhüttendorf et vues sur le Lavanttal, entre Koralpe et Saualpe",
+"intro": "Le Klippitztörl, sur la Saualpe, en Carinthie, est un col, un hameau et un domaine skiable. L'été, un réseau de sentiers bien balisés relie des cabanes d'alpage, avec de larges vues sur le Lavanttal.",
+"villages": [
+{
+"nom": "Klippitztörl",
+"texte": "Hameau d'une cinquantaine d'habitants de la commune de Wolfsberg, dans le Lavanttal, entre la Koralpe et la Saualpe. Le parking est situé près de l'Alpengasthof Hochegger.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnées en boucle avec haltes, luge d'été, parc d'accrobranche (Erlebnisklettergarten).",
+"vue": "Un chemin forestier offre un beau panorama sur le Lavanttal, avec des vues vers le Zirbitzkogel et la Koralpe.",
+"cadre": "Almhüttendorf Klippitztörl, village de cabanes d'alpage ; nombreuses haltes en restaurants et cabanes.",
+"acces": "Sortie A2 Bad St. Leonhard puis route du Klippitztörl ; un bus de randonnée circule pendant les vacances d'été."
+}
+],
+"balades": {
+"resume": "Des boucles avec haltes, une étape du Lavanttaler Höhenweg et un tour panoramique.",
+"paysage": "Lavanttal, Saualpe, Koralpe, Zirbitzkogel.",
+"liste": [
+{
+"nom": "Klippitztörl Rundwanderung",
+"texte": "Boucle de 10 km (3 h 30), 323 m de dénivelé, avec haltes possibles, point haut à 1 752 m."
+},
+{
+"nom": "Panoramatour Klippitztörl",
+"texte": "Tour par un chemin forestier avec un beau panorama sur le Lavanttal, qui redescend vers l'Almhüttendorf."
+},
+{
+"nom": "Lavanttaler Höhenweg",
+"texte": "Étapes de crête passant par le Klippitztörl, jusqu'au Naturfreundehaus et à la Wolfsberger Hütte."
+}
+]
+}
+}
+}

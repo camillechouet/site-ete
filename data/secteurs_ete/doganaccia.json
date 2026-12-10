@@ -1,0 +1,36 @@
+{
+"Doganaccia": {
+"titre": "Doganaccia en été : plateau de l'Apennin toscan, Lago Scaffaiolo et Corno alle Scale",
+"intro": "La Doganaccia se trouve au-dessus de Cutigliano, dans l'Apennin tosco-émilien. L'été, on s'y rend en télécabine pour marcher vers le Lago Scaffaiolo, le Corno alle Scale ou le Monte Spigolino.",
+"villages": [
+{
+"nom": "Doganaccia",
+"texte": "Station au-dessus de Cutigliano, atteinte par la télécabine ou par une route à travers la forêt. Le passo della Croce Arcana, au-dessus, est le point le plus haut de la Romea Strata.",
+"pour": "Randonneurs et familles",
+"activites": "Randonnées, tours à vélo, observation des étoiles, activités en plein air pour enfants.",
+"lacs": "Le Lago Scaffaiolo, connu depuis les Romains.",
+"vue": "Les croupes douces de l'Apennin, plus proches de collines que de hautes montagnes.",
+"cadre": "Bois de conifères, de châtaigniers et de hêtres dans la montagne de Pistoia.",
+"acces": "Télécabine Cutigliano – Doganaccia."
+}
+],
+"balades": {
+"resume": "Des excursions classiques vers le lac et les crêtes de l'Apennin.",
+"paysage": "Apennin tosco-émilien, Corno alle Scale, Monte Spigolino.",
+"liste": [
+{
+"nom": "Lago Scaffaiolo et Corno alle Scale",
+"texte": "Randonnée au départ de la Doganaccia, par une succession de croupes douces."
+},
+{
+"nom": "Monte Spigolino par la Croce Arcana",
+"texte": "Montée depuis la Doganaccia par la capanna Tassone et la Croce Arcana."
+},
+{
+"nom": "Dardagna et Lago Scaffaiolo",
+"texte": "Boucle de 16,8 km (6 h environ, 890 m de dénivelé), difficile."
+}
+]
+}
+}
+}

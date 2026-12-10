@@ -1,0 +1,32 @@
+{
+"Altaussee – Loser": {
+"titre": "Loser en été : Panoramastraße, vue sur le Salzkammergut et le Dachstein",
+"intro": "Le Loser, à Altaussee, est une des excursions les plus attractives du Salzkammergut. L'été, entre vues sur le Ausseerland, lacs de montagne et sentiers vers le Toten Gebirge, il y a de quoi marcher, grimper ou simplement profiter du panorama.",
+"villages": [
+{
+"nom": "Altaussee – Loser",
+"texte": "Le Loser est la montagne d'excursion d'Altaussee. La Loser Panoramastraße de 9 km mène en voiture au parking de la Loseralm à 1 600 m, d'où partent de nombreuses randonnées. Depuis 2024, la Panoramabahn y mène aussi.",
+"pour": "Familles et randonneurs",
+"activites": "Randonnée, escalade, VTT, parapente, deltaplane.",
+"lacs": "L'Augstsee, but de randonnée sur le Loser.",
+"vue": "Belle vue sur le Ausseerland ; le Panorama-Klettersteig offre une vue sur le Salzkammergut styrien et le Dachstein.",
+"cadre": "Départ de randonnées vers le cœur du Toten Gebirge, avec la Loseralm et son restaurant de montagne.",
+"acces": "Panoramabahn ; route à péage ouverte quand la Panoramabahn est à l'arrêt, parking gratuit à la Loseralm."
+}
+],
+"balades": {
+"resume": "Des promenades familiales et des itinéraires vers le sommet du Loser.",
+"paysage": "Ausseerland, Toten Gebirge, Dachstein.",
+"liste": [
+{
+"nom": "Augsttrail",
+"texte": "Itinéraire de difficulté moyenne, adapté aux vélos électriques."
+},
+{
+"nom": "Chemin vers le Losergipfel",
+"texte": "Montée vers le sommet du Loser avec large vue sur la région."
+}
+]
+}
+}
+}
