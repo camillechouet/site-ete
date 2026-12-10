@@ -1,0 +1,30 @@
+{
+"Wasserngrat (Gstaad)": {
+"titre": "Wasserngrat (Gstaad) en été : crête panoramique vers Lenk",
+"intro": "Le Wasserngrat est un belvédère au-dessus de Gstaad, entouré de fleurs et de prairies. C'est aussi le point de départ d'une randonnée d'altitude spectaculaire vers Betelberg et le Leiterli, à Lenk.",
+"villages": [
+{
+"nom": "Wasserngrat",
+"texte": "Montagne de Gstaad qui offre en été randonnées exigeantes et parcours de trail. La route de montée passe par le Wasserngratbahn jusqu'à la station Dürrischilt, puis un télésiège mène au Wasserngrat.",
+"pour": "Marcheurs aguerris et amateurs de fleurs",
+"activites": "Randonnée d'altitude vers Betelberg, trail running.",
+"vue": "Vues lointaines sur le Saanenland, les Alpes vaudoises, le Wildstrubel et jusque dans le Valais.",
+"cadre": "Fleurs et prairies vertes."
+}
+],
+"balades": {
+"resume": "Traversée de crête exigeante, riche en panoramas et en flore, entre Gstaad et Lenk.",
+"paysage": "Saanenland, Alpes vaudoises, Wildstrubel.",
+"liste": [
+{
+"nom": "Wasserngrat – Betelberg/Leiterli",
+"texte": "Randonnée d'altitude d'environ 10,9 km et 4 h, par le Turnelssattel, le Türli et le Trütlisbergpass jusqu'au Leiterli, à Lenk. Elle est présentée comme très gratifiante, riche en paysages comme en botanique, mais exigeante. Le point culminant est la Wandeliflue (2 202 m)."
+},
+{
+"nom": "Paysage de cratères avant le Trütlisbergpass",
+"texte": "Le sentier traverse un paysage rocheux inhabituel, que l'on contourne entre de nombreux cratères, puis rejoint le Trütlisbergpass près d'un petit abri."
+}
+]
+}
+}
+}

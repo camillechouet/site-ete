@@ -1,0 +1,35 @@
+{
+"Biel-Kinzig": {
+"titre": "Biel-Kinzig en été : terrasse d'Uri, sommets du Schächental et Kinzigpass",
+"intro": "Au-dessus de Bürglen, dans le canton d'Uri, le téléphérique de Biel-Kinzig monte en quinze minutes au-dessus de la brume de la vallée. À l'arrivée, on est directement dans un panorama sur les montagnes d'Uri, avec une auberge à côté de la station haute.",
+"villages": [
+{
+"nom": "Biel (Bürglen)",
+"texte": "Terrasse de montagne au-dessus de Bürglen, à portée du Kinzigpass et du Schächental. À côté de la station haute se trouvent l'Alphotel Biel-Kinzig et un berghaus.",
+"pour": "Familles et marcheurs",
+"activites": "Via ferrata « Fruttstägä » sur le Biel, aire de jeux, balades vers le lac de Spilau, étapes de l'Alpenkranz.",
+"vue": "Vue magnifique sur les Alpes d'Uri depuis la terrasse du Berggasthaus et l'aire de jeux.",
+"cadre": "L'aire de jeux, 450 m au nord de la station haute, près de la chapelle, a des bancs et un foyer de grillade.",
+"acces": "Téléphérique Bürglen–Biel, dont la station basse se trouve à la sortie de Bürglen, sur la route du Klausenpass."
+}
+],
+"balades": {
+"resume": "Randonnées d'altitude sur le versant ensoleillé du Schächental, avec vues sur les Alpes d'Uri.",
+"paysage": "Alpes d'Uri, Schächental, Klausenpass.",
+"liste": [
+{
+"nom": "Biel – Geissgrätli – Ratzi",
+"texte": "Étape de l'Alpenkranz (7e étape) vers Ratzi ; on peut aussi faire la boucle depuis Ratzi par le Geissgrätli, où cinq grands bancs invitent à la pause, puis vingt minutes de crête jusqu'au Kinzigpass, chargé d'histoire."
+},
+{
+"nom": "Du Biel au lac de Spilau",
+"texte": "Randonnée d'environ 12,8 km depuis la station haute, vers le lac de Spilau."
+},
+{
+"nom": "Höhenweg Schächental",
+"texte": "Itinéraire sur le versant ensoleillé de la vallée, qui serpente jusqu'à Eggberge, avec de magnifiques vues sur les montagnes environnantes."
+}
+]
+}
+}
+}

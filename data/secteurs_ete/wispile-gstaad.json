@@ -1,0 +1,33 @@
+{
+"Wispile (Gstaad)": {
+"titre": "Wispile (Gstaad) en été : montagne des familles, crête et Lauenensee",
+"intro": "La Wispile est présentée comme la montagne locale la plus charmante de la région de Gstaad, idéale pour les familles. Depuis la Höhi Wispile (1 907 m), la randonnée classique descend par la crête vers le célèbre Lauenensee.",
+"villages": [
+{
+"nom": "Höhi Wispile",
+"alt": 1907,
+"texte": "Station haute de la télécabine de Gstaad, à 1 907 m, sur une crête au sud de Gstaad. Le Berghaus Wispile a une terrasse confortable avec vue à 360°.",
+"pour": "Familles et marcheurs",
+"activites": "Aire de jeux, randonnée vers le Lauenensee, parcours de crête.",
+"lacs": "Le Lauenensee, au bout de l'itinéraire classique. On peut y nager en été, y louer une barque ; vestiaires pour les baigneurs.",
+"vue": "Gstaad et le Saanenland, la vallée de Lauenen, le massif des Diablerets.",
+"cadre": "Prairies d'alpage intactes et réserve naturelle du Rohr en fin de parcours.",
+"acces": "Télécabine depuis Gstaad ; bus local jusqu'à la station basse."
+}
+],
+"balades": {
+"resume": "Un classique de crête vers un lac légendaire, avec de larges panoramas sur le Saanenland.",
+"paysage": "Saanenland, vallée de Lauenen, massif des Diablerets.",
+"liste": [
+{
+"nom": "Höhi Wispile – Chrinepass – Lauenensee",
+"texte": "Randonnée classique d'environ 13 km (3 h 45) qui suit la crête puis descend vers le Lauenensee, avec de belles vues sur le Saanenland. Elle passe près de l'un des deux immenses caquelons à fondue de la région. Retour possible en bus postal depuis le parking du lac."
+},
+{
+"nom": "Lauenensee – Lauenen",
+"texte": "Prolongement à travers la réserve naturelle du Rohr jusqu'au village de Lauenen, où l'on prend le bus postal."
+}
+]
+}
+}
+}

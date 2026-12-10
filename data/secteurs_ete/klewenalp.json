@@ -1,0 +1,35 @@
+{
+"Klewenalp": {
+"titre": "Klewenalp en été : belvédère sur le lac des Quatre-Cantons",
+"intro": "La Klewenalp, au-dessus de Beckenried, est une montagne-belvédère avec une vue sur le lac des Quatre-Cantons et loin sur le Plateau. On y monte depuis Beckenried en téléphérique, ou depuis Emmetten en télécabine.",
+"villages": [
+{
+"nom": "Klewenalp",
+"texte": "Alpage de Nidwald, d'où des sentiers rejoignent la Stockhütte, le Stollen et la Twäregg. Une aire de jeux en bois, la « Holzwelt », se trouve à côté de la station haute.",
+"pour": "Familles et marcheurs",
+"activites": "Randonnées faciles, via ferrata et jardin d'escalade, VTT, parapente, aires de grill.",
+"vue": "Panorama sur le lac des Quatre-Cantons et les montagnes environnantes, jusque sur le Plateau.",
+"cadre": "Plusieurs auberges de montagne et une chapelle de montagne, Saint-Nicolas, à cinq minutes de la station haute.",
+"acces": "Téléphérique Beckenried–Klewenalp, ou télécabine depuis Emmetten vers la Stockhütte ; Beckenried est aussi accessible en bateau depuis Lucerne."
+}
+],
+"balades": {
+"resume": "Promenades faciles vers des points de vue sur le lac, et boucle plus longue autour du Klewenstock.",
+"paysage": "Lac des Quatre-Cantons, Alpes de Suisse centrale.",
+"liste": [
+{
+"nom": "Klewenalp – Stollen",
+"texte": "Boucle de 3,65 km (environ 1 h 15) qui mène au point de vue du Stollen, avec une très belle vue sur le lac des Quatre-Cantons et un foyer de pique-nique."
+},
+{
+"nom": "Klewenalp – Twäregg – Stockhütte",
+"texte": "Promenade facile de 5,4 km (environ 1 h 25) par le sentier « Gottfried-Stutz » jusqu'à la Twäregg, avec une tour panoramique, puis la Stockhütte."
+},
+{
+"nom": "Lake View Trail",
+"texte": "Parcours exigeant en altitude, qui part du restaurant Panorama et contourne le Klewenstock, entre alpages et sous-bois, jusqu'à la Twäregg."
+}
+]
+}
+}
+}

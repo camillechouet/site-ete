@@ -1,0 +1,35 @@
+{
+"Corno alle Scale": {
+"titre": "Corno alle Scale en été : le toit de l'Apennin bolonais et le lac Scaffaiolo",
+"intro": "Avec ses 1 945 m, le Corno alle Scale est le plus haut sommet de l'Apennin bolonais. Il fait partie depuis 1988 du Parc régional du Corno alle Scale, qualifié de paradis pour la randonnée et le VTT.",
+"villages": [
+{
+"nom": "Corno alle Scale (Lizzano in Belvedere)",
+"texte": "Station du versant bolonais, dans la commune de Lizzano in Belvedere, au cœur du parc régional. De là partent des sentiers vers la crête, le Cavone et le lac Scaffaiolo.",
+"pour": "Randonneurs",
+"activites": "Randonnées sur les crêtes, tour panoramique du Corno alle Scale, VTT.",
+"lacs": "Le Lago Scaffaiolo, petit plan d'eau permanent à haute altitude, avec le refuge historique Duca degli Abruzzi ; le Laghetto del Cavone et le Lago di Pratignano.",
+"vue": "Du sommet, on voit l'arc alpin au nord.",
+"cadre": "Parc régional du Corno alle Scale, refuges Le Malghe et Duca degli Abruzzi."
+}
+],
+"balades": {
+"resume": "Boucle de crête avec lac et sommet, adaptée à de bons marcheurs, et variantes plus courtes en remontée mécanique.",
+"paysage": "Apennin tosco-émilien, arc alpin visible depuis le sommet.",
+"liste": [
+{
+"nom": "Cavone – Corno alle Scale – Lago Scaffaiolo",
+"texte": "Boucle d'environ 9 km (3 h 30 à 4 h) et 530 à 600 m de dénivelé, au départ du Laghetto del Cavone ; le sommet s'atteint par un chemin de crête et le lac offre un lieu serein pour la pause. Un télésiège depuis le Cavone permet de raccourcir la montée."
+},
+{
+"nom": "Anneau panoramique du Corno alle Scale",
+"texte": "Itinéraire de haute altitude qui fait le tour du massif ; certaines parties sont réservées aux randonneurs expérimentés."
+},
+{
+"nom": "Lago Scaffaiolo depuis le Cavone",
+"texte": "Montée constante jusqu'au refuge Duca degli Abruzzi, avec un panorama qui s'élargit peu à peu, puis le lac à quelques pas."
+}
+]
+}
+}
+}

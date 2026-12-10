@@ -1,0 +1,37 @@
+{
+"Ehrwald": {
+"titre": "Ehrwald en été : au pied de la Zugspitze, Seebensee et Ehrwalder Alm",
+"intro": "Ehrwald est au pied du Wetterstein et de la Zugspitze (2 962 m), dans la Tiroler Zugspitz Arena. L'Ehrwalder Almbahn mène à l'Ehrwalder Alm (1 500 m) et le Tiroler Zugspitzbahn au Zugspitzplatt ; plus haut dorment les lacs Seebensee et Drachensee.",
+"villages": [
+{
+"nom": "Ehrwald",
+"alt": 994,
+"texte": "Village tyrolien de montagne dans la Tiroler Zugspitz Arena, qui compte plus de 150 itinéraires de randonnée de tous niveaux.",
+"pour": "Familles et marcheurs",
+"activites": "Randonnées, via ferrata, parcours 3D à l'arc, Wassererlebnisweg « Zugspitzi am Gaisbach ».",
+"lacs": "Le Seebensee, à près de 1 700 m, un lac de 6,5 hectares, et le Drachensee voisin, deux lacs turquoise face au massif de la Zugspitze.",
+"vue": "Face à la Zugspitze et au Wetterstein.",
+"cadre": "Tirolerhaus et autres auberges sur l'Ehrwalder Alm, avec spécialités tyroliennes.",
+"acces": "Ehrwalder Almbahn vers l'Ehrwalder Alm ; Tiroler Zugspitzbahn depuis Ehrwald-Obermoos vers le Zugspitzplatt."
+}
+],
+"balades": {
+"resume": "Des promenades en alpage aux lacs de haute altitude, avec la Zugspitze en toile de fond.",
+"paysage": "Wetterstein, Zugspitze, lacs de montagne turquoise.",
+"liste": [
+{
+"nom": "Ehrwalder Alm – Seebensee",
+"texte": "De la station haute de l'Ehrwalder Almbahn (1 500 m), environ deux heures de marche et 200 m de dénivelé mènent vers le Seebensee, un des lieux les plus idylliques du Tyrol selon la presse de voyage."
+},
+{
+"nom": "Wassererlebnisweg « Zugspitzi am Gaisbach »",
+"texte": "Chemin à thème de l'eau, au départ de la station basse de l'Ehrwalder Almbahn."
+},
+{
+"nom": "Tiroler Zugspitzbahn",
+"texte": "La télécabine à deux cabines de 100 personnes monte de la vallée au Zugspitzplatt ; la station haute est à 2 950 m, sur le plus haut sommet d'Allemagne."
+}
+]
+}
+}
+}

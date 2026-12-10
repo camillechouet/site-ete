@@ -1,0 +1,40 @@
+{
+"Stoos": {
+"titre": "Stoos en été : village sans voiture, crêtes et panorama sur le Fronalpstock",
+"intro": "Stoos est un village de montagne sans voiture, dans le canton de Schwytz. Un télésiège mène au Fronalpstock (1 920 m), où un sentier panoramique offre un tour d'horizon à 360° sur les montagnes et les lacs.",
+"villages": [
+{
+"nom": "Stoos",
+"alt": 1305,
+"texte": "Village de montagne sans voiture, à 1 305 m, point de départ des sentiers vers le Fronalpstock et le Klingenstock. On y trouve plusieurs restaurants.",
+"pour": "Familles et marcheurs",
+"activites": "Panoramaweg du Fronalpstock, Gratwanderweg, Moorweg, Stooshorn-Runde.",
+"vue": "Depuis le Fronalpstock, panorama à 360° sur les montagnes et le paysage de lacs.",
+"cadre": "Village sans voiture, hôtel et restaurant au Fronalpstock.",
+"acces": "Stoosbahn depuis la vallée ; télésiège de Stoos au Fronalpstock."
+}
+],
+"balades": {
+"resume": "Promenade panoramique facile au sommet et crêtes plus longues entre Klingenstock et Fronalpstock.",
+"paysage": "Alpes de Suisse centrale et lacs.",
+"liste": [
+{
+"nom": "Panoramaweg Fronalpstock",
+"texte": "Boucle facile d'environ 1,6 km (30 minutes) autour du sommet, adaptée aux poussettes, avec un panorama à 360°."
+},
+{
+"nom": "Gratwanderweg Klingenstock – Fronalpstock",
+"texte": "Itinéraire de crête d'environ 4 km (1 h 50), par le Klingenstock (1 934 m), puis retour en télésiège ; le sentier est classé de difficulté moyenne."
+},
+{
+"nom": "Aussichtsweg Stoos",
+"texte": "Randonnée de 9,75 km (3 h 40) qui fait le tour des points de vue de Stoos."
+},
+{
+"nom": "Moorweg Stoos",
+"texte": "Chemin à thème facile d'1,7 km (environ 30 minutes)."
+}
+]
+}
+}
+}

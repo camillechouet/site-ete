@@ -1,0 +1,35 @@
+{
+"Mittelberg – Walmendingerhorn": {
+"titre": "Mittelberg – Walmendingerhorn en été : panorama walser sur le Widderstein",
+"intro": "Le Walmendingerhorn (1 990 m) domine Mittelberg, village walser du Kleinwalsertal. La télécabine monte en cinq minutes de 1 200 m à presque 2 000 m, d'où le regard embrasse le Hochifen, le plateau du Gottesacker et le Widderstein au fond de la vallée.",
+"villages": [
+{
+"nom": "Mittelberg",
+"texte": "Village walser du Kleinwalsertal, au Vorarlberg. La station basse de la télécabine du Walmendingerhorn, ouverte en 1966, se trouve à 1 200 m.",
+"pour": "Familles et marcheurs",
+"activites": "Sentier de fleurs alpines vers le sommet, chemin à thème Walser Omgang, itinéraires vers Baad, la Schwarzwasserhütte et Hirschegg.",
+"vue": "Depuis le sommet, au nord le Hochifen et le plateau du Gottesacker ; au sud les vallées de Wildental, de Gemsteltal et de Bärgunt ; en face les pointes rocheuses de l'Elfer et du Zwölfer ; au fond de la vallée, le Widderstein.",
+"cadre": "Terrasse ensoleillée et bancs au sommet ; spécialités régionales à la station haute.",
+"acces": "Télécabine du Walmendingerhorn depuis Mittelberg, en cinq minutes environ."
+}
+],
+"balades": {
+"resume": "Boucles faciles d'alpage en alpage depuis la station haute, avec de grands panoramas sur le Kleinwalsertal.",
+"paysage": "Kleinwalsertal, Hochifen, Widderstein, Elfer et Zwölfer.",
+"liste": [
+{
+"nom": "Obere Lüchlealpe",
+"texte": "Sentier de 45 minutes depuis la station haute, à travers pâturages et prairies d'alpage, jusqu'à un alpage walser préservé dont la terrasse ensoleillée offre un très beau panorama de montagne."
+},
+{
+"nom": "Walmendingerhorn – Stutzalpe – Bühlalpe – Mittelberg",
+"texte": "Descente d'environ 2 h 30 par les alpages jusqu'au village."
+},
+{
+"nom": "Walser Omgang",
+"texte": "Itinéraire à thème qui part de la station haute vers le Schwarzwassertal par l'Obere Lüchlealpe et l'Ochsenhofer Scharte ; deux plates-formes d'observation donnent sur le Schwarzwassertal et l'Ifen."
+}
+]
+}
+}
+}
