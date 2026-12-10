@@ -1,0 +1,34 @@
+{
+"Forni di Sopra": {
+"titre": "Forni di Sopra en été : les Dolomites frioulanes à pied",
+"intro": "Forni di Sopra s'ouvre sur le parc naturel des Dolomites frioulanes, inscrit à l'UNESCO avec les Dolomites depuis 2009. L'été, les prés fleuris côtoient les tours rocheuses, et les sentiers partent presque du village.",
+"villages": [
+{
+"nom": "Forni di Sopra",
+"texte": "Village de Carnie face aux Dolomites frioulanes, réputé pour sa richesse botanique (des milliers d'espèces de flore spontanée) et pour le Tagliamento, qui y coule librement.",
+"pour": "Randonneurs de tous niveaux, familles, amateurs de flore",
+"activites": "Randonnée vers les refuges Giaf et Flaiban-Pacherini, grands trekkings (Anello delle Dolomiti Friulane, Alta Via 6), VTT",
+"vue": "Tours et pinacles des Dolomites frioulanes",
+"cadre": "Parc naturel des Dolomites frioulanes, patrimoine mondial de l'UNESCO"
+}
+],
+"balades": {
+"resume": "Du refuge facile à la traversée de plusieurs jours, les Dolomites frioulanes se découvrent depuis Forni di Sopra.",
+"paysage": "Amphithéâtre de tours rocheuses, prairies alpines et fonds de vallée boisés.",
+"liste": [
+{
+"nom": "Refuge Giaf",
+"texte": "On y monte par la val di Giaf, le long du torrent, jusqu'au refuge situé à 1 400 m dans un amphithéâtre des Dolomites frioulanes. Un itinéraire Forni di Sopra – refuge Giaf figure parmi les parcours accessibles recensés par Dolomiti.it. On peut poursuivre jusqu'au Monte Boschet, présenté comme l'un des plus beaux points de vue du parc."
+},
+{
+"nom": "Refuge Flaiban-Pacherini",
+"texte": "Une classique de Forni di Sopra : on remonte la val di Suola depuis le village (environ 700 m de dénivelé, 12 km), avec les tours des Dolomites frioulanes qui se dévoilent peu à peu."
+},
+{
+"nom": "Anello delle Dolomiti Friulane",
+"texte": "Grand trekking de refuge en refuge dans le parc naturel, de 5 à 6 jours, avec de nombreuses variantes. L'Alta Via di Forni (Via delle Dolomiti n° 6) se parcourt, elle, en 5 jours."
+}
+]
+}
+}
+}

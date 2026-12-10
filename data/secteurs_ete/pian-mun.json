@@ -1,0 +1,33 @@
+{
+"Pian Munè": {
+"titre": "Pian Munè en été : le Monviso en point de mire",
+"intro": "Pian Munè, au-dessus de Paesana dans la vallée du Pô, est une terrasse panoramique tournée vers le Monviso. L'été, le télésiège donne accès au bassin de Pian Croesio et à un réseau de sentiers balisés.",
+"villages": [
+{
+"nom": "Pian Munè",
+"texte": "Plateau et station de la vallée du Pô, au-dessus de Paesana. Le télésiège d'été facilite l'accès au bassin de Pian Croesio et à un réseau d'itinéraires balisés pour randonneurs et vététistes.",
+"pour": "Randonneurs, vététistes, familles",
+"activites": "Randonnée, VTT, refuge sur place",
+"vue": "Monviso (3 841 m), bien dégagé par temps clair"
+}
+],
+"balades": {
+"resume": "Un balcon sur le Monviso et des itinéraires de moyenne montagne au départ de la station.",
+"paysage": "Plateaux herbeux, crêtes et vue sur la pyramide du Monviso.",
+"liste": [
+{
+"nom": "Testa della Sendua et Croce Tournour",
+"texte": "Boucle au départ de Pian Munè, recensée par le portail Gulliver parmi les itinéraires de la station."
+},
+{
+"nom": "Testa di Garitta Nuova",
+"texte": "Excursion au départ de Pian Munè, avec plusieurs variantes décrites (dont celle par le Monte Riba del Gias)."
+},
+{
+"nom": "Chemin du refuge Bertorello",
+"texte": "Sentier qui relie Pian Munè au refuge Bertorello."
+}
+]
+}
+}
+}

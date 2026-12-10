@@ -1,0 +1,34 @@
+{
+"Seefeld – Rosshütte": {
+"titre": "Seefeld – Rosshütte : panoramas du Karwendel et du Wetterstein",
+"intro": "Depuis Seefeld, le funiculaire de la Rosshütte monte de 500 m vers un belvédère sur le Karwendel et le Wettersteingebirge. De là partent des promenades vers le Seefelder Joch et la Seefelder Spitze.",
+"villages": [
+{
+"nom": "Seefeld in Tirol",
+"texte": "Station du plateau tyrolien, point de départ des Bergbahnen Rosshütte : le funiculaire, puis la Jochbahn, mènent aux belvédères de haute altitude.",
+"pour": "Promeneurs, familles, randonneurs à la journée",
+"activites": "Randonnée, via ferrata panoramique, balançoire panoramique, aires de jeux en altitude",
+"vue": "Karwendel, Wettersteingebirge et Kaltwassersee depuis la Rosshütte",
+"acces": "Standseilbahn depuis Seefeld jusqu'à la Rosshütte"
+}
+],
+"balades": {
+"resume": "Des belvédères accessibles en remontées mécaniques, et des sentiers pour aller plus haut à pied.",
+"paysage": "Crêtes du Karwendel, vue sur le Wettersteingebirge et le Kaltwassersee.",
+"liste": [
+{
+"nom": "Seefelder Joch (2 060 m) et Seefelder Spitze (2 221 m)",
+"texte": "Depuis la gare de la Rosshütte, le sentier n° 10 rejoint le Seefelder Joch, avec sa balançoire panoramique. La randonnée plus complète vers la Seefelder Spitze, annoncée de difficulté moyenne par l'office de tourisme (7,3 km, 4 h 30), offre de larges panoramas sur la région de Seefeld et les chaînes voisines."
+},
+{
+"nom": "Sentier géologique du Hermannstal",
+"texte": "Au départ du Kurpark de Seefeld, ce sentier didactique à sept stations traverse la vallée du Hermannstal et monte jusqu'au restaurant panoramique de la Rosshütte."
+},
+{
+"nom": "Seefelder Panorama-Klettersteig",
+"texte": "Via ferrata de difficulté C qui grimpe la face sud-ouest de la Seefelder Spitze, avec un retour possible à pied par le Seefelder Joch."
+}
+]
+}
+}
+}

@@ -1,0 +1,32 @@
+{
+"Bad Kleinkirchheim": {
+"titre": "Bad Kleinkirchheim en été : Nockberge, thermes et panoramas",
+"intro": "Bad Kleinkirchheim s'appuie sur le parc de la biosphère de l'UNESCO des Nockberge carinthiennes. Deux remontées, la Biosphärenparkbahn Brunnach et la Kaiserburgbahn, mènent aux sommets, et deux thermes attendent au retour.",
+"villages": [
+{
+"nom": "Bad Kleinkirchheim",
+"texte": "Station thermale de Carinthie, dans la région Millstätter See – Bad Kleinkirchheim – Nockberge. Deux thermes y sont présents, dont la Familien- & Gesundheitstherme St. Kathrein, qui offre la plus grande surface d'eau des thermes carinthiens.",
+"pour": "Randonneurs, familles, amateurs de bien-être",
+"activites": "Randonnée, vélo, Nockberge-Trail, thermes",
+"lacs": "Le Millstätter See, plus profond lac de Carinthie, appartient à la même région touristique",
+"vue": "Panoramas depuis la Kaiserburg (2 100 m) et la Biosphärenparkbahn Brunnach",
+"cadre": "Parc de la biosphère de l'UNESCO des Nockberge carinthiennes",
+"acces": "Cabines jusqu'à 2 100 m en pleine zone du parc de la biosphère (Kaiserburg)"
+}
+],
+"balades": {
+"resume": "Des sommets arrondis couverts de pins cembro, accessibles en remontée mécanique, et un grand itinéraire jusqu'au lac.",
+"paysage": "Pentes douces des Nockberge, forêts de pins cembro, prairies d'altitude.",
+"liste": [
+{
+"nom": "Nockberge-Trail",
+"texte": "Itinéraire de longue distance en huit étapes qui part du Katschberg, traverse le parc de la biosphère, passe par les thermes de Bad Kleinkirchheim et rejoint Seeboden sur le Millstätter See."
+},
+{
+"nom": "Routes nock/art",
+"texte": "Six itinéraires d'art dans la nature pour découvrir le parc de la biosphère des Nockberge et la vallée de Kirchheim, de la simple promenade au village à la sortie en sommet."
+}
+]
+}
+}
+}

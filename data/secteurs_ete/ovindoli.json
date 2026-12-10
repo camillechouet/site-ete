@@ -1,0 +1,36 @@
+{
+"Ovindoli": {
+"titre": "Ovindoli en été : entre le Velino et le Sirente",
+"intro": "Ovindoli est un village perché à 1 375 m dans le parc régional du Sirente-Velino, sur l'Altopiano delle Rocche. Le mont Magnola et les massifs voisins en font un point de départ de randonnées.",
+"villages": [
+{
+"nom": "Ovindoli",
+"alt": 1375,
+"texte": "Petit village perché sur l'Altopiano delle Rocche, plateau karstique encadré par les massifs du Velino et du Sirente, au sein du parc régional du Sirente-Velino.",
+"pour": "Randonneurs, familles, cavaliers",
+"activites": "Randonnée, VTT, balades à cheval, sentiers du parc",
+"vue": "Panorama depuis le Monte Sirente et les crêtes voisines",
+"cadre": "Parc régional du Sirente-Velino, Altopiano delle Rocche",
+"acces": "Sorties d'autoroute A25 Aielli-Celano ou Avezzano, puis la SS 696"
+}
+],
+"balades": {
+"resume": "Du facile tour du Piano di Pezza aux ascensions du Magnola et du Velino.",
+"paysage": "Plateaux d'altitude, hêtraies et crêtes du Sirente-Velino.",
+"liste": [
+{
+"nom": "Piano di Pezza",
+"texte": "Anneau facile recommandé aux familles avec de jeunes enfants."
+},
+{
+"nom": "Monte Magnola (2 220 m)",
+"texte": "Itinéraires 9D et 10 depuis Ovindoli par la Valle Calcara : environ 13 km pour un dénivelé d'environ 1 000 m, vers le sommet qui domine le village."
+},
+{
+"nom": "Gole di Aielli-Celano",
+"texte": "Gorges citées parmi les excursions de la région d'Ovindoli."
+}
+]
+}
+}
+}

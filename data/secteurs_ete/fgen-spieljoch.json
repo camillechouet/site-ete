@@ -1,0 +1,35 @@
+{
+"Fügen – Spieljoch": {
+"titre": "Fügen – Spieljoch : le panorama du Zillertal",
+"intro": "Depuis Fügen, une télécabine moderne mène au Spieljoch, à 1 858 m. De là, la vue embrasse les 3 000 m du fond du Zillertal, le Karwendel, le Rofan et le Wilder Kaiser.",
+"villages": [
+{
+"nom": "Fügen",
+"texte": "Village du Zillertal, au sein de la région Fügen-Kaltenbach (douze villages). Le Spieljoch, montagne des familles, est desservi depuis Fügen par une télécabine à cabines de dix places, accessible aux personnes à mobilité réduite.",
+"pour": "Familles avec enfants, randonneurs",
+"activites": "Randonnée (réseau d'environ 1 400 km dans le Zillertal), parcours pieds nus, aires de jeux et chemins à thème au Spieljoch",
+"vue": "Panorama à 360° : sommets de plus de 3 000 m du fond du Zillertal, Karwendel, Rofan, Wilder Kaiser",
+"cadre": "Zillertal, Alpes de Tux",
+"acces": "Spieljochbahn, télécabine de Fügen jusqu'à 1 858 m"
+}
+],
+"balades": {
+"resume": "Promenades faciles au sommet et sentiers panoramiques depuis la station intermédiaire.",
+"paysage": "Vues sur le Zillertal et sa chaîne principale.",
+"liste": [
+{
+"nom": "Gipfelwanderung Spieljoch",
+"texte": "Promenade facile de 600 m (environ 40 minutes) de la station supérieure au sommet, adaptée aux familles."
+},
+{
+"nom": "Mittelstation – Geolsalm – station supérieure (chemin n° 17)",
+"texte": "Itinéraire panoramique qui offre de larges vues sur le Zillertal et sur le Hauptkamm ; on peut aussi redescendre à pied jusqu'à Fügen."
+},
+{
+"nom": "Barfußweg",
+"texte": "Sentier pieds nus vers le sommet du Spieljoch, avec un panorama sur l'avant-Zillertal à la clé."
+}
+]
+}
+}
+}

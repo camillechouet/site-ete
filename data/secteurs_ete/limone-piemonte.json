@@ -1,0 +1,29 @@
+{
+"Limone Piemonte": {
+"titre": "Limone Piemonte en été : un village des Alpes maritimes",
+"intro": "Limone Piemonte, village de la province de Cuneo labellisé Bandiera Arancione par le Touring Club Italiano, est niché au pied des Alpes maritimes, près de la frontière française. L'été, une partie des remontées de la Riserva Bianca sert aux randonneurs et aux vététistes.",
+"villages": [
+{
+"nom": "Limone Piemonte",
+"texte": "Village de montagne de la province de Cuneo, proche de la frontière avec la France, distingué par le label Bandiera Arancione du Touring Club Italiano. Il est présenté comme porte d'accès à la Via del Sale et aux itinéraires d'altitude.",
+"pour": "Randonneurs, vététistes, familles",
+"activites": "Randonnée, VTT sur les pistes de la Riserva Bianca",
+"cadre": "Cadre des Alpes maritimes, à proximité des parcs des Alpes maritimes et du Marguareis"
+}
+],
+"balades": {
+"resume": "Sentiers et pistes d'altitude depuis les remontées de la Riserva Bianca, et accès aux grands parcs voisins.",
+"paysage": "Sommets des Alpes maritimes, ruisseaux et sentiers de moyenne montagne.",
+"liste": [
+{
+"nom": "Via del Sale",
+"texte": "Cette route blanche est accessible depuis Limone Piemonte, présenté comme sa porte d'accès."
+},
+{
+"nom": "Parcs des Alpes maritimes et du Marguareis",
+"texte": "Depuis Limone, le parc naturel des Alpes maritimes, avec ses lacs, ses chamois et ses bouquetins, ainsi que le parc du Marguareis, sont les grands terrains d'excursion voisins."
+}
+]
+}
+}
+}

@@ -1,0 +1,36 @@
+{
+"Schoppernau – Diedamskopf": {
+"titre": "Schoppernau – Diedamskopf : le plus beau belvédère du Bregenzerwald",
+"intro": "Le Diedamskopf (2 090 m) est la montagne de Schoppernau. Une télécabine mène vers le sommet, d'où l'on voit environ 300 sommets, du Säntis au lac de Constance.",
+"villages": [
+{
+"nom": "Schoppernau",
+"alt": 852,
+"texte": "Village du fond de la vallée de la Bregenzer Ach, dans le Bregenzerwald, au pied du Diedamskopf.",
+"pour": "Randonneurs, familles, parapentistes",
+"activites": "Randonnée, parapente (école de vol du Bregenzerwald), cascade de Schoppernau",
+"vue": "Panorama à 360° au sommet du Diedamskopf, environ 300 sommets des Alpes d'Allgäu et du Lechtal, du Lechquellen, du Rätikon, du Säntis et du lac de Constance",
+"cadre": "Bregenzerwald, vallée de la Bregenzer Ach",
+"acces": "Télécabine du Diedamskopf depuis Schoppernau"
+}
+],
+"balades": {
+"resume": "Des sentiers qui montent à pied ou depuis la station intermédiaire, avec un panorama exceptionnel au sommet.",
+"paysage": "Alpages, crêtes et vue sur le Bregenzerwald.",
+"liste": [
+{
+"nom": "Mittelstation – Breitenalpe – Krüzle – sommet",
+"texte": "Depuis la station intermédiaire, le chemin passe par l'alpage de Breitenalpe puis par le Krüzle, ancien passage vers le Kleinwalsertal, avant de longer la crête jusqu'à la station sommitale. Retour en télécabine."
+},
+{
+"nom": "Sommet du Diedamskopf",
+"texte": "Un court détour depuis la station supérieure mène au sommet (2 090 m), considéré comme l'un des meilleurs points de vue du Bregenzerwald."
+},
+{
+"nom": "Holdamoos",
+"texte": "Départ du parking de la station de vallée ou d'Au-Rehmen ; temps de marche estimé à deux heures et demie."
+}
+]
+}
+}
+}
