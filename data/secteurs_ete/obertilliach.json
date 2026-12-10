@@ -1,0 +1,36 @@
+{
+"Obertilliach": {
+"titre": "Obertilliach en été : village du Lesachtal entre Dolomites de Lienz et Alpes carniques",
+"intro": "Obertilliach, à 1 450 m d'altitude dans le Lesachtal tyrolien, se trouve entre les Dolomites de Lienz et les Alpes carniques. Sa télécabine du Golzentipp mène en quelques minutes à une montagne au panorama à 360°.",
+"villages": [
+{
+"nom": "Obertilliach",
+"alt": 1450,
+"texte": "Village de haute montagne du Lesachtal tyrolien, sur la frontière avec la Carinthie, avec un centre protégé.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, sentier de la Kindermeile sur le Golzentipp, Karnischer Höhenweg à proximité du village.",
+"vue": "Du Golzentipp : Hohe Tauern, Dolomites de Lienz, Lesachtal, Alpes carniques, Dolomites de Sexten et Pustertal ; le Grossglockner par beau temps.",
+"cadre": "Centre du village classé, avec le musée des calèches et du patrimoine.",
+"acces": "Télécabine du Golzentipp, environ 6 minutes."
+}
+],
+"balades": {
+"resume": "Le Golzentipp, montagne familiale et panoramique, et le sentier d'altitude des Alpes carniques.",
+"paysage": "Lienzer Dolomiten, Alpes carniques, Hohe Tauern.",
+"liste": [
+{
+"nom": "Golzentipp",
+"texte": "Randonnée en boucle d'environ 870 m de montée, avec un panorama circulaire sur les Hohe Tauern, les Dolomites de Lienz, les Alpes carniques et les Dolomites de Sexten."
+},
+{
+"nom": "Kindermeile du Golzentipp",
+"texte": "Parcours d'aventure pour enfants dans les prairies de montagne, dans le domaine de randonnée familial du Golzentipp."
+},
+{
+"nom": "Karnischer Höhenweg",
+"texte": "Sentier d'altitude de 155 km à la frontière entre l'Autriche et l'Italie, qui passe à proximité du village et longe plusieurs refuges."
+}
+]
+}
+}
+}

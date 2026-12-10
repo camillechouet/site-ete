@@ -1,0 +1,35 @@
+{
+"Flumserberg": {
+"titre": "Flumserberg en été : Churfirsten, Walensee et randonnée des sept sommets",
+"intro": "Flumserberg se trouve au-dessus de la rive sud du Walensee, face à la chaîne des Churfirsten. La télécabine BergJet mène de 1 400 m à 2 020 m, d'où la vue porte sur l'arène tectonique Sardona, inscrite à l'UNESCO, et sur le lac.",
+"villages": [
+{
+"nom": "Flumserberg (Tannenboden)",
+"texte": "Station de montagne au-dessus de la rive sud du Walensee, face aux Churfirsten.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, sentier d'aventure Rohan Rothirsch de Prodkamm à Prodalp, luge d'été Floomzer, tour d'escalade Cliimber, minigolf à Prodalp.",
+"lacs": "Les trois lacs de Seebenalp ; un lac de baignade à Seebenalp.",
+"vue": "Vue sur l'arène tectonique Sardona (UNESCO), le Spitzmeilen, le Zürichsee et les Churfirsten au-dessus du Walensee.",
+"acces": "Gondole BergJet de 1 400 m à 2 020 m ; gondole SeeJet entre Tannenboden et Unterterzen, au bord du Walensee."
+}
+],
+"balades": {
+"resume": "Des sentiers familiaux et une grande journée sur sept sommets avec vue sur les Churfirsten.",
+"paysage": "Churfirsten, Walensee, Spitzmeilen.",
+"liste": [
+{
+"nom": "Tour des sept sommets",
+"texte": "Randonnée d'une journée de 14 km sur sept sommets, avec de larges vues sur les Churfirsten, le Walensee et le Spitzmeilen."
+},
+{
+"nom": "Rohan Rothirsch",
+"texte": "Sentier d'aventure pour familles de Prodkamm à Prodalp, avec stations de jeux et panneaux d'information."
+},
+{
+"nom": "Prodalp – Chrüz",
+"texte": "Courte balade de 2 km (environ 45 minutes) avec vue sur les Churfirsten et le Sarganserland."
+}
+]
+}
+}
+}

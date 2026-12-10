@@ -1,0 +1,37 @@
+{
+"Schlick 2000": {
+"titre": "Schlick 2000 en été : Kalkkögel, Kreuzjoch et Stubaital",
+"intro": "La Schlick 2000, au-dessus de Fulpmes, est un domaine de randonnée du Stubaital encadré par les parois des Kalkkögel. Des sentiers plus élevés ouvrent des vues sur la vallée jusqu'aux sommets glaciaires.",
+"villages": [
+{
+"nom": "Fulpmes – Schlick 2000",
+"alt": 937,
+"texte": "Fulpmes est le village de départ des remontées de la Schlick 2000, dans le Stubaital.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, sentier à thème Scheibenweg, sentier nature de la Schlick, plateforme panoramique Stubaitalblick, zoo de contact et aire de jeux à la Schlickeralm.",
+"lacs": "Le Panoramasee, retenue à partir de laquelle part le Scheibenweg.",
+"vue": "Depuis les sentiers d'altitude, larges vues sur le Stubaital et les sommets glaciaires ; la Sennjochhütte (2 240 m) dispose d'une terrasse panoramique.",
+"cadre": "Grand cirque de la Schlick, entouré des parois rocheuses des Kalkkögel.",
+"acces": "Remontée Kreuzjochbahn depuis Fulpmes, en deux sections jusqu'à la station supérieure vers 2 100 m ; parking à la station de vallée."
+}
+],
+"balades": {
+"resume": "Un tour panoramique au Kreuzjoch et des sentiers familiaux.",
+"paysage": "Stubaier Alpen, Kalkkögel.",
+"liste": [
+{
+"nom": "Panoramaweg autour du Kreuzjoch",
+"texte": "Randonnée en boucle sur des chemins d'altitude ensoleillés au départ de la station supérieure, avec peu de dénivelé."
+},
+{
+"nom": "Scheibenweg",
+"texte": "Sentier à thème facile de 1,5 km (environ 40 minutes) où un disque en bois accompagne la marche jusqu'à la Froneben Alm."
+},
+{
+"nom": "Stubaitalblick",
+"texte": "Court chemin panoramique d'un kilomètre (environ 30 minutes) jusqu'à la plateforme panoramique."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Alpe di Siusi": {
+"titre": "Alpe di Siusi en été : le plus grand alpage d'Europe face à Sciliar et Sassolungo",
+"intro": "L'Alpe di Siusi, dans le parc naturel Sciliar-Catinaccio, est le plus vaste plateau d'altitude d'Europe. Elle est encadrée par les sites dolomitiques de l'UNESCO — Sciliar, Sassolungo, Sassopiatto et Catinaccio — avec des centaines de kilomètres de sentiers balisés.",
+"villages": [
+{
+"nom": "Compaccio (Compatsch)",
+"texte": "Principal point d'accès du plateau, où se trouvent les remontées, des hôtels et des commerces.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, sentiers adaptés aux poussettes, sentiers à thème (géologie, Peterbühl), ascension du Sciliar.",
+"vue": "Vue sur les Dolomites : Sassolungo (Langkofel), Sassopiatto, Sciliar ; depuis le Petz (2 563 m), plus haut sommet du Sciliar, le regard atteint le Catinaccio et, par temps clair, l'Ortles.",
+"cadre": "Plateau d'alpage dans le parc naturel Sciliar-Catinaccio, le plus ancien du Haut-Adige.",
+"acces": "Télécabine de l'Alpe di Siusi, depuis Siusi allo Sciliar jusqu'à Compaccio (environ 15 minutes)."
+}
+],
+"balades": {
+"resume": "Des promenades très faciles sur le plateau et la montée au refuge Bolzano, au pied du Sciliar.",
+"paysage": "Dolomites UNESCO, Sciliar, Sassolungo, Sassopiatto.",
+"liste": [
+{
+"nom": "Compaccio – Saltner – Rifugio Bolzano",
+"texte": "Randonnée jusqu'au plateau du Sciliar et au refuge Bolzano (2 457 m), surnommé le « château dans les nuages » à cause de sa forme."
+},
+{
+"nom": "Promenades familiales",
+"texte": "Nombreux sentiers adaptés aux poussettes, parcours plats et boucles faciles sur le plateau."
+},
+{
+"nom": "Sentier à thème Peterbühl",
+"texte": "Sentier à thème consacré à la géologie et à la nature."
+}
+]
+}
+}
+}

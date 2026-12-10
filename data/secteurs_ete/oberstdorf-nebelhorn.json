@@ -1,0 +1,34 @@
+{
+"Oberstdorf – Nebelhorn": {
+"titre": "Nebelhorn en été : panorama sur 400 sommets au-dessus d'Oberstdorf",
+"intro": "Le Nebelhorn (2 224 m), le plus haut accès par téléphérique du Allgäu, domine Oberstdorf. Du sommet, la vue embrasse 400 sommets ; c'est aussi le point de départ du célèbre Hindelanger Klettersteig.",
+"villages": [
+{
+"nom": "Oberstdorf – Nebelhorn",
+"texte": "Station du Oberallgäu, au pied des Alpes d'Allgäu ; la Nebelhornbahn mène depuis Oberstdorf au sommet.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, sentier panoramique de la station Höfatsblick, Hindelanger Klettersteig pour les expérimentés.",
+"vue": "Panorama sur 400 sommets depuis le Nebelhorn.",
+"acces": "Nebelhornbahn depuis Oberstdorf jusqu'au sommet."
+}
+],
+"balades": {
+"resume": "Un sentier panoramique facile et la montée au sommet, avec en prolongement le grand classique du Hindelanger Klettersteig.",
+"paysage": "Alpes d'Allgäu.",
+"liste": [
+{
+"nom": "Sentier panoramique de Höfatsblick",
+"texte": "Promenade facile d'environ 30 minutes au départ de la station Höfatsblick."
+},
+{
+"nom": "Laufbichelsee",
+"texte": "Lac au pied du Grosser Daumen, vers 2 012 m, atteint depuis le sommet ; il peut rester gelé au début de l'été."
+},
+{
+"nom": "Hindelanger Klettersteig",
+"texte": "Itinéraire de crête depuis le sommet du Nebelhorn jusqu'au Grosser Daumen (2 280 m), réservé aux marcheurs expérimentés et équipés ; un classique alpin."
+}
+]
+}
+}
+}

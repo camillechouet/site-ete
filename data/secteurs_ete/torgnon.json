@@ -1,0 +1,36 @@
+{
+"Torgnon": {
+"titre": "Torgnon en été : balcon ensoleillé face au Cervin",
+"intro": "Torgnon, à mi-hauteur de la vallée du Cervin, se trouve à 1 489 m, exposé au sud et abrité des vents du nord. Le col de San Pantaléon, tout proche, offre une vue sur la Valtournenche, les Grandes Murailles et le Cervin.",
+"villages": [
+{
+"nom": "Torgnon",
+"alt": 1489,
+"texte": "Village de la Valtournenche, à mi-hauteur de la vallée du Cervin, exposé au sud et abrité des vents du nord.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, parc d'été de Chantorné pour les enfants, balade jusqu'au lac de Tronchaney.",
+"lacs": "Lac de Tronchaney, à environ 40 minutes de marche du centre, accessible aux poussettes.",
+"vue": "Depuis le col de San Pantaléon : la Valtournenche, les Grandes Murailles, le Cervin et la vallée centrale.",
+"cadre": "Alpages traditionnels et anciens fenils sur les sentiers autour du village."
+}
+],
+"balades": {
+"resume": "Des balades familiales et des boucles d'alpage avec vue sur le Cervin.",
+"paysage": "Valtournenche, Cervin, Grandes Murailles.",
+"liste": [
+{
+"nom": "Lac de Tronchaney",
+"texte": "Promenade de 40 minutes depuis le centre du village, à la portée de tous, poussettes comprises."
+},
+{
+"nom": "Col de San Pantaléon",
+"texte": "Parcours agréable avec plusieurs points de vue sur Torgnon et les sommets voisins, et une chapelle d'où la vue s'ouvre sur la Valtournenche jusqu'au Cervin."
+},
+{
+"nom": "Col Fenêtre et Becca d'Aver",
+"texte": "Boucle d'alpage de 8 km (environ 3 h 50), de niveau difficile, à travers les alpages traditionnels de Torgnon avec une vue sur le Cervin."
+}
+]
+}
+}
+}

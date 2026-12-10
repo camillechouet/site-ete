@@ -1,0 +1,35 @@
+{
+"Sesto – 3 Zinnen": {
+"titre": "Sesto en été : Val Fiscalina et Tre Cime di Lavaredo",
+"intro": "Sesto, le village le plus oriental du Haut-Adige, se trouve au pied des Tre Cime di Lavaredo, dans le parc naturel Tre Cime – Dolomites de Sesto. La Val Fiscalina, presque plate, est la porte d'accès aux grands tours en refuge.",
+"villages": [
+{
+"nom": "Sesto",
+"texte": "Village de l'Alta Pusteria, au pied des Tre Cime di Lavaredo ; la commune s'étend de San Vito jusqu'au col de Monte Croce di Comelico.",
+"pour": "Randonneurs, familles.",
+"activites": "Randonnée, via ferrata, tour des refuges de la Val Fiscalina, balades à Malga Nemes.",
+"vue": "Vue sur les Tre Cime di Lavaredo, la Meridiana di Sesto et les Dolomites de Sesto.",
+"cadre": "Parc naturel Tre Cime – Dolomites de Sesto, mélèzes et alpages ; les Dolomites sont inscrites à l'UNESCO.",
+"acces": "Piano Fiscalina, point de départ en Val Fiscalina ; navettes depuis les villages voisins vers Prato Piazza, le lac de Braies, la Val Fiscalina et les Tre Cime."
+}
+],
+"balades": {
+"resume": "Une vallée plate pour les balades faciles et un grand classique en refuge au pied des Tre Cime.",
+"paysage": "Dolomites de Sesto, Tre Cime di Lavaredo.",
+"liste": [
+{
+"nom": "Val Fiscalina",
+"texte": "Vallée presque plate de 4,5 km entre 1 300 et 1 500 m, facile à parcourir à pied ou à vélo, qui permet d'accéder au parc naturel Tre Cime."
+},
+{
+"nom": "Tour des refuges des Tre Cime",
+"texte": "Grande boucle depuis la Val Fiscalina qui touche trois refuges de montagne, dont le Zsigmondy Comici, le Pian di Cengia et le Locatelli, au pied des Tre Cime di Lavaredo."
+},
+{
+"nom": "Sasso di Sesto",
+"texte": "Excursion de niveau moyen à soutenu depuis la Val Fiscalina, avec une très belle vue sur les Tre Cime di Lavaredo."
+}
+]
+}
+}
+}
