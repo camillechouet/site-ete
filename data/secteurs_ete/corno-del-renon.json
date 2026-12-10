@@ -1,0 +1,35 @@
+{
+"Corno del Renon": {
+"titre": "Corno del Renon en été : panorama à 360° sur les Dolomites",
+"intro": "Le Corno del Renon (Rittnerhorn) est le plus haut sommet du plateau du Renon, dans les Alpes sarentines. Une télécabine mène près du sommet, d'où la vue embrasse les Dolomites, inscrites à l'UNESCO, les Alpes de l'Ötztal, de la Stubai et du Zillertal et le massif de l'Ortles.",
+"villages": [
+{
+"nom": "Corno del Renon",
+"texte": "Sommet du plateau du Renon, au-dessus de Bolzano, atteint par la télécabine du Corno del Renon depuis Tre Vie (Pemmern).",
+"pour": "Familles, randonneurs.",
+"activites": "Sentier panoramique de Cima Lago Nero, sentier d'aventure pour enfants « Le monde fabuleux de Toni », randonnée jusqu'au sommet.",
+"vue": "Panorama à 360° : Dolomites (Sass de Putia, Odle, Sciliar, Catinaccio, Latemar), Alpes sarentines, Ortles ; la Table ronde et le Dolomitoskop sont des points de vue aménagés.",
+"cadre": "Pins cembro et pins mugo le long des sentiers d'altitude.",
+"acces": "Télécabine du Corno del Renon à Tre Vie, parking gratuit à la station de vallée ; refuge Corno del Renon au sommet (2 259 m)."
+}
+],
+"balades": {
+"resume": "Un sentier panoramique facile au départ de la station supérieure et la montée au sommet.",
+"paysage": "Dolomites, Alpes sarentines, Ortles.",
+"liste": [
+{
+"nom": "Sentier panoramique de Cima Lago Nero",
+"texte": "Boucle facile de 100 m de dénivelé depuis la station supérieure, avec la Table ronde, le Dolomitoskop, le labyrinthe de pins mugo et un bassin Kneipp ; adaptée aux familles avec poussettes."
+},
+{
+"nom": "De Pemmern au Corno del Renon",
+"texte": "Randonnée de 11,5 km (environ 4 h) entre 1 531 et 2 260 m, avec de beaux points de vue sur les Dolomites."
+},
+{
+"nom": "Cieloronda",
+"texte": "Randonnée d'altitude qui part de Cima Lago Nero, entre pins cembro et pins mugo, avec des vues sur les Dolomites."
+}
+]
+}
+}
+}

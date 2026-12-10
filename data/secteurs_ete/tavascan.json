@@ -1,0 +1,34 @@
+{
+"Tavascan": {
+"titre": "Tavascan en été : Alt Pirineu, forêts de haute montagne et lacs",
+"intro": "Tavascan, village de haute montagne du Pallars Sobirà, se trouve dans le parc naturel de l'Alt Pirineu. Ses ruelles pavées ont gardé le caractère des villages pyrénéens, et de nombreux sentiers partent de la vallée de Cardós.",
+"villages": [
+{
+"nom": "Tavascan",
+"texte": "Petit village de haute montagne du Pallars Sobirà, dans le parc naturel de l'Alt Pirineu.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, spéléologie au Forat de Tavascan, excursions vers le Pla de Boaví et le port de Tavascan.",
+"lacs": "Lac de Romedo, sur un itinéraire à vélo tout-terrain jusqu'au Pla de Boaví.",
+"cadre": "Parc naturel de l'Alt Pirineu, sapins, bouleaux et pins noirs dans la vallée."
+}
+],
+"balades": {
+"resume": "Des promenades à la journée vers le Pla de Boaví et le port de Tavascan.",
+"paysage": "Alt Pirineu, vallée de Cardós.",
+"liste": [
+{
+"nom": "Pla de Boaví",
+"texte": "Plateau de onze hectares environ, à 1 460 m d'altitude, en tête de la vallée de Cardós, pour une courte promenade."
+},
+{
+"nom": "Port de Tavascan",
+"texte": "Itinéraire depuis la Font de la Costa, qui traverse forêts de sapins, de bouleaux et de pins noirs sous des sommets rocheux."
+},
+{
+"nom": "GR 11 : Tavascan – Estaon",
+"texte": "Étape de la traversée des Pyrénées d'environ 4 h 15, qui passe par le col de Jou et entre dans la vallée solitaire d'Estaon."
+}
+]
+}
+}
+}

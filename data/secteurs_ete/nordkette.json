@@ -1,0 +1,35 @@
+{
+"Nordkette": {
+"titre": "Nordkette en été : Hafelekar, Goetheweg et vue sur Innsbruck",
+"intro": "La Nordkette se dresse juste au nord d'Innsbruck. La Nordkettenbahn mène du centre-ville jusqu'au Hafelekar, d'où partent des itinéraires d'altitude avec une vue plongeante sur la ville et la vallée de l'Inn.",
+"villages": [
+{
+"nom": "Innsbruck – Nordkette",
+"texte": "Massif du Karwendel qui borde Innsbruck au nord ; la Nordkettenbahn permet d'atteindre le Hafelekar depuis le centre-ville.",
+"pour": "Randonneurs, amateurs de panoramas.",
+"activites": "Randonnée, Goetheweg, Innsbrucker Klettersteig pour les expérimentés, randonnées de refuge en refuge.",
+"vue": "Depuis le Hafelekar, appelé « Top of Innsbruck », panorama sur Innsbruck, la vallée de l'Inn et le Karwendel.",
+"cadre": "Cinq alpages sur la Nordkette ; la Seegrube, station intermédiaire à 1 905 m, est un lieu de rencontre pour randonneurs.",
+"acces": "Nordkettenbahn depuis Innsbruck jusqu'au Hafelekar."
+}
+],
+"balades": {
+"resume": "Des sentiers de crête au départ du Hafelekar et des balades vers les alpages.",
+"paysage": "Karwendel, vallée de l'Inn.",
+"liste": [
+{
+"nom": "Hafelekarspitze",
+"texte": "Montée de 1,5 km (environ 30 min) depuis la station supérieure jusqu'à la Hafelekarspitze."
+},
+{
+"nom": "Goetheweg vers la Pfeishütte",
+"texte": "Sentier d'altitude étroit qui part à l'est de la station supérieure et mène à la Pfeishütte ; il demande de la concentration."
+},
+{
+"nom": "Tour de l'Arzler Alm",
+"texte": "Boucle panoramique d'environ une heure autour de l'Arzler Alm."
+}
+]
+}
+}
+}

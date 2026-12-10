@@ -1,0 +1,35 @@
+{
+"Airolo": {
+"titre": "Airolo en été : pied du Gothard, Strada Alta et Pesciüm",
+"intro": "Airolo, au pied sud du col du Gothard, est le point de départ de nombreuses randonnées. Le Trans Swiss Trail et le sentier des cols alpins de SuisseMobile y croisent la Strada Alta Leventina, un chemin d'altitude. La télécabine de Pesciüm offre une vue sur le Gothard, le Val Bedretto et la Léventine.",
+"villages": [
+{
+"nom": "Airolo",
+"texte": "Village à l'entrée sud de la Léventine, accès au Val Bedretto et point d'arrivée du tunnel ferroviaire (1882) et du tunnel routier (1980) du Gothard.",
+"pour": "Randonneurs.",
+"activites": "Randonnée, Trans Swiss Trail, Strada Alta Leventina, vélo depuis Pesciüm, fromagerie de démonstration du Gothard.",
+"vue": "Depuis Pesciüm, vue sur le massif du Gothard, le Val Bedretto et la Léventine.",
+"cadre": "La vieille route du col, la Tremola, et un sentier de mulets historique descendent vers Airolo.",
+"acces": "Téléphérique Airolo – Pesciüm, environ 5 minutes."
+}
+],
+"balades": {
+"resume": "Des sentiers historiques du Gothard et des itinéraires d'altitude dans la Léventine.",
+"paysage": "Gothard, Val Bedretto, Léventine.",
+"liste": [
+{
+"nom": "Trans Swiss Trail : du Gothard à Airolo",
+"texte": "Étape de 7 km (environ 2 h) le long de la Tremola, avec une belle vue sur la Léventine."
+},
+{
+"nom": "Strada Alta Leventina",
+"texte": "Chemin panoramique d'altitude qui traverse la vallée au-dessus du fond de la vallée, d'Airolo à Biasca."
+},
+{
+"nom": "Tour du fromage dans la Léventine",
+"texte": "Boucle de 5 km (environ 1 h 45), de juin à octobre, sur le thème du fromage."
+}
+]
+}
+}
+}

@@ -1,0 +1,36 @@
+{
+"Melchsee-Frutt": {
+"titre": "Melchsee-Frutt en été : trois lacs, 50 km de sentiers et vue sur les sommets",
+"intro": "Melchsee-Frutt, à environ 2 000 m et à 30 km de Lucerne, est un plateau sans voitures. Le Melchsee, le Tannensee et le Blauseeli forment trois lacs de montagne, entourés d'environ 50 km de sentiers de randonnée.",
+"villages": [
+{
+"nom": "Melchsee-Frutt",
+"texte": "Village d'altitude sans voitures, rattaché à la commune de Kerns, autour de trois lacs de montagne.",
+"pour": "Familles, randonneurs, pêcheurs.",
+"activites": "Randonnée, pêche à la truite dans les trois lacs, balade autour du Melchsee, petit train d'été entre la station supérieure et la Tannalp, aire de jeux « Uf dr Wildi ».",
+"lacs": "Melchsee, Tannensee et Blauseeli.",
+"vue": "Vues sur les lacs du plateau depuis les sentiers qui passent par le Bonistock.",
+"cadre": "Environ 50 km de sentiers de randonnée autour des lacs ou vers des sommets.",
+"acces": "Téléphérique depuis Stöckalp (environ 20 min) ; parking gratuit à la station de vallée en été."
+}
+],
+"balades": {
+"resume": "Tours des lacs faciles et grande traversée des quatre lacs vers Engelberg.",
+"paysage": "Plateau de la Frutt, lacs de montagne, Alpes uranaises.",
+"liste": [
+{
+"nom": "Tour du Melchsee",
+"texte": "Chemin agréable pour les familles autour du lac."
+},
+{
+"nom": "Randonnée des quatre lacs",
+"texte": "Classique qui relie Melchsee-Frutt à Engelberg en passant par le Tannensee, l'Engstlensee et le Trübsee, avec des alpages et des vues sur les Alpes."
+},
+{
+"nom": "Bonistock – Tannalp",
+"texte": "Randonnée depuis le village, avec des vues sur les lacs du plateau et les sommets alentour."
+}
+]
+}
+}
+}

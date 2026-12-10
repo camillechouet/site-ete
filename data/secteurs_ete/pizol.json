@@ -1,0 +1,32 @@
+{
+"Pizol": {
+"titre": "Pizol en été : randonnée des cinq lacs au cœur de Sardona",
+"intro": "Le Pizol, au-dessus de Bad Ragaz et de Wangs, est connu pour sa randonnée des cinq lacs. L'itinéraire de 10 km passe par des lacs de montagne et offre de grands panoramas sur les Alpes, avec des échappées sur le site Sardona, inscrit à l'UNESCO.",
+"villages": [
+{
+"nom": "Bad Ragaz / Wangs – Pizol",
+"texte": "Le Pizol se rejoint depuis les stations de vallée de Bad Ragaz et de Wangs, dans la région de Heidiland.",
+"pour": "Randonneurs.",
+"activites": "Randonnée des cinq lacs, tour du sommet du Pizol.",
+"lacs": "Cinq lacs de montagne, dont le Wildsee et le Schottensee.",
+"vue": "Vues sur les Alpes et sur le site UNESCO Sardona.",
+"cadre": "Bouquetins visibles sur les flancs près du Schottensee.",
+"acces": "Gare de Sargans ou de Bad Ragaz, puis bus vers les stations de vallée ; bus de randonnée gratuit entre Bad Ragaz et Wangs."
+}
+],
+"balades": {
+"resume": "La randonnée des cinq lacs et la montée au sommet.",
+"paysage": "Pizol, Sardona, Alpes.",
+"liste": [
+{
+"nom": "Randonnée des cinq lacs",
+"texte": "Boucle de 10 km (environ 3 h 50, 640 m de montée), entre lacs de montagne et panoramas, parfois sur éboulis et rocher : de bonnes chaussures sont indispensables."
+},
+{
+"nom": "Tour du sommet du Pizol",
+"texte": "Itinéraire de niveau moyen d'environ 9 km, qui reprend un tronçon des cinq lacs, rejoint la selle du Pizol puis le sommet par la crête."
+}
+]
+}
+}
+}

@@ -1,0 +1,35 @@
+{
+"Alpe Cermis": {
+"titre": "Alpe Cermis en été : lacs de Bombasel, Dolomites et Lagorai",
+"intro": "L'Alpe Cermis domine Cavalese, dans le Val di Fiemme. En été, deux télécabines mènent à environ 2 000 m, d'où partent des promenades vers les lacs de Bombasel et des panoramas sur les Dolomites et la chaîne du Lagorai.",
+"villages": [
+{
+"nom": "Cavalese – Alpe Cermis",
+"texte": "Cavalese est le bourg principal du Val di Fiemme ; l'Alpe Cermis le domine.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée vers les lacs de Bombasel, via ferrata Cermiskyline, aires de jeux, parc d'aventure.",
+"lacs": "Petits lacs de Bombasel, sous le Paion del Cermis.",
+"vue": "Vue sur les Dolomites et la chaîne du Lagorai depuis le Paion del Cermis.",
+"acces": "Deux télécabines depuis Cavalese, jusqu'à la station supérieure à environ 2 000 m (environ 20 min)."
+}
+],
+"balades": {
+"resume": "Courtes randonnées vers les lacs et belvédères au départ de la station supérieure.",
+"paysage": "Lagorai, Dolomites, Val di Fiemme.",
+"liste": [
+{
+"nom": "Paion del Cermis – lacs de Bombasel",
+"texte": "Courte randonnée de 5 km (environ 1 h 45) entre 2 158 et 2 286 m, vers des lacs alpins limpides, avec vue sur les Dolomites."
+},
+{
+"nom": "Panorama sur le Val Moena",
+"texte": "Itinéraire qui part de la station supérieure vers la crête de To della Trappola, avec une vue sur le Val Moena et le Lagorai."
+},
+{
+"nom": "Cermiskyline",
+"texte": "Via ferrata dédiée aux lacs, qui part de la Forcella del Macaco (2 278 m) ; elle est accessible aux débutants et aux enfants à partir de 8 ans."
+}
+]
+}
+}
+}

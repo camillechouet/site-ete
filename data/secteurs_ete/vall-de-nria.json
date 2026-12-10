@@ -1,0 +1,36 @@
+{
+"Vall de Núria": {
+"titre": "Vall de Núria en été : vallée glaciaire des Pyrénées catalanes, lac et sommets",
+"intro": "Vall de Núria est une vallée pyrénéenne de la province de Gérone, que l'on ne rejoint qu'en train à crémaillère ou à pied. Au fond de la vallée se trouvent un lac, le sanctuaire de Núria et les départs vers des sommets comme le Puigmal.",
+"villages": [
+{
+"nom": "Vall de Núria",
+"texte": "Station de montagne de la vallée glaciaire de Núria, dans le territoire de Queralbs, dans les Pyrénées orientales.",
+"pour": "Familles, randonneurs.",
+"activites": "Randonnée, promenade autour du lac, barque ou canoë sur le lac, minigolf, circuits d'orientation, télésiège panoramique de la Pala, téléphérique Coma del Clot.",
+"lacs": "Le lac occupe l'esplanade principale de la vallée ; un sentier de 1,5 km presque plat en fait le tour.",
+"vue": "Depuis l'auberge du Pic de l'Àliga, accessible par le téléphérique Coma del Clot, vue sur la vallée.",
+"cadre": "Sanctuaire de Núria, du XIIe siècle, vers 2 000 m, entouré de sommets emblématiques comme le Puigmal et le Pic de Noucreus.",
+"acces": "Uniquement par le train à crémaillère de Núria (depuis Ribes de Freser ou Queralbs) ou à pied."
+}
+],
+"balades": {
+"resume": "Un chemin historique de pèlerinage, des promenades faciles au lac et la montée au Puigmal.",
+"paysage": "Vallée glaciaire, Puigmal, Pyrénées orientales.",
+"liste": [
+{
+"nom": "Camí Vell de Queralbs à Núria",
+"texte": "Ancien chemin des pèlerins, d'environ 7,5 km et 3 à 4 heures de montée, qui longe la rivière et le tracé du train."
+},
+{
+"nom": "Tour du lac de Núria",
+"texte": "Promenade facile et circulaire autour du lac, qui passe par une ferme et près du sanctuaire."
+},
+{
+"nom": "Núria – Puigmal",
+"texte": "Itinéraire exigeant vers un sommet de 2 910 m, avec près de 1 000 m de dénivelé depuis le sanctuaire."
+}
+]
+}
+}
+}
