@@ -35,8 +35,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Générer duels et articles à partir des mesures
-        run: python3 scripts/generate_content.py
+      # Les anciens duels/articles automatiques (génération à partir des mesures) sont supprimés :
+      # le contenu est désormais rédigé chaque semaine par l'IA (duel-hebdo.yml, article-hebdo.yml).
       - name: Traduire duels et articles en anglais (si la clé est présente)
         env:
           MS_ANTHROPIC_KEY: ${{ secrets.MS_ANTHROPIC_KEY }}
