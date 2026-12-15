@@ -115,6 +115,10 @@ def variantes(v) -> set[str]:
     out = set()
     if isinstance(v, (int, float)) and not isinstance(v, bool):
         out |= {str(round(v)), f"{v:.1f}".rstrip("0").rstrip("."), str(v).rstrip("0").rstrip(".") if "." in str(v) else str(v)}
+        if v >= 50:  # arrondis à la dizaine / centaine, pour « près de 300 km », « plus de 3 800 m »
+            out |= {str(int(round(v, -1))), str(int(math.floor(v / 10) * 10)), str(int(math.ceil(v / 10) * 10))}
+        if v >= 500:
+            out |= {str(int(round(v, -2))), str(int(math.floor(v / 100) * 100)), str(int(math.ceil(v / 100) * 100))}
     return out
 
 
@@ -136,8 +140,15 @@ def controle_nombres(texte: str, ok: set[str]) -> list[str]:
     return [f"nombre « {n} » absent des fiches et des calculs" for n in sorted(nombres(texte) - ok)]
 
 
-def controle_forme(textes: list[str]) -> list[str]:
+TICS = ["il est important de noter", "il convient de", "en résumé", "en conclusion", "n'hésitez pas", "véritable",
+        "incontournable", "paradis", "joyau", "au cœur de", "plongez", "que vous soyez", "riche offre", "offre variée",
+        "dans un rayon de", "force est de constater", "se démarque", "s'impose comme", "rapport de", "écart de",
+        "nous avons testé", "j'y suis", "les habitués", "idéal pour les familles", "idéal pour les enfants"]
+
+
+def controle_forme(textes: list[str], max_nombres: int = 14) -> list[str]:
     pb = []
+    tout = "\n".join(textes)
     for t in textes:
         if re.search(r"<[a-zA-Z/]|[*_#]{2,}|^#", t, re.M):
             pb.append("HTML ou mise en forme markdown interdits")
@@ -145,16 +156,23 @@ def controle_forme(textes: list[str]) -> list[str]:
             pb.append("aucune mention de prix")
         if re.search(r"\b20[2-3]\d\b", t):
             pb.append("aucune année ni date")
+    if re.search(r"[—–]", tout):
+        pb.append("pas de tiret long")
+    bas = tout.lower()
+    trouves = [t for t in TICS if t in bas]
+    if trouves:
+        pb.append("formules interdites : " + ", ".join(trouves))
+    if len(nombres(tout)) > max_nombres:
+        pb.append(f"trop de chiffres (maximum {max_nombres} différents) : garder les plus parlants")
     return sorted(set(pb))
 
 
-SYSTEME = """Tu rédiges pour MountainSummer, un site français qui compare les stations de montagne pour l'ÉTÉ.
-RÈGLES ABSOLUES :
-1. Tu n'utilises QUE les informations des fiches JSON et du bloc CALCULS fournis. Aucune autre connaissance : pas de noms de sentiers, lacs, sommets, remontées, restaurants, hôtels, personnes, événements, labels ni dates qui ne figurent pas dans les fiches.
-2. Chaque nombre que tu cites doit apparaître tel quel dans les fiches ou dans CALCULS (écris les nombres à la française : 3 842 m, 296,9 km).
-3. Si une information manque, ne l'invente pas : choisis un autre angle appuyé sur les fiches.
-4. Aucune affirmation sur la météo, la fréquentation, le prix, la qualité de l'eau, la difficulté des sentiers ni sur ce que « pensent » les visiteurs.
-5. Texte en français naturel, au vouvoiement ou à la forme impersonnelle, sans emoji, sans HTML, sans markdown, sans listes à puces. Un conseil du type « si votre priorité est X, choisissez Y » est bienvenu, à condition de s'appuyer sur les chiffres des fiches.
+SYSTEME = """Tu écris pour MountainSummer, un site français de conseils pour choisir sa station de montagne en ÉTÉ. Le texte doit se lire comme écrit à la main par un passionné de montagne qui connaît bien ses chiffres : naturel, direct, vivant, jamais scolaire.
+
+FAITS : tu n'utilises QUE les fiches JSON et le bloc CALCULS fournis. Aucune autre connaissance : pas de noms de sentiers, lacs, sommets, remontées, restaurants, hôtels, personnes, événements ni dates qui ne figurent pas dans les fiches. N'invente AUCUN vécu : pas de « nous avons testé », « j'y suis allé », « les habitués disent », pas d'ambiance, pas de météo, pas de prix, pas de difficulté, pas de qualité de l'eau, pas de « idéal pour les familles/enfants ». Si une information manque, choisis un autre angle.
+CHIFFRES : peu de chiffres, les plus parlants seulement. Tu peux arrondir (« près de 300 km », « une trentaine de lacs », « plus de 3 800 m ») ou dire « presque deux fois plus » en t'aidant de CALCULS. Jamais de « rapport de », « écart de », ni de série de chiffres alignés. Les « activités » se comptent comme des activités (jamais « sites » ni « lieux »).
+STYLE : phrases de longueurs variées, certaines courtes. Va droit au but. Les paragraphes ne doivent PAS suivre le même schéma (pas de « X compte... Y compte... » répété). Tu as le droit de poser une question, de nuancer, de trancher. Vouvoiement ou tournure impersonnelle. Pas de liste, pas de HTML, pas de markdown, pas d'emoji, pas de tiret long (— ou –) ni de deux-points en série.
+À ÉVITER ABSOLUMENT (tics d'IA) : « il est important de noter », « il convient de », « en résumé », « en conclusion », « n'hésitez pas », « véritable », « incontournable », « paradis », « joyau », « au cœur de », « plongez », « que vous soyez », « riche offre », « offre variée », « dans un rayon de », « force est de constater », « se démarque », « s'impose comme ».
 Réponds UNIQUEMENT par un objet JSON, sans texte autour."""
 
 SYSTEME_RELECTURE = """Tu es relecteur factuel. On te donne des fiches de stations (la seule vérité) et un texte.
@@ -210,22 +228,43 @@ def candidats() -> list[tuple[float, dict, dict]]:
     return out
 
 
+def en_mots(r: float) -> str:
+    if r < 1.12:
+        return "quasi à égalité"
+    if r < 1.3:
+        return "un peu plus"
+    if r < 1.45:
+        return "environ un tiers de plus"
+    if r < 1.7:
+        return "environ une fois et demie plus"
+    if r < 2.3:
+        return "environ deux fois plus"
+    if r < 3.3:
+        return "environ trois fois plus"
+    return "bien plus"
+
+
 def calculs_duel(x: dict, y: dict) -> dict:
     c = {}
     for k in ("rando_km", "vtt_km", "lacs_15km", "activites", "nautique", "hebergements", "alt_max", "remontees"):
         vx, vy = x.get(k), y.get(k)
         if isinstance(vx, (int, float)) and isinstance(vy, (int, float)):
             c[k] = {"écart": round(abs(vx - vy), 1), "devant": x["name"] if vx > vy else (y["name"] if vy > vx else "égalité")}
-            if min(vx, vy) > 0:
-                c[k]["rapport"] = round(max(vx, vy) / min(vx, vy), 1)
+            if min(vx, vy) > 0 and vx != vy:
+                c[k]["formulation"] = en_mots(max(vx, vy) / min(vx, vy))
     return c
 
 
 def extras_calculs(c: dict) -> list:
-    out = []
-    for v in c.values():
-        out += [v.get("écart"), v.get("rapport")]
-    return [e for e in out if e is not None]
+    return [v.get("écart") for v in c.values() if v.get("écart") is not None]
+
+
+ANGLES_DUEL = [
+    "Pars de la vraie question d'un vacancier qui hésite entre les deux, puis donne ton verdict assez tôt.",
+    "Pars de la différence la plus frappante entre les deux stations, puis nuance avec ce qui les rapproche.",
+    "Commence par ce qu'elles ont en commun, puis explique ce qui fait pencher la balance d'un côté ou de l'autre.",
+    "Raconte la comparaison comme un conseil donné à un ami : à qui conseiller l'une, à qui conseiller l'autre.",
+]
 
 
 def rediger_duel(x: dict, y: dict, mock) -> dict:
@@ -234,12 +273,15 @@ def rediger_duel(x: dict, y: dict, mock) -> dict:
     ok = autorises([fx, fy], extras_calculs(calc))
     retour = ""
     for essai in range(1, MAX_TRIES + 1):
+        angle = ANGLES_DUEL[date.today().isocalendar()[1] % len(ANGLES_DUEL)]
         user = (f"FICHE A :\n{json.dumps(fx, ensure_ascii=False)}\n\nFICHE B :\n{json.dumps(fy, ensure_ascii=False)}\n\n"
                 f"CALCULS :\n{json.dumps(calc, ensure_ascii=False)}\n\n"
-                f"Rédige le comparatif d'été « {x['name']} ou {y['name']} ». Format JSON : "
-                '{"title": "... (60 à 75 caractères, contient les deux noms)", "intro": "... (110 à 160 caractères)", '
-                '"paragraphs": ["4 ou 5 paragraphes de 250 à 550 caractères : profil de chaque station, ce qui les distingue '
-                'le plus (avec les chiffres), puis un dernier paragraphe « laquelle choisir selon vos envies »"]}'
+                f"Écris le comparatif d'été « {x['name']} ou {y['name']} ». Angle : {angle} "
+                "Au maximum une dizaine de chiffres différents dans tout le texte. Format JSON : "
+                '{"title": "... (50 à 75 caractères, contient les deux noms, tourné comme une vraie question de vacancier)", '
+                '"intro": "... (110 à 160 caractères, donne envie de lire, sans répéter le titre)", '
+                '"paragraphs": ["3 à 5 paragraphes de 200 à 650 caractères, de forme différente les uns des autres. '
+                'Le dernier tranche : à qui convient l\'une, à qui convient l\'autre, en s\'appuyant sur les fiches"]}'
                 + (f"\n\nProblèmes du dernier essai, à corriger : {retour}" if retour else ""))
         try:
             d = json_de(appel(SYSTEME, user, mock, "duel"))
@@ -252,8 +294,11 @@ def rediger_duel(x: dict, y: dict, mock) -> dict:
         pb = controle_nombres(texte, ok) + controle_forme([texte])
         if not (x["name"] in d.get("title", "") and y["name"] in d.get("title", "")):
             pb.append("le titre doit contenir les deux noms")
-        if not 4 <= len(paras) <= 5 or any(not 150 <= len(p) <= 700 for p in paras):
-            pb.append("4 ou 5 paragraphes de 150 à 700 caractères")
+        if not 3 <= len(paras) <= 5 or any(not 150 <= len(p) <= 800 for p in paras):
+            pb.append("3 à 5 paragraphes de 150 à 800 caractères")
+        debuts = [" ".join(p.split()[:2]).lower() for p in paras]
+        if len(set(debuts)) < len(debuts):
+            pb.append("deux paragraphes commencent par les mêmes mots : varier la construction")
         if not 90 <= len(d.get("intro", "")) <= 190:
             pb.append("intro de 110 à 160 caractères")
         if not pb:
@@ -317,7 +362,7 @@ def rediger_article(cle: str, portee: str, mock) -> dict:
     for essai in range(1, MAX_TRIES + 1):
         user = (f"CLASSEMENT (déjà calculé, ne le répète pas) : {titre}\n" + "\n".join(lignes)
                 + f"\n\nFICHES DES 10 STATIONS :\n{json.dumps(fiches, ensure_ascii=False)}\n\n"
-                "Rédige l'accompagnement du classement. Format JSON : "
+                "Écris l'accompagnement du classement comme un article de blog écrit à la main : une accroche qui donne envie, puis une analyse qui raconte ce que le classement révèle (surprises, régions qui dominent, ce que cela change pour choisir ses vacances). Peu de chiffres : le classement les donne déjà. Format JSON : "
                 '{"excerpt": "... (110 à 160 caractères)", "intro": "un paragraphe de 250 à 450 caractères qui présente le critère et ce que le classement montre", '
                 '"analyse": ["2 ou 3 paragraphes de 250 à 500 caractères qui commentent le classement : écarts, stations qui se démarquent, '
                 'ce que ces chiffres signifient pour choisir ses vacances d\'été, en citant uniquement des stations du classement"]}'
@@ -330,7 +375,7 @@ def rediger_article(cle: str, portee: str, mock) -> dict:
             continue
         ana = d.get("analyse") or []
         texte = "\n".join([d.get("excerpt", ""), d.get("intro", "")] + ana)
-        pb = controle_nombres(texte, ok) + controle_forme([texte])
+        pb = controle_nombres(texte, ok) + controle_forme([texte], 8)
         if not 2 <= len(ana) <= 3 or any(not 150 <= len(p) <= 650 for p in ana + [d.get("intro", "")]):
             pb.append("intro puis 2 ou 3 paragraphes d'analyse de 150 à 650 caractères")
         if not 90 <= len(d.get("excerpt", "")) <= 190:
@@ -359,7 +404,8 @@ def _mock_duel(bon: bool):
         p = ("{} et {} se distinguent d'abord par leurs sentiers : {} km autour de la première et {} km autour de la seconde. "
              "Cet écart oriente le choix vers la randonnée ou vers un séjour plus varié selon vos envies de vacances.")
         pa = p.format(a["name"], b2["name"], fr(a["rando_km"]), fr(b2["rando_km"]))
-        paras = [pa] * 4 + ["Si votre priorité est la randonnée, choisissez la station qui compte le plus de kilomètres de sentiers autour d'elle ; si vous préférez varier les sorties, comparez aussi leurs activités et leurs lacs avant de réserver."]
+        paras = [pa, f"Côté lacs, {b2['name']} compte {b2['lacs_15km']} plans d'eau à proximité, {a['name']} en compte {a['lacs_15km']} : de quoi organiser des journées baignade ou promenade selon la station retenue pour vos vacances.",
+                 f"Pour les hébergements, comptez {a['hebergements']} adresses autour de {a['name']} contre {b2['hebergements']} autour de {b2['name']}, un point à regarder si vous réservez tard dans la saison.","Si votre priorité est la randonnée, choisissez la station qui compte le plus de kilomètres de sentiers autour d'elle ; si vous préférez varier les sorties, comparez aussi leurs activités et leurs lacs avant de réserver."]
         if not bon:
             paras[1] = paras[1] + " Elle compte aussi 9999 km de pistes cyclables."
         return json.dumps({"title": f"{a['name']} ou {b2['name']} : laquelle choisir pour l'été ?",

@@ -611,39 +611,6 @@
   "f013dde25939936c90843a30ae408ed08d18cb08": "For hiking and mountain biking, the gap remains modest. Chamonix leads Les Houches by 22,1 km of trails and 3,7 km of mountain-biking routes, in both cases with a ratio of 1,1, so the two resorts offer comparable networks. Les Houches, however, has 5 more lakes within a 15 km radius, 20 more places to stay and 14 additional lifts. Both listings include 1 rafting activity.",
   "48d96a7657903bd7562954cda639f3b2168409a1": "If altitude is your priority, Chamonix stands out with a maximum altitude of 3 842 m. If you want the greatest variety of activities, especially water sports, or more via ferrata, paragliding and luge, Les Houches is better equipped, with 80 listed activities. For hiking and mountain biking, the two are roughly equal, with a slight numerical edge for Chamonix. Finally, for accommodation, Les Houches lists 126 places versus 106."
  },
- "duels": {
-  "chamonix|les-houches": {
-   "title": "Chamonix or Les Houches: which Mont Blanc resort for summer?",
-   "intro": "Two Haute-Savoie resorts rated 4,9: Chamonix focuses on altitude and trails, while Les Houches offers more activities and lakes.",
-   "paragraphs": [
-    "Chamonix ranges from 1 037 m to 3 842 m in altitude. Its listing includes 296,9 km of hiking trails within 6 km, 36,4 km of mountain-biking routes and 27 lakes within a 15 km radius. The resort has 59 listed outdoor activities, including 9 via ferrata, 8 paragliding, 3 luge and 5 water-sports activities. On the logistics side, there are 106 places to stay and 51 lifts.",
-    "Les Houches covers a narrower altitude range, from 1 000 m to 1 900 m. The resort has 274,8 km of hiking trails within 6 km, 32,7 km of mountain-biking routes and 32 lakes within a 15 km radius. Its offer reaches 80 outdoor activities, including 14 via ferrata, 13 paragliding, 7 luge and 11 water-sports activities, with 126 places to stay within 8 km and 65 lifts.",
-    "The most marked difference concerns maximum altitude: Chamonix climbs to 3 842 m, versus 1 900 m at Les Houches, i.e. 1 942 m more and a ratio of 2,0. Conversely, Les Houches has the edge on activities, with 21 more activities (a ratio of 1,4), and especially on water sports, where it lists 11 versus 5, a ratio of 2,2.",
-    "For hiking and mountain biking, the gap remains modest. Chamonix leads Les Houches by 22,1 km of trails and 3,7 km of mountain-biking routes, in both cases with a ratio of 1,1, so the two resorts offer comparable networks. Les Houches, however, has 5 more lakes within a 15 km radius, 20 more places to stay and 14 additional lifts. Both listings include 1 rafting activity.",
-    "If altitude is your priority, Chamonix stands out with a maximum altitude of 3 842 m. If you want the greatest variety of activities, especially water sports, or more via ferrata, paragliding and luge, Les Houches is better equipped, with 80 listed activities. For hiking and mountain biking, the two are roughly equal, with a slight numerical edge for Chamonix. Finally, for accommodation, Les Houches lists 126 places versus 106."
-   ]
-  }
- },
- "articles": {
-  "Les 10 stations avec le plus d'activités de plein air référencées": {
-   "title": "The 10 resorts with the most listed outdoor activities",
-   "excerpt": "From Les Houches to Gérardmer, the ten resorts offering the most listed outdoor activities for an active summer in the mountains.",
-   "paragraphs": [
-    "This ranking counts the number of listed outdoor activities around each resort: zip line, toboggan, adventure park, paragliding, mountain biking or rafting. It highlights Haute-Savoie and Savoie, but also three resorts in the Vosges, Ventron, La Bresse Lispach and Gérardmer, which sit among the Alpine resorts.",
-    "1. Les Houches (Mont-Blanc, Haute-Savoie, France): 80 activities",
-    "2. Courchevel (Les 3 Vallées, Savoie, France): 61 activities",
-    "3. Chamonix (Mont-Blanc, Haute-Savoie, France): 59 activities",
-    "4. Montchavin-Les Coches (Tarentaise, Savoie, France): 56 activities",
-    "5. Ventron (Vosges, France): 56 activities",
-    "6. La Bresse Lispach (Vosges, France): 55 activities",
-    "7. La Plagne (Tarentaise, Savoie, France): 54 activities",
-    "8. La Norma (Maurienne, Savoie, France): 52 activities",
-    "9. Morillon (Grand Massif, Haute-Savoie, France): 51 activities",
-    "10. Gérardmer (Vosges, France): 50 activities",
-    "Les Houches clearly takes the lead with 80 activities, ahead of Courchevel (61) and Chamonix (59). The range on offer is varied: 44 mountain biking activities, 14 via ferrata, 13 paragliding sites and 7 toboggan runs, with 274.8 km of hiking trails within 6 km. Chamonix, which shares the same rating of 4.9, offers 296.9 km of trails and climbs to 3,842 m, an advantage if high altitude matters to you.",
-    "The Vosges hold their own: Ventron ties with Montchavin-Les Coches on 56 activities, and La Bresse Lispach (55) edges out La Plagne (54). These resorts bet on cycling: 95.4 km of mountain biking trails and tracks at La Bresse Lispach, 77.5 km at Ventron and 46.2 km at Gérardmer, compared with 4.9 km at Courchevel. Altitudes there remain modest, from 656 m to 1,110 m at Ventron, for example.",
-    "To refine your choice, look at the details. If swimming and water sports are your priority, La Plagne has 21 sites within 15 km, while Montchavin-Les Coches and Ventron have 19. For via ferrata, La Norma (18), Courchevel (17) and Morillon (16) stand out. Morillon also lists 6 rafting activities, and La Norma 135 lakes within a 15 km radius."
-   ]
-  }
- }
+ "duels": {},
+ "articles": {}
 }
