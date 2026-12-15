@@ -1138,7 +1138,7 @@ def build_home() -> None:
 <h2 class="sect">Les stations à découvrir cet été</h2>
 <p class="count" id="count"></p>
 <div class="grid" id="grid">{''.join(card(it) for it in top)}</div>
-<p class="notice info-long">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
+<p class="notice info-long">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo. La note sur 5 est calculée à partir des mesures (sentiers de randonnée, VTT, lacs, activités, hébergements, activités nautiques, altitude), en comparant chaque station à toutes les autres : elle va de 2,5 à 4,9 et ne reflète pas d\'avis de visiteurs.</p>
 <script>document.querySelectorAll('.qchip').forEach(function(b){{b.addEventListener('click',function(){{var s=document.getElementById('sort');if(s){{s.value=b.getAttribute('data-sort');s.dispatchEvent(new Event('change'))}}document.getElementById('grid').scrollIntoView({{behavior:'smooth'}})}})}});</script>
 {carte_stations()}
 <noscript><p><a href="/tous/">Voir toutes les {esc(VOC['items'])}</a></p></noscript>
@@ -1936,7 +1936,7 @@ def catalog_page(h1: str, path: str, title: str, desc: str, hero: str) -> None:
 <section class="main">
 <p class="count" id="count"></p>
 <div class="grid" id="grid" data-all="1"></div>
-<p class="notice info-long">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo.</p>
+<p class="notice info-long">Sur chaque carte : altitude maximale, kilomètres de sentiers de randonnée et nombre de lacs à moins de 15 km. Les chiffres viennent des données OpenStreetMap et DATAtourisme ; « Photo d\'illustration » signale un paysage générique quand la station n\'a pas sa propre photo. La note sur 5 est calculée à partir des mesures (sentiers de randonnée, VTT, lacs, activités, hébergements, activités nautiques, altitude), en comparant chaque station à toutes les autres : elle va de 2,5 à 4,9 et ne reflète pas d\'avis de visiteurs.</p>
 </section>
 </div></main>
 <script src="/app.js" defer></script>"""
