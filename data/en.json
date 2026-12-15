@@ -586,8 +586,45 @@
   "20356fd98ad808475f9ac7d699c7bd07b1e8ea2f": "12. Serfaus (Upper Inn Valley, Tyrol, Austria): 4.9 / 5",
   "43cdb7fdf00d07cc2cb3837a4cbf7fd9a92dd9f6": "13. St. Moritz (Upper Engadine, Grisons, Switzerland): 4.9 / 5",
   "7c5bf0258dfd07c372c5c7528446a9f6a4fec445": "14. Valloire (Galibier-Thabor, Savoie): 4.9 / 5",
-  "90bd164707a51c9a921930b30e56c32136182b8a": "15. Valmeinier (Galibier-Thabor, Savoie): 4.9 / 5"
+  "90bd164707a51c9a921930b30e56c32136182b8a": "15. Valmeinier (Galibier-Thabor, Savoie): 4.9 / 5",
+  "2853f8504c17626dc747ad3ac94fb33b2f6e923d": "The 10 resorts with the most listed outdoor activities",
+  "1ff5c6577c055e5f8ee0027c66037db4ac42e786": "From Les Houches to Gérardmer, the ten resorts offering the most listed outdoor activities for an active summer in the mountains.",
+  "46a030e4731b8e06edd68562b3b0de567f15ecd6": "This ranking counts the number of listed outdoor activities around each resort: zip line, toboggan, adventure park, paragliding, mountain biking or rafting. It highlights Haute-Savoie and Savoie, but also three resorts in the Vosges, Ventron, La Bresse Lispach and Gérardmer, which sit among the Alpine resorts.",
+  "a24a77998479aeef1f46600748e98d61225eeca6": "1. Les Houches (Mont-Blanc, Haute-Savoie, France): 80 activities",
+  "f8ab67227d4342c0b17069caa83b89bbce98c9cd": "2. Courchevel (Les 3 Vallées, Savoie, France): 61 activities",
+  "868e8ccdc57dcf4e5c00e87c3a3f9104e746cf13": "3. Chamonix (Mont-Blanc, Haute-Savoie, France): 59 activities",
+  "11a18ced5211c318449784c4bd25d6c5b51ef613": "4. Montchavin-Les Coches (Tarentaise, Savoie, France): 56 activities",
+  "45f0182154c12b29c71ce1c4e0bf647862fca429": "5. Ventron (Vosges, France): 56 activities",
+  "c6ac03693bedc197ba67935dbee9e8eb6d4f8f00": "6. La Bresse Lispach (Vosges, France): 55 activities",
+  "af730ade216cc3587b51a2463cd8c5a00641861e": "7. La Plagne (Tarentaise, Savoie, France): 54 activities",
+  "8963499434042c5da3cc1fcb3f34e1955fe47ea8": "8. La Norma (Maurienne, Savoie, France): 52 activities",
+  "d3f6c10a2579f4aecc3e270fedc1ca686728a2d2": "9. Morillon (Grand Massif, Haute-Savoie, France): 51 activities",
+  "15d97d1f19ca1c747e01f37e8e46b77298833f41": "10. Gérardmer (Vosges, France): 50 activities",
+  "fa69b84dcd79d09bbc8f1380d305cfe6ef0ce2a8": "Les Houches clearly takes the lead with 80 activities, ahead of Courchevel (61) and Chamonix (59). The range on offer is varied: 44 mountain biking activities, 14 via ferrata, 13 paragliding sites and 7 toboggan runs, with 274.8 km of hiking trails within 6 km. Chamonix, which shares the same rating of 4.9, offers 296.9 km of trails and climbs to 3,842 m, an advantage if high altitude matters to you.",
+  "dac24b6cbd609e920d7dbb4ce5a003d192fb0d96": "The Vosges hold their own: Ventron ties with Montchavin-Les Coches on 56 activities, and La Bresse Lispach (55) edges out La Plagne (54). These resorts bet on cycling: 95.4 km of mountain biking trails and tracks at La Bresse Lispach, 77.5 km at Ventron and 46.2 km at Gérardmer, compared with 4.9 km at Courchevel. Altitudes there remain modest, from 656 m to 1,110 m at Ventron, for example.",
+  "ea102fb5274e661f76344ea1e43e9a7d897b778d": "To refine your choice, look at the details. If swimming and water sports are your priority, La Plagne has 21 sites within 15 km, while Montchavin-Les Coches and Ventron have 19. For via ferrata, La Norma (18), Courchevel (17) and Morillon (16) stand out. Morillon also lists 6 rafting activities, and La Norma 135 lakes within a 15 km radius."
  },
  "duels": {},
- "articles": {}
+ "articles": {
+  "Les 10 stations avec le plus d'activités de plein air référencées": {
+   "title": "The 10 resorts with the most listed outdoor activities",
+   "excerpt": "From Les Houches to Gérardmer, the ten resorts offering the most listed outdoor activities for an active summer in the mountains.",
+   "paragraphs": [
+    "This ranking counts the number of listed outdoor activities around each resort: zip line, toboggan, adventure park, paragliding, mountain biking or rafting. It highlights Haute-Savoie and Savoie, but also three resorts in the Vosges, Ventron, La Bresse Lispach and Gérardmer, which sit among the Alpine resorts.",
+    "1. Les Houches (Mont-Blanc, Haute-Savoie, France): 80 activities",
+    "2. Courchevel (Les 3 Vallées, Savoie, France): 61 activities",
+    "3. Chamonix (Mont-Blanc, Haute-Savoie, France): 59 activities",
+    "4. Montchavin-Les Coches (Tarentaise, Savoie, France): 56 activities",
+    "5. Ventron (Vosges, France): 56 activities",
+    "6. La Bresse Lispach (Vosges, France): 55 activities",
+    "7. La Plagne (Tarentaise, Savoie, France): 54 activities",
+    "8. La Norma (Maurienne, Savoie, France): 52 activities",
+    "9. Morillon (Grand Massif, Haute-Savoie, France): 51 activities",
+    "10. Gérardmer (Vosges, France): 50 activities",
+    "Les Houches clearly takes the lead with 80 activities, ahead of Courchevel (61) and Chamonix (59). The range on offer is varied: 44 mountain biking activities, 14 via ferrata, 13 paragliding sites and 7 toboggan runs, with 274.8 km of hiking trails within 6 km. Chamonix, which shares the same rating of 4.9, offers 296.9 km of trails and climbs to 3,842 m, an advantage if high altitude matters to you.",
+    "The Vosges hold their own: Ventron ties with Montchavin-Les Coches on 56 activities, and La Bresse Lispach (55) edges out La Plagne (54). These resorts bet on cycling: 95.4 km of mountain biking trails and tracks at La Bresse Lispach, 77.5 km at Ventron and 46.2 km at Gérardmer, compared with 4.9 km at Courchevel. Altitudes there remain modest, from 656 m to 1,110 m at Ventron, for example.",
+    "To refine your choice, look at the details. If swimming and water sports are your priority, La Plagne has 21 sites within 15 km, while Montchavin-Les Coches and Ventron have 19. For via ferrata, La Norma (18), Courchevel (17) and Morillon (16) stand out. Morillon also lists 6 rafting activities, and La Norma 135 lakes within a 15 km radius."
+   ]
+  }
+ }
 }
