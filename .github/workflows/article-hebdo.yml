@@ -1,0 +1,49 @@
+name: Article de la semaine (publication automatique)
+
+# Chaque jeudi, rédige UN article (classement de stations) avec Claude à partir des fiches, le contrôle
+# (chiffres retrouvés dans les fiches, relecture factuelle, jusqu'à 3 essais), puis le publie tout seul.
+# Si les contrôles échouent 3 fois, rien n'est publié et l'exécution apparaît en erreur (e-mail GitHub).
+
+on:
+  schedule:
+    - cron: "0 6 * * 4"   # jeudi 6 h UTC (7 h ou 8 h en France)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+jobs:
+  article:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Rédiger et contrôler l'article
+        env:
+          MS_ANTHROPIC_KEY: ${{ secrets.MS_ANTHROPIC_KEY }}
+        run: python3 scripts/generate_hebdo.py article | tee /tmp/compte-rendu.txt
+      - name: Publier automatiquement
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain data/articles_ia.json)" ]; then echo "Aucun changement."; exit 0; fi
+          TITRE=$(python3 -c "import json;d=json.load(open('data/articles_ia.json'))[-1];print(d['title'])")
+          git config user.name "MountainSummer Bot"
+          git config user.email "bot@mountainsummer.fr"
+          git add data/articles_ia.json
+          git commit -m "Article de la semaine : $TITRE"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          SHA=$(git rev-parse HEAD)
+          {
+            echo "Publié automatiquement après les contrôles (chiffres retrouvés dans les fiches, relecture factuelle)."
+            echo "Pour le retirer : demandez à Claude de le dépublier en donnant ce commit : \`$SHA\`."
+            echo
+            echo '```'; cat /tmp/compte-rendu.txt; echo '```'
+          } > /tmp/issue.md
+          gh issue create --title "Article publié : $TITRE" --body-file /tmp/issue.md || true
+          gh workflow run build.yml

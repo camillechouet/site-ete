@@ -62,8 +62,8 @@ def appel_claude(cle: str, items: list) -> list:
 
 def main() -> int:
     cle = (os.environ.get("MS_ANTHROPIC_KEY") or "").strip()
-    duels = load(ROOT / "data" / "duels.json", [])
-    arts = load(ROOT / "data" / "articles.json", [])
+    duels = load(ROOT / "data" / "duels_ia.json", [])
+    arts = load(ROOT / "data" / "articles.json", []) + load(ROOT / "data" / "articles_ia.json", [])
     donnees = load(OUT, {"cache": {}, "duels": {}, "articles": {}})
     cache = donnees.setdefault("cache", {})
     a_traduire = []

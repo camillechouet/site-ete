@@ -1,0 +1,62 @@
+name: Duel de la semaine (publication automatique)
+
+# Chaque lundi, rédige UN duel de stations avec Claude, le contrôle (chiffres retrouvés dans les fiches,
+# relecture factuelle par une seconde passe d'IA, jusqu'à 3 essais), puis le publie tout seul.
+# Si les contrôles échouent 3 fois, rien n'est publié et l'exécution apparaît en erreur (e-mail GitHub).
+# Après publication, une « issue » GitHub (e-mail) donne le compte rendu et le commit à annuler.
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # lundi 6 h UTC (7 h ou 8 h en France)
+  workflow_dispatch:
+    inputs:
+      pair:
+        description: 'Paire imposée (facultatif), ex. : Chamonix|Les Houches'
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+jobs:
+  duel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Rédiger et contrôler le duel
+        env:
+          MS_ANTHROPIC_KEY: ${{ secrets.MS_ANTHROPIC_KEY }}
+          PAIR: ${{ github.event.inputs.pair }}
+        run: |
+          if [ -n "$PAIR" ]; then
+            python3 scripts/generate_hebdo.py duel --pair "$PAIR" | tee /tmp/compte-rendu.txt
+          else
+            python3 scripts/generate_hebdo.py duel | tee /tmp/compte-rendu.txt
+          fi
+      - name: Publier automatiquement
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain data/duels_ia.json)" ]; then echo "Aucun changement."; exit 0; fi
+          TITRE=$(python3 -c "import json;d=json.load(open('data/duels_ia.json'))[-1];print(d['title'])")
+          git config user.name "MountainSummer Bot"
+          git config user.email "bot@mountainsummer.fr"
+          git add data/duels_ia.json
+          git commit -m "Duel de la semaine : $TITRE"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          SHA=$(git rev-parse HEAD)
+          {
+            echo "Publié automatiquement après les contrôles (chiffres retrouvés dans les fiches, relecture factuelle)."
+            echo "Pour le retirer : demandez à Claude de le dépublier en donnant ce commit : \`$SHA\`."
+            echo
+            echo '```'; cat /tmp/compte-rendu.txt; echo '```'
+          } > /tmp/issue.md
+          gh issue create --title "Duel publié : $TITRE" --body-file /tmp/issue.md || true
+          # Un push fait avec le jeton du workflow ne relance pas les autres workflows : on lance la publication ici.
+          gh workflow run build.yml

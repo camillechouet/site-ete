@@ -11,6 +11,8 @@ on:
       - scripts/build.py
       - scripts/build_en.py
       - scripts/generate_content.py
+      - scripts/generate_hebdo.py
+      - scripts/translate_content.py
       - assets/**
       - .github/workflows/build.yml
   schedule:

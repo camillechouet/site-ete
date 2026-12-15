@@ -1160,13 +1160,16 @@ def duel_url(d: dict) -> str:
     return f"/duels/{d['slug']}/"
 
 
-DUELS_ON = False  # MountainSummer : pas de duels sur ce site (remettre True pour les réactiver)
+# Duels : seuls les duels rédigés par l'IA (data/duels_ia.json, un par semaine, contrôlés) sont publiés.
+# Les anciens duels automatiques (data/duels.json) restent masqués : texte trop pauvre. Section affichée dès le premier duel.
+_DIA = ROOT / "data" / "duels_ia.json"
+DUELS_ON = _DIA.exists() and bool(json.loads(_DIA.read_text(encoding="utf-8") or "[]"))
 
 
 def load_duels() -> list[dict]:
     if not DUELS_ON:
         return []
-    duels = load_json(ROOT / "data" / "duels.json", [])
+    duels = load_json(_DIA, [])
     out = []
     for d in duels:
         a, b = BY_SLUG.get(d["a"]), BY_SLUG.get(d["b"])
@@ -1241,7 +1244,7 @@ def build_duels(duels: list[dict]) -> None:
 
 
 def load_articles() -> list[dict]:
-    arts = load_json(ROOT / "data" / "articles.json", [])
+    arts = load_json(ROOT / "data" / "articles.json", []) + load_json(ROOT / "data" / "articles_ia.json", [])
     for a in arts:
         a["slug"] = a.get("slug") or slugify(a["title"])
     return sorted(arts, key=lambda a: a.get("date", ""), reverse=True)
