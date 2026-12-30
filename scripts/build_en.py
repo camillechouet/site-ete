@@ -17,6 +17,46 @@ DOMAIN = "https://mountainsummer.fr"
 
 PHRASES = [
     ("Duels de stations", "Station duels"),
+    ("Parapente, luge, via ferrata… : surtout recensés en France pour l\\'instant.", 'Paragliding, luge, via ferrata…: mostly listed in France for now.'),
+    ('Données OpenStreetMap et DATAtourisme. Une ligne absente signifie « non recensé ».', 'OpenStreetMap and DATAtourisme data. A missing line means « not listed ».'),
+    ('Le plus de km de randonnée', 'Most hiking km'),
+    ('Le plus de km de VTT', 'Most MTB km'),
+    ('Le plus de lacs autour', 'Most lakes nearby'),
+    ('Le plus de remontées', 'Most lifts'),
+    ("Le plus d'hébergements", 'Most accommodation'),
+    ('Sommet le plus haut', 'Highest summit'),
+    ('Village le plus haut', 'Highest village'),
+    ('Remontées à moins de 10 km', 'Lifts within 10 km'),
+    ('Lacs à moins de 15 km', 'Lakes within 15 km'),
+    ('Rivières à moins de 15 km', 'Rivers within 15 km'),
+    ('Eau à moins de 15 km', 'Water within 15 km'),
+    ('Lacs et étangs', 'Lakes and ponds'),
+    ('Zones de baignade', 'Swimming spots'),
+    ('Pistes de bike park', 'Bike park trails'),
+    ('Activités recensées', 'Listed activities'),
+    ('Randonnée et VTT', 'Hiking and MTB'),
+    ('Lacs et rivières', 'Lakes and rivers'),
+    ('Hébergements autour', 'Accommodation nearby'),
+    ('Tyrolienne / accrobranche', 'Zip line / treetop course'),
+    ('Bike park / VTT', 'Bike park / MTB'),
+    ('Via ferrata / escalade', 'Via ferrata / climbing'),
+    ('Rafting / canyoning', 'Rafting / canyoning'),
+    ('Baignade à 15 km', 'Swimming within 15 km'),
+    ('Baignade', 'Swimming'),
+    ('Tyrolienne', 'Zip line'),
+    (' et plus', ' or more'),
+    ('Peu importe', 'Any'),
+    ('Sur place', 'On site'),
+    (' en chiffres', ' in figures'),
+    ('Dénivelé', 'Vertical drop'),
+    ('Sommet', 'Summit'),
+    ('Village', 'Village'),
+    ('Remontées', 'Lifts'),
+    ('Rivières', 'Rivers'),
+    ('Lacs 15 km', 'Lakes 15 km'),
+    ('Rando', 'Hiking'),
+    ('Activités', 'Activities'),
+    ('Filtres et tri', 'Filters and sort'),
     ("📧 Nous contacter", "📧 Contact us"),
     ("aria-label=\"Fermer\"", "aria-label=\"Close\""),
     (" : tapez un nom", ": type a name"),
@@ -305,6 +345,7 @@ def run(dist: Path) -> int:
     items = json.loads((dist / "items.json").read_text(encoding="utf-8"))
     for it in items:
         it["sub"] = translate(it.get("sub", ""))
+        it["box"] = translate(it.get("box", ""), numbers=False)
         it["g"] = translate(it.get("g", ""))
     (dist / "items-en.json").write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     # 5. plan du site : ajoute les URL anglaises

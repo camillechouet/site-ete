@@ -503,15 +503,73 @@ def card_chips(it: dict, n: int = 5) -> list[str]:
     return out[:n]
 
 
+ACTIVITES_FILTRES = [("luge", "🛷", "Luge d'été"), ("tyro", "🎢", "Tyrolienne / accrobranche"), ("vtt", "🚵", "Bike park / VTT"),
+                     ("via", "🧗", "Via ferrata / escalade"), ("parapente", "🪂", "Parapente"), ("rafting", "🛶", "Rafting / canyoning"), ("baignade", "🏊", "Baignade à 15 km")]
+SEUILS = [("Altitude", [("alt_max", "Sommet", "m", [1500, 2000, 2500, 3000]), ("alt_min", "Village", "m", [1000, 1300, 1600, 1900])]),
+          ("Randonnée et VTT", [("rando_km", "Sentiers de randonnée", "km", [50, 100, 150, 250]), ("vtt_km", "Itinéraires VTT", "km", [10, 30, 60, 100])]),
+          ("Lacs et rivières", [("lacs_15km", "Lacs à moins de 15 km", "", [1, 5, 10, 20]), ("eau_riv", "Rivières à moins de 15 km", "", [1, 3])]),
+          ("Sur place", [("remontees", "Remontées à moins de 10 km", "", [1, 5, 15, 30]), ("hebergements", "Hébergements autour", "", [20, 50, 100, 200])])]
+TRIS = [("rating", "Mieux notées"), ("alt_max", "Sommet le plus haut"), ("alt_min", "Village le plus haut"), ("rando_km", "Le plus de km de randonnée"),
+        ("vtt_km", "Le plus de km de VTT"), ("lacs_15km", "Le plus de lacs autour"), ("remontees", "Le plus de remontées"),
+        ("hebergements", "Le plus d'hébergements"), ("route", "Temps de route (ville choisie)"), ("photo", "Avec photo d'abord"), ("name", "A → Z")]
+
+
+def activites_de(it: dict) -> list:
+    """Activités réellement recensées pour la station (rien n'est supposé)."""
+    f = activites_flags(it)
+    cles = {"luge": f["luge"] or it.get("act_luge"), "tyro": f["tyro"] or it.get("act_tyro"), "vtt": f["bike"] or it.get("act_vtt"),
+            "via": it.get("act_via"), "parapente": it.get("act_parapente"), "rafting": it.get("act_rafting"), "baignade": it.get("eau_baig")}
+    return [k for k, _, _ in ACTIVITES_FILTRES if cles.get(k)]
+
+
+def card_box(it: dict) -> str:
+    def n(k, unite=""):
+        v = it.get(k)
+        return "–" if v is None else f"{_fr(v)}{unite}"
+    if it.get("alt_min") is not None and it.get("alt_max") is not None:
+        alt = f"<span>⛰ Village <b>{n('alt_min', ' m')}</b></span><span>Sommet <b>{n('alt_max', ' m')}</b></span>"
+    else:
+        alt = f"<span>⛰ Sommet <b>{n('alt_max', ' m')}</b></span>"
+    acts = activites_de(it)
+    ligne = "".join(f'<span class="chip">{ic} {lab.split(" / ")[0].replace(" à 15 km", "")}</span>' for k, ic, lab in ACTIVITES_FILTRES if k in acts)
+    return (f'<div class="vb"><div class="vb-alt">{alt}</div><div class="vb-grid">'
+            f'<div><b>{n("rando_km", " km")}</b><small>🥾 Rando</small></div><div><b>{n("vtt_km", " km")}</b><small>🚵 VTT</small></div>'
+            f'<div><b>{n("lacs_15km")}</b><small>💧 Lacs 15 km</small></div><div><b>{n("remontees")}</b><small>🚠 Remontées</small></div></div></div>'
+            + (f'<div class="chips">{ligne}</div>' if ligne else ""))
+
+
+def chiffres_html(it: dict) -> str:
+    """Tous les chiffres de la fiche, une seule fois, rangés par thème."""
+    def val(k, unite=""):
+        v = it.get(k)
+        return None if v is None else f"{_fr(v)}{unite}"
+    deniv = f"{_fr(it['alt_max'] - it['alt_min'])} m" if it.get("alt_max") is not None and it.get("alt_min") is not None else None
+    presentes = activites_de(it)
+    groupes = [("⛰ Altitude", [("Village", val("alt_min", " m")), ("Sommet", val("alt_max", " m")), ("Dénivelé", deniv)]),
+               ("🥾 Randonnée et VTT", [("Sentiers de randonnée", val("rando_km", " km")), ("Itinéraires VTT", val("vtt_km", " km")), ("Pistes de bike park", val("bp_km", " km"))]),
+               ("💧 Eau à moins de 15 km", [("Lacs et étangs", val("lacs_15km")), ("Rivières", val("eau_riv")), ("Zones de baignade", val("eau_baig"))]),
+               ("🛏 Sur place", [("Remontées à moins de 10 km", val("remontees")), ("Hébergements autour", val("hebergements"))])]
+    out = ""
+    for titre, lignes in groupes:
+        trs = "".join(f"<tr><th>{esc(a)}</th><td><b>{esc(b)}</b></td></tr>" for a, b in lignes if b is not None)
+        if trs:
+            out += f'<h3>{titre}</h3><table class="facts">{trs}</table>'
+    if presentes:
+        out += '<h3>🎯 Activités recensées</h3><div class="chips">' + "".join(f'<span class="chip">{ic} {esc(lab.replace(" à 15 km", ""))}</span>' for k, ic, lab in ACTIVITES_FILTRES if k in presentes) + "</div>"
+    if not out:
+        return ""
+    return (f'<div class="panel"><h2>{esc(it["name"])} en chiffres</h2>{out}<p class="notice">Données OpenStreetMap et DATAtourisme. Une ligne absente signifie « non recensé ».</p>'
+            '<p><a href="/hebergement/">Voir les hébergements</a> · <a href="/meteo/">Voir la météo</a></p></div>')
+
+
 def card(it: dict) -> str:
     ph = item_photo(it)
     img = f'<img class="thumb" src="{ph}" alt="{esc(it["name"])} en été" width="800" height="450" loading="lazy">' if ph else ""
     if not ph and secours_photo(it):
         img = (f'<img class="thumb" src="{secours_photo(it)}" alt="Paysage de montagne en été (photo d\'illustration)" width="800" height="450" loading="lazy">'
                '<span class="illu">Photo d\'illustration</span>')
-    chips = "".join(f'<span class="chip">{esc(t)}</span>' for t in card_chips(it))
     return (f'<div class="cw"><a class="card" href="{item_url(it)}"><div class="cph">{img}{rating_badge(it)}<div class="cov"><h3>{esc(it["name"])}</h3>'
-            f'<div class="sub">{esc(sub_line(it))}</div></div></div><div class="chips">{chips}</div></a>'
+            f'<div class="sub">{esc(sub_line(it))}</div></div></div>{card_box(it)}</a>'
             f'<button class="fav-btn" type="button" data-fav="{esc(it["slug"])}" aria-label="Ajouter aux favoris">♡</button>'
             f'<a class="cmp-btn" href="/comparer/?s={esc(it["slug"])}" aria-label="Comparer">⚖</a></div>')
 
@@ -945,12 +1003,10 @@ def build_item(it: dict) -> None:
 <div class="fx-tab-c active" id="tab-infos">
 {about}
 {galerie_html(it)}
-{apercu_html(it)}
-{savoir_html(it)}
+{chiffres_html(it)}
 {infos_osm_html(it)}
 {activites_html(it)}
 {remontees_html(it)}
-<div class="panel"><h2>Infos pratiques</h2><div class="tiles">{tiles}</div></div>
 {pts_html}
 {bp_html(it)}
 {eau_html(it)}
@@ -991,22 +1047,24 @@ CRIT_GROUPES = [("Altitude et randonnée", ["alt_max", "rando_km", "vtt_km"]),
 
 
 def crit_boxes(filters: list) -> str:
-    """Critères en encarts pliables, chacun avec son nombre de critères."""
-    par_cle = {f["key"]: f for f in filters}
-    out, vus = "", set()
-    for titre, cles in CRIT_GROUPES + [("Autres critères", [f["key"] for f in filters])]:
-        fs = [par_cle[k] for k in cles if k in par_cle and k not in vus]
-        if not fs:
-            continue
-        vus.update(f["key"] for f in fs)
-        sel = "".join(
-            f'<select data-num="{esc(f["key"])}" aria-label="{esc(f["label"])}">'
-            f'<option value="">{esc(f["label"])}</option>'
-            f'<option value="small">Faible</option><option value="mid">Moyen</option><option value="big">Élevé</option></select>'
-            for f in fs)
-        n = len(fs)
-        out += (f'<details class="side-box fbox"><summary><h3>{esc(titre)}</h3>'
-                f'<span class="fcount">{n} critère{"s" if n > 1 else ""}</span></summary>{sel}</details>')
+    """Filtres précis : un seuil chiffré par critère, et les activités à cocher (avec le nombre de stations)."""
+    nb = {k: 0 for k, _, _ in ACTIVITES_FILTRES}
+    for it in ITEMS:
+        for k in activites_de(it):
+            nb[k] += 1
+    boutons = "".join(f'<button type="button" class="tg" data-act="{k}" aria-pressed="false">{ic} {esc(lab)} <em>{nb[k]}</em></button>'
+                      for k, ic, lab in ACTIVITES_FILTRES if nb[k])
+    out = (f'<details class="side-box fbox" open><summary><h3>Activités</h3></summary><div class="tgs">{boutons}</div>'
+           '<p class="notice fnote">Parapente, luge, via ferrata… : surtout recensés en France pour l\'instant.</p></details>')
+    for titre, champs in SEUILS:
+        sel = ""
+        for cle, lab, unite, seuils in champs:
+            if not any(it.get(cle) is not None for it in ITEMS):
+                continue
+            opts = "".join(f'<option value="{v}">{_fr(v)} {unite} et plus</option>' if unite else f'<option value="{v}">{v} et plus</option>' for v in seuils)
+            sel += f'<label class="slab">{esc(lab)}<select data-num="{cle}"><option value="">Peu importe</option>{opts}</select></label>'
+        if sel:
+            out += f'<details class="side-box fbox"><summary><h3>{esc(titre)}</h3></summary>{sel}</details>'
     return out
 
 
@@ -1125,6 +1183,7 @@ SF_TOG = "var a=document.querySelector('.side-filtres'),s=document.querySelector
 
 def filtre_sheet(pays_btns: str, sort_opts: str, crit_html: str, ad_html: str) -> str:
     """Feuille « Filtres » façon SnowFinder : en-tête Valider / Réinitialiser, pays, tri, critères, pubs."""
+    sort_opts = "".join(f'<option value="{k}">{esc(v)}</option>' for k, v in TRIS)
     return (
         f'<button class="filtre-btn" type="button" onclick="{SF_TOG}">Filtres et tri</button>'
         f'<div class="sf-scrim" onclick="{SF_TOG}"></div>'
@@ -1176,7 +1235,7 @@ def build_home() -> None:
 <input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off">
 <button class="sf-hero-btn" type="button" onclick="document.getElementById('grid').scrollIntoView({{behavior:'smooth'}})">Rechercher →</button>
 </div>
-<div class="sf-hq" aria-label="Trouver rapidement"><button class="qchip" type="button" data-sort="rating"><span class="em">⭐ </span>Notées</button><button class="qchip" type="button" data-sort="rando_km"><span class="em">🥾 </span>Rando</button><button class="qchip" type="button" data-sort="eau_baig"><span class="em">🌊 </span>Lacs</button><button class="qchip" type="button" data-sort="bp_km"><span class="em">🚵 </span>Bike park</button><button class="qchip" type="button" data-sort="alt_max"><span class="em">🏔️ </span>Altitude</button></div>
+<div class="sf-hq" aria-label="Trouver rapidement"><button class="qchip" type="button" data-sort="rating"><span class="em">⭐ </span>Notées</button><button class="qchip" type="button" data-sort="rando_km"><span class="em">🥾 </span>Rando</button><button class="qchip" type="button" data-sort="lacs_15km"><span class="em">🌊 </span>Lacs</button><button class="qchip" type="button" data-sort="bp_km"><span class="em">🚵 </span>Bike park</button><button class="qchip" type="button" data-sort="alt_max"><span class="em">🏔️ </span>Altitude</button></div>
 </div>
 <p class="sf-hero-note">{len(ITEMS)} stations à comparer · randonnée, lacs, VTT et activités en famille</p>
 </div></section>
@@ -1672,21 +1731,27 @@ var pbtns=[].slice.call(document.querySelectorAll('.pbtn[data-pays]')),resets=[]
 function paysSel(){return pbtns.filter(function(x){return x.classList.contains('on')}).map(function(x){return x.getAttribute('data-pays')})}
 pbtns.forEach(function(b){b.addEventListener('click',function(){b.classList.toggle('on');go()})});
 resets.forEach(function(r){r.addEventListener('click',function(){pbtns.forEach(function(x){x.classList.remove('on')});q.value='';grp.value='';sort.value='rating';nums.forEach(function(n){n.value=''});go()})});
+var tgs=[].slice.call(document.querySelectorAll('.tg')),fb=document.querySelector('.filtre-btn');
+function actSel(){return tgs.filter(function(x){return x.getAttribute('aria-pressed')==='true'}).map(function(x){return x.getAttribute('data-act')})}
+tgs.forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');go()})});
+resets.forEach(function(r){r.addEventListener('click',function(){tgs.forEach(function(x){x.setAttribute('aria-pressed','false')});if(tmax)tmax.value='';go()})});
 function render(){
+ if(fb){var nf=actSel().length+nums.filter(function(n){return n.value}).length;fb.textContent='Filtres et tri'+(nf?' ('+nf+')':'')}
  var t=norm(q.value),g=grp.value,s=sort.value;
  var list=data.filter(function(i){
   if(t&&norm(i.name+' '+i.sub).indexOf(t)<0)return false;
   if(g&&i.g!==g)return false;
   var pl=paysSel();if(pl.length&&pl.indexOf(i.pa)<0)return false;
   if(tmax&&tmax.value){var mt=minutes(i);if(mt==null||mt>+tmax.value)return false}
-  for(var k=0;k<nums.length;k++){var key=nums[k].getAttribute('data-num'),m=nums[k].value;if(!m)continue;var v=i.n[key];if(v==null)return false;var c=cuts[key];
-   if(m==='small'&&!(v<=c[0]))return false;if(m==='mid'&&!(v>c[0]&&v<=c[1]))return false;if(m==='big'&&!(v>c[1]))return false}
+  for(var k=0;k<nums.length;k++){var key=nums[k].getAttribute('data-num'),m=nums[k].value;if(!m)continue;var v=i.n[key];if(v==null)return false;
+   if(!(v>=+m))return false}
+  var ac=actSel();for(var j=0;j<ac.length;j++){if((i.a||[]).indexOf(ac[j])<0)return false}
   return true});
- list.sort(function(a,b){if(s==='route'){var ma=minutes(a),mb=minutes(b);return (ma==null?1e9:ma)-(mb==null?1e9:mb)}if(s==='photo')return ((a.p&&!a.i)?0:1)-((b.p&&!b.i)?0:1)||a.name.localeCompare(b.name,'fr');if(s==='name')return a.name.localeCompare(b.name,'fr');if(s==='rating')return (b.r||0)-(a.r||0)||a.name.localeCompare(b.name,'fr');return (b.n[s]||0)-(a.n[s]||0)});
+ list.sort(function(a,b){if(s==='route'){var ma=minutes(a),mb=minutes(b);return (ma==null?1e9:ma)-(mb==null?1e9:mb)}if(s==='photo')return ((a.p&&!a.i)?0:1)-((b.p&&!b.i)?0:1)||a.name.localeCompare(b.name,'fr');if(s==='name')return a.name.localeCompare(b.name,'fr');if(s==='rating')return (b.r||0)-(a.r||0)||a.name.localeCompare(b.name,'fr');var va=a.n[s],vb=b.n[s];return (vb==null?-1:vb)-(va==null?-1:va)||a.name.localeCompare(b.name,'fr')});
  count.textContent=list.length+' résultat'+(list.length>1?'s':'');
- grid.innerHTML=list.slice(0,60).map(function(i){return '<div class="cw"><a class="card" href="/'+i.s+'/"><div class="cph">'+(i.p?'<img class="thumb" src="'+i.p+'" alt="'+esc(i.name)+' en été" width="800" height="450" loading="lazy">'+(i.i?'<span class="illu">Photo d\'illustration</span>':''):'')+(i.r!=null?'<span class="badge" title="Note MountainSummer">⭐ '+esc(i.r)+'/5</span>':'')+'<div class="cov"><h3>'+esc(i.name)+'</h3><div class="sub">'+esc(i.sub)+'</div></div></div><div class="chips">'+i.chips.map(function(c){return '<span class="chip">'+esc(c)+'</span>'}).join('')+'</div></a><button class="fav-btn" type="button" data-fav="'+i.s+'" aria-label="Ajouter aux favoris">♡</button><a class="cmp-btn" href="/comparer/?s='+i.s+'" aria-label="Comparer">⚖</a></div>'}).join('')+(list.length>60?'<p class="count">… et '+(list.length-60)+' autres : affinez la recherche.</p>':'')
+ grid.innerHTML=list.slice(0,60).map(function(i){return '<div class="cw"><a class="card" href="/'+i.s+'/"><div class="cph">'+(i.p?'<img class="thumb" src="'+i.p+'" alt="'+esc(i.name)+' en été" width="800" height="450" loading="lazy">'+(i.i?'<span class="illu">Photo d\'illustration</span>':''):'')+(i.r!=null?'<span class="badge" title="Note MountainSummer">⭐ '+esc(i.r)+'/5</span>':'')+'<div class="cov"><h3>'+esc(i.name)+'</h3><div class="sub">'+esc(i.sub)+'</div></div></div>'+i.box+'</a><button class="fav-btn" type="button" data-fav="'+i.s+'" aria-label="Ajouter aux favoris">♡</button><a class="cmp-btn" href="/comparer/?s='+i.s+'" aria-label="Comparer">⚖</a></div>'}).join('')+(list.length>60?'<p class="count">… et '+(list.length-60)+' autres : affinez la recherche.</p>':'')
 }
-function go(){load(function(){nums.forEach(function(n){var k=n.getAttribute('data-num');if(!cuts[k])cuts[k]=tercile(k)});render()})}
+function go(){load(render)}
 document.addEventListener('ms-pays',function(){go()});
 var timer;q.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(go,120)});
 [grp,sort,from,tmax].concat(nums).forEach(function(e){if(e)e.addEventListener('change',go)});
@@ -1859,6 +1924,11 @@ footer a{color:#fff;opacity:.9}footer a:hover{opacity:1}
 .cmp-sug button{display:block;width:100%;text-align:left;padding:10px 14px;border:0;border-bottom:1px solid #e5ece6;background:#fff;font:inherit;color:#1b4332;cursor:pointer}
 .menu-btn{font:inherit;cursor:pointer}.drawer{display:none;position:fixed;inset:0;z-index:80;background:rgba(18,40,30,.45)}.drawer.open{display:block}
 .drawer-in{position:absolute;top:0;right:0;bottom:0;width:min(82vw,320px);background:#fff;overflow-y:auto;padding:14px 18px 40px}.drawer-in a{display:block;padding:13px 0;border-bottom:1px solid #e5ece6;text-decoration:none;color:#1b4332;font-weight:600}.drawer-x{float:right;border:0;background:none;font-size:1.4rem;cursor:pointer}
+.vb{margin:10px 12px 8px;border:1px solid #d3eadb;border-radius:14px;background:#f4faf6;padding:9px 10px;font-size:.8rem}
+.vb-alt{display:flex;justify-content:space-between;gap:6px;margin-bottom:7px;padding-bottom:7px;border-bottom:1px solid #d3eadb}
+.vb-grid{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}.vb-grid b{display:block;font-size:.9rem;color:#1b4332}.vb-grid small{color:#5c6f63;font-size:.68rem}
+.tgs{display:flex;flex-wrap:wrap;gap:7px;padding:0 14px 8px}.tg{font:inherit;font-size:.82rem;font-weight:600;border:1px solid #cfe3d7;background:#f6faf7;color:#1b4332;border-radius:99px;padding:8px 12px;cursor:pointer}.tg[aria-pressed=true]{background:#2d6a4f;color:#fff}.tg em{font-style:normal;opacity:.6;font-size:.72rem}
+.slab{display:block;font-size:.8rem;font-weight:600;color:#1b4332;padding:0 16px}.slab select{width:100%;margin:4px 0 12px}.fbox .slab select{margin-left:0;margin-right:0}.fnote{padding:0 16px 10px;margin:0}
 .cmp-sel select{flex:1 1 220px;padding:10px 12px;border:1px solid #ccc;border-radius:10px;font:inherit;background:#fff}
 .cmp-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
 .cmp-table th,.cmp-table td{padding:10px 12px;border-bottom:1px solid #e5ece6;text-align:left;vertical-align:top}
@@ -2248,10 +2318,9 @@ def build_assets() -> None:
     write(DIST / "app.js", APP_JS.replace("__CITIES__", CITIES_JS))
     compact = []
     for it in ITEMS:
-        chips = card_chips(it)
         compact.append({
-            "s": it["slug"], "name": it["name"], "sub": sub_line(it), "g": it.get(GROUP_KEY, "") if GROUP_KEY else "", "pa": it.get("pays", ""), "la": GEO.get(it["name"], {}).get("lat"), "lo": GEO.get(it["name"], {}).get("lon"),
-            "r": it.get(RATING["key"]) if RATING else None, "chips": chips, "p": item_photo(it) or secours_photo(it), "i": 0 if item_photo(it) else 1,
+            "s": it["slug"], "box": card_box(it), "a": activites_de(it), "name": it["name"], "sub": sub_line(it), "g": it.get(GROUP_KEY, "") if GROUP_KEY else "", "pa": it.get("pays", ""), "la": GEO.get(it["name"], {}).get("lat"), "lo": GEO.get(it["name"], {}).get("lon"),
+            "r": it.get(RATING["key"]) if RATING else None, "p": item_photo(it) or secours_photo(it), "i": 0 if item_photo(it) else 1,
             "n": {f["key"]: it.get(f["key"]) for f in FIELDS if isinstance(it.get(f["key"]), (int, float))},
             "f": {f["key"]: fmt_field(f, it.get(f["key"])) for f in FIELDS if it.get(f["key"]) is not None},
         })
