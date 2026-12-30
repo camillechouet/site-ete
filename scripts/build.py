@@ -374,7 +374,7 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <nav class="mainnav"><a href="/recherche/"{navrech}><i>🔍</i>Recherche</a><a href="/articles/"{navon('/articles')}><i>📰</i>Actus &amp; bons plans</a><a href="/hebergement/"{navon('/hebergement')}><i>🛏️</i>Hébergement</a><a href="/meteo/"{navon('/meteo')}><i>☀️</i>Météo</a></nav>
 <div class="topicons"><a class="topic" href="/comparer/" aria-label="Comparer">⚖️</a><a class="topic" href="/favoris/" aria-label="Mes favoris">⭐ <span id="fav-cnt2"></span></a><button class="topic menu-btn" type="button" aria-label="Menu" aria-expanded="false">☰</button></div>
 </div></header>
-<div class="drawer" id="drawer"><div class="drawer-in"><button class="drawer-x" type="button" aria-label="Fermer">✕</button><h2>Menu</h2><a href="/">🏠 Accueil</a><a href="/tous/">🏔️ Toutes les {esc(VOC['items'])}</a><a href="/station-du-moment/">⭐ Station du moment</a><a href="/comparer/">⚖️ Comparateur</a><a href="/favoris/">♡ Mes favoris</a><a href="/articles/">📰 Actus &amp; bons plans</a><a href="/hebergement/">🛏️ Hébergement</a><a href="/meteo/">☀️ Météo</a><a href="/partenaires/">🤝 Partenariats</a><a href="/contact/">📧 Nous contacter</a><a href="/mentions-legales/">⚖️ Mentions légales</a></div></div>
+<div class="drawer" id="drawer"><div class="drawer-in"><button class="drawer-x" type="button" aria-label="Fermer">✕</button><h2>Menu</h2><a href="/">🏠 Accueil</a><a href="/tous/">🏔️ Toutes les {esc(VOC['items'])}</a><a href="/comparer/">⚖️ Comparateur</a><a href="/favoris/">♡ Mes favoris</a><a href="/articles/">📰 Actus &amp; bons plans</a><a href="/hebergement/">🛏️ Hébergement</a><a href="/meteo/">☀️ Météo</a><a href="/partenaires/">🤝 Partenariats</a><a href="/contact/">📧 Nous contacter</a><a href="/mentions-legales/">⚖️ Mentions légales</a></div></div>
 <script>(function(){{var d=document.getElementById('drawer'),b=document.querySelector('.menu-btn');function t(o){{d.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}}b.addEventListener('click',function(){{t(true)}});d.addEventListener('click',function(e){{if(e.target===d||e.target.closest('.drawer-x'))t(false)}});document.addEventListener('keydown',function(e){{if(e.key==='Escape')t(false)}})}})();</script>
 {body}
 <footer style="background:#1b4332;color:rgba(255,255,255,.75);padding:44px 24px 28px;margin-top:60px"><div style="max-width:900px;margin:0 auto">
@@ -1170,12 +1170,7 @@ def build_home() -> None:
         if p:
             pc[p] = pc.get(p, 0) + 1
     pays_btns = pays_tiles(pc, FLAGS)
-    sdm_list = json.dumps([[it["name"], item_url(it), secours_photo(it) or item_photo(it)] for it in top], ensure_ascii=False).replace("</", "<\\/")
-    sdm = (f'<a class="sdm" id="sdm" href="/station-du-moment/"><span><small>⭐ STATION DU MOMENT</small><b>{esc(top[0]["name"])}</b></span><i>Découvrir →</i></a>'
-           "<script>(function(){var l=" + sdm_list + ",x=l[Math.floor(Date.now()/864e5)%l.length],a=document.getElementById('sdm');"
-           "a.href=(location.pathname.indexOf('/en/')===0?'/en':'')+x[1];a.querySelector('b').textContent=x[0];"
-           "if(x[2])a.style.backgroundImage='linear-gradient(rgba(18,58,42,.55),rgba(18,58,42,.75)),url(\\''+x[2]+'\\')'})();</script>")
-    body = f"""{sdm}<section class="sf-hero" style="background-image:url(/img/hero-ete.jpg)"><div class="sf-hero-in">
+    body = f"""<section class="sf-hero" style="background-image:url(/img/hero-ete.jpg)"><div class="sf-hero-in">
 <h1>{esc(home.get('title', SITE['name']))}</h1>
 <div class="sf-hero-bar">
 <input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off">
@@ -1655,21 +1650,6 @@ def build_partenaires() -> None:
     write(DIST / "partenaires" / "index.html", page(f"Partenariats | {SITE['name']}", body, "/partenaires/", "Devenir station partenaire de MountainSummer."))
 
 
-def build_station_du_moment() -> None:
-    """Page /station-du-moment/ : une station mise en avant chaque jour, redirigée vers sa fiche."""
-    if not ITEMS:
-        return
-    jour = int(TODAY.replace("-", "")) if TODAY else 0
-    it = sorted(ITEMS, key=lambda i: i["name"])[jour % len(ITEMS)]
-    url = item_url(it)
-    body = (f'<main><div class="wrap" style="max-width:640px;margin:40px auto;text-align:center">'
-            f'<h1>Station du moment : {esc(it["name"])}</h1>'
-            f'<p>Chaque jour, MountainSummer met en avant une station. Aujourd\'hui : {esc(it["name"])}.</p>'
-            f'<p><a class="btn" href="{url}">Voir la fiche de {esc(it["name"])}</a></p></div></main>')
-    head = f'<meta http-equiv="refresh" content="0; url={url}">'
-    write(DIST / "station-du-moment" / "index.html", page(f"Station du moment | {SITE['name']}", body, "/station-du-moment/", f"Station du moment : {it['name']}.", extra_head=head))
-
-
 def build_404() -> None:
     body = '<main><div class="wrap"><h1>Page introuvable</h1><p><a href="/">Retour à l\'accueil</a> ou <a href="/tous/">toutes les fiches</a>.</p></div></main>'
     write(DIST / "404.html", page(f"Page introuvable | {SITE['name']}", body, "/404.html", noindex=True))
@@ -1879,7 +1859,6 @@ footer a{color:#fff;opacity:.9}footer a:hover{opacity:1}
 .cmp-sug button{display:block;width:100%;text-align:left;padding:10px 14px;border:0;border-bottom:1px solid #e5ece6;background:#fff;font:inherit;color:#1b4332;cursor:pointer}
 .menu-btn{font:inherit;cursor:pointer}.drawer{display:none;position:fixed;inset:0;z-index:80;background:rgba(18,40,30,.45)}.drawer.open{display:block}
 .drawer-in{position:absolute;top:0;right:0;bottom:0;width:min(82vw,320px);background:#fff;overflow-y:auto;padding:14px 18px 40px}.drawer-in a{display:block;padding:13px 0;border-bottom:1px solid #e5ece6;text-decoration:none;color:#1b4332;font-weight:600}.drawer-x{float:right;border:0;background:none;font-size:1.4rem;cursor:pointer}
-.sdm{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;background:#1b4332 center/cover;color:#fff;text-decoration:none}.sdm small{display:block;color:#f2c94c;font-weight:700;font-size:.68rem;letter-spacing:.06em}.sdm b{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.15rem}.sdm i{font-style:normal;background:#fff;color:#1b4332;border-radius:99px;padding:7px 14px;font-weight:700;font-size:.85rem;white-space:nowrap}
 .cmp-sel select{flex:1 1 220px;padding:10px 12px;border:1px solid #ccc;border-radius:10px;font:inherit;background:#fff}
 .cmp-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
 .cmp-table th,.cmp-table td{padding:10px 12px;border-bottom:1px solid #e5ece6;text-align:left;vertical-align:top}
@@ -2312,7 +2291,7 @@ def build_pwa() -> None:
 
 
 def build_sitemap(duels: list[dict], arts: list[dict]) -> int:
-    urls = ["/", "/tous/", "/duels/", "/articles/", "/articles/tous/", "/comparer/", "/favoris/", "/hebergement/", "/meteo/", "/contact/", "/partenaires/", "/station-du-moment/"] + [item_url(i) for i in ITEMS] + [duel_url(d) for d in duels] + [f"/articles/{a['slug']}/" for a in arts]
+    urls = ["/", "/tous/", "/duels/", "/articles/", "/articles/tous/", "/comparer/", "/favoris/", "/hebergement/", "/meteo/", "/contact/", "/partenaires/"] + [item_url(i) for i in ITEMS] + [duel_url(d) for d in duels] + [f"/articles/{a['slug']}/" for a in arts]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     xml += "".join(f"<url><loc>{esc(BASE + u)}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls)
     xml += "</urlset>\n"
@@ -2349,7 +2328,7 @@ def main() -> int:
     build_assets()
     for it in ITEMS:
         build_item(it)
-    build_home(); build_all_list(); (build_duels(duels) if DUELS_ON else None); build_articles(arts, duels); build_legal(); build_contact(); build_hebergement(); build_meteo(); build_partenaires(); build_station_du_moment(); build_404()
+    build_home(); build_all_list(); (build_duels(duels) if DUELS_ON else None); build_articles(arts, duels); build_legal(); build_contact(); build_hebergement(); build_meteo(); build_partenaires(); build_404()
     build_compare(); build_favs(); build_search()
     n = build_sitemap(duels, arts)
     import build_en

@@ -17,9 +17,6 @@ DOMAIN = "https://mountainsummer.fr"
 
 PHRASES = [
     ("Duels de stations", "Station duels"),
-    ("⭐ STATION DU MOMENT", "⭐ RESORT OF THE MOMENT"),
-    ("Station du moment", "Resort of the moment"),
-    ("Découvrir →", "Discover →"),
     ("📧 Nous contacter", "📧 Contact us"),
     ("aria-label=\"Fermer\"", "aria-label=\"Close\""),
     (" : tapez un nom", ": type a name"),
