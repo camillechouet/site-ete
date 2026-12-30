@@ -17,6 +17,22 @@ DOMAIN = "https://mountainsummer.fr"
 
 PHRASES = [
     ("Duels de stations", "Station duels"),
+    ('Coût sur place', 'Cost of staying'),
+    ('Site officiel', 'Official website'),
+    ('🏨 Réserver', '🏨 Book'),
+    ('Type de lieu', 'Type of place'),
+    ('Sur place aussi', 'Also on site'),
+    ('Village de charme', 'Charming village'),
+    ("Station d'altitude ou intégrée", 'High-altitude or purpose-built resort'),
+    ("À confirmer auprès de l'office de tourisme.", 'Check with the tourist office.'),
+    ('Où loger ? Les secteurs', 'Where to stay? The areas'),
+    ('Ambiance, randonnées et commerces : comparez les villages avant de réserver.', 'Atmosphere, hikes and shops: compare villages before booking.'),
+    ('Comparer les secteurs', 'Compare areas'),
+    ('Grand domaine', 'Linked resorts'),
+    ('🗺️ Carte', '🗺️ Map'),
+    (' (vous êtes ici)', ' (you are here)'),
+    ('Orientation du village', 'Village orientation'),
+    ('Le climat mois par mois', 'Climate month by month'),
     ("Parapente, luge, via ferrata… : surtout recensés en France pour l\\'instant.", 'Paragliding, luge, via ferrata…: mostly listed in France for now.'),
     ('Données OpenStreetMap et DATAtourisme. Une ligne absente signifie « non recensé ».', 'OpenStreetMap and DATAtourisme data. A missing line means « not listed ».'),
     ('Le plus de km de randonnée', 'Most hiking km'),
@@ -296,6 +312,7 @@ def add_hreflang(html: str, fr_url: str, en_url_: str) -> str:
     return re.sub(r'(<link rel="canonical"[^>]*>)', lambda m: m.group(1) + block, html, count=1)
 
 def french_to_english_page(html: str, path: str) -> str:
+    html = re.sub(r"<!--fr-->[\s\S]*?<!--/fr-->", "", html)
     html = html.replace('<html lang="fr"', '<html lang="en"', 1)
     html = html.replace('content="fr_FR"', 'content="en_US"')
     html = re.sub(r'(href|src)="(/[^"]*)"', lambda m: f'{m.group(1)}="{en_url(m.group(2))}"', html)

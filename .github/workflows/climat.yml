@@ -1,0 +1,34 @@
+name: Climat d'été (Open-Meteo)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/fetch_climat.py
+      - .github/workflows/climat.yml
+  schedule:
+    - cron: "37 2 * * *"   # chaque nuit : ne fait que les stations manquantes
+
+permissions:
+  contents: write
+
+concurrency:
+  group: climat
+  cancel-in-progress: false
+
+jobs:
+  climat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python3 scripts/fetch_climat.py
+      - name: Enregistrer
+        run: |
+          git config user.name "climat-auto"
+          git config user.email "climat-auto@users.noreply.github.com"
+          [ -f data/climat.json ] && git add data/climat.json
+          if git diff --cached --quiet; then echo "Rien de nouveau"; else git commit -m "Climat d'été : mise à jour" && git pull --rebase -X theirs && git push; fi

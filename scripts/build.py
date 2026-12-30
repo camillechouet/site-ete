@@ -717,6 +717,13 @@ def pour_qui_html(it: dict) -> str:
         lignes.append(("Vététistes", f"{str(it['vtt_km']).replace('.', ',')} km d'itinéraires VTT recensés."))
     if (it.get("lacs_15km") or 0) >= 5:
         lignes.append(("Amateurs de lacs et de baignade", f"{it['lacs_15km']} lacs recensés à moins de 15 km."))
+    acts = activites_de(it)
+    if "luge" in acts or "tyro" in acts:
+        lignes.append(("Amateurs de sensations", "Luge d'été, tyrolienne ou accrobranche recensées sur place."))
+    if "parapente" in acts or "via" in acts or "rafting" in acts:
+        lignes.append(("Sportifs", "Parapente, via ferrata, escalade ou sports d'eau vive recensés sur place."))
+    if (it.get("alt_min") or 0) >= 1500:
+        lignes.append(("Chercheurs de fraîcheur", f"Village à {_fr(it['alt_min'])} m d'altitude."))
     if (it.get("activites") or 0) >= 1 or (it.get("hebergements") or 0) >= 1:
         lignes.append(("Familles", "Activités d'été et hébergements à proximité pour des séjours en famille."))
     if not lignes:
@@ -936,6 +943,109 @@ def duels_fiche_html(it: dict) -> str:
     return f'<div class="panel"><h2>⚔️ Duels</h2><ul class="pts">{lis}</ul></div>'
 
 
+SNOW = load_json(ROOT / "data" / "snowfinder.json", {})
+CLIMAT = load_json(ROOT / "data" / "climat.json", {})
+LIEUX = {"charme": "🏘️ Village de charme", "village": "🏡 Village", "ville": "🏙️ Ville", "station": "🏔️ Station d'altitude ou intégrée"}
+ACT_SF = {"piscine": "🏊 Piscine", "thermes": "♨️ Spa / thermes", "lugerail": "🎢 Luge sur rail"}
+COUTS = ["", "Très abordable", "Abordable", "Moyen", "Élevé", "Premium"]
+MOIS = {"5": "Mai", "6": "Juin", "7": "Juil.", "8": "Août", "9": "Sept.", "10": "Oct."}
+
+
+def fr_seul(html: str) -> str:
+    """Bloc rédigé en français : retiré de la version anglaise."""
+    return f"<!--fr-->{html}<!--/fr-->" if html else ""
+
+
+def cout_html(it: dict) -> str:
+    n = SNOW.get(it["name"], {}).get("cout")
+    if not n:
+        return ""
+    euros = "".join(f'<i class="{"on" if i < n else ""}">€</i>' for i in range(5))
+    return f'<div class="fx-cout" title="Logement et repas : {COUTS[n]}">Coût sur place <span>{euros}</span></div>'
+
+
+def actions_html(it: dict) -> str:
+    url = SNOW.get(it["name"], {}).get("url")
+    officiel = f'<a class="btn alt" href="{esc(url)}" target="_blank" rel="noopener">🌐 Site officiel</a>' if url else ""
+    return f'<div class="fx-actions">{officiel}<a class="btn" href="#ou-dormir">🏨 Réserver</a></div>'
+
+
+def lieu_html(it: dict) -> str:
+    e = SNOW.get(it["name"], {})
+    lieu = LIEUX.get(e.get("lieu"))
+    act = [ACT_SF[a] for a in e.get("act", [])]
+    if not lieu and not act:
+        return ""
+    out = '<div class="panel">'
+    if lieu:
+        out += f'<h2>Type de lieu</h2><div class="chips"><span class="chip">{lieu}</span></div>'
+    if act:
+        out += ('<h2>Sur place aussi</h2><div class="chips">' + "".join(f'<span class="chip">{a}</span>' for a in act)
+                + '</div><p class="notice">À confirmer auprès de l\'office de tourisme.</p>')
+    return out + "</div>"
+
+
+def saviez_html(it: dict) -> str:
+    a = SNOW.get(it["name"], {}).get("anecdotes")
+    if not a:
+        return ""
+    return fr_seul('<div class="panel fx-savez"><h2>💡 Le saviez-vous ?</h2>' + "".join(f"<p>{esc(t)}</p>" for t in a) + "</div>")
+
+
+def bref_html(it: dict) -> str:
+    n, ph = it["name"], []
+    if it.get("alt_min") is not None and it.get("alt_max") is not None:
+        ph.append(f"{n} s'étage de {_fr(it['alt_min'])} m à {_fr(it['alt_max'])} m.")
+    if it.get("rando_km") is not None:
+        ph.append(f"On y recense {_fr(it['rando_km'])} km de sentiers de randonnée" + (f" et {_fr(it['vtt_km'])} km d'itinéraires VTT." if it.get("vtt_km") else "."))
+    if it.get("lacs_15km"):
+        ph.append(f"Côté eau, {it['lacs_15km']} lacs et étangs se trouvent à moins de 15 km.")
+    acts = [lab.replace(" à 15 km", "").lower() for k, _, lab in ACTIVITES_FILTRES if k in activites_de(it)]
+    if acts:
+        ph.append("Activités recensées : " + ", ".join(acts) + ".")
+    return fr_seul(f'<div class="panel"><h2>📋 {esc(n)} en bref</h2><p>{esc(" ".join(ph))}</p></div>') if len(ph) >= 2 else ""
+
+
+def domaine_html(it: dict) -> str:
+    d = SNOW.get(it["name"], {}).get("domaine")
+    if not d:
+        return ""
+    par_nom = {o["name"]: o for o in ITEMS}
+    membres = [par_nom[n] for n in d["stations"] if n in par_nom]
+    if len(membres) < 2:
+        return ""
+    cartes = "".join(f'<a class="mrow" href="{item_url(o)}"><div class="mhead"><span class="mname">{esc(o["name"])}{" (vous êtes ici)" if o["slug"] == it["slug"] else ""}</span><span>→</span></div>{card_box(o)}</a>' for o in membres)
+    return (f'<div class="panel"><h2>🏔️ {esc(d["nom"])}</h2><p>{len(membres)} stations voisines partagent ce grand domaine l\'hiver. L\'été, comparez-les pour rayonner de l\'une à l\'autre ; '
+            f'les remontées ouvertes et les liaisons sont à vérifier auprès des offices de tourisme.</p></div><div class="mlist">{cartes}</div>')
+
+
+def expo_html(it: dict) -> str:
+    e = SNOW.get(it["name"], {}).get("expo")
+    if not e:
+        return ""
+    txt = fr_seul(f'<p>{esc(e["texte"])}</p>') if e.get("texte") else ""
+    return (f'<div class="panel"><h2>🧭 Orientation du village</h2><div class="boussole"><span>N</span><i style="transform:rotate({int(e["deg"])}deg)"></i></div>'
+            f'<p style="text-align:center"><b>Exposition {esc(e["expo"])}</b></p>{txt}</div>')
+
+
+def climat_html(it: dict) -> str:
+    c = CLIMAT.get(it["name"])
+    if not c:
+        return ""
+    mois = [m for m in MOIS if m in c]
+    haut = max(max(c[m][0] for m in mois), 1)
+    barres = "".join(f'<div><em>{c[m][0]}°</em><i style="height:{max(4, round(90 * c[m][0] / haut))}px"></i><b>{MOIS[m]}</b><small>{c[m][1]}° mini</small><small>💧 {c[m][2]} j</small></div>' for m in mois)
+    ete = [m for m in ("6", "7", "8", "9") if m in c]
+    conseil = ""
+    if ete:
+        sec = min(ete, key=lambda m: (c[m][2], -c[m][0]))
+        chaud = max(ete, key=lambda m: c[m][0])
+        noms = {"6": "juin", "7": "juillet", "8": "août", "9": "septembre"}
+        conseil = f'<p>Le mois le plus chaud est <b>{noms[chaud]}</b> ({c[chaud][0]} °C l\'après-midi) ; le moins pluvieux de juin à septembre est <b>{noms[sec]}</b>.</p>'
+    return (f'<div class="panel"><h2>📊 Le climat mois par mois</h2><div class="clim">{barres}</div>{conseil}'
+            '<p class="notice">Moyennes 2023-2025 (Open-Meteo) : température de l\'après-midi, mini de la nuit, jours de pluie.</p></div>')
+
+
 def build_item(it: dict) -> None:
     path = item_url(it)
     tiles = "".join(f'<div class="tile"><span>{esc(f["label"])}</span><b>{esc(fmt_field(f, it.get(f["key"])))}</b></div>'
@@ -985,7 +1095,16 @@ def build_item(it: dict) -> None:
         more_js = ("<script>(function(){var b=document.getElementById('fxMore');if(!b)return;var t=document.getElementById('fxAbout');b.addEventListener('click',function(){var o=t.classList.toggle('fx-clamp')===false;b.textContent=o?'Lire moins ▴':'Lire plus ▾';b.setAttribute('aria-expanded',o)})})();</script>")
     else:
         more_js = ""
+    sf = SNOW.get(it["name"], {})
+    if sf.get("apropos"):
+        about = fr_seul(f'<div class="panel fx-about"><h2>À propos de {esc(it["name"])}</h2><p>{esc(sf["apropos"])}</p></div>')
+        more_js = ""
+    dom = domaine_html(it)
+    dom_btn = '<button class="fx-tab" type="button" data-tab="domaine">🔗 Grand domaine</button>' if dom else ""
+    dom_tab = f'<div class="fx-tab-c" id="tab-domaine">{dom}</div>' if dom else ""
     sect = secteurs_ete_html(it)
+    loger = ('<div class="panel"><h2>Où loger ? Les secteurs</h2><p>Ambiance, randonnées et commerces : comparez les villages avant de réserver.</p>'
+             '<button type="button" class="btn" onclick="var b=document.querySelector(\'[data-tab=secteurs]\');b.click();b.scrollIntoView({block:\'start\'})">Comparer les secteurs →</button></div>') if sect else ""
     sect_btn = '<button class="fx-tab" type="button" data-tab="secteurs">🏘 Les secteurs</button>' if sect else ""
     sect_tab = f'<div class="fx-tab-c" id="tab-secteurs">{sect}</div>' if sect else ""
     body = f"""<section class="fx-hero{' fx-car' if carrousel else ''}" style="{hero_style}">{carrousel}
@@ -994,29 +1113,34 @@ def build_item(it: dict) -> None:
 <div class="fx-content">{pastille}{alt}
 <h1>{esc(it['name'])}</h1>
 <div class="fx-lieu">📍 {lieu}</div>
+{cout_html(it)}
 {"" if (it.get("summary", "") or "").strip() == desc_txt else '<p class="fx-sum">' + esc(it.get("summary", "")) + "</p>"}
 </div></section>
 <div class="fx-strip"><div class="fx-strip-in"><span class="fx-strip-t">🔥 Bons plans été</span><span class="fx-strip-s">Hébergement et séjours pour {esc(it['name'])}</span><a class="fx-strip-btn" href="#ou-dormir">Voir les offres ▾</a></div></div>
-<nav class="fx-tabs" id="fxTabs"><button class="fx-tab active" type="button" data-tab="infos">📖 La station</button>{sect_btn}<button class="fx-tab" type="button" data-tab="pourqui">👥 Pour qui ?</button><button class="fx-tab" type="button" data-tab="meteo">🌤 Météo été</button></nav>
+<nav class="fx-tabs" id="fxTabs"><button class="fx-tab active" type="button" data-tab="infos">📖 La station</button>{sect_btn}{dom_btn}<button class="fx-tab" type="button" data-tab="carte">🗺️ Carte</button><button class="fx-tab" type="button" data-tab="pourqui">👥 Pour qui ?</button><button class="fx-tab" type="button" data-tab="meteo">🌤 Météo été</button></nav>
 <main><div class="wrap layout fiche-layout">
 <section class="main">
 <div class="fx-tab-c active" id="tab-infos">
-{about}
+{actions_html(it)}
 {galerie_html(it)}
 {chiffres_html(it)}
-{infos_osm_html(it)}
-{activites_html(it)}
-{remontees_html(it)}
+{lieu_html(it)}
+{loger}
+{about}
 {pts_html}
+{saviez_html(it)}
+{activites_html(it)}
 {bp_html(it)}
 {eau_html(it)}
+{remontees_html(it)}
+{bref_html(it)}
 {rang_html(it)}
 {duels_fiche_html(it)}
 {voisines_html(it)}
-{carte_fiche(it)}
 </div>
+{dom_tab}<div class="fx-tab-c" id="tab-carte">{carte_fiche(it)}{expo_html(it)}</div>
 {sect_tab}<div class="fx-tab-c" id="tab-pourqui"><div class="panel"><h2>Pour qui ?</h2>{pour_qui_html(it)}</div></div>
-<div class="fx-tab-c" id="tab-meteo">{meteo_station_html(it)}</div>
+<div class="fx-tab-c" id="tab-meteo">{meteo_station_html(it)}{climat_html(it)}</div>
 <h2 class="sect">{esc(VOC['items'].capitalize())} similaires</h2>
 <div class="grid">{sims}</div>
 </section>
@@ -1030,7 +1154,7 @@ def build_item(it: dict) -> None:
 </aside>
 </div></main>
 {slider_js}{more_js}
-<script>(function(){{var t=document.querySelectorAll('.fx-tab'),c=document.querySelectorAll('.fx-tab-c');t.forEach(function(b){{b.addEventListener('click',function(){{t.forEach(function(x){{x.classList.remove('active')}});c.forEach(function(x){{x.classList.remove('active')}});b.classList.add('active');var el=document.getElementById('tab-'+b.getAttribute('data-tab'));if(el)el.classList.add('active');}});}});}})();</script>"""
+<script>(function(){{var t=document.querySelectorAll('.fx-tab'),c=document.querySelectorAll('.fx-tab-c');t.forEach(function(b){{b.addEventListener('click',function(){{t.forEach(function(x){{x.classList.remove('active')}});c.forEach(function(x){{x.classList.remove('active')}});b.classList.add('active');var el=document.getElementById('tab-'+b.getAttribute('data-tab'));if(el)el.classList.add('active');window.dispatchEvent(new Event('resize'));}});}});}})();</script>"""
     jl = ld({"@context": "https://schema.org", "@type": "Place", "name": it["name"], "description": meta,
              "url": f"{BASE}{path}"}) + breadcrumb_ld([("Accueil", "/"), (VOC["items"].capitalize(), "/tous/"), (it["name"], path)])
     write(DIST / it["slug"] / "index.html", page(title, body, path, meta, jl))
@@ -1929,6 +2053,11 @@ footer a{color:#fff;opacity:.9}footer a:hover{opacity:1}
 .vb-grid{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}.vb-grid b{display:block;font-size:.9rem;color:#1b4332}.vb-grid small{color:#5c6f63;font-size:.68rem}
 .tgs{display:flex;flex-wrap:wrap;gap:7px;padding:0 14px 8px}.tg{font:inherit;font-size:.82rem;font-weight:600;border:1px solid #cfe3d7;background:#f6faf7;color:#1b4332;border-radius:99px;padding:8px 12px;cursor:pointer}.tg[aria-pressed=true]{background:#2d6a4f;color:#fff}.tg em{font-style:normal;opacity:.6;font-size:.72rem}
 .slab{display:block;font-size:.8rem;font-weight:600;color:#1b4332;padding:0 16px}.slab select{width:100%;margin:4px 0 12px}.fbox .slab select{margin-left:0;margin-right:0}.fnote{padding:0 16px 10px;margin:0}
+.fx-cout{margin-top:8px;font-size:.85rem;font-weight:700}.fx-cout i{font-style:normal;opacity:.35}.fx-cout i.on{opacity:1;color:#f2c94c}
+.fx-actions{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px;margin:12px 0}.fx-actions .btn{margin:0;text-align:center}
+.fx-savez{background:#fffaf0;border-color:#ecd9a0}
+.clim{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;text-align:center;align-items:end}.clim div{display:flex;flex-direction:column;align-items:center;gap:2px}.clim em{font-style:normal;font-weight:700;font-size:.8rem}.clim i{display:block;width:60%;background:#52b788;border-radius:6px 6px 0 0}.clim b{font-size:.75rem}.clim small{font-size:.66rem;color:#5c6f63}
+.boussole{position:relative;width:110px;height:110px;margin:0 auto 8px;border:3px solid #2d6a4f;border-radius:50%}.boussole span{position:absolute;top:4px;left:0;right:0;text-align:center;font-weight:700}.boussole i{position:absolute;left:53px;top:22px;width:4px;height:33px;background:#b5452a;transform-origin:2px 33px;border-radius:2px}
 .cmp-sel select{flex:1 1 220px;padding:10px 12px;border:1px solid #ccc;border-radius:10px;font:inherit;background:#fff}
 .cmp-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
 .cmp-table th,.cmp-table td{padding:10px 12px;border-bottom:1px solid #e5ece6;text-align:left;vertical-align:top}

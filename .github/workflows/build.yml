@@ -5,7 +5,7 @@ name: Construire et publier le site
 on:
   workflow_dispatch:
   workflow_run:   # republie quand une collecte de données se termine
-    workflows: ["Collecte des données (OpenStreetMap)", "Points d'eau (OpenStreetMap)", "Altitudes et remontées mécaniques", "Collecte des activités (DATAtourisme)", "Infos des fiches stations (Wikipédia + OpenStreetMap)", "Météo (Open-Meteo)"]
+    workflows: ["Collecte des données (OpenStreetMap)", "Points d'eau (OpenStreetMap)", "Altitudes et remontées mécaniques", "Collecte des activités (DATAtourisme)", "Infos des fiches stations (Wikipédia + OpenStreetMap)", "Météo (Open-Meteo)", "Climat d'été (Open-Meteo)"]
     types: [completed]
     branches: [main]
   push:
@@ -13,6 +13,7 @@ on:
       - config.json
       - data/**
       - scripts/build.py
+      - data/snowfinder.json
       - scripts/build_en.py
       - scripts/generate_content.py
       - scripts/generate_hebdo.py
