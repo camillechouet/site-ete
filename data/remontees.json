@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 09:46 UTC",
+ "updated": "2026-12-30 20:28 UTC",
  "stations": {
   "Val d'Isère": {
    "n": 81,
@@ -7058,6 +7058,2088 @@
     "Grünwaldkopfbahn",
     "Seekareckbahn",
     "Hochalmbahn"
+   ]
+  },
+  "Les Arcs": {
+   "n": 113,
+   "noms": [
+    "Inversens",
+    "Chalet de Bellecôte",
+    "Droset",
+    "Marmottes",
+    "Saint-Jacques",
+    "Varet",
+    "Vagère",
+    "Derby"
+   ]
+  },
+  "Saint-Gervais": {
+   "n": 96,
+   "noms": [
+    "Caboche",
+    "Petite Fontaine",
+    "Chamois",
+    "Mont d'Arbois",
+    "Idéal",
+    "Liaison",
+    "Princesse",
+    "Mont Joly"
+   ]
+  },
+  "La Rosière": {
+   "n": 98,
+   "noms": [
+    "Droset",
+    "Marmottes",
+    "Saint-Jacques",
+    "Varet",
+    "Vagère",
+    "Derby",
+    "Vallandry",
+    "Peisey"
+   ]
+  },
+  "Le Corbier": {
+   "n": 73,
+   "noms": [
+    "Blanchards",
+    "Choseaux",
+    "Rouet",
+    "Eau d'Olle Express",
+    "Charmette",
+    "Ormet",
+    "Col de Bellard",
+    "Petit Perron"
+   ]
+  },
+  "Les Bottières": {
+   "n": 78,
+   "noms": [
+    "Choseaux",
+    "Eau d'Olle Express",
+    "Charmette",
+    "Ormet",
+    "Col de Bellard",
+    "Médaille d'Or",
+    "Pierre du Turc",
+    "Grand Truc"
+   ]
+  },
+  "Col d'Ornon": {
+   "n": 18,
+   "noms": [
+    "Côte",
+    "Vallée Blanche",
+    "Venosc",
+    "Lutins",
+    "Côte Brune",
+    "Clos de la Mure",
+    "Bois-Barlet",
+    "Côtes du Col"
+   ]
+  },
+  "Vars": {
+   "n": 43,
+   "noms": [
+    "Platte de la Nonne R5",
+    "Pré du Bois R8",
+    "Clos du Vallon R2",
+    "Mélézet 1 R12",
+    "Sainte-Marie V18",
+    "Peyrol V16",
+    "Mayt V5",
+    "Crévoux 1 V19"
+   ]
+  },
+  "Larche": {
+   "n": 6,
+   "noms": [
+    "Pie del Beu",
+    "I Larici",
+    "Andelplan",
+    "Milieu",
+    "École Chalenche",
+    "Marmotta"
+   ]
+  },
+  "Les Angles": {
+   "n": 58,
+   "noms": [
+    "Pèlerins",
+    "Jassettes Express",
+    "Tremplin",
+    "Roc de la Calme",
+    "Perdrix",
+    "Airelles Express",
+    "Roc d'Aude",
+    "Pla del Mir"
+   ]
+  },
+  "Le Mourtis": {
+   "n": 0,
+   "noms": []
+  },
+  "Beille": {
+   "n": 2,
+   "noms": [
+    "Geries",
+    "Isarges"
+   ]
+  },
+  "Le Lac Blanc": {
+   "n": 22,
+   "noms": [
+    "Ferme",
+    "Montjoie",
+    "Schlucht",
+    "Le Chitelet",
+    "Goulet 2",
+    "Goulet 1",
+    "Lac Blanc",
+    "Bichettes"
+   ]
+  },
+  "Le Mont Dore": {
+   "n": 52,
+   "noms": [
+    "Plaine des Moutons",
+    "TSD Falaise",
+    "Perdrix",
+    "Bleue",
+    "Ferrand Sud",
+    "Paillaret 1",
+    "Col de Couhay",
+    "Perdrix 2"
+   ]
+  },
+  "Brameloup": {
+   "n": 0,
+   "noms": []
+  },
+  "Les Arêtes": {
+   "n": 13,
+   "noms": [
+    "Bordet 2",
+    "Tours",
+    "Chèvre 2",
+    "Cabri 1",
+    "Bulloz",
+    "Praille",
+    "Grand Couloir",
+    "Terre Ronde"
+   ]
+  },
+  "La Molina": {
+   "n": 35,
+   "noms": [
+    "TCB Cadí-Moixeró",
+    "TSC Torrent Negre",
+    "TSD Alabaus",
+    "TQ Pedró",
+    "TSC Roc Blanc",
+    "TSC Pista Llarga",
+    "TSD Masella Jet",
+    "TSD TGV Masella"
+   ]
+  },
+  "Rossberg": {
+   "n": 12,
+   "noms": [
+    "Stockhornbahn",
+    "Skilift Schwefelberg",
+    "Kaiseregg",
+    "Skilift Winteregg",
+    "Skilift Zügwegen",
+    "Wiriehornbahn",
+    "Skilift Homad",
+    "Skilift Länggrätli"
+   ]
+  },
+  "Bivio": {
+   "n": 8,
+   "noms": [
+    "Scinova Camon",
+    "Sur Cresta",
+    "Aela",
+    "Tua",
+    "Al Cant",
+    "Cavetta",
+    "Tscheischa",
+    "Kinderland Bivio"
+   ]
+  },
+  "Vals": {
+   "n": 4,
+   "noms": [
+    "Gondelbahn Vals - Gadastatt",
+    "Glarr",
+    "Faltschona",
+    "Dachberg"
+   ]
+  },
+  "Tschappina Heinzenberg": {
+   "n": 11,
+   "noms": [
+    "Lavoz",
+    "Gertrud",
+    "Scalottas",
+    "Oberurmein",
+    "Skilift Obermutten",
+    "Lüsch 2",
+    "Solarskilift Tenna",
+    "Tschappina"
+   ]
+  },
+  "Brambrüesch": {
+   "n": 30,
+   "noms": [
+    "Luftseilbahn Rhäzüns-Feldis",
+    "Waldstafel",
+    "Gürgaletsch",
+    "Jochalp",
+    "Valbella",
+    "Cumascheals",
+    "Lavoz",
+    "Stätzerhorn"
+   ]
+  },
+  "Bergün": {
+   "n": 7,
+   "noms": [
+    "Sesselbahn Bergün",
+    "Sesselbahn Darlux",
+    "Zinols",
+    "Tect",
+    "Skilift Sontg-Antoni",
+    "Piz Darlux"
+   ]
+  },
+  "Sarn Heinzenberg": {
+   "n": 10,
+   "noms": [
+    "Luftseilbahn Rhäzüns-Feldis",
+    "Oberurmein",
+    "Skilift Obermutten",
+    "Sesselbahn Feldis-Mutta",
+    "Lüsch 2",
+    "Solarskilift Tenna",
+    "Tschappina",
+    "Lüsch 1"
+   ]
+  },
+  "Carì": {
+   "n": 15,
+   "noms": [
+    "Teleferica Rodì-Fiesso – Tremorgio",
+    "A - Leontica-Cancorì",
+    "B - Cancorì-Pian Nara",
+    "Brusada - Lago di Carì",
+    "Carì - Brusada",
+    "Funivia Faido-Pianaselva",
+    "D - Lagunc",
+    "E - Fontanelle"
+   ]
+  },
+  "Reit im Winkl – Winklmoosalm": {
+   "n": 33,
+   "noms": [
+    "Gondelbahn Steinplatte",
+    "Steinplattenbahn",
+    "Plattenkogelbahn",
+    "Mösernbahn",
+    "Kapellenbahn",
+    "Schwarzloferbahn",
+    "Dürrnbachhorn Nostalgie-Sesselbahn",
+    "Unternbergbahn"
+   ]
+  },
+  "Balderschwang": {
+   "n": 30,
+   "noms": [
+    "Riedbergerhornbahn",
+    "Schwabenhoflift",
+    "Schwarzenberglift",
+    "Schelpenbahn",
+    "Hochschelpenbahn",
+    "Höflealplift",
+    "Hörnerbahn I",
+    "Stuibeneckbahn"
+   ]
+  },
+  "Garmisch-Partenkirchen": {
+   "n": 25,
+   "noms": [
+    "Graseckbahn",
+    "Alpspitzbahn",
+    "Hochalmbahn",
+    "Kreuzeckbahn",
+    "Hausbergbahn",
+    "Adamswiesenlift",
+    "Eckbauerbahn",
+    "Osterfelderkopflift"
+   ]
+  },
+  "Zugspitze": {
+   "n": 44,
+   "noms": [
+    "Alpspitzbahn",
+    "Hochalmbahn",
+    "Kreuzeckbahn",
+    "Hausbergbahn",
+    "Adamswiesenlift",
+    "Ehrwalder Almbahn",
+    "Osterfelderkopflift",
+    "Kreuzeck-Zubringer"
+   ]
+  },
+  "Oberstdorf – Fellhorn/Kanzelwand": {
+   "n": 47,
+   "noms": [
+    "Zafernabahn",
+    "Kanzelwandbahn",
+    "Zwerenalpbahn",
+    "Zweiländerbahn",
+    "Möserbahn",
+    "Fellhornbahn I",
+    "See-Eckbahn",
+    "Scheidtobelbahn"
+   ]
+  },
+  "Wendelstein": {
+   "n": 21,
+   "noms": [
+    "Hotellift",
+    "Wedellift I",
+    "6er-Sessel-Waldkopfbahn",
+    "Wendelsteinbahn",
+    "Taubensteinbahn",
+    "Schwebelift Bayrischzell",
+    "Kitzlahner-4er-Sesselbahn",
+    "Vogelsanglift"
+   ]
+  },
+  "Pila": {
+   "n": 16,
+   "noms": [
+    "Aosta / Aoste - Les Fleurs",
+    "Chamolé",
+    "Gorraz - Grand Grimod",
+    "Pila-Gorraz",
+    "Grimod",
+    "Couis 2",
+    "Grimondet",
+    "La Nouva"
+   ]
+  },
+  "San Colombano": {
+   "n": 23,
+   "noms": [
+    "Bormio - Bormio 2000",
+    "Bormio 2000 - Cimino",
+    "Bormio 2000 - Cima Bianca",
+    "Valbella - Bormio 3000",
+    "Ciuk - Laghetti",
+    "Masucco",
+    "Palancana",
+    "Bormio 2000 - Pian dei Larici"
+   ]
+  },
+  "Santa Cristina": {
+   "n": 98,
+   "noms": [
+    "Sass Pordoi",
+    "Forcelles",
+    "Piz Seteur 1",
+    "Città dei Sassi",
+    "Pian Frataces - Gherdecia",
+    "Sodlisia",
+    "Plans",
+    "Val Setus"
+   ]
+  },
+  "San Cassiano": {
+   "n": 70,
+   "noms": [
+    "Piz Sorega",
+    "La Fraina",
+    "La Brancia",
+    "Braia Fraida",
+    "Arlara",
+    "Masarei",
+    "Vizza",
+    "Cherz I"
+   ]
+  },
+  "Cimone": {
+   "n": 24,
+   "noms": [
+    "Lago della Ninfa",
+    "Cervarola",
+    "Cimoncino (1° Tronco)",
+    "Cimoncino (2° Tronco)",
+    "Ariete",
+    "Lamaccione",
+    "Esperia",
+    "Del Cimone"
+   ]
+  },
+  "Abetone": {
+   "n": 43,
+   "noms": [
+    "Val di Luce - Monte Gomito",
+    "Casa Cantoniera - Monte Gomito",
+    "Monte Gomito",
+    "Abetone - Selletta (Buca della Terra)",
+    "Le Regine - Selletta",
+    "Villa Imperatori - Selletta",
+    "Cutigliano-Doganaccia",
+    "Faggio di Maria"
+   ]
+  },
+  "Campo Felice": {
+   "n": 25,
+   "noms": [
+    "Cisterna",
+    "Snow Park",
+    "Scuola Brecciara",
+    "Colle Destro",
+    "Colle Sinistro",
+    "Cerchiare",
+    "Campo Felice",
+    "Monte Rotondo"
+   ]
+  },
+  "Ovindoli": {
+   "n": 25,
+   "noms": [
+    "Cisterna",
+    "Snow Park",
+    "Scuola Brecciara",
+    "Colle Destro",
+    "Colle Sinistro",
+    "Cerchiare",
+    "Campo Felice",
+    "Monte Rotondo"
+   ]
+  },
+  "Palumbosila": {
+   "n": 5,
+   "noms": [
+    "Cabinovia Monte Curcio",
+    "Funivia Lorica",
+    "Valle D'Inferno 1",
+    "Valle D'Inferno 2",
+    "Valle del Cavaliere"
+   ]
+  },
+  "Campitello Matese": {
+   "n": 7,
+   "noms": [
+    "Del Caprio",
+    "Anfiteatro",
+    "Nastro trasportatore",
+    "Piana",
+    "San Nicola",
+    "Capo d'Acqua",
+    "Lavarelle"
+   ]
+  },
+  "Hopfgarten": {
+   "n": 79,
+   "noms": [
+    "Alpenrosenbahn I",
+    "Laubkogel",
+    "Fleidingbahn",
+    "Windauberg",
+    "Talkaser",
+    "Hexenwasserbahn",
+    "Hohe Salve",
+    "Keat"
+   ]
+  },
+  "Serfaus": {
+   "n": 55,
+   "noms": [
+    "Planseggbahn",
+    "Alpkopf",
+    "Obere Scheidbahn",
+    "Scheidbahn",
+    "Arrezjochbahn",
+    "Pezidbahn",
+    "Sunliner",
+    "Sonnenbahn Ladis-Fiss"
+   ]
+  },
+  "Fiss": {
+   "n": 57,
+   "noms": [
+    "Planseggbahn",
+    "Alpkopf",
+    "Obere Scheidbahn",
+    "Scheidbahn",
+    "Pezidbahn",
+    "Sunliner",
+    "Sonnenbahn Ladis-Fiss",
+    "Rastbahn"
+   ]
+  },
+  "Ladis": {
+   "n": 56,
+   "noms": [
+    "Planseggbahn",
+    "Alpkopf",
+    "Obere Scheidbahn",
+    "Scheidbahn",
+    "Sunliner",
+    "Sonnenbahn Ladis-Fiss",
+    "Rastbahn",
+    "Schöngampbahn"
+   ]
+  },
+  "Zell am Ziller": {
+   "n": 85,
+   "noms": [
+    "4er Nordhang",
+    "6er Knorren",
+    "Penken-Express",
+    "8er Tappenalmbahn",
+    "150er Tux",
+    "Hochzillertal I",
+    "8er Schnee-Express",
+    "4er Wedelexpress"
+   ]
+  },
+  "Gerlos": {
+   "n": 58,
+   "noms": [
+    "Speedy Filzsteinbahn",
+    "Plattenkogel X-Press II",
+    "Sonnwendkopfbahn",
+    "Isskogelbahn",
+    "Karspitz X-Press",
+    "Rosenalmbahn 1",
+    "Kreuzjoch X-Press",
+    "Hanser X-Press"
+   ]
+  },
+  "Königsleiten": {
+   "n": 39,
+   "noms": [
+    "Speedy Filzsteinbahn",
+    "Plattenkogel X-Press II",
+    "Sonnwendkopfbahn",
+    "Isskogelbahn",
+    "Duxer 6er Bubble",
+    "Handlalmlift",
+    "Teufeltal",
+    "Plattenkogel X-Press I"
+   ]
+  },
+  "Wildschönau": {
+   "n": 38,
+   "noms": [
+    "Wiedersbergerhornbahn (Sektion I)",
+    "Schatzbergbahn II",
+    "Schatzbergbahn I",
+    "Pöglbahn",
+    "Galtenberglift",
+    "Wiedersbergerhornbahn (Sektion II)",
+    "Muldenlift",
+    "Kohlgrubenlift"
+   ]
+  },
+  "Kaltenbach": {
+   "n": 60,
+   "noms": [
+    "Hochzillertal I",
+    "8er Schnee-Express",
+    "4er Wedelexpress",
+    "Zillertal Shuttle",
+    "Holzalm",
+    "Karspitz X-Press",
+    "Rosenalmbahn 1",
+    "Kreuzjoch X-Press"
+   ]
+  },
+  "Hochfügen": {
+   "n": 59,
+   "noms": [
+    "8er Horbergjoch",
+    "6er Wanglspitz",
+    "8er Tappenalmbahn",
+    "150er Tux",
+    "Hochzillertal I",
+    "8er Schnee-Express",
+    "4er Wedelexpress",
+    "Zillertal Shuttle"
+   ]
+  },
+  "Waidring": {
+   "n": 32,
+   "noms": [
+    "Gondelbahn Steinplatte",
+    "Steinplattenbahn",
+    "Plattenkogelbahn",
+    "Mösernbahn",
+    "Kapellenbahn",
+    "Schwarzloferbahn",
+    "Dürrnbachhorn Nostalgie-Sesselbahn",
+    "Almbahn I"
+   ]
+  },
+  "Nauders": {
+   "n": 27,
+   "noms": [
+    "Reschen-Piz Schöneben / Cabinovia Piz-Belpiano",
+    "Zirmbahn",
+    "Almlift",
+    "Gaislochbahn",
+    "Tscheyeckbahn",
+    "Bergkastelbahn",
+    "Mutzkopf",
+    "Lärchenhanglift I"
+   ]
+  },
+  "Glacier du Stubai": {
+   "n": 33,
+   "noms": [
+    "Schaufeljochbahn",
+    "Schlepplift Gaiskarferner",
+    "Doppelsesselbahn Pfaffengrat",
+    "6er Sesselbahn Fernau",
+    "6er Sessellift Murmelebahn",
+    "8er Sesselbahn Rotadl",
+    "6er Sesselbahn Eisjoch",
+    "Schlepplift Daunferner I"
+   ]
+  },
+  "Glacier de Hintertux": {
+   "n": 23,
+   "noms": [
+    "8er Sommerberg",
+    "Gletscherbus 1",
+    "Tuxerjoch",
+    "Sommerberg",
+    "Gletscherbus 2",
+    "4er Fernerhaus",
+    "Gletscherbus 3",
+    "Schlegeis"
+   ]
+  },
+  "Glacier du Kaunertal": {
+   "n": 12,
+   "noms": [
+    "Maseben",
+    "Maseben Schlepplift",
+    "Fernerlift",
+    "Nörderjoch I",
+    "Ochsenalmbahn 2",
+    "Karlesjochbahn",
+    "Falginjochbahn",
+    "Weißseejochbahn"
+   ]
+  },
+  "Hochzeiger": {
+   "n": 11,
+   "noms": [
+    "Hochzeigerbahn",
+    "Doppelsesselbahn Sechszeiger",
+    "Panoramabahn",
+    "Zirbenbahn",
+    "Lisslift",
+    "Zollberglift",
+    "Wiesenlift",
+    "Hahntennenlift"
+   ]
+  },
+  "Kühtai": {
+   "n": 26,
+   "noms": [
+    "HochAlterBahn",
+    "Wiesbergbahn",
+    "StartBahn",
+    "Schwarzmooslift",
+    "Sonnenlift",
+    "DreiSeenBahn",
+    "Alpenrosenlift",
+    "HoheMutBahn"
+   ]
+  },
+  "Galtür": {
+   "n": 14,
+   "noms": [
+    "Ballunspitzbahn",
+    "Alpkogelbahn",
+    "Rückbringerlift",
+    "Klein-Zeinislift",
+    "Birkhahnbahn",
+    "Vermuntbahn",
+    "Übungslift Mathon",
+    "Schlepplift Silvrettasee"
+   ]
+  },
+  "See": {
+   "n": 55,
+   "noms": [
+    "Planseggbahn",
+    "Alpkopf",
+    "Obere Scheidbahn",
+    "Scheidbahn",
+    "Arrezjochbahn",
+    "Pezidbahn",
+    "Rastbahn",
+    "Schöngampbahn"
+   ]
+  },
+  "Muttereralm": {
+   "n": 47,
+   "noms": [
+    "Karleiten",
+    "Seegrubenbahn",
+    "Birgitzköpfl",
+    "Kasererwiese",
+    "Seegrube",
+    "Kreuzjochbahn",
+    "Peter Anich I",
+    "Muttereralmbahn"
+   ]
+  },
+  "Reutte – Hahnenkamm": {
+   "n": 20,
+   "noms": [
+    "Füssener Jöchle",
+    "Gondelbahn Neunerköpfle",
+    "Gundlift I",
+    "Gundlift II",
+    "Doppelsessellift Neunerköpfle",
+    "Ressebichl",
+    "Höfener Almbahn",
+    "Waldrast"
+   ]
+  },
+  "Vent": {
+   "n": 31,
+   "noms": [
+    "Festkoglbahn",
+    "Gipfellift",
+    "Roßkarbahn",
+    "Plattachbahn I",
+    "Hohe Mut Bahn I",
+    "Bruggenbodenlift",
+    "Steinmannbahn",
+    "Wiesenlift"
+   ]
+  },
+  "Venet": {
+   "n": 24,
+   "noms": [
+    "Sonnenbahn Ladis-Fiss",
+    "Schöngampbahn",
+    "Venetbahn",
+    "DSB Venet Süd",
+    "Weinbergbahn",
+    "Hüttenlift",
+    "Rifenalbahn",
+    "Hochzeigerbahn"
+   ]
+  },
+  "Kellerjoch": {
+   "n": 32,
+   "noms": [
+    "Zillertal Shuttle",
+    "Holzalm",
+    "Hüttegglift",
+    "Hoferlift",
+    "Waidoffen",
+    "Achteralm",
+    "Lamark I",
+    "Lamark II"
+   ]
+  },
+  "Nordkette": {
+   "n": 8,
+   "noms": [
+    "Seegrubenbahn",
+    "Hafelekarbahn",
+    "Kasererwiese",
+    "Seegrube",
+    "Frau-Hitt Warte",
+    "Hafelekarbahn Bergfahrt",
+    "Hafelekarbahn Talfahrt"
+   ]
+  },
+  "Obertilliach": {
+   "n": 10,
+   "noms": [
+    "Golzentippbahn",
+    "Glamplift",
+    "Compedal",
+    "Dorfberglift",
+    "Kanterlift",
+    "Bloaslift",
+    "Himbeergollift",
+    "Stubenlift"
+   ]
+  },
+  "Pertisau – Karwendel": {
+   "n": 21,
+   "noms": [
+    "Mosen",
+    "Christlum Express",
+    "Nordhang",
+    "Riederberg",
+    "Brandtal",
+    "Christlum",
+    "Mauritz",
+    "Rofan"
+   ]
+  },
+  "Biberwier": {
+   "n": 37,
+   "noms": [
+    "Ehrwalder Almbahn",
+    "Sonnenkar",
+    "Wetterwandeckbahn",
+    "GamsJet",
+    "Grubigsteinbahn",
+    "Family Jet",
+    "Marienbergbahn II",
+    "Skischullift Ehrwald"
+   ]
+  },
+  "Maurach – Rofan": {
+   "n": 24,
+   "noms": [
+    "Brandtal",
+    "Wittberg",
+    "Reitherkogelbahn",
+    "Nordlift",
+    "Brandachlift",
+    "Rofanlift II",
+    "Mauritz",
+    "Rofan"
+   ]
+  },
+  "Hoch-Imst": {
+   "n": 9,
+   "noms": [
+    "UAlm-Bahn",
+    "Alpjochbahn",
+    "Doppelsesselbahn Sechszeiger",
+    "Panoramabahn",
+    "Zirbenbahn",
+    "Lisslift",
+    "Malchbachlift",
+    "Galtwiesenlift"
+   ]
+  },
+  "Saalbach": {
+   "n": 74,
+   "noms": [
+    "Schönleitenbahn I",
+    "Magic 6er (Bergeralm)",
+    "Schönleiten 6er",
+    "Polten 8er",
+    "Muldenbahn 8er",
+    "Asitzbahn I",
+    "Panorama 6er",
+    "Asitzgipfelbahn 8er"
+   ]
+  },
+  "Hinterglemm": {
+   "n": 66,
+   "noms": [
+    "Schönleitenbahn I",
+    "Magic 6er (Bergeralm)",
+    "Schönleiten 6er",
+    "Polten 8er",
+    "Muldenbahn 8er",
+    "Panorama 6er",
+    "Asitzgipfelbahn 8er",
+    "Hochalmbahn"
+   ]
+  },
+  "Leogang": {
+   "n": 26,
+   "noms": [
+    "Schönleitenbahn I",
+    "Magic 6er (Bergeralm)",
+    "Schönleiten 6er",
+    "Polten 8er",
+    "Muldenbahn 8er",
+    "Asitzbahn I",
+    "Panorama 6er",
+    "Asitzgipfelbahn 8er"
+   ]
+  },
+  "Fieberbrunn": {
+   "n": 54,
+   "noms": [
+    "Spieleck 6er",
+    "Bernkogel 6er",
+    "Reiter-Ost 6er",
+    "Sunliner 4er",
+    "Hasenauerbahn",
+    "Hochalm 6er",
+    "Brunelle",
+    "Eggl"
+   ]
+  },
+  "Flachau": {
+   "n": 61,
+   "noms": [
+    "Sonntagskogelbahn III",
+    "Sonntagskogelbahn I",
+    "Hachau-Bahn",
+    "Rosskopfbahn",
+    "Schwarzwandbahn",
+    "Gamskogelbahn I",
+    "Tauernkarbahn",
+    "Flying Mozart I"
+   ]
+  },
+  "Wagrain": {
+   "n": 53,
+   "noms": [
+    "Alpendorf Gondelbahn",
+    "Stegbachlift",
+    "Sonntagskogelbahn III",
+    "Sonntagskogelbahn I",
+    "Hachau-Bahn",
+    "Flying Mozart I",
+    "Starjet 3",
+    "Rote 8er I"
+   ]
+  },
+  "St. Johann-Alpendorf": {
+   "n": 32,
+   "noms": [
+    "Alpendorf Gondelbahn",
+    "Stegbachlift",
+    "Sonntagskogelbahn III",
+    "Sonntagskogelbahn I",
+    "Hachau-Bahn",
+    "Flying Mozart I",
+    "Karbachalm",
+    "Sonntagskogelbahn II"
+   ]
+  },
+  "Lofer": {
+   "n": 19,
+   "noms": [
+    "Gondelbahn Steinplatte",
+    "Steinplattenbahn",
+    "Plattenkogelbahn",
+    "Mösernbahn",
+    "Kapellenbahn",
+    "Almbahn I",
+    "Almbahn II",
+    "Wildalmlift"
+   ]
+  },
+  "Mauterndorf – Grosseck-Speiereck": {
+   "n": 34,
+   "noms": [
+    "Königswiesenbahn",
+    "Tschaneckbahn",
+    "Gamskogelexpress",
+    "Bärenwiesenlift",
+    "Almbahn",
+    "Ainecklift",
+    "Branntweinerlift",
+    "Großeckbahn II"
+   ]
+  },
+  "Dachstein West": {
+   "n": 29,
+   "noms": [
+    "Hornbahn",
+    "Hornspitz Express I",
+    "Hornspitz Express II",
+    "Panorama Jet Zwieselalm",
+    "Törleckbahn",
+    "Hochkögllift",
+    "Angeralmbahn",
+    "Astauwinkel"
+   ]
+  },
+  "Rauris": {
+   "n": 17,
+   "noms": [
+    "Hohe Scharte",
+    "Gipfelbahn Fulseck I",
+    "Hochalmbahn",
+    "Kreuzbodenbahn",
+    "Gipfelbahn",
+    "Gratlift",
+    "Mühlwinkl",
+    "Hörndllift"
+   ]
+  },
+  "Werfenweng": {
+   "n": 16,
+   "noms": [
+    "8er-Kabinenbahn IKARUS",
+    "Karkogelbahn",
+    "Karalmlift",
+    "Lammertallift",
+    "Knabllift",
+    "Ostermaislift",
+    "Ladenberg II",
+    "4er-Sessellift Strussing"
+   ]
+  },
+  "Kleinarl – Shuttleberg": {
+   "n": 60,
+   "noms": [
+    "Alpendorf Gondelbahn",
+    "Stegbachlift",
+    "Sonntagskogelbahn III",
+    "Sonntagskogelbahn I",
+    "Hachau-Bahn",
+    "Rosskopfbahn",
+    "Schwarzwandbahn",
+    "Gamskogelbahn I"
+   ]
+  },
+  "Fanningberg": {
+   "n": 23,
+   "noms": [
+    "Ainecklift",
+    "Branntweinerlift",
+    "Großeckbahn II",
+    "Speiereck-Gipfelbahn",
+    "Trogalmbahn",
+    "Stockerboden",
+    "Sonnenbahn",
+    "Zirbenjet"
+   ]
+  },
+  "Uttendorf – Weissee": {
+   "n": 14,
+   "noms": [
+    "Rudolfshütte II",
+    "Medelz",
+    "Hüttenlift",
+    "Magnetköpflift",
+    "Rudolfshütte I",
+    "Tauernmoos",
+    "Schafbühellift",
+    "Zehnerlift"
+   ]
+  },
+  "Filzmoos": {
+   "n": 30,
+   "noms": [
+    "Papagenobahn",
+    "Törleckbahn",
+    "Astauwinkel",
+    "Monte Popolo 1",
+    "Popolo 2",
+    "Dachstein Südwandbahn",
+    "Rittisbergbahn",
+    "Gosaukammbahn"
+   ]
+  },
+  "Sportgastein": {
+   "n": 28,
+   "noms": [
+    "Goldbergbahn I",
+    "Weitmoser",
+    "Angertalbahn",
+    "Gletscher Jet",
+    "Panoramabahn Klühspies",
+    "Eisseebahn",
+    "Schwarzkopfbahn",
+    "Schlepplift Mittelstation"
+   ]
+  },
+  "Radstadt – Altenmarkt": {
+   "n": 60,
+   "noms": [
+    "Rosskopfbahn",
+    "Schwarzwandbahn",
+    "Gamskogelbahn I",
+    "Tauernkarbahn",
+    "Starjet 3",
+    "Rote 8er I",
+    "Spacejet 3",
+    "spacejet 2"
+   ]
+  },
+  "Forstau – Fageralm": {
+   "n": 51,
+   "noms": [
+    "Tauernkarbahn",
+    "Papagenobahn",
+    "Popolo 2",
+    "Tauernkarlift",
+    "Rittisbergbahn",
+    "Rittislift",
+    "Silver Jet",
+    "Gasselhöhe II"
+   ]
+  },
+  "Unken – Heutal": {
+   "n": 14,
+   "noms": [
+    "Dürrnbachhorn Nostalgie-Sesselbahn",
+    "Unternbergbahn",
+    "Wildalmlift",
+    "Seilbahn Reiteralpe",
+    "Drag Lift 1",
+    "Chiemgau Arena Lift",
+    "Sattelkurvenlift",
+    "Kessel-Lift Inzell"
+   ]
+  },
+  "Schruns": {
+   "n": 36,
+   "noms": [
+    "Hüttenkopfbahn",
+    "Sesselbahn Matschwitz",
+    "Rätikonbahn",
+    "Kristberglift",
+    "Sattellift",
+    "Zamang Bahn",
+    "Golmerbahn 1",
+    "Sücka"
+   ]
+  },
+  "St. Gallenkirch": {
+   "n": 52,
+   "noms": [
+    "Kristberglift",
+    "Sattellift",
+    "Madrisella",
+    "Schwarzköpfle",
+    "Nova",
+    "Vermuntbahn",
+    "Zamang Bahn",
+    "Tafamuntbahn"
+   ]
+  },
+  "Gaschurn": {
+   "n": 34,
+   "noms": [
+    "Ballunspitzbahn",
+    "Alpkogelbahn",
+    "Rückbringerlift",
+    "Klein-Zeinislift",
+    "Birkhahnbahn",
+    "Madrisella",
+    "Schwarzköpfle",
+    "Nova"
+   ]
+  },
+  "Damüls": {
+   "n": 46,
+   "noms": [
+    "Uga-Express",
+    "Mellaubahn",
+    "Elsenkopf",
+    "Walisgaden",
+    "Furka",
+    "Oberdamüls",
+    "Fallenbodenlift",
+    "Wildgunten"
+   ]
+  },
+  "Mellau": {
+   "n": 51,
+   "noms": [
+    "Seilbahn Bezau",
+    "Uga-Express",
+    "Mellaubahn",
+    "Elsenkopf",
+    "Walisgaden",
+    "Furka",
+    "Oberdamüls",
+    "Seeblick"
+   ]
+  },
+  "Brand – Brandnertal": {
+   "n": 22,
+   "noms": [
+    "Lünerseebahn",
+    "Dorfbahn",
+    "Palüdbahn",
+    "Melkbodenlift",
+    "Glattjochbahn",
+    "Schneeflucht II",
+    "Schneeflucht I",
+    "Täli"
+   ]
+  },
+  "Golm": {
+   "n": 28,
+   "noms": [
+    "Hüttenkopfbahn",
+    "Sesselbahn Matschwitz",
+    "Rätikonbahn",
+    "Kristberglift",
+    "Sattellift",
+    "Lünerseebahn",
+    "Zamang Bahn",
+    "Golmerbahn 1"
+   ]
+  },
+  "Gargellen": {
+   "n": 43,
+   "noms": [
+    "Madrisella",
+    "Schwarzköpfle",
+    "Nova",
+    "Jöchle Bahn",
+    "Rinderhütte",
+    "Albeina II",
+    "Madrisa",
+    "Madrisabahn"
+   ]
+  },
+  "Schoppernau – Diedamskopf": {
+   "n": 37,
+   "noms": [
+    "Zafernabahn",
+    "Seilbahn Bezau",
+    "Doppelsessellift Walmendingerhorn",
+    "Muttelberg",
+    "Walmendingerhornbahn",
+    "Diedamskopfbahn I",
+    "Diedamskopfbahn II",
+    "Panoramabahn"
+   ]
+  },
+  "Mittelberg – Walmendingerhorn": {
+   "n": 56,
+   "noms": [
+    "Zafernabahn",
+    "Kanzelwandbahn",
+    "Zwerenalpbahn",
+    "Zweiländerbahn",
+    "Möserbahn",
+    "Fellhornbahn I",
+    "See-Eckbahn",
+    "Scheidtobelbahn"
+   ]
+  },
+  "Ifen (Kleinwalsertal)": {
+   "n": 47,
+   "noms": [
+    "Zafernabahn",
+    "Kanzelwandbahn",
+    "Zwerenalpbahn",
+    "Zweiländerbahn",
+    "Möserbahn",
+    "Fellhornbahn I",
+    "See-Eckbahn",
+    "Scheidtobelbahn"
+   ]
+  },
+  "Sonnenkopf (Klösterle)": {
+   "n": 46,
+   "noms": [
+    "Übungshangbahn",
+    "Albonabahn I",
+    "Kristberglift",
+    "Sattellift",
+    "Zamang Bahn",
+    "Muggengratbahn",
+    "Albonagratbahn",
+    "Sennigrat Bahn I"
+   ]
+  },
+  "Laterns – Gapfohl": {
+   "n": 26,
+   "noms": [
+    "Walisgaden",
+    "Furka",
+    "Oberdamüls",
+    "Sesselbahn Nob",
+    "Sesselbahn Gapfohl",
+    "Fallenbodenlift",
+    "Seilbahn Schnifisberg",
+    "Ragaz"
+   ]
+  },
+  "Bödele": {
+   "n": 27,
+   "noms": [
+    "Seilbahn Bezau",
+    "Karrenseilbahn",
+    "Seeblick",
+    "Lanklift",
+    "Hochälpele",
+    "Alpenblick",
+    "Sohmsberg Schlepplift",
+    "Zipfellift 2.0"
+   ]
+  },
+  "Schetteregg": {
+   "n": 28,
+   "noms": [
+    "Seilbahn Bezau",
+    "Hochschelpenbahn",
+    "Gschwendlift II",
+    "Diedamskopfbahn II",
+    "Panoramabahn",
+    "Plateaulift",
+    "Krüzlelift",
+    "Hochhäderich I"
+   ]
+  },
+  "Hochhäderich": {
+   "n": 54,
+   "noms": [
+    "Imbergbahn",
+    "Fuchskarlift",
+    "Bärenlochlift",
+    "Hohenegglift",
+    "Fluhexpress",
+    "Babylift",
+    "Hochbühllift",
+    "Schwabenhoflift"
+   ]
+  },
+  "Schladming": {
+   "n": 60,
+   "noms": [
+    "Dachstein Südwandbahn",
+    "Hauser Kaiblingbahn",
+    "Kaiblinggrat",
+    "Kaibling 6er",
+    "Gipfelbahn",
+    "Höfi-Express I",
+    "Höfi-Express II",
+    "Senderbahn"
+   ]
+  },
+  "Haus im Ennstal": {
+   "n": 43,
+   "noms": [
+    "Galsterbergalmbahn",
+    "Gipfelbahn Vorderkahr",
+    "Hauser Kaiblingbahn",
+    "Kaiblinggrat",
+    "Kaibling 6er",
+    "Gipfelbahn",
+    "Höfi-Express I",
+    "Höfi-Express II"
+   ]
+  },
+  "Pichl – Reiteralm": {
+   "n": 52,
+   "noms": [
+    "Papagenobahn",
+    "Dachstein Südwandbahn",
+    "Mitterhausalm II",
+    "Weitmoos-Tellerlift",
+    "Weitmooslift",
+    "Fritz-Blitz",
+    "Planaibahn II",
+    "Planaibahn I"
+   ]
+  },
+  "Tauplitz": {
+   "n": 19,
+   "noms": [
+    "Bergbahn Tauplitz I",
+    "Schneiderkogel",
+    "Lärchkogellift",
+    "Lawinenstein",
+    "Schartenlift",
+    "Bergbahn Tauplitz II",
+    "Tauplitzseelift",
+    "Großseelift I"
+   ]
+  },
+  "Turracher Höhe": {
+   "n": 18,
+   "noms": [
+    "Kornockbahn",
+    "Turrachbahn",
+    "Sonnenbahn",
+    "Seitensprunglift",
+    "Weitentallift",
+    "Zirbenwaldbahn",
+    "Wildkopfbahn",
+    "Hüttenexpress"
+   ]
+  },
+  "Kreischberg": {
+   "n": 10,
+   "noms": [
+    "Sixpack",
+    "Sunshine II",
+    "Sunshine I",
+    "Rosenkranzlift",
+    "Rosenkranz 8er",
+    "Vierersesselbahn Schopfart",
+    "Kreischberg 10er I",
+    "Riegleralm 10er"
+   ]
+  },
+  "Altaussee – Loser": {
+   "n": 9,
+   "noms": [
+    "Sandling Jet Lift",
+    "Loserfenster",
+    "Schilift Zlaim",
+    "Sommersitz",
+    "Sonnleiten",
+    "26",
+    "Panoramabahn Loser"
+   ]
+  },
+  "Riesneralm": {
+   "n": 14,
+   "noms": [
+    "Gläserbodenlift",
+    "Plannereckbahn",
+    "Kleiner Rotbühellift",
+    "Riesnerbahn",
+    "Krispenbahn",
+    "Panorama-6er",
+    "Rotbühelbahn (Planner-Jet)",
+    "Krispini Express"
+   ]
+  },
+  "Lachtal": {
+   "n": 11,
+   "noms": [
+    "Lachtal",
+    "Hebertlift 2",
+    "Schönberglift",
+    "Dietrichalmlift",
+    "Zinkenlift",
+    "Schönberg Schaukel",
+    "Tanzstattlift",
+    "Hebert 1"
+   ]
+  },
+  "Spital am Semmering – Stuhleck": {
+   "n": 22,
+   "noms": [
+    "Zau[:ber:]g Kabinenbahn",
+    "Stuhleckbahn",
+    "Steinbachalmbahn",
+    "Weißenelfbahn",
+    "Promibahn",
+    "Schieferwiesenlift II",
+    "Schmolllift 1",
+    "Schmolllift 2"
+   ]
+  },
+  "Präbichl": {
+   "n": 8,
+   "noms": [
+    "Polster Quattro",
+    "Grübl Quattro",
+    "Weidtallift",
+    "Polster Classic",
+    "Übungslift",
+    "Arenalift",
+    "Zauberteppich"
+   ]
+  },
+  "Planneralm": {
+   "n": 13,
+   "noms": [
+    "Gläserbodenlift",
+    "Plannereckbahn",
+    "Kleiner Rotbühellift",
+    "Riesnerbahn",
+    "Krispenbahn",
+    "Panorama-6er",
+    "Rotbühelbahn (Planner-Jet)",
+    "Krispini Express"
+   ]
+  },
+  "St. Lambrecht – Grebenzen": {
+   "n": 8,
+   "noms": [
+    "Starnberglift 2",
+    "Grebenzenbahn",
+    "Starnberglift 1",
+    "Dreiwiesenlift",
+    "Grebenzenlift",
+    "5 - Sonnenlift",
+    "Greben10"
+   ]
+  },
+  "Pruggern – Galsterberg": {
+   "n": 19,
+   "noms": [
+    "Galsterbergalmbahn",
+    "Gipfelbahn Vorderkahr",
+    "Hauser Kaiblingbahn",
+    "Kaiblinggrat",
+    "Kaibling 6er",
+    "Gipfelbahn",
+    "Höfi-Express I",
+    "Höfi-Express II"
+   ]
+  },
+  "Obdach – Rieseralm": {
+   "n": 8,
+   "noms": [
+    "Schilift Obdach",
+    "Lift 1",
+    "Lift 2",
+    "Lift 4",
+    "Tonnerhütte Lift",
+    "Kirchenlift",
+    "Lift 5",
+    "Lift 3"
+   ]
+  },
+  "Ramsau am Dachstein – Rittisberg": {
+   "n": 54,
+   "noms": [
+    "Papagenobahn",
+    "Dachstein Südwandbahn",
+    "Fritz-Blitz",
+    "Planaibahn II",
+    "Planaibahn I",
+    "Fastenberg 6er",
+    "Lärchkogelbahn",
+    "Planai West I"
+   ]
+  },
+  "Niederalpl": {
+   "n": 9,
+   "noms": [
+    "Muldenlift",
+    "Sonnkogellift",
+    "Brunnalmlift",
+    "Niederalplbahn",
+    "Waldrandlift",
+    "Sohlalmlift",
+    "Wetterinlift",
+    "Panorama 4er Sesselift"
+   ]
+  },
+  "Hirschegg – Salzstiegl": {
+   "n": 9,
+   "noms": [
+    "Zwergenlift",
+    "Speiklift I",
+    "Schilift Kleinlobming",
+    "Buchenlift",
+    "Slalom Lift",
+    "Muldenlift",
+    "Speiklift II"
+   ]
+  },
+  "Mariazell – Bürgeralpe": {
+   "n": 12,
+   "noms": [
+    "Bürgeralpe Express",
+    "4er Sesselbahn St. Sebastian",
+    "Bodenbauer-Express",
+    "Gipfelbahn",
+    "Hofstattlift",
+    "Jubiläumslift",
+    "Übungslift Zuckerwiese",
+    "Birkischlepper"
+   ]
+  },
+  "Hohentauern": {
+   "n": 5,
+   "noms": [
+    "Tauernlift",
+    "Wirtsalmlift 2",
+    "Edelrautelift",
+    "Wirtsalmlift 1",
+    "Übungslift"
+   ]
+  },
+  "Veitsch – Brunnalm": {
+   "n": 10,
+   "noms": [
+    "Muldenlift",
+    "Sonnkogellift",
+    "Brunnalmlift",
+    "Niederalplbahn",
+    "Waldrandlift",
+    "Sohlalmlift",
+    "Wetterinlift",
+    "Panorama 4er Sesselift"
+   ]
+  },
+  "Nassfeld": {
+   "n": 29,
+   "noms": [
+    "Millennium-Express Sektion I",
+    "Gartnerkofelbahn",
+    "Millennium-Express Sektion III",
+    "Millennium-Express Sektion II",
+    "Zweikofelbahn",
+    "Trogkofelbahn",
+    "6er Mössernbahn",
+    "Trögl-6er-Sesselbahn"
+   ]
+  },
+  "Bad Kleinkirchheim": {
+   "n": 31,
+   "noms": [
+    "Kaiserburgbahn I",
+    "Maibrunnbahn",
+    "Priedröflift",
+    "Höhenlift",
+    "Wiesernockbahn",
+    "Schartenbahn",
+    "Spitzeckbahn",
+    "Biosphärenparkbahn Brunnach"
+   ]
+  },
+  "Katschberg": {
+   "n": 29,
+   "noms": [
+    "Königswiesenbahn",
+    "Tschaneckbahn",
+    "Gamskogelexpress",
+    "Bärenwiesenlift",
+    "Almbahn",
+    "Ainecklift",
+    "Branntweinerlift",
+    "Großeckbahn II"
+   ]
+  },
+  "Heiligenblut": {
+   "n": 10,
+   "noms": [
+    "Rossbach",
+    "Schareck",
+    "Tunnelbahn Fleißalm",
+    "Fleißbahn",
+    "Ederfeld",
+    "Viehbühel",
+    "Tauernberg",
+    "Panoramabahn"
+   ]
+  },
+  "Gerlitzen": {
+   "n": 20,
+   "noms": [
+    "Kanzelbahn",
+    "Kanzelbahn II",
+    "Neugarten 8er-Carving-Jet",
+    "Klösterlebahn II",
+    "Pacheinerlift",
+    "Klösterlebahn I",
+    "Lodronlift",
+    "Wörthersee 4er-Freeride-Jet"
+   ]
+  },
+  "Mölltaler Gletscher": {
+   "n": 12,
+   "noms": [
+    "Goldbergbahn I",
+    "Gletscher Jet",
+    "Panoramabahn Klühspies",
+    "Eisseebahn",
+    "Schwarzkopfbahn",
+    "Schlepplift Mittelstation",
+    "Stübelelift",
+    "Goldbergbahn II"
+   ]
+  },
+  "Klippitztörl": {
+   "n": 6,
+   "noms": [
+    "DSL Hochegger",
+    "Bärenwaldlift",
+    "Kuhgraben II",
+    "Kuhgraben I",
+    "Flutlichtlift",
+    "Mosinzlift"
+   ]
+  },
+  "Spittal – Goldeck": {
+   "n": 8,
+   "noms": [
+    "6er SB Bärnbiss",
+    "6er SB Gipfelbahn \"Skyliner\"",
+    "Goldeckbahn",
+    "Übungslift 1",
+    "Übungslift 2"
+   ]
+  },
+  "Hochrindl": {
+   "n": 8,
+   "noms": [
+    "Platzermuldenlift",
+    "Zirbenlift 2",
+    "Zirbenlift 1",
+    "Kegellift",
+    "Stoichartlift",
+    "4er Sesselbahn Sonnlift",
+    "Kruckenlift"
+   ]
+  },
+  "Koralpe": {
+   "n": 14,
+   "noms": [
+    "Raiffeisenlift",
+    "Wasserhanggipfellift",
+    "Göslerlift",
+    "Schneelochlift",
+    "Brandrückenlift II",
+    "Brandrückenlift I",
+    "Weinofenlift II",
+    "Weinofenlift I"
+   ]
+  },
+  "Weinebene": {
+   "n": 17,
+   "noms": [
+    "Raiffeisenlift",
+    "Wasserhanggipfellift",
+    "Göslerlift",
+    "Schneelochlift",
+    "Brandrückenlift II",
+    "Brandrückenlift I",
+    "Weinofenlift II",
+    "Weinofenlift I"
+   ]
+  },
+  "Petzen": {
+   "n": 7,
+   "noms": [
+    "Stollenlift",
+    "Siebenhüttenlift",
+    "Übungslift",
+    "Kabinenbahn Petzen",
+    "Quellenlift"
+   ]
+  },
+  "St. Urban – Simonhöhe": {
+   "n": 7,
+   "noms": [
+    "Paulsberglift",
+    "Nordlift",
+    "Bärentallift",
+    "Hochecklift",
+    "Muldenlift",
+    "Sonnenlift"
+   ]
+  },
+  "Arnoldstein – Dreiländereck": {
+   "n": 26,
+   "noms": [
+    "Vitranc 1",
+    "Vitranc 2",
+    "Dolenčev rut",
+    "Mojca 2",
+    "Mojca 1",
+    "Rožle",
+    "Kekec",
+    "Brsnina"
+   ]
+  },
+  "Mallnitz – Ankogel": {
+   "n": 10,
+   "noms": [
+    "Reichebenlift",
+    "Köfelelift I",
+    "Köfelelift II",
+    "Ankogelbahn 1",
+    "Ankogelschlepplift",
+    "Goldbergbahn II",
+    "Kreuzkogellift",
+    "Ankogelbahn 2"
+   ]
+  },
+  "Flattnitz – Hirnkopf": {
+   "n": 17,
+   "noms": [
+    "Turrachbahn",
+    "Sonnenbahn",
+    "Seitensprunglift",
+    "Weitentallift",
+    "Zirbenwaldbahn",
+    "Wildkopfbahn",
+    "Panoramabahn",
+    "Übungswiesenlift"
+   ]
+  },
+  "Falkert – Heidialm": {
+   "n": 42,
+   "noms": [
+    "Kaiserburgbahn I",
+    "Maibrunnbahn",
+    "Priedröflift",
+    "Höhenlift",
+    "Wiesernockbahn",
+    "Schartenbahn",
+    "Spitzeckbahn",
+    "Biosphärenparkbahn Brunnach"
+   ]
+  },
+  "Hinterstoder – Höss": {
+   "n": 26,
+   "noms": [
+    "Gammeringlift",
+    "Junior Jet",
+    "Frauenkarlift",
+    "Kinderland I",
+    "Höss-Express",
+    "2000er Lift",
+    "Lärchenlift",
+    "Schullift"
+   ]
+  },
+  "Grünau – Kasberg": {
+   "n": 12,
+   "noms": [
+    "Kasbergbahn",
+    "Gruppenumlaufbahn",
+    "Farrenau",
+    "Jagerspitz",
+    "Hochberg - Ost",
+    "Ochsenboden",
+    "Spitzplaneck",
+    "Fun Jet"
+   ]
+  },
+  "Spital am Pyhrn – Wurzeralm": {
+   "n": 19,
+   "noms": [
+    "Gammeringlift",
+    "Junior Jet",
+    "Frauenkarlift",
+    "Kinderland I",
+    "Schilift SG. Weißenbach",
+    "Höss-Express",
+    "2000er Lift",
+    "Lärchenlift"
+   ]
+  },
+  "Hochficht": {
+   "n": 10,
+   "noms": [
+    "Hochfichtbahn",
+    "Rehberglift I",
+    "Schwarzenbergbahn",
+    "Reischlbergbahn II",
+    "Rehberglift II",
+    "Zwieselbergbahn",
+    "Reischa Junior Park",
+    "Fichtl Kids Park"
+   ]
+  },
+  "Obertraun – Krippenstein": {
+   "n": 10,
+   "noms": [
+    "Krippensteinbahn 1",
+    "Krippensteinbahn 2",
+    "Krippensteinbahn 3",
+    "Dachstein Südwandbahn",
+    "Sessellift Krippenstein",
+    "Schneemandl Lift",
+    "Bundesheer-Seilbahn"
+   ]
+  },
+  "Ebensee – Feuerkogel": {
+   "n": 13,
+   "noms": [
+    "Feuerkogelseilbahn",
+    "6er Sesselbahn Gruber",
+    "8er Kabinenbahn Gsoll",
+    "Babylift",
+    "Schlepplift Edeltal",
+    "Schlepplift Steinkogel",
+    "Schlepplift Heumahdgupf",
+    "Taferl 2"
+   ]
+  },
+  "Göstling – Hochkar": {
+   "n": 10,
+   "noms": [
+    "Großes Kar",
+    "Draxlerloch",
+    "Hochkarbahn",
+    "Häsing",
+    "Almlift",
+    "Leckerplan",
+    "Sonnenlift",
+    "Übungslift Zagerlboden"
+   ]
+  },
+  "Unterberg": {
+   "n": 12,
+   "noms": [
+    "Gipfellift",
+    "Salamander Schlepplift",
+    "Karnerbodenlift",
+    "Gipfellift 1",
+    "Gipfellift 2",
+    "Tellerlift",
+    "Schneidlift",
+    "Schneeberg 4er Sesselbahn"
+   ]
+  },
+  "Lackenhof – Ötscher": {
+   "n": 15,
+   "noms": [
+    "Großer Ötscher - Sessellift",
+    "Fuchswald 1",
+    "Kleiner Ötschersessellift",
+    "Eibenkogl",
+    "Gipfelbahn",
+    "Fuchswald 2",
+    "Kälberhalt",
+    "Ahornlift"
+   ]
+  },
+  "Mitterbach – Gemeindealpe": {
+   "n": 15,
+   "noms": [
+    "Großer Ötscher - Sessellift",
+    "Bürgeralpe Express",
+    "4er Sesselbahn St. Sebastian",
+    "Bodenbauer-Express",
+    "Gipfelbahn",
+    "Förderband",
+    "Hofstattlift",
+    "Jubiläumslift"
+   ]
+  },
+  "Semmering – Zauberberg": {
+   "n": 20,
+   "noms": [
+    "Raxseilbahn",
+    "Zau[:ber:]g Kabinenbahn",
+    "Stuhleckbahn",
+    "Steinbachalmbahn",
+    "Weißenelfbahn",
+    "Promibahn",
+    "Schieferwiesenlift II",
+    "Schmolllift 1"
+   ]
+  },
+  "Mönichkirchen – Mariensee": {
+   "n": 17,
+   "noms": [
+    "Mariensee Talstation",
+    "Sonnenbahn",
+    "Schwaigbahn",
+    "Panoramabahn",
+    "Hannesen I",
+    "Arabichllift",
+    "Tellerlift Schwaig",
+    "Ortsschilift Kirchberg"
+   ]
+  },
+  "Annaberg": {
+   "n": 14,
+   "noms": [
+    "4er Sesselbahn Hennesteck",
+    "4er Sesselbahn Söllnreith",
+    "Almboden",
+    "Förderband",
+    "Reidl-Lift IV",
+    "Babylift",
+    "Turmkogellift II",
+    "Übungslift"
+   ]
+  },
+  "Maribor – Pohorje": {
+   "n": 16,
+   "noms": [
+    "Sedežnica Poštela",
+    "Dvosedežnica Stolp",
+    "Areh",
+    "Štirisedežnica Ruška",
+    "Sedežnica Sleme",
+    "Vlenčnica Videc",
+    "Partizanka 1",
+    "Partizanka 2"
+   ]
+  },
+  "Krvavec": {
+   "n": 17,
+   "noms": [
+    "Kabinska žičnica Krvavec",
+    "Gospinca",
+    "Vrh Krvavca",
+    "Tiha dolina",
+    "Njivice 1",
+    "Njivice 2",
+    "Zvoh",
+    "Kriška planina"
+   ]
+  },
+  "Vogel": {
+   "n": 10,
+   "noms": [
+    "Orlove Glave",
+    "Šija",
+    "Zadnji Vogel",
+    "Konta",
+    "Brunarica",
+    "Storeč",
+    "Nihalka Vogel",
+    "Kratki plaz"
+   ]
+  },
+  "Kranjska Gora": {
+   "n": 18,
+   "noms": [
+    "Vitranc 1",
+    "Vitranc 2",
+    "Dolenčev rut",
+    "Mojca 2",
+    "Mojca 1",
+    "Rožle",
+    "Kekec",
+    "Brsnina"
+   ]
+  },
+  "Cerkno": {
+   "n": 7,
+   "noms": [
+    "Dolina",
+    "Lom",
+    "Brdo A",
+    "Počivalo",
+    "Davča",
+    "Grič"
+   ]
+  },
+  "Rogla": {
+   "n": 18,
+   "noms": [
+    "Planja",
+    "Ostruščica 2",
+    "Košuta",
+    "Jasa",
+    "Jurgovo II",
+    "Jurgovo I",
+    "Velka",
+    "Črni vrh"
+   ]
+  },
+  "Golte": {
+   "n": 6,
+   "noms": [
+    "Žekovec",
+    "Smrekovec",
+    "Medvedjak",
+    "Stari Stani",
+    "Ročka",
+    "Morava"
+   ]
+  },
+  "Stari vrh": {
+   "n": 6,
+   "noms": [
+    "6 sedežnica",
+    "Raufnk",
+    "Kopa",
+    "Dolina",
+    "Lom"
    ]
   }
  }
