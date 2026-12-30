@@ -1,1 +1,80 @@
-[]
+[
+ {
+  "hasBeenCreatedBy": {
+   "legalName": "Les Arcs Bourg Saint Maurice Tourisme",
+   "identifier": "428",
+   "uri": "https://data.datatourisme.fr/13/8d7d8ee0-69cb-3cbb-b816-bbb65d56947e",
+   "homepage": [
+    "https://www.lesarcs.com/"
+   ]
+  },
+  "isLocatedAt": [
+   {
+    "geo": {
+     "elevation": 2680,
+     "latitude": 45.555135,
+     "longitude": 6.836231
+    },
+    "address": [
+     {
+      "hasAddressCity": {
+       "insee": "73054",
+       "label": {
+        "@fr": "Bourg-Saint-Maurice"
+       }
+      },
+      "streetAddress": [
+       "Sommet Varet",
+       "Arc 2000"
+      ],
+      "postalCode": "73700",
+      "addressLocality": "Bourg-Saint-Maurice"
+     }
+    ]
+   }
+  ],
+  "lastUpdate": "2026-12-29",
+  "hasDescription": [
+   {
+    "hasTranslatedProperty": [
+     {
+      "date": "2026-12-21",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "es"
+     },
+     {
+      "date": "2026-12-21",
+      "predicate": "shortDescription",
+      "contributor": "https://api.deepl.com/v2/translate",
+      "language": "it"
+     }
+    ],
+    "shortDescription": {
+     "@fr": "Avec la tyrolienne de l'Aiguille Rouge, les plus téméraires peuvent s’élancer à 130 km/h pour une envolée d'1,8 km de long. Cette expérience unique se vit en SOLO ou en DUO, pour partager des sensations vertigineuses, assis ou allongé."
+    }
+   }
+  ],
+  "label": {
+   "@fr": "La Tyrolienne de l'Aiguille Rouge"
+  },
+  "type": [
+   "PointOfInterest",
+   "PlaceOfInterest",
+   "SportsAndLeisurePlace"
+  ],
+  "lastUpdateDatatourisme": "2026-12-30T09:21:00.052Z",
+  "hasContact": [
+   {
+    "telephone": [
+     "+33 4 79 04 25 03"
+    ],
+    "homepage": [
+     "https://www.lesarcs-peiseyvallandry.com/fr/tyrolienne-aiguille-rouge"
+    ]
+   }
+  ],
+  "uri": "https://data.datatourisme.fr/13/a51fa4d5-c3a6-3a4c-8097-0353a5ef5864",
+  "uuid": "2f11b5db-1065-395a-8316-a9f2ef81c76d"
+ }
+]

@@ -4105,5 +4105,334 @@
    "canyoning": 0,
    "escalade": 2
   }
+ },
+ "Les Arcs": {
+  "activites": 37,
+  "exemples": [
+   "La Tyrolienne de l'Aiguille Rouge",
+   "Luge 1800 - La piste de luge à Arc 1800",
+   "Luge 2000 - La piste de luge à Arc 2000",
+   "Espace luge",
+   "Espace luge"
+  ],
+  "termes": {
+   "tyrolienne": 1,
+   "luge": 8,
+   "accrobranche": 1,
+   "aventure": 7,
+   "via ferrata": 1,
+   "parapente": 8,
+   "vtt": 3,
+   "bike park": 1,
+   "rafting": 2,
+   "canyoning": 0,
+   "escalade": 6
+  }
+ },
+ "Saint-Gervais": {
+  "activites": 71,
+  "exemples": [
+   "Pistes de luge du Bettex",
+   "Espace luge à Cuchet",
+   "Espace luge à La Cry",
+   "Laluge",
+   "Piste de luge Prarion"
+  ],
+  "termes": {
+   "tyrolienne": 0,
+   "luge": 11,
+   "accrobranche": 0,
+   "aventure": 1,
+   "via ferrata": 3,
+   "parapente": 7,
+   "vtt": 28,
+   "bike park": 2,
+   "rafting": 3,
+   "canyoning": 2,
+   "escalade": 14
+  }
+ },
+ "La Rosière": {
+  "activites": 33,
+  "exemples": [
+   "La Tyrolienne de l'Aiguille Rouge",
+   "Luge 1800 - La piste de luge à Arc 1800",
+   "Luge 2000 - La piste de luge à Arc 2000",
+   "X'TREME Luge",
+   "Espace Luge des Eucherts"
+  ],
+  "termes": {
+   "tyrolienne": 1,
+   "luge": 6,
+   "accrobranche": 1,
+   "aventure": 6,
+   "via ferrata": 0,
+   "parapente": 9,
+   "vtt": 2,
+   "bike park": 0,
+   "rafting": 2,
+   "canyoning": 0,
+   "escalade": 6
+  }
+ },
+ "Le Corbier": {
+  "activites": 31,
+  "exemples": [
+   "Tyrolienne de l'Eriscal",
+   "Trampoline Géant - Tyrolienne",
+   "Piste de luge",
+   "Aire de luge",
+   "Piste de luge"
+  ],
+  "termes": {
+   "tyrolienne": 2,
+   "luge": 7,
+   "accrobranche": 1,
+   "aventure": 2,
+   "via ferrata": 3,
+   "parapente": 3,
+   "vtt": 5,
+   "bike park": 2,
+   "rafting": 0,
+   "canyoning": 0,
+   "escalade": 7
+  }
+ },
+ "Les Bottières": {
+  "activites": 23,
+  "exemples": [
+   "Tyrolienne de l'Eriscal",
+   "Trampoline Géant - Tyrolienne",
+   "Aire de luge",
+   "Piste de luge",
+   "Piste de luge"
+  ],
+  "termes": {
+   "tyrolienne": 2,
+   "luge": 8,
+   "accrobranche": 1,
+   "aventure": 4,
+   "via ferrata": 0,
+   "parapente": 3,
+   "vtt": 3,
+   "bike park": 1,
+   "rafting": 0,
+   "canyoning": 0,
+   "escalade": 2
+  }
+ },
+ "Col d'Ornon": {
+  "activites": 2,
+  "exemples": [
+   "Site d’escalade de la Chalp",
+   "Site d'escalade de la dalle de Chantelouve"
+  ],
+  "termes": {
+   "tyrolienne": 0,
+   "luge": 0,
+   "accrobranche": 0,
+   "aventure": 0,
+   "via ferrata": 0,
+   "parapente": 0,
+   "vtt": 0,
+   "bike park": 0,
+   "rafting": 0,
+   "canyoning": 0,
+   "escalade": 2
+  }
+ },
+ "Vars": {
+  "activites": 3,
+  "exemples": [
+   "Tyrolienne Géante",
+   "Luge sur rail du Caribou",
+   "Jo Arnaud Sports - VTT"
+  ],
+  "termes": {
+   "tyrolienne": 1,
+   "luge": 1,
+   "accrobranche": 0,
+   "aventure": 0,
+   "via ferrata": 0,
+   "parapente": 0,
+   "vtt": 1,
+   "bike park": 0,
+   "rafting": 0,
+   "canyoning": 0,
+   "escalade": 0
+  }
+ },
+ "Larche": {
+  "activites": 0,
+  "exemples": [],
+  "termes": {
+   "tyrolienne": 0,
+   "luge": 0,
+   "accrobranche": 0,
+   "aventure": 0,
+   "via ferrata": 0,
+   "parapente": 0,
+   "vtt": 0,
+   "bike park": 0,
+   "rafting": 0,
+   "canyoning": 0,
+   "escalade": 0
+  }
+ },
+ "Les Angles": {
+  "activites": 11,
+  "exemples": [
+   "DRACO'SKY TYROLIENNE GÉANTE PYRÉNÉES 2000",
+   "LUGE SUR RAIL DRACO'SNOW - NOCTURNE HALLOWEEN",
+   "LUGE LOU BAC MOUNTAIN",
+   "LUGE SUR RAIL DRACO'SNOW - SPÉCIALE HALLOWEEN",
+   "LUGE SUR RAIL DRACO'SNOW"
+  ],
+  "termes": {
+   "tyrolienne": 1,
+   "luge": 5,
+   "accrobranche": 1,
+   "aventure": 1,
+   "via ferrata": 0,
+   "parapente": 1,
+   "vtt": 2,
+   "bike park": 1,
+   "rafting": 0,
+   "canyoning": 0,
+   "escalade": 0
+  }
+ },
+ "Le Mourtis": {
+  "activites": 4,
+  "exemples": [
+   "COCKTAIL AVENTURE",
+   "SURFAIR - VOL EN PARAPENTE BIPLACE",
+   "ESPACE VTT FFC PYRENEES COMMINGES",
+   "SALNITRO ESCALADE ET CANYONING"
+  ],
+  "termes": {
+   "tyrolienne": 0,
+   "luge": 0,
+   "accrobranche": 0,
+   "aventure": 1,
+   "via ferrata": 0,
+   "parapente": 1,
+   "vtt": 1,
+   "bike park": 0,
+   "rafting": 0,
+   "canyoning": 1,
+   "escalade": 1
+  }
+ },
+ "Beille": {
+  "activites": 2,
+  "exemples": [
+   "Escalade-Canyon Maël Loizance",
+   "Site d'escalade des blocs de Laramade"
+  ],
+  "termes": {
+   "tyrolienne": 0,
+   "luge": 0,
+   "accrobranche": 0,
+   "aventure": 0,
+   "via ferrata": 0,
+   "parapente": 0,
+   "vtt": 0,
+   "bike park": 0,
+   "rafting": 0,
+   "canyoning": 0,
+   "escalade": 2
+  }
+ },
+ "Le Lac Blanc": {
+  "activites": 29,
+  "exemples": [
+   "Luge d'été",
+   "Piste de luge Lac Blanc 1200 - Blancrupt",
+   "Piste de luge Lac Blanc 1200 - Col du Calvaire",
+   "Luge d'été à la Schlucht",
+   "Balade raquettes au coucher de soleil et luge"
+  ],
+  "termes": {
+   "tyrolienne": 0,
+   "luge": 7,
+   "accrobranche": 1,
+   "aventure": 4,
+   "via ferrata": 0,
+   "parapente": 0,
+   "vtt": 13,
+   "bike park": 2,
+   "rafting": 0,
+   "canyoning": 0,
+   "escalade": 3
+  }
+ },
+ "Le Mont Dore": {
+  "activites": 19,
+  "exemples": [
+   "Tyrolienne Fantasticable",
+   "La Tyrolienne à virages du Mont-Dore",
+   "Piste de luge - Sancy Park",
+   "Piste de luge - La Stèle",
+   "Piste de Luge du Cap Guéry"
+  ],
+  "termes": {
+   "tyrolienne": 2,
+   "luge": 6,
+   "accrobranche": 0,
+   "aventure": 4,
+   "via ferrata": 1,
+   "parapente": 3,
+   "vtt": 1,
+   "bike park": 0,
+   "rafting": 0,
+   "canyoning": 0,
+   "escalade": 2
+  }
+ },
+ "Brameloup": {
+  "activites": 4,
+  "exemples": [
+   "Tyrolienne de Bozouls",
+   "Location de VTT à assistance électrique",
+   "Rando accompagnée en VTT électrique à quatre roues (quadbike)",
+   "Randonnée accompagnée en VTT électrique à 4 roues (quadbike) dans le canyon de Bozouls"
+  ],
+  "termes": {
+   "tyrolienne": 1,
+   "luge": 0,
+   "accrobranche": 0,
+   "aventure": 0,
+   "via ferrata": 0,
+   "parapente": 0,
+   "vtt": 3,
+   "bike park": 0,
+   "rafting": 0,
+   "canyoning": 0,
+   "escalade": 0
+  }
+ },
+ "Les Arêtes": {
+  "activites": 19,
+  "exemples": [
+   "Luge sur rail à Plateau d'Hauteville",
+   "Espace luge sur le site nordique de Lachat",
+   "Auberge la Praille - Location skis, raquettes, luges",
+   "Parcours Aventure du Bugey",
+   "Parcours handibranche du Parcours Aventure du Bugey"
+  ],
+  "termes": {
+   "tyrolienne": 0,
+   "luge": 3,
+   "accrobranche": 0,
+   "aventure": 2,
+   "via ferrata": 0,
+   "parapente": 0,
+   "vtt": 11,
+   "bike park": 0,
+   "rafting": 0,
+   "canyoning": 1,
+   "escalade": 3
+  }
  }
 }
