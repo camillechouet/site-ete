@@ -2,6 +2,9 @@ name: Météo (Open-Meteo)
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - data/geo.json
   schedule:
     - cron: "17 5 * * *"   # chaque jour
 

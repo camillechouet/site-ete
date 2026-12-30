@@ -27,10 +27,6 @@
     "Tufs"
    ]
   },
-  "Les Arcs": {
-   "n": 1,
-   "noms": []
-  },
   "La Plagne": {
    "n": 106,
    "noms": [
@@ -172,19 +168,6 @@
     "Radaz",
     "Côte 2000",
     "Lanchettes"
-   ]
-  },
-  "Saint-Gervais": {
-   "n": 23,
-   "noms": [
-    "Sures",
-    "Crêtes",
-    "Grande Brèche 1",
-    "Quoi",
-    "Mortier",
-    "Grande Brèche 2",
-    "Forêt",
-    "Gonçon"
    ]
   },
   "Les Houches": {
@@ -382,10 +365,6 @@
     "Lanchettes"
    ]
   },
-  "La Rosière": {
-   "n": 0,
-   "noms": []
-  },
   "Champagny-en-Vanoise": {
    "n": 77,
    "noms": [
@@ -477,10 +456,6 @@
     "Petit Perron"
    ]
   },
-  "Le Corbier": {
-   "n": 0,
-   "noms": []
-  },
   "Saint-Sorlin-d'Arves": {
    "n": 70,
    "noms": [
@@ -519,10 +494,6 @@
     "Petit Perron",
     "Médaille d'Or"
    ]
-  },
-  "Les Bottières": {
-   "n": 0,
-   "noms": []
   },
   "Valloire": {
    "n": 54,
@@ -680,19 +651,6 @@
     "Skippy"
    ]
   },
-  "Col d'Ornon": {
-   "n": 66,
-   "noms": [
-    "Blanchards",
-    "Choseaux",
-    "Rouet",
-    "Eau d'Olle Express",
-    "Col de Bellard",
-    "Petit Perron",
-    "Chalets de la Balme",
-    "Médaille d'Or"
-   ]
-  },
   "Serre Chevalier": {
    "n": 72,
    "noms": [
@@ -718,10 +676,6 @@
     "TCD 10 Chalvet",
     "Montquitaine"
    ]
-  },
-  "Vars": {
-   "n": 0,
-   "noms": []
   },
   "Risoul": {
    "n": 37,
@@ -930,10 +884,6 @@
     "Dormillouse",
     "Brèche"
    ]
-  },
-  "Larche": {
-   "n": 0,
-   "noms": []
   },
   "Sainte-Anne-la-Condamine": {
    "n": 5,
@@ -1302,10 +1252,6 @@
     "Pla del Mir"
    ]
   },
-  "Les Angles": {
-   "n": 0,
-   "noms": []
-  },
   "Bolquère-Pyrénées 2000": {
    "n": 55,
    "noms": [
@@ -1384,10 +1330,6 @@
     "Vallon Blanc"
    ]
   },
-  "Le Mourtis": {
-   "n": 0,
-   "noms": []
-  },
   "Camurac": {
    "n": 15,
    "noms": [
@@ -1410,10 +1352,6 @@
     "Pradières",
     "Endron"
    ]
-  },
-  "Beille": {
-   "n": 0,
-   "noms": []
   },
   "Artouste": {
    "n": 24,
@@ -1479,10 +1417,6 @@
     "Belle Hutte",
     "Grand Artimont"
    ]
-  },
-  "Le Lac Blanc": {
-   "n": 0,
-   "noms": []
   },
   "La Schlucht": {
    "n": 62,
@@ -1723,10 +1657,6 @@
     "Col de Couhay",
     "Perdrix 2"
    ]
-  },
-  "Le Mont Dore": {
-   "n": 0,
-   "noms": []
   },
   "Chastreix-Sancy": {
    "n": 52,
@@ -2042,12 +1972,6 @@
     "Cuzet"
    ]
   },
-  "Brameloup": {
-   "n": 1,
-   "noms": [
-    "Pommier"
-   ]
-  },
   "Alti Aigoual": {
    "n": 12,
    "noms": [
@@ -2098,19 +2022,6 @@
    "noms": [
     "Stagnu",
     "Débutants"
-   ]
-  },
-  "Les Arêtes": {
-   "n": 9,
-   "noms": [
-    "Belvédère",
-    "Panoramique",
-    "Golet",
-    "Abbaye",
-    "Baby",
-    "Bambi",
-    "Remonte Luge",
-    "Aigle"
    ]
   },
   "Le Revard": {
@@ -2445,10 +2356,6 @@
     "Telesilla Ampriu",
     "Telesilla Batisielles"
    ]
-  },
-  "La Molina": {
-   "n": 0,
-   "noms": []
   },
   "Masella": {
    "n": 35,
@@ -3207,10 +3114,6 @@
     "Skilift Schwarzenberg",
     "Möser-Tschentenegg"
    ]
-  },
-  "Rossberg": {
-   "n": 0,
-   "noms": []
   },
   "Jaunpass": {
    "n": 19,
@@ -4480,10 +4383,6 @@
     "Kurvenlift"
    ]
   },
-  "Wendelstein": {
-   "n": 0,
-   "noms": []
-  },
   "Grasgehren": {
    "n": 45,
    "noms": [
@@ -4943,19 +4842,6 @@
     "Scoiattoli 2"
    ]
   },
-  "San Colombano": {
-   "n": 11,
-   "noms": [
-    "Clotes",
-    "Tuassieres",
-    "Chiomonte - Frais",
-    "Campo Scuolo",
-    "Narciso",
-    "Pian Mesdi",
-    "Sauzea",
-    "Formaggino"
-   ]
-  },
   "Aprica": {
    "n": 15,
    "noms": [
@@ -5215,10 +5101,6 @@
     "Vizza",
     "Cherz I"
    ]
-  },
-  "San Cassiano": {
-   "n": 0,
-   "noms": []
   },
   "Brunico – Kronplatz": {
    "n": 28,
@@ -6103,16 +5985,6 @@
     "Pianalunga - Bocchetta"
    ]
   },
-  "Pila": {
-   "n": 5,
-   "noms": [
-    "Seggiovia Biposto Bimella",
-    "Camparient",
-    "Campo",
-    "Tapis Roulant",
-    "Scopello - Mera"
-   ]
-  },
   "Courmayeur": {
    "n": 26,
    "noms": [
@@ -6350,10 +6222,6 @@
     "Panorama",
     "Sasso Levante"
    ]
-  },
-  "Santa Cristina": {
-   "n": 0,
-   "noms": []
   },
   "Klausberg": {
    "n": 19,
@@ -6607,19 +6475,6 @@
     "Gampenkogel",
     "Hexenwasserbahn",
     "Hohe Salve"
-   ]
-  },
-  "Hopfgarten": {
-   "n": 13,
-   "noms": [
-    "Goldried I",
-    "Goldried II",
-    "Glocknerblick",
-    "Landen",
-    "Cimaross",
-    "Seilbahn Ratzell",
-    "Zauberteppich II",
-    "Fellachlift"
    ]
   },
   "Ischgl": {

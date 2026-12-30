@@ -9,6 +9,7 @@ on:
         default: false
   push:
     paths:
+      - data/geo.json
       - scripts/collect_datatourisme.py
       - .github/workflows/collect-datatourisme.yml
   schedule:

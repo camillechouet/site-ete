@@ -45,25 +45,6 @@
    "escalade": 2
   }
  },
- "Les Arcs": {
-  "activites": 1,
-  "exemples": [
-   "Les Chroniques d'Elias - aventure immersive outdoor"
-  ],
-  "termes": {
-   "tyrolienne": 0,
-   "luge": 0,
-   "accrobranche": 0,
-   "aventure": 1,
-   "via ferrata": 0,
-   "parapente": 0,
-   "vtt": 0,
-   "bike park": 0,
-   "rafting": 0,
-   "canyoning": 0,
-   "escalade": 0
-  }
- },
  "La Plagne": {
   "activites": 54,
   "exemples": [
@@ -313,29 +294,6 @@
    "vtt": 6,
    "bike park": 2,
    "rafting": 1,
-   "canyoning": 0,
-   "escalade": 3
-  }
- },
- "Saint-Gervais": {
-  "activites": 7,
-  "exemples": [
-   "Speed Luge Vercors",
-   "Accrobranche d'Autrans - Vert & Blanc Organisation / site du banc de l'ours",
-   "Parapente Isère",
-   "Etienne Anglaret - Guide VTT Vercors",
-   "Site d’escalade des Combettes"
-  ],
-  "termes": {
-   "tyrolienne": 0,
-   "luge": 1,
-   "accrobranche": 1,
-   "aventure": 0,
-   "via ferrata": 0,
-   "parapente": 1,
-   "vtt": 1,
-   "bike park": 0,
-   "rafting": 0,
    "canyoning": 0,
    "escalade": 3
   }
@@ -961,29 +919,6 @@
    "escalade": 3
   }
  },
- "La Rosière": {
-  "activites": 5,
-  "exemples": [
-   "Itinéraire VTT n°6 - Chalet des Fraiteux - départ : mairie",
-   "Itinéraire VTT n°7 - Le dessus de Rupt - départ : mairie",
-   "Itinéraire VTT n°3 - Linqueny - départ : Col du Mont de Fourche",
-   "Itinéraire VTT n°2 - Mont de Fourche - départ: Col du Mont de Fourche",
-   "Itinéraire VTT n°5 - Col du Rhamné - départ: mairie de Rupt-sur-Moselle"
-  ],
-  "termes": {
-   "tyrolienne": 0,
-   "luge": 0,
-   "accrobranche": 0,
-   "aventure": 0,
-   "via ferrata": 0,
-   "parapente": 0,
-   "vtt": 5,
-   "bike park": 0,
-   "rafting": 0,
-   "canyoning": 0,
-   "escalade": 0
-  }
- },
  "Champagny-en-Vanoise": {
   "activites": 27,
   "exemples": [
@@ -1145,23 +1080,6 @@
    "escalade": 5
   }
  },
- "Le Corbier": {
-  "activites": 0,
-  "exemples": [],
-  "termes": {
-   "tyrolienne": 0,
-   "luge": 0,
-   "accrobranche": 0,
-   "aventure": 0,
-   "via ferrata": 0,
-   "parapente": 0,
-   "vtt": 0,
-   "bike park": 0,
-   "rafting": 0,
-   "canyoning": 0,
-   "escalade": 0
-  }
- },
  "Saint-Sorlin-d'Arves": {
   "activites": 23,
   "exemples": [
@@ -1229,26 +1147,6 @@
    "rafting": 0,
    "canyoning": 0,
    "escalade": 7
-  }
- },
- "Les Bottières": {
-  "activites": 2,
-  "exemples": [
-   "Parapente : Site de décollage de Provinces",
-   "Site d'escalade du col du Banchet"
-  ],
-  "termes": {
-   "tyrolienne": 0,
-   "luge": 0,
-   "accrobranche": 0,
-   "aventure": 0,
-   "via ferrata": 0,
-   "parapente": 1,
-   "vtt": 0,
-   "bike park": 0,
-   "rafting": 0,
-   "canyoning": 0,
-   "escalade": 1
   }
  },
  "Valloire": {
@@ -1930,29 +1828,6 @@
    "escalade": 4
   }
  },
- "Col d'Ornon": {
-  "activites": 14,
-  "exemples": [
-   "Trampoline Géant - Tyrolienne",
-   "Aire de luge",
-   "Espace luge",
-   "Piste de luge Grand Ours",
-   "Les aventures de Beaunie - Le sentier des alpages"
-  ],
-  "termes": {
-   "tyrolienne": 1,
-   "luge": 3,
-   "accrobranche": 0,
-   "aventure": 1,
-   "via ferrata": 1,
-   "parapente": 1,
-   "vtt": 3,
-   "bike park": 2,
-   "rafting": 0,
-   "canyoning": 0,
-   "escalade": 2
-  }
- },
  "Serre Chevalier": {
   "activites": 27,
   "exemples": [
@@ -1992,23 +1867,6 @@
    "aventure": 3,
    "via ferrata": 1,
    "parapente": 2,
-   "vtt": 0,
-   "bike park": 0,
-   "rafting": 0,
-   "canyoning": 0,
-   "escalade": 0
-  }
- },
- "Vars": {
-  "activites": 0,
-  "exemples": [],
-  "termes": {
-   "tyrolienne": 0,
-   "luge": 0,
-   "accrobranche": 0,
-   "aventure": 0,
-   "via ferrata": 0,
-   "parapente": 0,
    "vtt": 0,
    "bike park": 0,
    "rafting": 0,
@@ -2367,28 +2225,6 @@
    "bike park": 0,
    "rafting": 3,
    "canyoning": 1,
-   "escalade": 1
-  }
- },
- "Larche": {
-  "activites": 4,
-  "exemples": [
-   "VTT Aventure Causse-Vézère",
-   "La Corrézienne VTT",
-   "VTT, Gravel et Trail : BASE Sports Loisirs Causse",
-   "Antipode salle d'escalade Brive"
-  ],
-  "termes": {
-   "tyrolienne": 0,
-   "luge": 0,
-   "accrobranche": 0,
-   "aventure": 1,
-   "via ferrata": 0,
-   "parapente": 0,
-   "vtt": 3,
-   "bike park": 0,
-   "rafting": 0,
-   "canyoning": 0,
    "escalade": 1
   }
  },
@@ -3003,29 +2839,6 @@
    "escalade": 0
   }
  },
- "Les Angles": {
-  "activites": 6,
-  "exemples": [
-   "AVENTURE SANS FRONTIERE",
-   "STATION DE LAVAGE VTT",
-   "STATION DE LAVAGE VTT",
-   "DECOUVERTE DU PAYS LOURDAIS EN VTT ELECTRIQUE JOURNÉE",
-   "RAFTING AVEC O2 LOURDES"
-  ],
-  "termes": {
-   "tyrolienne": 0,
-   "luge": 0,
-   "accrobranche": 0,
-   "aventure": 1,
-   "via ferrata": 0,
-   "parapente": 0,
-   "vtt": 3,
-   "bike park": 0,
-   "rafting": 2,
-   "canyoning": 0,
-   "escalade": 0
-  }
- },
  "Bolquère-Pyrénées 2000": {
   "activites": 11,
   "exemples": [
@@ -3152,26 +2965,6 @@
    "escalade": 0
   }
  },
- "Le Mourtis": {
-  "activites": 2,
-  "exemples": [
-   "Canyon Aventure Pyrénées",
-   "Espace VTT - FFC Couserans Pyrénées"
-  ],
-  "termes": {
-   "tyrolienne": 0,
-   "luge": 0,
-   "accrobranche": 0,
-   "aventure": 1,
-   "via ferrata": 0,
-   "parapente": 0,
-   "vtt": 1,
-   "bike park": 0,
-   "rafting": 0,
-   "canyoning": 0,
-   "escalade": 0
-  }
- },
  "Camurac": {
   "activites": 4,
   "exemples": [
@@ -3214,25 +3007,6 @@
    "rafting": 0,
    "canyoning": 0,
    "escalade": 1
-  }
- },
- "Beille": {
-  "activites": 1,
-  "exemples": [
-   "Circuit VTT de Montfort-le-Gesnois"
-  ],
-  "termes": {
-   "tyrolienne": 0,
-   "luge": 0,
-   "accrobranche": 0,
-   "aventure": 0,
-   "via ferrata": 0,
-   "parapente": 0,
-   "vtt": 1,
-   "bike park": 0,
-   "rafting": 0,
-   "canyoning": 0,
-   "escalade": 0
   }
  },
  "Artouste": {
@@ -3348,23 +3122,6 @@
    "rafting": 0,
    "canyoning": 0,
    "escalade": 5
-  }
- },
- "Le Lac Blanc": {
-  "activites": 0,
-  "exemples": [],
-  "termes": {
-   "tyrolienne": 0,
-   "luge": 0,
-   "accrobranche": 0,
-   "aventure": 0,
-   "via ferrata": 0,
-   "parapente": 0,
-   "vtt": 0,
-   "bike park": 0,
-   "rafting": 0,
-   "canyoning": 0,
-   "escalade": 0
   }
  },
  "La Schlucht": {
@@ -3800,26 +3557,6 @@
    "escalade": 3
   }
  },
- "Le Mont Dore": {
-  "activites": 2,
-  "exemples": [
-   "Base VTT Les Vallons de Gâtine - Gourgé",
-   "Liaison Base VTT Gourgé - Vasles"
-  ],
-  "termes": {
-   "tyrolienne": 0,
-   "luge": 0,
-   "accrobranche": 0,
-   "aventure": 0,
-   "via ferrata": 0,
-   "parapente": 0,
-   "vtt": 2,
-   "bike park": 0,
-   "rafting": 0,
-   "canyoning": 0,
-   "escalade": 0
-  }
- },
  "Chastreix-Sancy": {
   "activites": 21,
   "exemples": [
@@ -3973,26 +3710,6 @@
    "escalade": 1
   }
  },
- "Brameloup": {
-  "activites": 2,
-  "exemples": [
-   "Voies d'escalade de la falaise de Choisy",
-   "Voies d'escalade la falaise de Copponex"
-  ],
-  "termes": {
-   "tyrolienne": 0,
-   "luge": 0,
-   "accrobranche": 0,
-   "aventure": 0,
-   "via ferrata": 0,
-   "parapente": 0,
-   "vtt": 0,
-   "bike park": 0,
-   "rafting": 0,
-   "canyoning": 0,
-   "escalade": 2
-  }
- },
  "Alti Aigoual": {
   "activites": 0,
   "exemples": [],
@@ -4081,27 +3798,6 @@
    "rafting": 0,
    "canyoning": 0,
    "escalade": 0
-  }
- },
- "Les Arêtes": {
-  "activites": 3,
-  "exemples": [
-   "Luge d'été",
-   "Inax Aventure",
-   "Voies d'escalade la grotte aux galets de Nonglard"
-  ],
-  "termes": {
-   "tyrolienne": 0,
-   "luge": 1,
-   "accrobranche": 0,
-   "aventure": 1,
-   "via ferrata": 0,
-   "parapente": 0,
-   "vtt": 0,
-   "bike park": 0,
-   "rafting": 0,
-   "canyoning": 0,
-   "escalade": 1
   }
  },
  "Le Revard": {

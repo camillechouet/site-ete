@@ -11,9 +11,6 @@
    "source": "https://fr.wikipedia.org/wiki/Tignes"
   }
  },
- "Les Arcs": {
-  "wiki": null
- },
  "La Plagne": {
   "wiki": {
    "texte": "La Plagne est une station de sports d'hiver de la vallée de la Tarentaise, principalement située sur le territoire communal de La Plagne Tarentaise et débordant sur celles d'Aime-la-Plagne, Champagny-en-Vanoise et Bozel dans le département de la Savoie en région Auvergne-Rhône-Alpes.",
@@ -79,9 +76,6 @@
    "texte": "Megève ([məʒɛv]), parfois sous la forme ancienne de Mégève, est une commune française située dans le département de la Haute-Savoie, en région Auvergne-Rhône-Alpes. Le village est un véritable centre urbain situé en altitude, il comptait 2 893 habitants en 2023, ce qui en fait la trente-deuxième ville haut-savoyarde.",
    "source": "https://fr.wikipedia.org/wiki/Meg%C3%A8ve"
   }
- },
- "Saint-Gervais": {
-  "wiki": null
  },
  "Les Houches": {
   "wiki": {
@@ -227,9 +221,6 @@
    "source": "https://fr.wikipedia.org/wiki/Sainte-Foy-Tarentaise"
   }
  },
- "La Rosière": {
-  "wiki": null
- },
  "Champagny-en-Vanoise": {
   "wiki": {
    "texte": "Champagny-en-Vanoise est une commune française située dans le département de la Savoie, en région Auvergne-Rhône-Alpes.",
@@ -272,12 +263,6 @@
    "source": "https://fr.wikipedia.org/wiki/La_Toussuire"
   }
  },
- "Le Corbier": {
-  "wiki": {
-   "texte": "Le Corbier est une station de sports d'hiver alpine située en France sur la commune de Villarembert, dans le département de la Savoie en région Auvergne-Rhône-Alpes. Elle fait partie du domaine skiable des Sybelles.",
-   "source": "https://fr.wikipedia.org/wiki/Le_Corbier"
-  }
- },
  "Saint-Sorlin-d'Arves": {
   "wiki": {
    "texte": "Saint-Sorlin-d'Arves est une commune française située dans le département de la Savoie, en région Auvergne-Rhône-Alpes.",
@@ -294,12 +279,6 @@
   "wiki": {
    "texte": "Saint-Colomban-des-Villards est une commune française située dans le département de la Savoie, en région Auvergne-Rhône-Alpes.",
    "source": "https://fr.wikipedia.org/wiki/Saint-Colomban-des-Villards"
-  }
- },
- "Les Bottières": {
-  "wiki": {
-   "texte": "Les Bottières est une petite station de sports d'hiver située en France sur la commune de Saint-Pancrace dans le département de la Savoie en région Auvergne-Rhône-Alpes.",
-   "source": "https://fr.wikipedia.org/wiki/Les_Botti%C3%A8res"
   }
  },
  "Valloire": {
@@ -464,12 +443,6 @@
    "source": "https://fr.wikipedia.org/wiki/Col_de_Marcieu"
   }
  },
- "Col d'Ornon": {
-  "wiki": {
-   "texte": "Le col d'Ornon à 1 360 mètres d'altitude relie Bourg-d'Oisans via Ornon au nord à Entraigues via Chantelouve au sud.",
-   "source": "https://fr.wikipedia.org/wiki/Col_d'Ornon"
-  }
- },
  "Serre Chevalier": {
   "wiki": {
    "texte": "Serre Chevalier est une station de sports d'hiver située dans le département français des Hautes-Alpes en région Provence-Alpes-Côte d'Azur, précisément dans la vallée de la Guisane au nord-ouest de Briançon. Cette station a été créée en 1941 à l'occasion de la construction du téléphérique reliant Chantemerle au sommet du serre Chevalier.",
@@ -481,9 +454,6 @@
    "texte": "Montgenèvre est une commune française située entre la vallée de la Clarée et le val de Suse, dans le département des Hautes-Alpes, dans la région Provence-Alpes-Côte d'Azur. En 2019, elle compte 454 habitants.",
    "source": "https://fr.wikipedia.org/wiki/Montgen%C3%A8vre"
   }
- },
- "Vars": {
-  "wiki": null
  },
  "Risoul": {
   "wiki": {
@@ -567,9 +537,6 @@
   }
  },
  "Montclar-les-2-Vallées": {
-  "wiki": null
- },
- "Larche": {
   "wiki": null
  },
  "Sainte-Anne-la-Condamine": {
@@ -731,9 +698,6 @@
  "Font-Romeu-Pyrénées 2000": {
   "wiki": null
  },
- "Les Angles": {
-  "wiki": null
- },
  "Bolquère-Pyrénées 2000": {
   "wiki": null
  },
@@ -767,12 +731,6 @@
    "source": "https://fr.wikipedia.org/wiki/Guzet"
   }
  },
- "Le Mourtis": {
-  "wiki": {
-   "texte": "La station de ski du Mourtis est une station de sports d'hiver des Pyrénées située sur la commune de Boutx dans le département de la Haute-Garonne dans la région Occitanie en Comminges.",
-   "source": "https://fr.wikipedia.org/wiki/Le_Mourtis"
-  }
- },
  "Camurac": {
   "wiki": {
    "texte": "Camurac est une commune française située dans le Sud-Ouest du département de l’Aude, en région Occitanie et fait partie de la communauté de communes des Pyrénées Audoises.",
@@ -784,9 +742,6 @@
    "texte": "Goulier [ɡulje] est une ancienne commune française, située dans le département de l'Ariège en région Occitanie. Le 1er janvier 2019, elle devient commune déléguée de Val-de-Sos.",
    "source": "https://fr.wikipedia.org/wiki/Goulier"
   }
- },
- "Beille": {
-  "wiki": null
  },
  "Artouste": {
   "wiki": {
@@ -810,9 +765,6 @@
   }
  },
  "Le Schnepfenried": {
-  "wiki": null
- },
- "Le Lac Blanc": {
   "wiki": null
  },
  "La Schlucht": {
@@ -908,9 +860,6 @@
    "source": "https://fr.wikipedia.org/wiki/Super-Besse"
   }
  },
- "Le Mont Dore": {
-  "wiki": null
- },
  "Chastreix-Sancy": {
   "wiki": {
    "texte": "Chastreix-Sancy est une station de sports d'hiver française du Massif central sur le domaine du Sancy.",
@@ -944,12 +893,6 @@
  "Les Estables-Mézenc": {
   "wiki": null
  },
- "Brameloup": {
-  "wiki": {
-   "texte": "Brameloup est une station de sports d'hiver du Massif central située en Aveyron (département).",
-   "source": "https://fr.wikipedia.org/wiki/Brameloup"
-  }
- },
  "Alti Aigoual": {
   "wiki": null
  },
@@ -969,9 +912,6 @@
   }
  },
  "Haut Asco": {
-  "wiki": null
- },
- "Les Arêtes": {
   "wiki": null
  },
  "Le Revard": {
@@ -1104,12 +1044,6 @@
   "wiki": {
    "texte": "Cerler est une localité des Pyrénées espagnoles de la municipalité de Benasque, située dans la province de Huesca (Aragon), en la vallée de la Benasque.",
    "source": "https://fr.wikipedia.org/wiki/Cerler"
-  }
- },
- "La Molina": {
-  "wiki": {
-   "texte": "La Molina est une station de sports d'hiver pyrénéenne située sur la commune d'Alp en Basse-Cerdagne, Catalogne.",
-   "source": "https://fr.wikipedia.org/wiki/La_Molina"
   }
  },
  "Masella": {
@@ -1601,9 +1535,6 @@
    "source": "https://fr.wikipedia.org/wiki/Grimmialp"
   }
  },
- "Rossberg": {
-  "wiki": null
- },
  "Jaunpass": {
   "wiki": {
    "texte": "Le col du Jaun ou col de Bellegarde est un col de Suisse situé sur le territoire de la commune de Boltigen dans le canton de Berne. Il abrite une station de sports d'hiver.",
@@ -2030,9 +1961,6 @@
    "source": "https://fr.wikipedia.org/wiki/Spitzingsee"
   }
  },
- "Wendelstein": {
-  "wiki": null
- },
  "Grasgehren": {
   "wiki": null
  },
@@ -2098,9 +2026,6 @@
    "texte": "Alagna Valsesia est une commune italienne de moins de 1 000 habitants, située dans la province de Verceil, dans la région du Piémont, dans le nord-ouest de l'Italie.",
    "source": "https://fr.wikipedia.org/wiki/Alagna_Valsesia"
   }
- },
- "Pila": {
-  "wiki": null
  },
  "Courmayeur": {
   "wiki": {
@@ -2248,9 +2173,6 @@
    "texte": "Santa Caterina di Valfurva est une frazione (hameau) italienne de la commune de Valfurva située dans la province de Sondrio en Lombardie, non loin de la frontière italo-suisse. En été ou en hiver, le lieu est propice au tourisme.",
    "source": "https://fr.wikipedia.org/wiki/Santa_Caterina_di_Valfurva"
   }
- },
- "San Colombano": {
-  "wiki": null
  },
  "Aprica": {
   "wiki": {
@@ -2417,12 +2339,6 @@
    "source": "https://fr.wikipedia.org/wiki/Ortisei"
   }
  },
- "Santa Cristina": {
-  "wiki": {
-   "texte": "Santa Cristina est une île de la lagune de Venise, en Italie. L'île est la propriété de la famille Swarovski qui y exploite depuis 2016 un petit complexe touristique de luxe. L'île fait partie de l'ancienne agglomération d'Ammiana aujourd'hui disparue.",
-   "source": "https://fr.wikipedia.org/wiki/Santa_Cristina"
-  }
- },
  "Selva di Val Gardena": {
   "wiki": {
    "texte": "Selva di Val Gardena est une commune italienne d'environ 2 600 habitants située dans la province autonome de Bolzano dans la région du Trentin-Haut-Adige dans le nord-est de l'Italie. C'est une station de vacances d'hiver et d'été très populaire en Italie et aussi en Europe.",
@@ -2436,12 +2352,6 @@
   "wiki": {
    "texte": "La Villa est un quartier d'Épernay, ville située dans le département de la Marne et la région Grand Est en France. Ancienne dépendance de la commune voisine d'Aÿ, elle constitue la rive droite d'Épernay depuis 1965.",
    "source": "https://fr.wikipedia.org/wiki/La_Villa"
-  }
- },
- "San Cassiano": {
-  "wiki": {
-   "texte": "San Cassiano est une commune italienne de la province de Lecce, dans la région des Pouilles.",
-   "source": "https://fr.wikipedia.org/wiki/San_Cassiano"
   }
  },
  "Brunico – Kronplatz": {
@@ -2606,12 +2516,6 @@
    "source": "https://fr.wikipedia.org/wiki/Roccaraso"
   }
  },
- "Cimone": {
-  "wiki": {
-   "texte": "Cimone est une commune italienne d'environ 700 habitants située dans la province autonome de Trente dans la région du Trentin-Haut-Adige dans le nord-est de l'Italie.",
-   "source": "https://fr.wikipedia.org/wiki/Cimone"
-  }
- },
  "Abetone": {
   "wiki": {
    "texte": "Abetone est une frazione de la commune d'Abetone Cutigliano, située dans la province de Pistoia, dans la région de la Toscane.",
@@ -2715,9 +2619,6 @@
   }
  },
  "Westendorf": {
-  "wiki": null
- },
- "Hopfgarten": {
   "wiki": null
  },
  "Ischgl": {
@@ -3331,12 +3232,6 @@
  },
  "Veitsch – Brunnalm": {
   "wiki": null
- },
- "Nassfeld": {
-  "wiki": {
-   "texte": "Nassfeld ou Passo di Pramollo est un col ainsi qu'une grande station de ski, situés dans les Alpes carniques, dans le sud-ouest du Land de Carinthie en Autriche.",
-   "source": "https://fr.wikipedia.org/wiki/Nassfeld"
-  }
  },
  "Bad Kleinkirchheim": {
   "wiki": {

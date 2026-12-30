@@ -4,6 +4,10 @@ name: Construire et publier le site
 # et peut être lancé à la main (onglet Actions > Run workflow).
 on:
   workflow_dispatch:
+  workflow_run:   # republie quand une collecte de données se termine
+    workflows: ["Collecte des données (OpenStreetMap)", "Points d'eau (OpenStreetMap)", "Altitudes et remontées mécaniques", "Collecte des activités (DATAtourisme)", "Infos des fiches stations (Wikipédia + OpenStreetMap)", "Météo (Open-Meteo)"]
+    types: [completed]
+    branches: [main]
   push:
     paths:
       - config.json
@@ -32,6 +36,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"

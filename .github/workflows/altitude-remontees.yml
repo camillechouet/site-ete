@@ -2,6 +2,9 @@ name: Altitudes et remontées mécaniques
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - data/geo.json
   schedule:
     - cron: "41 4 1 * *"   # le 1er de chaque mois
 

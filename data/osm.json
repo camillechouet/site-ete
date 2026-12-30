@@ -15,14 +15,6 @@
   "nautique": 3,
   "hebergements": 88
  },
- "Les Arcs": {
-  "rando_km": 5.3,
-  "vtt_km": 1.4,
-  "lacs_15km": 2,
-  "activites": 0,
-  "nautique": 14,
-  "hebergements": 17
- },
  "La Plagne": {
   "rando_km": 55.9,
   "vtt_km": 15.6,
@@ -110,14 +102,6 @@
   "activites": 2,
   "nautique": 12,
   "hebergements": 68
- },
- "Saint-Gervais": {
-  "rando_km": 81.6,
-  "vtt_km": 6.2,
-  "lacs_15km": 0,
-  "activites": 1,
-  "nautique": 20,
-  "hebergements": 26
  },
  "Les Houches": {
   "rando_km": 274.8,
@@ -335,14 +319,6 @@
   "nautique": 15,
   "hebergements": 183
  },
- "La Rosière": {
-  "rando_km": 1.5,
-  "vtt_km": 1.5,
-  "lacs_15km": 0,
-  "activites": 0,
-  "nautique": 8,
-  "hebergements": 23
- },
  "Champagny-en-Vanoise": {
   "rando_km": 74.1,
   "vtt_km": 9.3,
@@ -399,14 +375,6 @@
   "nautique": 5,
   "hebergements": 79
  },
- "Le Corbier": {
-  "rando_km": 0.0,
-  "vtt_km": 0.0,
-  "lacs_15km": 0,
-  "activites": 0,
-  "nautique": 0,
-  "hebergements": 0
- },
  "Saint-Sorlin-d'Arves": {
   "rando_km": 49.7,
   "vtt_km": 6.2,
@@ -430,14 +398,6 @@
   "activites": 0,
   "nautique": 4,
   "hebergements": 64
- },
- "Les Bottières": {
-  "rando_km": 36.0,
-  "vtt_km": 41.6,
-  "lacs_15km": 5,
-  "activites": 1,
-  "nautique": 12,
-  "hebergements": 22
  },
  "Valloire": {
   "rando_km": 145.1,
@@ -679,14 +639,6 @@
   "nautique": 18,
   "hebergements": 42
  },
- "Col d'Ornon": {
-  "rando_km": 50.4,
-  "vtt_km": 2.1,
-  "lacs_15km": 43,
-  "activites": 1,
-  "nautique": 6,
-  "hebergements": 22
- },
  "Serre Chevalier": {
   "rando_km": 97.3,
   "vtt_km": 65.6,
@@ -702,14 +654,6 @@
   "activites": 3,
   "nautique": 10,
   "hebergements": 60
- },
- "Vars": {
-  "rando_km": 0.0,
-  "vtt_km": 0.0,
-  "lacs_15km": 0,
-  "activites": 0,
-  "nautique": 9,
-  "hebergements": 2
  },
  "Risoul": {
   "rando_km": 66.0,
@@ -838,14 +782,6 @@
   "activites": 0,
   "nautique": 20,
   "hebergements": 22
- },
- "Larche": {
-  "rando_km": 1.2,
-  "vtt_km": 2.8,
-  "lacs_15km": 0,
-  "activites": 0,
-  "nautique": 10,
-  "hebergements": 18
  },
  "Sainte-Anne-la-Condamine": {
   "rando_km": 63.6,
@@ -1079,14 +1015,6 @@
   "nautique": 19,
   "hebergements": 67
  },
- "Les Angles": {
-  "rando_km": 46.4,
-  "vtt_km": 33.1,
-  "lacs_15km": 2,
-  "activites": 0,
-  "nautique": 11,
-  "hebergements": 175
- },
  "Bolquère-Pyrénées 2000": {
   "rando_km": 28.2,
   "vtt_km": 0.0,
@@ -1135,14 +1063,6 @@
   "nautique": 5,
   "hebergements": 15
  },
- "Le Mourtis": {
-  "rando_km": 15.4,
-  "vtt_km": 0.0,
-  "lacs_15km": 1,
-  "activites": 0,
-  "nautique": 6,
-  "hebergements": 23
- },
  "Camurac": {
   "rando_km": 22.2,
   "vtt_km": 7.3,
@@ -1158,14 +1078,6 @@
   "activites": 1,
   "nautique": 5,
   "hebergements": 10
- },
- "Beille": {
-  "rando_km": 0.0,
-  "vtt_km": 0.0,
-  "lacs_15km": 0,
-  "activites": 0,
-  "nautique": 0,
-  "hebergements": 0
  },
  "Artouste": {
   "rando_km": 78.3,
@@ -1206,14 +1118,6 @@
   "activites": 1,
   "nautique": 7,
   "hebergements": 52
- },
- "Le Lac Blanc": {
-  "rando_km": 0.0,
-  "vtt_km": 0.0,
-  "lacs_15km": 1,
-  "activites": 0,
-  "nautique": 2,
-  "hebergements": 4
  },
  "La Schlucht": {
   "rando_km": 223.1,
@@ -1367,14 +1271,6 @@
   "nautique": 10,
   "hebergements": 74
  },
- "Le Mont Dore": {
-  "rando_km": 0.0,
-  "vtt_km": 0.0,
-  "lacs_15km": 0,
-  "activites": 0,
-  "nautique": 0,
-  "hebergements": 0
- },
  "Chastreix-Sancy": {
   "rando_km": 21.9,
   "vtt_km": 5.5,
@@ -1431,14 +1327,6 @@
   "nautique": 8,
   "hebergements": 38
  },
- "Brameloup": {
-  "rando_km": 36.8,
-  "vtt_km": 57.2,
-  "lacs_15km": 2,
-  "activites": 0,
-  "nautique": 13,
-  "hebergements": 10
- },
  "Alti Aigoual": {
   "rando_km": 22.6,
   "vtt_km": 6.6,
@@ -1478,14 +1366,6 @@
   "activites": 0,
   "nautique": 0,
   "hebergements": 7
- },
- "Les Arêtes": {
-  "rando_km": 32.2,
-  "vtt_km": 36.2,
-  "lacs_15km": 3,
-  "activites": 0,
-  "nautique": 26,
-  "hebergements": 68
  },
  "Le Revard": {
   "rando_km": 79.9,
@@ -1694,14 +1574,6 @@
   "activites": 0,
   "nautique": 9,
   "hebergements": 36
- },
- "La Molina": {
-  "rando_km": 13.8,
-  "vtt_km": 7.4,
-  "lacs_15km": 1,
-  "activites": 0,
-  "nautique": 22,
-  "hebergements": 9
  },
  "Masella": {
   "rando_km": 52.2,
@@ -2463,14 +2335,6 @@
   "nautique": 8,
   "hebergements": 3
  },
- "Rossberg": {
-  "rando_km": 19.6,
-  "vtt_km": 55.9,
-  "lacs_15km": 6,
-  "activites": 0,
-  "nautique": 167,
-  "hebergements": 33
- },
  "Jaunpass": {
   "rando_km": 50.0,
   "vtt_km": 10.7,
@@ -3207,14 +3071,6 @@
   "nautique": 16,
   "hebergements": 62
  },
- "Wendelstein": {
-  "rando_km": 8.9,
-  "vtt_km": 10.8,
-  "lacs_15km": 8,
-  "activites": 1,
-  "nautique": 33,
-  "hebergements": 19
- },
  "Grasgehren": {
   "rando_km": 89.5,
   "vtt_km": 15.9,
@@ -3326,14 +3182,6 @@
   "activites": 0,
   "nautique": 2,
   "hebergements": 30
- },
- "Pila": {
-  "rando_km": 272.3,
-  "vtt_km": 9.2,
-  "lacs_15km": 6,
-  "activites": 0,
-  "nautique": 4,
-  "hebergements": 14
  },
  "Courmayeur": {
   "rando_km": 114.3,
@@ -3550,14 +3398,6 @@
   "activites": 0,
   "nautique": 1,
   "hebergements": 26
- },
- "San Colombano": {
-  "rando_km": 311.7,
-  "vtt_km": 173.1,
-  "lacs_15km": 29,
-  "activites": 0,
-  "nautique": 3,
-  "hebergements": 9
  },
  "Aprica": {
   "rando_km": 149.7,
@@ -3831,14 +3671,6 @@
   "nautique": 51,
   "hebergements": 775
  },
- "Santa Cristina": {
-  "rando_km": 0.0,
-  "vtt_km": 2.4,
-  "lacs_15km": 1,
-  "activites": 0,
-  "nautique": 11,
-  "hebergements": 14
- },
  "Selva di Val Gardena": {
   "rando_km": 334.8,
   "vtt_km": 126.8,
@@ -3862,14 +3694,6 @@
   "activites": 0,
   "nautique": 0,
   "hebergements": 205
- },
- "San Cassiano": {
-  "rando_km": 0.9,
-  "vtt_km": 0.0,
-  "lacs_15km": 1,
-  "activites": 0,
-  "nautique": 3,
-  "hebergements": 18
  },
  "Brunico – Kronplatz": {
   "rando_km": 63.6,
@@ -4175,14 +3999,6 @@
   "nautique": 1,
   "hebergements": 30
  },
- "Cimone": {
-  "rando_km": 193.4,
-  "vtt_km": 173.7,
-  "lacs_15km": 10,
-  "activites": 0,
-  "nautique": 23,
-  "hebergements": 46
- },
  "Abetone": {
   "rando_km": 195.5,
   "vtt_km": 102.8,
@@ -4382,14 +4198,6 @@
   "activites": 0,
   "nautique": 22,
   "hebergements": 354
- },
- "Hopfgarten": {
-  "rando_km": 70.0,
-  "vtt_km": 14.6,
-  "lacs_15km": 7,
-  "activites": 0,
-  "nautique": 1,
-  "hebergements": 12
  },
  "Ischgl": {
   "rando_km": 91.2,
@@ -5439,14 +5247,6 @@
   "nautique": 5,
   "hebergements": 11
  },
- "Nassfeld": {
-  "rando_km": 152.0,
-  "vtt_km": 0.1,
-  "lacs_15km": 31,
-  "activites": 0,
-  "nautique": 11,
-  "hebergements": 58
- },
  "Bad Kleinkirchheim": {
   "rando_km": 74.0,
   "vtt_km": 26.7,
@@ -5631,14 +5431,6 @@
   "nautique": 5,
   "hebergements": 12
  },
- "Unterberg": {
-  "rando_km": 152.1,
-  "vtt_km": 215.1,
-  "lacs_15km": 5,
-  "activites": 0,
-  "nautique": 21,
-  "hebergements": 158
- },
  "Lackenhof – Ötscher": {
   "rando_km": 28.6,
   "vtt_km": 0.0,
@@ -5734,13 +5526,5 @@
   "activites": 4,
   "nautique": 1,
   "hebergements": 15
- },
- "Stari vrh": {
-  "rando_km": 1.6,
-  "vtt_km": 1.8,
-  "lacs_15km": 0,
-  "activites": 0,
-  "nautique": 2,
-  "hebergements": 18
  }
 }

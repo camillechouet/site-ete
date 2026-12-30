@@ -10,9 +10,9 @@
   "src": "Tignes, Albertville, Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 73320, France"
  },
  "Les Arcs": {
-  "lat": 43.46291,
-  "lon": 6.47863,
-  "src": "Les Arcs, Draguignan, Var, Provence-Alpes-Côte d'Azur, France métropolitaine, 83460, France"
+  "lat": 45.5686,
+  "lon": 6.8086,
+  "src": "manuel (approx.)"
  },
  "La Plagne": {
   "lat": 45.5043,
@@ -70,9 +70,9 @@
   "src": "Megève, Bonneville, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74120, France"
  },
  "Saint-Gervais": {
-  "lat": 45.20224,
-  "lon": 5.48202,
-  "src": "Saint-Gervais, Grenoble, Isère, Auvergne-Rhône-Alpes, France métropolitaine, 38470, France"
+  "lat": 45.8936,
+  "lon": 6.7114,
+  "src": "manuel (approx.)"
  },
  "Les Houches": {
   "lat": 45.89151,
@@ -210,9 +210,9 @@
   "src": "Sainte-Foy-Tarentaise, Albertville, Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 73640, France"
  },
  "La Rosière": {
-  "lat": 47.90818,
-  "lon": 6.62505,
-  "src": "La Rosière, Lure, Haute-Saône, Bourgogne-Franche-Comté, France métropolitaine, 70310, France"
+  "lat": 45.6086,
+  "lon": 6.8486,
+  "src": "manuel (approx.)"
  },
  "Champagny-en-Vanoise": {
   "lat": 45.45162,
@@ -250,9 +250,9 @@
   "src": "La Toussuire, Fontcouverte-la-Toussuire, Saint-Jean-de-Maurienne, Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 7"
  },
  "Le Corbier": {
-  "lat": 48.68926,
-  "lon": 3.12581,
-  "src": "Le Corbier, Jouy-le-Châtel, Provins, Seine-et-Marne, Île-de-France, France métropolitaine, 77970, France"
+  "lat": 45.2686,
+  "lon": 6.2686,
+  "src": "manuel (approx.)"
  },
  "Saint-Sorlin-d'Arves": {
   "lat": 45.22139,
@@ -270,9 +270,9 @@
   "src": "Saint-Colomban-des-Villards, Saint-Jean-de-Maurienne, Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 73130, France"
  },
  "Les Bottières": {
-  "lat": 45.58406,
-  "lon": 5.76711,
-  "src": "Les Bottières, Novalaise, Chambéry, Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 73470, France"
+  "lat": 45.2486,
+  "lon": 6.3286,
+  "src": "manuel (approx.)"
  },
  "Valloire": {
   "lat": 45.165,
@@ -425,9 +425,9 @@
   "src": "Col de Marcieu, Saint-Bernard, Plateau-des-Petites-Roches, Grenoble, Isère, Auvergne-Rhône-Alpes, France métropolitaine,"
  },
  "Col d'Ornon": {
-  "lat": 45.18213,
-  "lon": 6.23178,
-  "src": "Col d'Ornon, Saint-Jean-d'Arves, Saint-Jean-de-Maurienne, Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 73530, Fr"
+  "lat": 44.9736,
+  "lon": 6.0136,
+  "src": "manuel (approx.)"
  },
  "Serre Chevalier": {
   "lat": 44.91074,
@@ -440,9 +440,9 @@
   "src": "Montgenèvre, Briançon, Hautes-Alpes, Provence-Alpes-Côte d'Azur, France métropolitaine, 05100, France"
  },
  "Vars": {
-  "lat": 47.53432,
-  "lon": 5.53421,
-  "src": "Vars, Vesoul, Haute-Saône, Bourgogne-Franche-Comté, France métropolitaine, 70600, France"
+  "lat": 44.5586,
+  "lon": 6.7036,
+  "src": "manuel (approx.)"
  },
  "Risoul": {
   "lat": 44.64919,
@@ -525,9 +525,9 @@
   "src": "manuel (approx.)"
  },
  "Larche": {
-  "lat": 45.12202,
-  "lon": 1.41479,
-  "src": "Larche, Brive-la-Gaillarde, Corrèze, Nouvelle-Aquitaine, France métropolitaine, 19600, France"
+  "lat": 44.4236,
+  "lon": 6.8836,
+  "src": "manuel (approx.)"
  },
  "Sainte-Anne-la-Condamine": {
   "lat": 44.4679,
@@ -675,9 +675,9 @@
   "src": "Font-Romeu Pyrénées 2000, Font-Romeu-Odeillo-Via, Prades, Pyrénées-Orientales, Occitanie, France métropolitaine, 66120, "
  },
  "Les Angles": {
-  "lat": 43.08358,
-  "lon": 0.00621,
-  "src": "Les Angles, Argelès-Gazost, Hautes-Pyrénées, Occitanie, France métropolitaine, 65100, France"
+  "lat": 42.5586,
+  "lon": 2.1036,
+  "src": "manuel (approx.)"
  },
  "Bolquère-Pyrénées 2000": {
   "lat": 42.52104,
@@ -710,9 +710,9 @@
   "src": "Guzet, Sérac d'Ustou, Ustou, Saint-Girons, Ariège, Occitanie, France métropolitaine, 09140, France"
  },
  "Le Mourtis": {
-  "lat": 42.93826,
-  "lon": 1.20822,
-  "src": "Le Mourtis, Cap d'Erp, Erp, Saint-Girons, Ariège, Occitanie, France métropolitaine, 09200, France"
+  "lat": 43.0086,
+  "lon": 0.8636,
+  "src": "manuel (approx.)"
  },
  "Camurac": {
   "lat": 42.79687,
@@ -725,9 +725,9 @@
   "src": "Goulier, Val-de-Sos, Foix, Ariège, Occitanie, France métropolitaine, 09220, France"
  },
  "Beille": {
-  "lat": 48.08308,
-  "lon": 0.5102,
-  "src": "Beillé, Mamers, Sarthe, Pays de la Loire, France métropolitaine, 72160, France"
+  "lat": 42.7886,
+  "lon": 1.6236,
+  "src": "manuel (approx.)"
  },
  "Artouste": {
   "lat": 42.90054,
@@ -755,9 +755,9 @@
   "src": "Station de ski Schnepfenried, chemin des Pistes, Sondernach, Colmar-Ribeauvillé, Haut-Rhin, Collectivité européenne d'Al"
  },
  "Le Lac Blanc": {
-  "lat": 44.19094,
-  "lon": 2.37976,
-  "src": "Le Lac Blanc, Camjac, Villefranche-de-Rouergue, Aveyron, Occitanie, France métropolitaine, 12800, France"
+  "lat": 48.1036,
+  "lon": 7.0836,
+  "src": "manuel (approx.)"
  },
  "La Schlucht": {
   "lat": 48.06382,
@@ -855,9 +855,9 @@
   "src": "Super Besse, Besse-et-Saint-Anastaise, Issoire, Puy-de-Dôme, Auvergne-Rhône-Alpes, France métropolitaine, 63610, France"
  },
  "Le Mont Dore": {
-  "lat": 46.73193,
-  "lon": -0.19924,
-  "src": "Le Mont Dore, Gourgé, Parthenay, Deux-Sèvres, Nouvelle-Aquitaine, France métropolitaine, 79200, France"
+  "lat": 45.5736,
+  "lon": 2.8136,
+  "src": "manuel (approx.)"
  },
  "Chastreix-Sancy": {
   "lat": 45.53457,
@@ -895,9 +895,9 @@
   "src": "Mont Mézenc, Les Estables, Le Puy-en-Velay, Haute-Loire, Auvergne-Rhône-Alpes, France métropolitaine, 43150, France"
  },
  "Brameloup": {
-  "lat": 46.04573,
-  "lon": 6.12102,
-  "src": "Brameloup, Cruseilles, Saint-Julien-en-Genevois, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74350, Franc"
+  "lat": 44.4536,
+  "lon": 2.8036,
+  "src": "manuel (approx.)"
  },
  "Alti Aigoual": {
   "lat": 44.12,
@@ -925,9 +925,9 @@
   "src": "Haut-Asco, Asco, Corte, Haute-Corse, Corse, France métropolitaine, 20276, France"
  },
  "Les Arêtes": {
-  "lat": 45.83297,
-  "lon": 6.09041,
-  "src": "Les Aretes, Quintal, Annecy, Haute-Savoie, Auvergne-Rhône-Alpes, France métropolitaine, 74600, France"
+  "lat": 46.05,
+  "lon": 5.6,
+  "src": "manuel (approx.)"
  },
  "Le Revard": {
   "lat": 45.68039,
@@ -1060,9 +1060,9 @@
   "src": "Cerler, Benasque, Ribagorza, Huesca, Aragón, 22449, España"
  },
  "La Molina": {
-  "lat": 41.98274,
-  "lon": 1.922,
-  "src": "la Molina, Santa Maria de Merlès, Berguedà, Barcelona, Catalunya, 08692, España"
+  "lat": 42.3377,
+  "lon": 1.9435,
+  "src": "manuel (approx.)"
  },
  "Masella": {
   "lat": 42.3511,
@@ -1540,9 +1540,9 @@
   "src": "Grimmialp, Diemtigen, Verwaltungskreis Frutigen-Niedersimmental, Verwaltungsregion Oberland, Bern/Berne, 3754, Schweiz /"
  },
  "Rossberg": {
-  "lat": 47.46268,
-  "lon": 8.71441,
-  "src": "Rossberg, Töss, Winterthur, Bezirk Winterthur, Zürich, 8310, Schweiz / Suisse / Svizzera / Svizra"
+  "lat": 46.65,
+  "lon": 7.43,
+  "src": "manuel (approx.)"
  },
  "Jaunpass": {
   "lat": 46.59219,
@@ -2005,9 +2005,9 @@
   "src": "Spitzingsee, Schliersee, Landkreis Miesbach, Bayern, 83727, Deutschland"
  },
  "Wendelstein": {
-  "lat": 49.3346,
-  "lon": 11.18757,
-  "src": "Wendelstein, Landkreis Roth, Bayern, 90530, Deutschland"
+  "lat": 47.703,
+  "lon": 12.012,
+  "src": "manuel (approx.)"
  },
  "Grasgehren": {
   "lat": 47.44257,
@@ -2080,9 +2080,9 @@
   "src": "Alagna Valsesia, Vercelli, Piemonte, 13021, Italia"
  },
  "Pila": {
-  "lat": 45.76994,
-  "lon": 8.08108,
-  "src": "Pila, Vercelli, Piemonte, Italia"
+  "lat": 45.735,
+  "lon": 7.315,
+  "src": "manuel (approx.)"
  },
  "Courmayeur": {
   "lat": 45.83165,
@@ -2220,9 +2220,9 @@
   "src": "Santa Caterina Valfurva, Valfurva, Comunità montana Alta Valtellina, Sondrio, Lombardia, 23030, Italia"
  },
  "San Colombano": {
-  "lat": 45.10146,
-  "lon": 6.91711,
-  "src": "San Colombano, Exilles, Torino, Piemonte, Italia"
+  "lat": 46.465,
+  "lon": 10.3,
+  "src": "manuel (approx.)"
  },
  "Aprica": {
   "lat": 46.12683,
@@ -2395,9 +2395,9 @@
   "src": "Urtijëi - St. Ulrich in Gröden - Ortisei, Salten-Schlern - Salto-Sciliar, Bolzano - Bozen, Trentino-Alto Adige/Südtirol,"
  },
  "Santa Cristina": {
-  "lat": 45.64352,
-  "lon": 12.13622,
-  "src": "Santa Cristina, Quinto di Treviso, Treviso, Veneto, 31055, Italia"
+  "lat": 46.558,
+  "lon": 11.721,
+  "src": "manuel (approx.)"
  },
  "Selva di Val Gardena": {
   "lat": 46.55519,
@@ -2415,9 +2415,9 @@
   "src": "La Ila - Stern - La Villa, Badia - Abtei, Pustertal - Val Pusteria, Bolzano - Bozen, Trentino-Alto Adige/Südtirol, 39036"
  },
  "San Cassiano": {
-  "lat": 40.04811,
-  "lon": 18.31599,
-  "src": "San Cassiano, Lecce, Puglia, Italia"
+  "lat": 46.571,
+  "lon": 11.931,
+  "src": "manuel (approx.)"
  },
  "Brunico – Kronplatz": {
   "lat": 46.74188,
@@ -2610,9 +2610,9 @@
   "src": "Roccaraso, L'Aquila, Abruzzo, 67037, Italia"
  },
  "Cimone": {
-  "lat": 45.97985,
-  "lon": 11.06302,
-  "src": "Cimone, Territorio Val d'Adige, Provincia di Trento, Trentino-Alto Adige/Südtirol, Italia"
+  "lat": 44.23,
+  "lon": 10.77,
+  "src": "manuel (approx.)"
  },
  "Abetone": {
   "lat": 44.1445,
@@ -2740,9 +2740,9 @@
   "src": "Westendorf, Bezirk Kitzbühel, Tirol, 6363, Österreich"
  },
  "Hopfgarten": {
-  "lat": 46.9218,
-  "lon": 12.52085,
-  "src": "Hopfgarten in Defereggen, Bezirk Lienz, Tirol, 9961, Österreich"
+  "lat": 47.452,
+  "lon": 12.154,
+  "src": "manuel (approx.)"
  },
  "Ischgl": {
   "lat": 47.01202,
@@ -3400,9 +3400,9 @@
   "src": "Brunnalm - Hohe Veitsch, Katastralgemeinde Großveitsch, St. Barbara im Mürztal, Bezirk Bruck-Mürzzuschlag, Steiermark, Ö"
  },
  "Nassfeld": {
-  "lat": 47.06091,
-  "lon": 13.05863,
-  "src": "Sportgastein, Salzburg, 5645, Österreich"
+  "lat": 46.56,
+  "lon": 13.28,
+  "src": "manuel (approx.)"
  },
  "Bad Kleinkirchheim": {
   "lat": 46.81442,
@@ -3520,9 +3520,9 @@
   "src": "Hochkar, Wildalpen, Bezirk Liezen, Steiermark, 8923, Österreich"
  },
  "Unterberg": {
-  "lat": 47.25657,
-  "lon": 13.0838,
-  "src": "Unterberg, Dorfgastein, Salzburg, 5632, Österreich"
+  "lat": 47.86,
+  "lon": 15.79,
+  "src": "manuel (approx.)"
  },
  "Lackenhof – Ötscher": {
   "lat": 47.85976,
@@ -3585,8 +3585,8 @@
   "src": "Golte, Mozirje, Ljubno, Slovenija"
  },
  "Stari vrh": {
-  "lat": 45.74364,
-  "lon": 15.15057,
-  "src": "Stari vrh, Birčna vas, Novo mesto, 8323, Slovenija"
+  "lat": 46.182,
+  "lon": 14.186,
+  "src": "manuel (approx.)"
  }
 }

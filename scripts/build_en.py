@@ -17,6 +17,24 @@ DOMAIN = "https://mountainsummer.fr"
 
 PHRASES = [
     ("Duels de stations", "Station duels"),
+    ("⭐ STATION DU MOMENT", "⭐ RESORT OF THE MOMENT"),
+    ("Station du moment", "Resort of the moment"),
+    ("Découvrir →", "Discover →"),
+    ("📧 Nous contacter", "📧 Contact us"),
+    ("aria-label=\"Fermer\"", "aria-label=\"Close\""),
+    (" : tapez un nom", ": type a name"),
+    ("Classement parmi les stations du même pays", "Ranking among resorts in the same country"),
+    ("Où se situe", "Where does it rank:"),
+    ("Critère", "Criterion"),
+    ("Valeur", "Value"),
+    ("Rang", "Rank"),
+    ("Médiane", "Median"),
+    ("Sentiers de randonnée", "Hiking trails"),
+    ("Itinéraires VTT", "MTB routes"),
+    ("Lacs à moins de 15 km", "Lakes within 15 km"),
+    ("Stations voisines", "Nearby resorts"),
+    (" km à vol d'oiseau", " km as the crow flies"),
+    (": environ ", ": about "),
     ("Duels", "Duels"),
     ("Comparez deux stations face à face.", "Compare two stations head to head."),
     ("Les premiers duels arrivent bientôt.", "The first duels are coming soon."),
@@ -203,8 +221,12 @@ def translate(text: str, numbers: bool = True) -> str:
         text = text.replace(fr, en)
     text = text.replace(" : ", ": ").replace(" ;", ";")
     if numbers:
-        for pat, rep in REGEX:
-            text = re.sub(pat, rep, text)
+        # les nombres ne sont reformatés ni dans les scripts ni dans les styles (cela cassait la carte et les fonds)
+        parts = re.split(r'(<script[\s\S]*?</script>|<style[\s\S]*?</style>|style="[^"]*")', text)
+        for i in range(0, len(parts), 2):
+            for pat, rep in REGEX:
+                parts[i] = re.sub(pat, rep, parts[i])
+        text = "".join(parts)
     return text
 
 def en_path(path: str) -> str:

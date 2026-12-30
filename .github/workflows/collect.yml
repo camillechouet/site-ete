@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
+      - data/geo.json
       - scripts/collect_osm.py
       - .github/workflows/collect.yml
   schedule:

@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import math
 import re
 import shutil
 import sys
@@ -371,8 +372,10 @@ def page(title: str, body: str, path: str, desc: str = "", jsonld: str = "", ext
 <header class="top"><div class="hdr-in">
 <a class="brand" href="/">{BRAND_HTML}</a>
 <nav class="mainnav"><a href="/recherche/"{navrech}><i>🔍</i>Recherche</a><a href="/articles/"{navon('/articles')}><i>📰</i>Actus &amp; bons plans</a><a href="/hebergement/"{navon('/hebergement')}><i>🛏️</i>Hébergement</a><a href="/meteo/"{navon('/meteo')}><i>☀️</i>Météo</a></nav>
-<div class="topicons"><a class="topic" href="/comparer/" aria-label="Comparer">⚖️</a><a class="topic" href="/favoris/" aria-label="Mes favoris">⭐ <span id="fav-cnt2"></span></a></div>
+<div class="topicons"><a class="topic" href="/comparer/" aria-label="Comparer">⚖️</a><a class="topic" href="/favoris/" aria-label="Mes favoris">⭐ <span id="fav-cnt2"></span></a><button class="topic menu-btn" type="button" aria-label="Menu" aria-expanded="false">☰</button></div>
 </div></header>
+<div class="drawer" id="drawer"><div class="drawer-in"><button class="drawer-x" type="button" aria-label="Fermer">✕</button><h2>Menu</h2><a href="/">🏠 Accueil</a><a href="/tous/">🏔️ Toutes les {esc(VOC['items'])}</a><a href="/station-du-moment/">⭐ Station du moment</a><a href="/comparer/">⚖️ Comparateur</a><a href="/favoris/">♡ Mes favoris</a><a href="/articles/">📰 Actus &amp; bons plans</a><a href="/hebergement/">🛏️ Hébergement</a><a href="/meteo/">☀️ Météo</a><a href="/partenaires/">🤝 Partenariats</a><a href="/contact/">📧 Nous contacter</a><a href="/mentions-legales/">⚖️ Mentions légales</a></div></div>
+<script>(function(){{var d=document.getElementById('drawer'),b=document.querySelector('.menu-btn');function t(o){{d.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}}b.addEventListener('click',function(){{t(true)}});d.addEventListener('click',function(e){{if(e.target===d||e.target.closest('.drawer-x'))t(false)}});document.addEventListener('keydown',function(e){{if(e.key==='Escape')t(false)}})}})();</script>
 {body}
 <footer style="background:#1b4332;color:rgba(255,255,255,.75);padding:44px 24px 28px;margin-top:60px"><div style="max-width:900px;margin:0 auto">
 <div style="display:flex;align-items:center;gap:12px;margin-bottom:24px;justify-content:center">
@@ -833,6 +836,48 @@ def secteurs_ete_html(it: dict) -> str:
     return "".join(out)
 
 
+def rang_html(it: dict) -> str:
+    zone = [o for o in ITEMS if o.get("pays") == it.get("pays")]
+    rows = []
+    for k, lab, unit in (("alt_max", "Altitude max", "m"), ("rando_km", "Sentiers de randonnée", "km"),
+                         ("vtt_km", "Itinéraires VTT", "km"), ("lacs_15km", "Lacs à moins de 15 km", ""), ("score", "Note", "/ 5")):
+        v = it.get(k)
+        vals = sorted((o[k] for o in zone if isinstance(o.get(k), (int, float))), reverse=True)
+        if not isinstance(v, (int, float)) or len(vals) < 5:
+            continue
+        rows.append(f'<tr><td>{lab}</td><td>{fmt_num(v)} {unit}</td><td>{vals.index(v) + 1} / {len(vals)}</td><td>{fmt_num(vals[len(vals) // 2])} {unit}</td></tr>')
+    if not rows:
+        return ""
+    return (f'<div class="panel"><h2>Où se situe {esc(it["name"])}</h2><p class="notice">Classement parmi les stations du même pays ({esc(it.get("pays", ""))}).</p>'
+            '<div style="overflow-x:auto"><table class="facts"><tr><th style="width:auto">Critère</th><th style="width:auto">Valeur</th><th style="width:auto">Rang</th><th style="width:auto">Médiane</th></tr>'
+            + "".join(rows) + '</table></div></div>')
+
+
+def voisines_html(it: dict) -> str:
+    g = GEO.get(it["name"]) or {}
+    if g.get("lat") is None:
+        return ""
+    prox = []
+    for o in ITEMS:
+        h = GEO.get(o["name"]) or {}
+        if o["slug"] != it["slug"] and h.get("lat") is not None:
+            d = 111 * math.hypot(g["lat"] - h["lat"], (g["lon"] - h["lon"]) * math.cos(math.radians(g["lat"])))
+            if d <= 50:
+                prox.append((d, o["name"], o))
+    if not prox:
+        return ""
+    lis = "".join(f'<li><a href="{item_url(o)}">{esc(o["name"])}</a> : environ {max(1, round(d))} km à vol d\'oiseau</li>' for d, _, o in sorted(prox, key=lambda x: x[:2])[:4])
+    return f'<div class="panel"><h2>📍 Stations voisines</h2><ul class="pts">{lis}</ul></div>'
+
+
+def duels_fiche_html(it: dict) -> str:
+    ds = [d for d in load_duels() if it["slug"] in (d.get("a"), d.get("b"))]
+    if not ds:
+        return ""
+    lis = "".join(f'<li><a href="{duel_url(d)}">{esc(d.get("title", d["slug"]))}</a></li>' for d in ds)
+    return f'<div class="panel"><h2>⚔️ Duels</h2><ul class="pts">{lis}</ul></div>'
+
+
 def build_item(it: dict) -> None:
     path = item_url(it)
     tiles = "".join(f'<div class="tile"><span>{esc(f["label"])}</span><b>{esc(fmt_field(f, it.get(f["key"])))}</b></div>'
@@ -909,6 +954,9 @@ def build_item(it: dict) -> None:
 {pts_html}
 {bp_html(it)}
 {eau_html(it)}
+{rang_html(it)}
+{duels_fiche_html(it)}
+{voisines_html(it)}
 {carte_fiche(it)}
 </div>
 {sect_tab}<div class="fx-tab-c" id="tab-pourqui"><div class="panel"><h2>Pour qui ?</h2>{pour_qui_html(it)}</div></div>
@@ -1122,7 +1170,12 @@ def build_home() -> None:
         if p:
             pc[p] = pc.get(p, 0) + 1
     pays_btns = pays_tiles(pc, FLAGS)
-    body = f"""<section class="sf-hero" style="background-image:url(/img/hero-ete.jpg)"><div class="sf-hero-in">
+    sdm_list = json.dumps([[it["name"], item_url(it), secours_photo(it) or item_photo(it)] for it in top], ensure_ascii=False).replace("</", "<\\/")
+    sdm = (f'<a class="sdm" id="sdm" href="/station-du-moment/"><span><small>⭐ STATION DU MOMENT</small><b>{esc(top[0]["name"])}</b></span><i>Découvrir →</i></a>'
+           "<script>(function(){var l=" + sdm_list + ",x=l[Math.floor(Date.now()/864e5)%l.length],a=document.getElementById('sdm');"
+           "a.href=(location.pathname.indexOf('/en/')===0?'/en':'')+x[1];a.querySelector('b').textContent=x[0];"
+           "if(x[2])a.style.backgroundImage='linear-gradient(rgba(18,58,42,.55),rgba(18,58,42,.75)),url(\\''+x[2]+'\\')'})();</script>")
+    body = f"""{sdm}<section class="sf-hero" style="background-image:url(/img/hero-ete.jpg)"><div class="sf-hero-in">
 <h1>{esc(home.get('title', SITE['name']))}</h1>
 <div class="sf-hero-bar">
 <input id="q" type="search" placeholder="{esc(VOC['search_placeholder'])}" aria-label="Rechercher" autocomplete="off">
@@ -1822,6 +1875,11 @@ footer a{color:#fff;opacity:.9}footer a:hover{opacity:1}
 
 .fav[aria-pressed=true]{background:var(--c);color:#fff}
 .cmp-sel{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.art-card h3{margin:0 0 6px}.art-ex{font-size:14px;color:#4a5a52;margin:8px 0 0}.cmp-box{background:#fff;border:1px solid #d9eadf;border-radius:14px;padding:16px;margin:18px 0}
+.ads-page-main{min-width:0}.cmp-f{flex:1 1 220px;min-width:0}.cmp-f input{width:100%;padding:12px 14px;border:1px solid #cfe3d7;border-radius:12px;font:inherit;background:#f6faf7}
+.cmp-sug button{display:block;width:100%;text-align:left;padding:10px 14px;border:0;border-bottom:1px solid #e5ece6;background:#fff;font:inherit;color:#1b4332;cursor:pointer}
+.menu-btn{font:inherit;cursor:pointer}.drawer{display:none;position:fixed;inset:0;z-index:80;background:rgba(18,40,30,.45)}.drawer.open{display:block}
+.drawer-in{position:absolute;top:0;right:0;bottom:0;width:min(82vw,320px);background:#fff;overflow-y:auto;padding:14px 18px 40px}.drawer-in a{display:block;padding:13px 0;border-bottom:1px solid #e5ece6;text-decoration:none;color:#1b4332;font-weight:600}.drawer-x{float:right;border:0;background:none;font-size:1.4rem;cursor:pointer}
+.sdm{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;background:#1b4332 center/cover;color:#fff;text-decoration:none}.sdm small{display:block;color:#f2c94c;font-weight:700;font-size:.68rem;letter-spacing:.06em}.sdm b{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.15rem}.sdm i{font-style:normal;background:#fff;color:#1b4332;border-radius:99px;padding:7px 14px;font-weight:700;font-size:.85rem;white-space:nowrap}
 .cmp-sel select{flex:1 1 220px;padding:10px 12px;border:1px solid #ccc;border-radius:10px;font:inherit;background:#fff}
 .cmp-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
 .cmp-table th,.cmp-table td{padding:10px 12px;border-bottom:1px solid #e5ece6;text-align:left;vertical-align:top}
@@ -1852,10 +1910,10 @@ if(fl){fetch('/items.json').then(function(r){return r.json()}).then(function(d){
 })();"""
 
 CMP_JS = r"""(function(){
-var d=null,sel=[].slice.call(document.querySelectorAll('select.cmp')),out=document.getElementById('cmpout');
+var d=null,sel=[].slice.call(document.querySelectorAll('input.cmp')),out=document.getElementById('cmpout');
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function draw(){
- var items=sel.map(function(s){return s.value}).filter(Boolean).map(function(v){return d.filter(function(i){return i.s===v})[0]}).filter(Boolean);
+ var items=sel.map(function(s){return s.dataset.v||''}).filter(Boolean).map(function(v){return d.filter(function(i){return i.s===v})[0]}).filter(Boolean);
  if(items.length<2){out.innerHTML='<p>Choisissez au moins 2 stations pour les comparer.</p>';return}
  var keys=[];Object.keys(LBL).forEach(function(k){if(items.some(function(x){return x.f[k]!=null}))keys.push(k)});
   var head='<tr><th></th>'+items.map(function(i){return '<th><a href="/'+i.s+'/">'+esc(i.name)+'</a></th>'}).join('')+'</tr>';
@@ -1865,8 +1923,15 @@ function draw(){
  out.innerHTML='<div style="overflow-x:auto"><table class="cmp-table"><thead>'+head+'</thead><tbody>'+rows+'</tbody></table></div>';
 }
 fetch('/items.json').then(function(r){return r.json()}).then(function(x){d=x;
- sel.forEach(function(s,k){s.innerHTML='<option value="">— station '+(k+1)+' —</option>'+x.map(function(i){return '<option value="'+i.s+'">'+esc(i.name)+'</option>'}).join('');s.addEventListener('change',draw)});
- var p=new URLSearchParams(location.search).get('s');if(p){p.split(',').forEach(function(v,k){if(sel[k])sel[k].value=v})}
+ function norm(t){return (t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+ sel.forEach(function(s){var box=s.nextElementSibling;
+  function hide(){box.innerHTML=''}
+  function pick(i){s.value=i.name;s.dataset.v=i.s;hide();draw()}
+  function sug(){var t=norm(s.value);hide();if(t.length<2)return;x.filter(function(i){return norm(i.name).indexOf(t)>=0}).slice(0,6).forEach(function(i){var b=document.createElement('button');b.type='button';b.textContent=i.name;b.addEventListener('click',function(){pick(i)});box.appendChild(b)})}
+  s.addEventListener('input',function(){s.dataset.v='';sug();draw()});
+  s.addEventListener('blur',function(){setTimeout(hide,200)});
+ });
+ var p=new URLSearchParams(location.search).get('s');if(p){p.split(',').forEach(function(v,k){var i=x.filter(function(o){return o.s===v})[0];if(sel[k]&&i){sel[k].value=i.name;sel[k].dataset.v=i.s}})}
  draw();
 });
 })();"""
@@ -1883,7 +1948,7 @@ def hero_block(h1: str, text: str) -> str:
 
 def build_compare() -> None:
     contenu = ('<div class="wrap">'
-               '<div class="cmp-box"><div class="cmp-sel"><select class="cmp" aria-label="Station 1"></select><select class="cmp" aria-label="Station 2"></select><select class="cmp" aria-label="Station 3"></select></div></div>'
+               '<div class="cmp-box"><div class="cmp-sel">' + "".join(f'<div class="cmp-f"><input class="cmp" type="search" autocomplete="off" placeholder="Station {n} : tapez un nom" aria-label="Station {n}"><div class="cmp-sug"></div></div>' for n in (1, 2, 3)) + '</div></div>'
                '<div id="cmpout"></div></div>')
     body = (hero_block('Comparer des ' + VOC['items'], 'Choisissez 2 ou 3 ' + VOC['items'] + ' pour voir leurs chiffres côte à côte.')
             + ad_sides("comparer", contenu)

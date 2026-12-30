@@ -27,13 +27,7 @@
   "name": "Les Arcs",
   "pays": "France",
   "region": "Tarentaise, Savoie",
-  "alt_max": 3226,
-  "rando_km": 5.3,
-  "vtt_km": 1.4,
-  "lacs_15km": 2,
-  "activites": 0,
-  "nautique": 14,
-  "hebergements": 17
+  "alt_max": 3226
  },
  {
   "name": "La Plagne",
@@ -171,13 +165,7 @@
   "name": "Saint-Gervais",
   "pays": "France",
   "region": "Évasion Mont-Blanc, Haute-Savoie",
-  "alt_max": 2350,
-  "rando_km": 81.6,
-  "vtt_km": 6.2,
-  "lacs_15km": 0,
-  "activites": 1,
-  "nautique": 20,
-  "hebergements": 26
+  "alt_max": 2350
  },
  {
   "name": "Les Houches",
@@ -507,13 +495,7 @@
   "name": "La Rosière",
   "pays": "France",
   "region": "Espace San Bernardo, Savoie",
-  "alt_max": 2800,
-  "rando_km": 1.5,
-  "vtt_km": 1.5,
-  "lacs_15km": 0,
-  "activites": 0,
-  "nautique": 8,
-  "hebergements": 23
+  "alt_max": 2800
  },
  {
   "name": "Champagny-en-Vanoise",
@@ -603,13 +585,7 @@
   "name": "Le Corbier",
   "pays": "France",
   "region": "Les Sybelles, Savoie",
-  "alt_max": 2265,
-  "rando_km": 0.0,
-  "vtt_km": 0.0,
-  "lacs_15km": 0,
-  "activites": 0,
-  "nautique": 0,
-  "hebergements": 0
+  "alt_max": 2265
  },
  {
   "name": "Saint-Sorlin-d'Arves",
@@ -651,13 +627,7 @@
   "name": "Les Bottières",
   "pays": "France",
   "region": "Les Sybelles, Savoie",
-  "alt_max": 2400,
-  "rando_km": 36.0,
-  "vtt_km": 41.6,
-  "lacs_15km": 5,
-  "activites": 1,
-  "nautique": 12,
-  "hebergements": 22
+  "alt_max": 2400
  },
  {
   "name": "Valloire",
@@ -1023,13 +993,7 @@
   "name": "Col d'Ornon",
   "pays": "France",
   "region": "Isère",
-  "alt_max": 1745,
-  "rando_km": 50.4,
-  "vtt_km": 2.1,
-  "lacs_15km": 43,
-  "activites": 1,
-  "nautique": 6,
-  "hebergements": 22
+  "alt_max": 1745
  },
  {
   "name": "Serre Chevalier",
@@ -1059,13 +1023,7 @@
   "name": "Vars",
   "pays": "France",
   "region": "Hautes-Alpes",
-  "alt_max": 2750,
-  "rando_km": 0.0,
-  "vtt_km": 0.0,
-  "lacs_15km": 0,
-  "activites": 0,
-  "nautique": 9,
-  "hebergements": 2
+  "alt_max": 2750
  },
  {
   "name": "Risoul",
@@ -1263,13 +1221,7 @@
   "name": "Larche",
   "pays": "France",
   "region": "Alpes-de-Haute-Provence",
-  "alt_max": 2200,
-  "rando_km": 1.2,
-  "vtt_km": 2.8,
-  "lacs_15km": 0,
-  "activites": 0,
-  "nautique": 10,
-  "hebergements": 18
+  "alt_max": 2200
  },
  {
   "name": "Sainte-Anne-la-Condamine",
@@ -1623,13 +1575,7 @@
   "name": "Les Angles",
   "pays": "France",
   "region": "Pyrénées-Orientales",
-  "alt_max": 2400,
-  "rando_km": 46.4,
-  "vtt_km": 33.1,
-  "lacs_15km": 2,
-  "activites": 0,
-  "nautique": 11,
-  "hebergements": 175
+  "alt_max": 2400
  },
  {
   "name": "Bolquère-Pyrénées 2000",
@@ -1707,13 +1653,7 @@
   "name": "Le Mourtis",
   "pays": "France",
   "region": "Haute-Garonne",
-  "alt_max": 1870,
-  "rando_km": 15.4,
-  "vtt_km": 0.0,
-  "lacs_15km": 1,
-  "activites": 0,
-  "nautique": 6,
-  "hebergements": 23
+  "alt_max": 1870
  },
  {
   "name": "Camurac",
@@ -1743,13 +1683,7 @@
   "name": "Beille",
   "pays": "France",
   "region": "Ariège",
-  "alt_max": 1800,
-  "rando_km": 0.0,
-  "vtt_km": 0.0,
-  "lacs_15km": 0,
-  "activites": 0,
-  "nautique": 0,
-  "hebergements": 0
+  "alt_max": 1800
  },
  {
   "name": "Artouste",
@@ -1815,13 +1749,7 @@
   "name": "Le Lac Blanc",
   "pays": "France",
   "region": "Haut-Rhin",
-  "alt_max": 1200,
-  "rando_km": 0.0,
-  "vtt_km": 0.0,
-  "lacs_15km": 1,
-  "activites": 0,
-  "nautique": 2,
-  "hebergements": 4
+  "alt_max": 1200
  },
  {
   "name": "La Schlucht",
@@ -2055,13 +1983,7 @@
   "name": "Le Mont Dore",
   "pays": "France",
   "region": "Puy-de-Dôme",
-  "alt_max": 1850,
-  "rando_km": 0.0,
-  "vtt_km": 0.0,
-  "lacs_15km": 0,
-  "activites": 0,
-  "nautique": 0,
-  "hebergements": 0
+  "alt_max": 1850
  },
  {
   "name": "Chastreix-Sancy",
@@ -2151,13 +2073,7 @@
   "name": "Brameloup",
   "pays": "France",
   "region": "Aveyron",
-  "alt_max": 1390,
-  "rando_km": 36.8,
-  "vtt_km": 57.2,
-  "lacs_15km": 2,
-  "activites": 0,
-  "nautique": 13,
-  "hebergements": 10
+  "alt_max": 1390
  },
  {
   "name": "Alti Aigoual",
@@ -2223,13 +2139,7 @@
   "name": "Les Arêtes",
   "pays": "France",
   "region": "Ain",
-  "alt_max": 1500,
-  "rando_km": 32.2,
-  "vtt_km": 36.2,
-  "lacs_15km": 3,
-  "activites": 0,
-  "nautique": 26,
-  "hebergements": 68
+  "alt_max": 1500
  },
  {
   "name": "Le Revard",
@@ -2547,13 +2457,7 @@
   "name": "La Molina",
   "pays": "Espagne",
   "region": "Cerdagne, Catalogne, Espagne",
-  "alt_max": 2537,
-  "rando_km": 13.8,
-  "vtt_km": 7.4,
-  "lacs_15km": 1,
-  "activites": 0,
-  "nautique": 22,
-  "hebergements": 9
+  "alt_max": 2537
  },
  {
   "name": "Masella",
@@ -3699,13 +3603,7 @@
   "name": "Rossberg",
   "pays": "Suisse",
   "region": "Simmental, Berne, Suisse",
-  "alt_max": 1464,
-  "rando_km": 19.6,
-  "vtt_km": 55.9,
-  "lacs_15km": 6,
-  "activites": 0,
-  "nautique": 167,
-  "hebergements": 33
+  "alt_max": 1464
  },
  {
   "name": "Jaunpass",
@@ -4815,13 +4713,7 @@
   "name": "Wendelstein",
   "pays": "Allemagne",
   "region": "Bayrischzell, Bavière, Allemagne",
-  "alt_max": 1723,
-  "rando_km": 8.9,
-  "vtt_km": 10.8,
-  "lacs_15km": 8,
-  "activites": 1,
-  "nautique": 33,
-  "hebergements": 19
+  "alt_max": 1723
  },
  {
   "name": "Grasgehren",
@@ -4995,13 +4887,7 @@
   "name": "Pila",
   "pays": "Italie",
   "region": "Aoste, Vallée d'Aoste, Italie",
-  "alt_max": 2740,
-  "rando_km": 272.3,
-  "vtt_km": 9.2,
-  "lacs_15km": 6,
-  "activites": 0,
-  "nautique": 4,
-  "hebergements": 14
+  "alt_max": 2740
  },
  {
   "name": "Courmayeur",
@@ -5331,13 +5217,7 @@
   "name": "San Colombano",
   "pays": "Italie",
   "region": "Haute-Valteline, Lombardie, Italie",
-  "alt_max": 2360,
-  "rando_km": 311.7,
-  "vtt_km": 173.1,
-  "lacs_15km": 29,
-  "activites": 0,
-  "nautique": 3,
-  "hebergements": 9
+  "alt_max": 2360
  },
  {
   "name": "Aprica",
@@ -5751,13 +5631,7 @@
   "name": "Santa Cristina",
   "pays": "Italie",
   "region": "Val Gardena, Haut-Adige, Italie",
-  "alt_max": 2518,
-  "rando_km": 0.0,
-  "vtt_km": 2.4,
-  "lacs_15km": 1,
-  "activites": 0,
-  "nautique": 11,
-  "hebergements": 14
+  "alt_max": 2518
  },
  {
   "name": "Selva di Val Gardena",
@@ -5799,13 +5673,7 @@
   "name": "San Cassiano",
   "pays": "Italie",
   "region": "Alta Badia, Haut-Adige, Italie",
-  "alt_max": 2778,
-  "rando_km": 0.9,
-  "vtt_km": 0.0,
-  "lacs_15km": 1,
-  "activites": 0,
-  "nautique": 3,
-  "hebergements": 18
+  "alt_max": 2778
  },
  {
   "name": "Brunico – Kronplatz",
@@ -6267,13 +6135,7 @@
   "name": "Cimone",
   "pays": "Italie",
   "region": "Apennin toscan-émilien, Émilie-Romagne, Italie",
-  "alt_max": 1976,
-  "rando_km": 193.4,
-  "vtt_km": 173.7,
-  "lacs_15km": 10,
-  "activites": 0,
-  "nautique": 23,
-  "hebergements": 46
+  "alt_max": 1976
  },
  {
   "name": "Abetone",
@@ -6579,13 +6441,7 @@
   "name": "Hopfgarten",
   "pays": "Autriche",
   "region": "Wilder Kaiser – Brixental, Tyrol, Autriche",
-  "alt_max": 1869,
-  "rando_km": 70.0,
-  "vtt_km": 14.6,
-  "lacs_15km": 7,
-  "activites": 0,
-  "nautique": 1,
-  "hebergements": 12
+  "alt_max": 1869
  },
  {
   "name": "Ischgl",
@@ -8163,13 +8019,7 @@
   "name": "Nassfeld",
   "pays": "Autriche",
   "region": "Gailtal, Carinthie, Autriche",
-  "alt_max": 2002,
-  "rando_km": 152.0,
-  "vtt_km": 0.1,
-  "lacs_15km": 31,
-  "activites": 0,
-  "nautique": 11,
-  "hebergements": 58
+  "alt_max": 2002
  },
  {
   "name": "Bad Kleinkirchheim",
@@ -8451,13 +8301,7 @@
   "name": "Unterberg",
   "pays": "Autriche",
   "region": "Wiener Alpen, Basse-Autriche, Autriche",
-  "alt_max": 1324,
-  "rando_km": 152.1,
-  "vtt_km": 215.1,
-  "lacs_15km": 5,
-  "activites": 0,
-  "nautique": 21,
-  "hebergements": 158
+  "alt_max": 1324
  },
  {
   "name": "Lackenhof – Ötscher",
@@ -8607,12 +8451,6 @@
   "name": "Stari vrh",
   "pays": "Slovénie",
   "region": "Škofja Loka, Slovénie 🇸",
-  "alt_max": 1217,
-  "rando_km": 1.6,
-  "vtt_km": 1.8,
-  "lacs_15km": 0,
-  "activites": 0,
-  "nautique": 2,
-  "hebergements": 18
+  "alt_max": 1217
  }
 ]
