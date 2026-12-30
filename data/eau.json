@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 13:27 UTC",
+ "updated": "2026-12-30 20:22 UTC",
  "stations": {
   "Val d'Isère": {
    "items": [
@@ -37711,6 +37711,1491 @@
    "lacs": 7,
    "rivieres": 8,
    "baignade": 1
+  },
+  "Les Arcs": {
+   "items": [
+    {
+     "nom": "Lac de la Montée",
+     "type": "lac",
+     "baignade": false,
+     "km": 0.5
+    },
+    {
+     "nom": "Lac de la Vallée de l'Arc",
+     "type": "lac",
+     "baignade": false,
+     "km": 0.8
+    },
+    {
+     "nom": "Lac Saint-Jacques",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.8
+    },
+    {
+     "nom": "Lac des Combes",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.0
+    },
+    {
+     "nom": "Lac du Plan de l'Homme",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.0
+    },
+    {
+     "nom": "Lac Marlou",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.8
+    },
+    {
+     "nom": "Lac des Moutons",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.3
+    },
+    {
+     "nom": "Le Ponturin",
+     "type": "rivière",
+     "baignade": false,
+     "km": 4.1
+    }
+   ],
+   "lacs": 72,
+   "rivieres": 12,
+   "baignade": 0
+  },
+  "Saint-Gervais": {
+   "items": [
+    {
+     "nom": "Lac du Vivier",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.7
+    },
+    {
+     "nom": "Lac biotope de Combloux",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.1
+    },
+    {
+     "nom": "Lac de Passy",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.1
+    },
+    {
+     "nom": "Lacs de la Cavettaz",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.4
+    },
+    {
+     "nom": "Lac des Chavants",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.5
+    },
+    {
+     "nom": "Lac des Fins Soudans",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.6
+    },
+    {
+     "nom": "Les 3 Gouilles",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.1
+    },
+    {
+     "nom": "La Bialliere",
+     "type": "rivière",
+     "baignade": false,
+     "km": 6.3
+    }
+   ],
+   "lacs": 43,
+   "rivieres": 12,
+   "baignade": 1
+  },
+  "La Rosière": {
+   "items": [
+    {
+     "nom": "L'Isère",
+     "type": "rivière",
+     "baignade": false,
+     "km": 1.2
+    },
+    {
+     "nom": "Lac du Repos",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.8
+    },
+    {
+     "nom": "Torrent de Sainte-Claude",
+     "type": "rivière",
+     "baignade": false,
+     "km": 3.2
+    },
+    {
+     "nom": "Lac des Combes",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.3
+    },
+    {
+     "nom": "Le Reclus",
+     "type": "rivière",
+     "baignade": false,
+     "km": 4.4
+    },
+    {
+     "nom": "Lac du Retour",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.9
+    },
+    {
+     "nom": "Bassin de Compensation de Montrigon",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.1
+    },
+    {
+     "nom": "Lac Saint-Jacques",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.3
+    }
+   ],
+   "lacs": 72,
+   "rivieres": 11,
+   "baignade": 0
+  },
+  "Le Corbier": {
+   "items": [
+    {
+     "nom": "Lac du Titou",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.5
+    },
+    {
+     "nom": "Abreuvoir",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.8
+    },
+    {
+     "nom": "Étang du Lou",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.9
+    },
+    {
+     "nom": "Lac de l'Œillette",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.3
+    },
+    {
+     "nom": "Plan D'eau",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.3
+    },
+    {
+     "nom": "Étang des Chamossières",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.5
+    },
+    {
+     "nom": "Retenue de la Chal",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.7
+    },
+    {
+     "nom": "Lac des Crevasses",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.8
+    }
+   ],
+   "lacs": 62,
+   "rivieres": 10,
+   "baignade": 1
+  },
+  "Les Bottières": {
+   "items": [
+    {
+     "nom": "Étang du Lou",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.4
+    },
+    {
+     "nom": "Lac de l'Œillette",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.1
+    },
+    {
+     "nom": "Plan d'eau de l'Échaillon",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.2
+    },
+    {
+     "nom": "Plan d'eau de baignade",
+     "type": "baignade",
+     "baignade": true,
+     "km": 4.3
+    },
+    {
+     "nom": "Plan d'eau des Oudins",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.7
+    },
+    {
+     "nom": "Lac des Crevasses",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.8
+    },
+    {
+     "nom": "Bassin compensateur de Longefan",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.9
+    },
+    {
+     "nom": "L'Arc",
+     "type": "rivière",
+     "baignade": false,
+     "km": 5.0
+    }
+   ],
+   "lacs": 45,
+   "rivieres": 9,
+   "baignade": 1
+  },
+  "Col d'Ornon": {
+   "items": [
+    {
+     "nom": "Lac du Vallon",
+     "type": "lac",
+     "baignade": false,
+     "km": 0.6
+    },
+    {
+     "nom": "Lac de Plan Vianney",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.0
+    },
+    {
+     "nom": "Lac Lauvitel",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.0
+    },
+    {
+     "nom": "Le Lauzon",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.2
+    },
+    {
+     "nom": "Le Grand Merdaret",
+     "type": "rivière",
+     "baignade": false,
+     "km": 4.3
+    },
+    {
+     "nom": "La Malsanne",
+     "type": "rivière",
+     "baignade": false,
+     "km": 4.5
+    },
+    {
+     "nom": "Lac Labarre",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.0
+    },
+    {
+     "nom": "Le Tourot",
+     "type": "rivière",
+     "baignade": false,
+     "km": 5.2
+    }
+   ],
+   "lacs": 53,
+   "rivieres": 13,
+   "baignade": 1
+  },
+  "Vars": {
+   "items": [
+    {
+     "nom": "Étang",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.4
+    },
+    {
+     "nom": "Chabrières",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.4
+    },
+    {
+     "nom": "Lac du Crachet",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.8
+    },
+    {
+     "nom": "Lac des 9 couleurs",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.5
+    },
+    {
+     "nom": "Lac de Peyrol",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.6
+    },
+    {
+     "nom": "Lac de Lalatcha",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.3
+    },
+    {
+     "nom": "Lac Vert",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.6
+    },
+    {
+     "nom": "Lac Bleu",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.7
+    }
+   ],
+   "lacs": 40,
+   "rivieres": 11,
+   "baignade": 2
+  },
+  "Larche": {
+   "items": [
+    {
+     "nom": "Le Lauzarouotes",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.2
+    },
+    {
+     "nom": "Lago della Maddalena",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.8
+    },
+    {
+     "nom": "Lac Froid",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.1
+    },
+    {
+     "nom": "Lac de Parassac",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.1
+    },
+    {
+     "nom": "Lac de l'Orrenaye",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.2
+    },
+    {
+     "nom": "l'Ubayette",
+     "type": "rivière",
+     "baignade": false,
+     "km": 3.7
+    },
+    {
+     "nom": "Lac du Quartier d'Aout",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.8
+    },
+    {
+     "nom": "Lac de Courrouit",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.8
+    }
+   ],
+   "lacs": 56,
+   "rivieres": 6,
+   "baignade": 0
+  },
+  "Les Angles": {
+   "items": [
+    {
+     "nom": "Lac de Matemale",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.3
+    },
+    {
+     "nom": "Zone de baignade",
+     "type": "baignade",
+     "baignade": true,
+     "km": 1.8
+    },
+    {
+     "nom": "Jaça d'en Calvet",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.9
+    },
+    {
+     "nom": "L'Aude",
+     "type": "rivière",
+     "baignade": false,
+     "km": 2.1
+    },
+    {
+     "nom": "La Têt",
+     "type": "rivière",
+     "baignade": false,
+     "km": 3.4
+    },
+    {
+     "nom": "Lac de Caudiès",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.2
+    },
+    {
+     "nom": "Réservoir du Pla de l'Ous",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.2
+    },
+    {
+     "nom": "Lac de Balcère",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.4
+    }
+   ],
+   "lacs": 55,
+   "rivieres": 9,
+   "baignade": 1
+  },
+  "Le Mourtis": {
+   "items": [
+    {
+     "nom": "L'Arbas",
+     "type": "rivière",
+     "baignade": false,
+     "km": 4.2
+    },
+    {
+     "nom": "Le Ger",
+     "type": "lac",
+     "baignade": false,
+     "km": 7.0
+    },
+    {
+     "nom": "Le Job",
+     "type": "rivière",
+     "baignade": false,
+     "km": 10.9
+    },
+    {
+     "nom": "Lac de Touille",
+     "type": "lac",
+     "baignade": false,
+     "km": 11.3
+    },
+    {
+     "nom": "La Garonne",
+     "type": "rivière",
+     "baignade": false,
+     "km": 12.3
+    },
+    {
+     "nom": "Lac de l'Isle d'Araïx",
+     "type": "lac",
+     "baignade": false,
+     "km": 12.4
+    },
+    {
+     "nom": "La Bouigane",
+     "type": "rivière",
+     "baignade": false,
+     "km": 12.6
+    },
+    {
+     "nom": "Le Salat",
+     "type": "rivière",
+     "baignade": false,
+     "km": 13.2
+    }
+   ],
+   "lacs": 6,
+   "rivieres": 5,
+   "baignade": 0
+  },
+  "Beille": {
+   "items": [
+    {
+     "nom": "L'Aston",
+     "type": "rivière",
+     "baignade": false,
+     "km": 5.6
+    },
+    {
+     "nom": "Le Siguer",
+     "type": "rivière",
+     "baignade": false,
+     "km": 6.5
+    },
+    {
+     "nom": "La Courbière",
+     "type": "rivière",
+     "baignade": false,
+     "km": 7.7
+    },
+    {
+     "nom": "Vicdessos",
+     "type": "rivière",
+     "baignade": false,
+     "km": 7.9
+    },
+    {
+     "nom": "lac de pêche",
+     "type": "lac",
+     "baignade": false,
+     "km": 7.9
+    },
+    {
+     "nom": "L'Ariège",
+     "type": "rivière",
+     "baignade": false,
+     "km": 8.5
+    },
+    {
+     "nom": "Lacs",
+     "type": "lac",
+     "baignade": false,
+     "km": 8.5
+    },
+    {
+     "nom": "Étang de Larnoum",
+     "type": "lac",
+     "baignade": false,
+     "km": 8.8
+    }
+   ],
+   "lacs": 30,
+   "rivieres": 9,
+   "baignade": 0
+  },
+  "Le Lac Blanc": {
+   "items": [
+    {
+     "nom": "Lac du Forlet",
+     "type": "lac",
+     "baignade": false,
+     "km": 0.5
+    },
+    {
+     "nom": "Lac Noir",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.5
+    },
+    {
+     "nom": "Lac Vert",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.2
+    },
+    {
+     "nom": "Lac Blanc",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.7
+    },
+    {
+     "nom": "Étang des Dames",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.5
+    },
+    {
+     "nom": "Étang de pèche",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.5
+    },
+    {
+     "nom": "Étang de Stiermatt",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.3
+    },
+    {
+     "nom": "La Weiss",
+     "type": "rivière",
+     "baignade": false,
+     "km": 5.3
+    }
+   ],
+   "lacs": 28,
+   "rivieres": 16,
+   "baignade": 0
+  },
+  "Le Mont Dore": {
+   "items": [
+    {
+     "nom": "Lac de Guéry",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.7
+    },
+    {
+     "nom": "La Dordogne",
+     "type": "rivière",
+     "baignade": false,
+     "km": 5.3
+    },
+    {
+     "nom": "Réservoir d'eau du funiculaire de Charlannes",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.3
+    },
+    {
+     "nom": "Plan d'eau du Pré Cohadon",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.6
+    },
+    {
+     "nom": "La Burande",
+     "type": "rivière",
+     "baignade": false,
+     "km": 6.6
+    },
+    {
+     "nom": "Zone de baignade",
+     "type": "baignade",
+     "baignade": true,
+     "km": 7.9
+    },
+    {
+     "nom": "Lac des Hermines",
+     "type": "lac",
+     "baignade": false,
+     "km": 8.0
+    },
+    {
+     "nom": "Lac Chambon",
+     "type": "lac",
+     "baignade": false,
+     "km": 8.4
+    }
+   ],
+   "lacs": 14,
+   "rivieres": 9,
+   "baignade": 1
+  },
+  "Brameloup": {
+   "items": [
+    {
+     "nom": "Ruisseau de Serre",
+     "type": "rivière",
+     "baignade": false,
+     "km": 6.6
+    },
+    {
+     "nom": "Lot",
+     "type": "lac",
+     "baignade": false,
+     "km": 8.0
+    },
+    {
+     "nom": "Ruisseau des Mousseaux",
+     "type": "rivière",
+     "baignade": false,
+     "km": 8.2
+    },
+    {
+     "nom": "bassin de rejet",
+     "type": "lac",
+     "baignade": false,
+     "km": 8.2
+    },
+    {
+     "nom": "bassin de sécurité",
+     "type": "lac",
+     "baignade": false,
+     "km": 8.3
+    },
+    {
+     "nom": "stockage des boues",
+     "type": "lac",
+     "baignade": false,
+     "km": 8.5
+    },
+    {
+     "nom": "Le Lot",
+     "type": "rivière",
+     "baignade": false,
+     "km": 10.3
+    },
+    {
+     "nom": "Lou Pesquié",
+     "type": "lac",
+     "baignade": false,
+     "km": 10.4
+    }
+   ],
+   "lacs": 12,
+   "rivieres": 8,
+   "baignade": 0
+  },
+  "Les Arêtes": {
+   "items": [
+    {
+     "nom": "Baignade en plein air",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.1
+    },
+    {
+     "nom": "L'Albarine",
+     "type": "rivière",
+     "baignade": false,
+     "km": 3.9
+    },
+    {
+     "nom": "Bief du Molard Ravaux",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.4
+    },
+    {
+     "nom": "Bief de Valey",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.6
+    },
+    {
+     "nom": "Bief du Cor",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.2
+    },
+    {
+     "nom": "Bief du Valey",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.6
+    },
+    {
+     "nom": "Étang d'Angeville",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.9
+    },
+    {
+     "nom": "Étang de la Vendrolière",
+     "type": "lac",
+     "baignade": false,
+     "km": 8.4
+    }
+   ],
+   "lacs": 15,
+   "rivieres": 10,
+   "baignade": 1
+  },
+  "La Molina": {
+   "items": [
+    {
+     "nom": "Llac de Prat Agre",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.1
+    },
+    {
+     "nom": "Llac de la Molina",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.4
+    },
+    {
+     "nom": "Llac de la Cosat Rasa",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.6
+    },
+    {
+     "nom": "Llac dels Alabaus",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.0
+    },
+    {
+     "nom": "el Rigat",
+     "type": "rivière",
+     "baignade": false,
+     "km": 5.8
+    },
+    {
+     "nom": "Bassa de Rus",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.3
+    },
+    {
+     "nom": "Riu Llavanera",
+     "type": "rivière",
+     "baignade": false,
+     "km": 7.8
+    },
+    {
+     "nom": "la Vanera",
+     "type": "rivière",
+     "baignade": false,
+     "km": 8.3
+    }
+   ],
+   "lacs": 13,
+   "rivieres": 13,
+   "baignade": 0
+  },
+  "Rossberg": {
+   "items": [
+    {
+     "nom": "Schattigseeli",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.3
+    },
+    {
+     "nom": "Walopsee",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.9
+    },
+    {
+     "nom": "Gantrischseeli",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.9
+    },
+    {
+     "nom": "Hinterer Walopsee",
+     "type": "lac",
+     "baignade": false,
+     "km": 7.5
+    },
+    {
+     "nom": "Oberstockensee",
+     "type": "lac",
+     "baignade": false,
+     "km": 8.0
+    },
+    {
+     "nom": "Seebergsee",
+     "type": "lac",
+     "baignade": false,
+     "km": 8.1
+    },
+    {
+     "nom": "Pfyfenggseli",
+     "type": "lac",
+     "baignade": false,
+     "km": 8.4
+    },
+    {
+     "nom": "Aegelsee",
+     "type": "lac",
+     "baignade": false,
+     "km": 8.6
+    }
+   ],
+   "lacs": 20,
+   "rivieres": 5,
+   "baignade": 1
+  },
+  "Wendelstein": {
+   "items": [
+    {
+     "nom": "Grüne Gumpe",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.4
+    },
+    {
+     "nom": "Aiplsee",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.9
+    },
+    {
+     "nom": "Rackermoos",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.3
+    },
+    {
+     "nom": "Kneipp-Anlage",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.5
+    },
+    {
+     "nom": "Speichersee \"Walleralm\"",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.5
+    },
+    {
+     "nom": "Wehranlage",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.0
+    },
+    {
+     "nom": "Wolfsee",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.1
+    },
+    {
+     "nom": "Stausee",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.1
+    }
+   ],
+   "lacs": 47,
+   "rivieres": 11,
+   "baignade": 0
+  },
+  "Pila": {
+   "items": [
+    {
+     "nom": "lago intermedio",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.4
+    },
+    {
+     "nom": "lago inferiore",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.4
+    },
+    {
+     "nom": "lago superiore",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.5
+    },
+    {
+     "nom": "Bacino di Entrebin",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.3
+    },
+    {
+     "nom": "Lago Pesca sportiva Villa dei Fiori",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.3
+    },
+    {
+     "nom": "Dora Baltea / Doire baltée",
+     "type": "rivière",
+     "baignade": false,
+     "km": 3.8
+    },
+    {
+     "nom": "Laghi del Vernet",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.9
+    },
+    {
+     "nom": "Vasca Blavy",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.2
+    }
+   ],
+   "lacs": 37,
+   "rivieres": 6,
+   "baignade": 0
+  },
+  "San Colombano": {
+   "items": [
+    {
+     "nom": "Torrente Valle di San Colombano",
+     "type": "rivière",
+     "baignade": false,
+     "km": 1.3
+    },
+    {
+     "nom": "Lago delle Scale",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.1
+    },
+    {
+     "nom": "Torrente Valle del Campello",
+     "type": "rivière",
+     "baignade": false,
+     "km": 5.1
+    },
+    {
+     "nom": "Vasca S",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.4
+    },
+    {
+     "nom": "Vallaccia",
+     "type": "rivière",
+     "baignade": false,
+     "km": 5.9
+    },
+    {
+     "nom": "Lago di Quota",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.7
+    },
+    {
+     "nom": "Lago Campaccio",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.7
+    },
+    {
+     "nom": "Lago Verde",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.7
+    }
+   ],
+   "lacs": 45,
+   "rivieres": 9,
+   "baignade": 0
+  },
+  "Santa Cristina": {
+   "items": [
+    {
+     "nom": "Lech de Lagustel",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.7
+    },
+    {
+     "nom": "Lech de Ciampac",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.3
+    },
+    {
+     "nom": "Lech de Sciuz",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.5
+    },
+    {
+     "nom": "Lech Fosch",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.9
+    },
+    {
+     "nom": "Lech da Plazola",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.0
+    },
+    {
+     "nom": "Lec de Blej",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.2
+    },
+    {
+     "nom": "Lech Sant",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.2
+    },
+    {
+     "nom": "Lech da Pertan",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.3
+    }
+   ],
+   "lacs": 39,
+   "rivieres": 2,
+   "baignade": 0
+  },
+  "San Cassiano": {
+   "items": [
+    {
+     "nom": "Lech de Sompunt",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.0
+    },
+    {
+     "nom": "Lech Dlá Lé",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.3
+    },
+    {
+     "nom": "Lago de Cunturines",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.6
+    },
+    {
+     "nom": "Paromsee",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.4
+    },
+    {
+     "nom": "Lech de Lagació",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.1
+    },
+    {
+     "nom": "Lech de Valacia",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.1
+    },
+    {
+     "nom": "Lago di Valparola",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.3
+    },
+    {
+     "nom": "Lech Dlà Lunch",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.4
+    }
+   ],
+   "lacs": 45,
+   "rivieres": 8,
+   "baignade": 0
+  },
+  "Cimone": {
+   "items": [
+    {
+     "nom": "Lago della Ninfa",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.2
+    },
+    {
+     "nom": "Torrente Scoltenna",
+     "type": "rivière",
+     "baignade": false,
+     "km": 4.4
+    },
+    {
+     "nom": "Torrente Leo",
+     "type": "rivière",
+     "baignade": false,
+     "km": 5.1
+    },
+    {
+     "nom": "Lago il Terzo",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.0
+    },
+    {
+     "nom": "Lago delle Polle",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.6
+    },
+    {
+     "nom": "Torrente Dardagna",
+     "type": "rivière",
+     "baignade": false,
+     "km": 6.8
+    },
+    {
+     "nom": "Lago Pratignano",
+     "type": "lac",
+     "baignade": false,
+     "km": 7.3
+    },
+    {
+     "nom": "Laghetto Ettore",
+     "type": "lac",
+     "baignade": false,
+     "km": 7.7
+    }
+   ],
+   "lacs": 17,
+   "rivieres": 7,
+   "baignade": 0
+  },
+  "Hopfgarten": {
+   "items": [
+    {
+     "nom": "Regenüberlaufbecken Hopfgarten",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.3
+    },
+    {
+     "nom": "Windauer Ache",
+     "type": "rivière",
+     "baignade": false,
+     "km": 2.6
+    },
+    {
+     "nom": "Gruber Teich",
+     "type": "lac",
+     "baignade": false,
+     "km": 2.7
+    },
+    {
+     "nom": "Mittermoosen See",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.7
+    },
+    {
+     "nom": "Speichersee Hohe Salve 1",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.8
+    },
+    {
+     "nom": "Filzalmsee",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.4
+    },
+    {
+     "nom": "Wasserschlößl",
+     "type": "lac",
+     "baignade": false,
+     "km": 5.8
+    },
+    {
+     "nom": "Brixentaler Ache",
+     "type": "rivière",
+     "baignade": false,
+     "km": 6.0
+    }
+   ],
+   "lacs": 44,
+   "rivieres": 7,
+   "baignade": 1
+  },
+  "Nassfeld": {
+   "items": [
+    {
+     "nom": "Lago del Pramollo / Stausee / Lât di Pramuel",
+     "type": "lac",
+     "baignade": false,
+     "km": 0.3
+    },
+    {
+     "nom": "Blinder See",
+     "type": "lac",
+     "baignade": false,
+     "km": 1.5
+    },
+    {
+     "nom": "Vorderer Bodensee",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.3
+    },
+    {
+     "nom": "Hinterer Bodensee",
+     "type": "lac",
+     "baignade": false,
+     "km": 3.4
+    },
+    {
+     "nom": "Teich Im Loch",
+     "type": "lac",
+     "baignade": false,
+     "km": 4.2
+    },
+    {
+     "nom": "Wendlingbad",
+     "type": "lac",
+     "baignade": false,
+     "km": 6.3
+    },
+    {
+     "nom": "Fischzuchtbecken",
+     "type": "lac",
+     "baignade": false,
+     "km": 7.7
+    },
+    {
+     "nom": "Gail",
+     "type": "rivière",
+     "baignade": false,
+     "km": 8.7
+    }
+   ],
+   "lacs": 10,
+   "rivieres": 5,
+   "baignade": 0
+  },
+  "Unterberg": {
+   "items": [
+    {
+     "nom": "Steinapiesting",
+     "type": "rivière",
+     "baignade": false,
+     "km": 6.2
+    },
+    {
+     "nom": "Zellenbach",
+     "type": "rivière",
+     "baignade": false,
+     "km": 6.6
+    },
+    {
+     "nom": "Piesting",
+     "type": "rivière",
+     "baignade": false,
+     "km": 6.7
+    },
+    {
+     "nom": "Schwarza",
+     "type": "rivière",
+     "baignade": false,
+     "km": 7.8
+    },
+    {
+     "nom": "Speicherteich",
+     "type": "lac",
+     "baignade": false,
+     "km": 8.1
+    },
+    {
+     "nom": "Forellenteich",
+     "type": "lac",
+     "baignade": false,
+     "km": 8.8
+    },
+    {
+     "nom": "Fischteich",
+     "type": "lac",
+     "baignade": false,
+     "km": 9.2
+    },
+    {
+     "nom": "Kumpfmühle",
+     "type": "lac",
+     "baignade": false,
+     "km": 10.9
+    }
+   ],
+   "lacs": 10,
+   "rivieres": 7,
+   "baignade": 0
+  },
+  "Stari vrh": {
+   "items": [
+    {
+     "nom": "Selška Sora",
+     "type": "rivière",
+     "baignade": false,
+     "km": 3.0
+    },
+    {
+     "nom": "Poljanska Sora",
+     "type": "rivière",
+     "baignade": false,
+     "km": 6.6
+    },
+    {
+     "nom": "Ceglovnica",
+     "type": "lac",
+     "baignade": false,
+     "km": 12.2
+    },
+    {
+     "nom": "Kroparica",
+     "type": "rivière",
+     "baignade": false,
+     "km": 12.6
+    },
+    {
+     "nom": "Tržiška Bistrica",
+     "type": "lac",
+     "baignade": false,
+     "km": 12.8
+    },
+    {
+     "nom": "Sora",
+     "type": "rivière",
+     "baignade": false,
+     "km": 13.1
+    },
+    {
+     "nom": "Struga",
+     "type": "rivière",
+     "baignade": false,
+     "km": 13.5
+    },
+    {
+     "nom": "Sava",
+     "type": "rivière",
+     "baignade": false,
+     "km": 14.3
+    }
+   ],
+   "lacs": 3,
+   "rivieres": 8,
+   "baignade": 0
   }
  }
 }
