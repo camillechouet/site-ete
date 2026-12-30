@@ -27,7 +27,13 @@
   "name": "Les Arcs",
   "pays": "France",
   "region": "Tarentaise, Savoie",
-  "alt_max": 3226
+  "alt_max": 3226,
+  "rando_km": 69.7,
+  "vtt_km": 8.4,
+  "lacs_15km": 29,
+  "activites": 3,
+  "nautique": 16,
+  "hebergements": 282
  },
  {
   "name": "La Plagne",
@@ -70,24 +76,24 @@
   "pays": "France",
   "region": "Les 3 Vallées, Savoie",
   "alt_max": 2738,
-  "rando_km": 74.4,
+  "rando_km": 79.2,
   "vtt_km": 4.9,
   "lacs_15km": 35,
   "activites": 2,
   "nautique": 10,
-  "hebergements": 182
+  "hebergements": 185
  },
  {
   "name": "Méribel",
   "pays": "France",
   "region": "Les 3 Vallées, Savoie",
   "alt_max": 2952,
-  "rando_km": 27.5,
+  "rando_km": 30.5,
   "vtt_km": 13.8,
   "lacs_15km": 30,
   "activites": 2,
   "nautique": 14,
-  "hebergements": 175
+  "hebergements": 178
  },
  {
   "name": "Val Thorens",
@@ -130,12 +136,12 @@
   "pays": "France",
   "region": "Les 3 Vallées, Savoie",
   "alt_max": 2732,
-  "rando_km": 30.0,
+  "rando_km": 33.1,
   "vtt_km": 14.4,
   "lacs_15km": 26,
   "activites": 2,
   "nautique": 13,
-  "hebergements": 171
+  "hebergements": 174
  },
  {
   "name": "Orelle",
@@ -155,7 +161,7 @@
   "region": "Évasion Mont-Blanc, Haute-Savoie",
   "alt_max": 2350,
   "rando_km": 21.9,
-  "vtt_km": 18.5,
+  "vtt_km": 18.4,
   "lacs_15km": 14,
   "activites": 2,
   "nautique": 12,
@@ -165,7 +171,13 @@
   "name": "Saint-Gervais",
   "pays": "France",
   "region": "Évasion Mont-Blanc, Haute-Savoie",
-  "alt_max": 2350
+  "alt_max": 2350,
+  "rando_km": 154.9,
+  "vtt_km": 45.3,
+  "lacs_15km": 28,
+  "activites": 1,
+  "nautique": 13,
+  "hebergements": 84
  },
  {
   "name": "Les Houches",
@@ -177,7 +189,7 @@
   "lacs_15km": 32,
   "activites": 0,
   "nautique": 11,
-  "hebergements": 126
+  "hebergements": 127
  },
  {
   "name": "Combloux",
@@ -189,7 +201,7 @@
   "lacs_15km": 20,
   "activites": 1,
   "nautique": 14,
-  "hebergements": 94
+  "hebergements": 95
  },
  {
   "name": "Les Contamines-Montjoie",
@@ -321,7 +333,7 @@
   "lacs_15km": 23,
   "activites": 1,
   "nautique": 17,
-  "hebergements": 60
+  "hebergements": 62
  },
  {
   "name": "Les Carroz",
@@ -333,7 +345,7 @@
   "lacs_15km": 19,
   "activites": 2,
   "nautique": 19,
-  "hebergements": 70
+  "hebergements": 72
  },
  {
   "name": "Samoëns",
@@ -357,7 +369,7 @@
   "lacs_15km": 21,
   "activites": 3,
   "nautique": 18,
-  "hebergements": 111
+  "hebergements": 112
  },
  {
   "name": "Sixt-Fer-à-Cheval",
@@ -495,14 +507,20 @@
   "name": "La Rosière",
   "pays": "France",
   "region": "Espace San Bernardo, Savoie",
-  "alt_max": 2800
+  "alt_max": 2800,
+  "rando_km": 86.1,
+  "vtt_km": 34.9,
+  "lacs_15km": 26,
+  "activites": 1,
+  "nautique": 14,
+  "hebergements": 225
  },
  {
   "name": "Champagny-en-Vanoise",
   "pays": "France",
   "region": "Tarentaise, Savoie",
   "alt_max": 3250,
-  "rando_km": 74.1,
+  "rando_km": 74.2,
   "vtt_km": 9.3,
   "lacs_15km": 38,
   "activites": 0,
@@ -514,7 +532,7 @@
   "pays": "France",
   "region": "Tarentaise, Savoie",
   "alt_max": 3226,
-  "rando_km": 54.8,
+  "rando_km": 54.9,
   "vtt_km": 11.4,
   "lacs_15km": 29,
   "activites": 3,
@@ -538,12 +556,12 @@
   "pays": "France",
   "region": "Tarentaise, Savoie",
   "alt_max": 2360,
-  "rando_km": 141.2,
+  "rando_km": 143.0,
   "vtt_km": 0.5,
   "lacs_15km": 43,
   "activites": 1,
   "nautique": 9,
-  "hebergements": 42
+  "hebergements": 43
  },
  {
   "name": "Brides-les-Bains",
@@ -555,7 +573,7 @@
   "lacs_15km": 19,
   "activites": 1,
   "nautique": 13,
-  "hebergements": 97
+  "hebergements": 100
  },
  {
   "name": "Valmorel",
@@ -579,13 +597,19 @@
   "lacs_15km": 31,
   "activites": 1,
   "nautique": 5,
-  "hebergements": 79
+  "hebergements": 80
  },
  {
   "name": "Le Corbier",
   "pays": "France",
   "region": "Les Sybelles, Savoie",
-  "alt_max": 2265
+  "alt_max": 2265,
+  "rando_km": 55.3,
+  "vtt_km": 13.2,
+  "lacs_15km": 25,
+  "activites": 1,
+  "nautique": 5,
+  "hebergements": 77
  },
  {
   "name": "Saint-Sorlin-d'Arves",
@@ -609,7 +633,7 @@
   "lacs_15km": 25,
   "activites": 1,
   "nautique": 9,
-  "hebergements": 56
+  "hebergements": 57
  },
  {
   "name": "Saint-Colomban-des-Villards",
@@ -627,7 +651,13 @@
   "name": "Les Bottières",
   "pays": "France",
   "region": "Les Sybelles, Savoie",
-  "alt_max": 2400
+  "alt_max": 2400,
+  "rando_km": 39.3,
+  "vtt_km": 21.8,
+  "lacs_15km": 17,
+  "activites": 1,
+  "nautique": 12,
+  "hebergements": 71
  },
  {
   "name": "Valloire",
@@ -735,7 +765,7 @@
   "lacs_15km": 11,
   "activites": 2,
   "nautique": 12,
-  "hebergements": 216
+  "hebergements": 217
  },
  {
   "name": "Saint-François-Longchamp",
@@ -759,7 +789,7 @@
   "lacs_15km": 56,
   "activites": 1,
   "nautique": 13,
-  "hebergements": 254
+  "hebergements": 255
  },
  {
   "name": "Les Aillons-Margeriaz",
@@ -795,7 +825,7 @@
   "lacs_15km": 66,
   "activites": 0,
   "nautique": 7,
-  "hebergements": 15
+  "hebergements": 16
  },
  {
   "name": "Alpe d'Huez",
@@ -863,7 +893,7 @@
   "region": "Vercors, Isère",
   "alt_max": 2050,
   "rando_km": 201.1,
-  "vtt_km": 32.2,
+  "vtt_km": 32.1,
   "lacs_15km": 1,
   "activites": 1,
   "nautique": 11,
@@ -910,8 +940,8 @@
   "pays": "France",
   "region": "Vercors, Drôme",
   "alt_max": 1700,
-  "rando_km": 68.1,
-  "vtt_km": 44.0,
+  "rando_km": 68.2,
+  "vtt_km": 44.1,
   "lacs_15km": 0,
   "activites": 1,
   "nautique": 8,
@@ -922,7 +952,7 @@
   "pays": "France",
   "region": "Vercors, Drôme",
   "alt_max": 1765,
-  "rando_km": 88.6,
+  "rando_km": 88.9,
   "vtt_km": 27.3,
   "lacs_15km": 0,
   "activites": 0,
@@ -959,7 +989,7 @@
   "region": "Chartreuse, Isère",
   "alt_max": 1788,
   "rando_km": 303.7,
-  "vtt_km": 94.3,
+  "vtt_km": 94.4,
   "lacs_15km": 5,
   "activites": 1,
   "nautique": 35,
@@ -993,7 +1023,13 @@
   "name": "Col d'Ornon",
   "pays": "France",
   "region": "Isère",
-  "alt_max": 1745
+  "alt_max": 1745,
+  "rando_km": 177.0,
+  "vtt_km": 0.8,
+  "lacs_15km": 27,
+  "activites": 0,
+  "nautique": 10,
+  "hebergements": 19
  },
  {
   "name": "Serre Chevalier",
@@ -1023,7 +1059,13 @@
   "name": "Vars",
   "pays": "France",
   "region": "Hautes-Alpes",
-  "alt_max": 2750
+  "alt_max": 2750,
+  "rando_km": 86.2,
+  "vtt_km": 15.5,
+  "lacs_15km": 26,
+  "activites": 0,
+  "nautique": 10,
+  "hebergements": 83
  },
  {
   "name": "Risoul",
@@ -1078,7 +1120,7 @@
   "pays": "France",
   "region": "Hautes-Alpes",
   "alt_max": 2500,
-  "rando_km": 31.0,
+  "rando_km": 30.9,
   "vtt_km": 0.0,
   "lacs_15km": 2,
   "activites": 1,
@@ -1090,8 +1132,8 @@
   "pays": "France",
   "region": "Hautes-Alpes",
   "alt_max": 2720,
-  "rando_km": 22.1,
-  "vtt_km": 22.6,
+  "rando_km": 22.2,
+  "vtt_km": 22.8,
   "lacs_15km": 14,
   "activites": 0,
   "nautique": 17,
@@ -1102,7 +1144,7 @@
   "pays": "France",
   "region": "Champsaur, Hautes-Alpes",
   "alt_max": 1800,
-  "rando_km": 12.4,
+  "rando_km": 12.5,
   "vtt_km": 5.4,
   "lacs_15km": 10,
   "activites": 0,
@@ -1126,7 +1168,7 @@
   "pays": "France",
   "region": "Hautes-Alpes",
   "alt_max": 2000,
-  "rando_km": 48.3,
+  "rando_km": 48.2,
   "vtt_km": 24.7,
   "lacs_15km": 22,
   "activites": 1,
@@ -1138,7 +1180,7 @@
   "pays": "France",
   "region": "Hautes-Alpes",
   "alt_max": 2100,
-  "rando_km": 48.6,
+  "rando_km": 48.7,
   "vtt_km": 3.8,
   "lacs_15km": 12,
   "activites": 0,
@@ -1150,7 +1192,7 @@
   "pays": "France",
   "region": "Champsaur, Hautes-Alpes",
   "alt_max": 2400,
-  "rando_km": 49.2,
+  "rando_km": 49.5,
   "vtt_km": 19.3,
   "lacs_15km": 9,
   "activites": 0,
@@ -1221,7 +1263,13 @@
   "name": "Larche",
   "pays": "France",
   "region": "Alpes-de-Haute-Provence",
-  "alt_max": 2200
+  "alt_max": 2200,
+  "rando_km": 215.4,
+  "vtt_km": 68.7,
+  "lacs_15km": 30,
+  "activites": 0,
+  "nautique": 2,
+  "hebergements": 8
  },
  {
   "name": "Sainte-Anne-la-Condamine",
@@ -1252,7 +1300,7 @@
   "pays": "France",
   "region": "Alpes-Maritimes",
   "alt_max": 2450,
-  "rando_km": 88.6,
+  "rando_km": 88.4,
   "vtt_km": 21.0,
   "lacs_15km": 25,
   "activites": 0,
@@ -1264,7 +1312,7 @@
   "pays": "France",
   "region": "Alpes-Maritimes",
   "alt_max": 2100,
-  "rando_km": 126.9,
+  "rando_km": 127.0,
   "vtt_km": 44.0,
   "lacs_15km": 1,
   "activites": 0,
@@ -1276,7 +1324,7 @@
   "pays": "France",
   "region": "Alpes-Maritimes",
   "alt_max": 1800,
-  "rando_km": 114.8,
+  "rando_km": 114.9,
   "vtt_km": 76.4,
   "lacs_15km": 1,
   "activites": 0,
@@ -1312,7 +1360,7 @@
   "pays": "France",
   "region": "Alpes-Maritimes",
   "alt_max": 1600,
-  "rando_km": 38.3,
+  "rando_km": 38.4,
   "vtt_km": 37.0,
   "lacs_15km": 1,
   "activites": 2,
@@ -1408,7 +1456,7 @@
   "pays": "France",
   "region": "Hautes-Pyrénées",
   "alt_max": 2450,
-  "rando_km": 82.7,
+  "rando_km": 82.8,
   "vtt_km": 21.3,
   "lacs_15km": 17,
   "activites": 1,
@@ -1434,9 +1482,9 @@
   "alt_max": 2500,
   "rando_km": 104.9,
   "vtt_km": 2.6,
-  "lacs_15km": 49,
+  "lacs_15km": 50,
   "activites": 1,
-  "nautique": 10,
+  "nautique": 11,
   "hebergements": 97
  },
  {
@@ -1446,9 +1494,9 @@
   "alt_max": 2350,
   "rando_km": 82.6,
   "vtt_km": 1.3,
-  "lacs_15km": 45,
+  "lacs_15km": 46,
   "activites": 0,
-  "nautique": 8,
+  "nautique": 9,
   "hebergements": 73
  },
  {
@@ -1460,7 +1508,7 @@
   "vtt_km": 7.5,
   "lacs_15km": 30,
   "activites": 1,
-  "nautique": 3,
+  "nautique": 4,
   "hebergements": 17
  },
  {
@@ -1468,7 +1516,7 @@
   "pays": "France",
   "region": "Pyrénées-Atlantiques",
   "alt_max": 2115,
-  "rando_km": 124.4,
+  "rando_km": 124.5,
   "vtt_km": 14.2,
   "lacs_15km": 0,
   "activites": 0,
@@ -1482,7 +1530,7 @@
   "alt_max": 2400,
   "rando_km": 157.3,
   "vtt_km": 0.0,
-  "lacs_15km": 42,
+  "lacs_15km": 43,
   "activites": 1,
   "nautique": 4,
   "hebergements": 29
@@ -1508,7 +1556,7 @@
   "vtt_km": 8.2,
   "lacs_15km": 34,
   "activites": 0,
-  "nautique": 4,
+  "nautique": 2,
   "hebergements": 48
  },
  {
@@ -1516,7 +1564,7 @@
   "pays": "France",
   "region": "Hautes-Pyrénées",
   "alt_max": 2100,
-  "rando_km": 60.8,
+  "rando_km": 60.9,
   "vtt_km": 9.7,
   "lacs_15km": 21,
   "activites": 0,
@@ -1575,7 +1623,13 @@
   "name": "Les Angles",
   "pays": "France",
   "region": "Pyrénées-Orientales",
-  "alt_max": 2400
+  "alt_max": 2400,
+  "rando_km": 20.1,
+  "vtt_km": 0.5,
+  "lacs_15km": 2,
+  "activites": 1,
+  "nautique": 14,
+  "hebergements": 51
  },
  {
   "name": "Bolquère-Pyrénées 2000",
@@ -1647,13 +1701,19 @@
   "lacs_15km": 7,
   "activites": 1,
   "nautique": 5,
-  "hebergements": 15
+  "hebergements": 13
  },
  {
   "name": "Le Mourtis",
   "pays": "France",
   "region": "Haute-Garonne",
-  "alt_max": 1870
+  "alt_max": 1870,
+  "rando_km": 21.4,
+  "vtt_km": 0.5,
+  "lacs_15km": 0,
+  "activites": 0,
+  "nautique": 4,
+  "hebergements": 11
  },
  {
   "name": "Camurac",
@@ -1674,16 +1734,22 @@
   "alt_max": 1550,
   "rando_km": 94.8,
   "vtt_km": 25.5,
-  "lacs_15km": 20,
+  "lacs_15km": 23,
   "activites": 1,
   "nautique": 5,
-  "hebergements": 10
+  "hebergements": 11
  },
  {
   "name": "Beille",
   "pays": "France",
   "region": "Ariège",
-  "alt_max": 1800
+  "alt_max": 1800,
+  "rando_km": 28.7,
+  "vtt_km": 12.3,
+  "lacs_15km": 1,
+  "activites": 0,
+  "nautique": 9,
+  "hebergements": 25
  },
  {
   "name": "Artouste",
@@ -1702,7 +1768,7 @@
   "pays": "France",
   "region": "Vosges",
   "alt_max": 1140,
-  "rando_km": 57.2,
+  "rando_km": 57.3,
   "vtt_km": 46.2,
   "lacs_15km": 6,
   "activites": 1,
@@ -1714,7 +1780,7 @@
   "pays": "France",
   "region": "Vosges",
   "alt_max": 1350,
-  "rando_km": 212.0,
+  "rando_km": 212.1,
   "vtt_km": 132.8,
   "lacs_15km": 6,
   "activites": 3,
@@ -1726,7 +1792,7 @@
   "pays": "France",
   "region": "Haut-Rhin",
   "alt_max": 1268,
-  "rando_km": 76.7,
+  "rando_km": 76.8,
   "vtt_km": 97.6,
   "lacs_15km": 3,
   "activites": 1,
@@ -1738,8 +1804,8 @@
   "pays": "France",
   "region": "Haut-Rhin",
   "alt_max": 1258,
-  "rando_km": 166.3,
-  "vtt_km": 121.7,
+  "rando_km": 165.8,
+  "vtt_km": 121.8,
   "lacs_15km": 5,
   "activites": 1,
   "nautique": 7,
@@ -1749,14 +1815,20 @@
   "name": "Le Lac Blanc",
   "pays": "France",
   "region": "Haut-Rhin",
-  "alt_max": 1200
+  "alt_max": 1200,
+  "rando_km": 154.0,
+  "vtt_km": 103.0,
+  "lacs_15km": 3,
+  "activites": 2,
+  "nautique": 2,
+  "hebergements": 76
  },
  {
   "name": "La Schlucht",
   "pays": "France",
   "region": "Vosges",
   "alt_max": 1250,
-  "rando_km": 223.1,
+  "rando_km": 223.2,
   "vtt_km": 117.1,
   "lacs_15km": 6,
   "activites": 2,
@@ -1780,8 +1852,8 @@
   "pays": "France",
   "region": "Territoire de Belfort",
   "alt_max": 1247,
-  "rando_km": 80.6,
-  "vtt_km": 114.8,
+  "rando_km": 80.7,
+  "vtt_km": 115.1,
   "lacs_15km": 2,
   "activites": 3,
   "nautique": 14,
@@ -1804,7 +1876,7 @@
   "pays": "France",
   "region": "Vosges",
   "alt_max": 1130,
-  "rando_km": 146.5,
+  "rando_km": 146.7,
   "vtt_km": 95.4,
   "lacs_15km": 6,
   "activites": 2,
@@ -1816,8 +1888,8 @@
   "pays": "France",
   "region": "Vosges",
   "alt_max": 1110,
-  "rando_km": 61.7,
-  "vtt_km": 77.5,
+  "rando_km": 61.8,
+  "vtt_km": 78.0,
   "lacs_15km": 5,
   "activites": 0,
   "nautique": 19,
@@ -1828,7 +1900,7 @@
   "pays": "France",
   "region": "Vosges",
   "alt_max": 980,
-  "rando_km": 73.9,
+  "rando_km": 74.0,
   "vtt_km": 44.0,
   "lacs_15km": 6,
   "activites": 1,
@@ -1840,7 +1912,7 @@
   "pays": "France",
   "region": "Vosges",
   "alt_max": 1147,
-  "rando_km": 84.8,
+  "rando_km": 84.9,
   "vtt_km": 34.9,
   "lacs_15km": 6,
   "activites": 2,
@@ -1852,8 +1924,8 @@
   "pays": "France",
   "region": "Vosges",
   "alt_max": 970,
-  "rando_km": 54.4,
-  "vtt_km": 80.7,
+  "rando_km": 54.6,
+  "vtt_km": 80.9,
   "lacs_15km": 3,
   "activites": 0,
   "nautique": 12,
@@ -1868,7 +1940,7 @@
   "vtt_km": 9.3,
   "lacs_15km": 7,
   "activites": 3,
-  "nautique": 20,
+  "nautique": 19,
   "hebergements": 53
  },
  {
@@ -1892,7 +1964,7 @@
   "vtt_km": 10.6,
   "lacs_15km": 4,
   "activites": 1,
-  "nautique": 21,
+  "nautique": 20,
   "hebergements": 28
  },
  {
@@ -1948,7 +2020,7 @@
   "pays": "France",
   "region": "Ain",
   "alt_max": 1535,
-  "rando_km": 43.2,
+  "rando_km": 44.9,
   "vtt_km": 16.8,
   "lacs_15km": 5,
   "activites": 1,
@@ -1960,8 +2032,8 @@
   "pays": "France",
   "region": "Cantal",
   "alt_max": 1850,
-  "rando_km": 78.6,
-  "vtt_km": 41.9,
+  "rando_km": 79.2,
+  "vtt_km": 48.2,
   "lacs_15km": 1,
   "activites": 2,
   "nautique": 3,
@@ -1977,13 +2049,19 @@
   "lacs_15km": 12,
   "activites": 2,
   "nautique": 10,
-  "hebergements": 74
+  "hebergements": 80
  },
  {
   "name": "Le Mont Dore",
   "pays": "France",
   "region": "Puy-de-Dôme",
-  "alt_max": 1850
+  "alt_max": 1850,
+  "rando_km": 30.3,
+  "vtt_km": 5.1,
+  "lacs_15km": 7,
+  "activites": 3,
+  "nautique": 10,
+  "hebergements": 138
  },
  {
   "name": "Chastreix-Sancy",
@@ -2031,7 +2109,7 @@
   "lacs_15km": 2,
   "activites": 0,
   "nautique": 3,
-  "hebergements": 17
+  "hebergements": 18
  },
  {
   "name": "La Croix de Bauzon",
@@ -2073,7 +2151,13 @@
   "name": "Brameloup",
   "pays": "France",
   "region": "Aveyron",
-  "alt_max": 1390
+  "alt_max": 1390,
+  "rando_km": 0.0,
+  "vtt_km": 0.0,
+  "lacs_15km": 1,
+  "activites": 0,
+  "nautique": 9,
+  "hebergements": 14
  },
  {
   "name": "Alti Aigoual",
@@ -2096,7 +2180,7 @@
   "vtt_km": 0.3,
   "lacs_15km": 0,
   "activites": 0,
-  "nautique": 1,
+  "nautique": 2,
   "hebergements": 31
  },
  {
@@ -2139,7 +2223,13 @@
   "name": "Les Arêtes",
   "pays": "France",
   "region": "Ain",
-  "alt_max": 1500
+  "alt_max": 1500,
+  "rando_km": 7.7,
+  "vtt_km": 0.8,
+  "lacs_15km": 2,
+  "activites": 1,
+  "nautique": 4,
+  "hebergements": 16
  },
  {
   "name": "Le Revard",
@@ -2218,7 +2308,7 @@
   "pays": "France",
   "region": "Ain",
   "alt_max": 1680,
-  "rando_km": 62.7,
+  "rando_km": 63.5,
   "vtt_km": 11.0,
   "lacs_15km": 2,
   "activites": 0,
@@ -2318,7 +2408,7 @@
   "vtt_km": 0.2,
   "lacs_15km": 14,
   "activites": 0,
-  "nautique": 28,
+  "nautique": 29,
   "hebergements": 72
  },
  {
@@ -2388,9 +2478,9 @@
   "alt_max": 2610,
   "rando_km": 28.9,
   "vtt_km": 0.4,
-  "lacs_15km": 60,
+  "lacs_15km": 68,
   "activites": 0,
-  "nautique": 9,
+  "nautique": 8,
   "hebergements": 31
  },
  {
@@ -2399,7 +2489,7 @@
   "region": "Vallée de Tena, Aragon, Espagne",
   "alt_max": 2265,
   "rando_km": 69.0,
-  "vtt_km": 7.6,
+  "vtt_km": 8.0,
   "lacs_15km": 64,
   "activites": 0,
   "nautique": 3,
@@ -2411,8 +2501,8 @@
   "region": "Vallée de Tena, Aragon, Espagne",
   "alt_max": 2200,
   "rando_km": 78.6,
-  "vtt_km": 26.8,
-  "lacs_15km": 44,
+  "vtt_km": 27.5,
+  "lacs_15km": 45,
   "activites": 0,
   "nautique": 5,
   "hebergements": 45
@@ -2422,7 +2512,7 @@
   "pays": "Espagne",
   "region": "Vallée de l'Aragon, Aragon, Espagne",
   "alt_max": 2300,
-  "rando_km": 107.7,
+  "rando_km": 107.8,
   "vtt_km": 20.5,
   "lacs_15km": 29,
   "activites": 0,
@@ -2446,18 +2536,24 @@
   "pays": "Espagne",
   "region": "Vallée de Benasque, Aragon, Espagne",
   "alt_max": 2630,
-  "rando_km": 122.1,
-  "vtt_km": 22.1,
-  "lacs_15km": 43,
+  "rando_km": 121.8,
+  "vtt_km": 22.2,
+  "lacs_15km": 44,
   "activites": 0,
-  "nautique": 9,
-  "hebergements": 36
+  "nautique": 5,
+  "hebergements": 37
  },
  {
   "name": "La Molina",
   "pays": "Espagne",
   "region": "Cerdagne, Catalogne, Espagne",
-  "alt_max": 2537
+  "alt_max": 2537,
+  "rando_km": 58.6,
+  "vtt_km": 13.9,
+  "lacs_15km": 4,
+  "activites": 0,
+  "nautique": 32,
+  "hebergements": 16
  },
  {
   "name": "Masella",
@@ -2502,7 +2598,7 @@
   "alt_max": 2500,
   "rando_km": 40.6,
   "vtt_km": 6.7,
-  "lacs_15km": 82,
+  "lacs_15km": 84,
   "activites": 0,
   "nautique": 8,
   "hebergements": 37
@@ -2585,7 +2681,7 @@
   "region": "Canillo, Andorre",
   "alt_max": 2640,
   "rando_km": 115.1,
-  "vtt_km": 23.7,
+  "vtt_km": 23.6,
   "lacs_15km": 69,
   "activites": 0,
   "nautique": 4,
@@ -2597,8 +2693,8 @@
   "region": "Canillo, Andorre",
   "alt_max": 2640,
   "rando_km": 115.8,
-  "vtt_km": 24.5,
-  "lacs_15km": 74,
+  "vtt_km": 24.4,
+  "lacs_15km": 75,
   "activites": 0,
   "nautique": 6,
   "hebergements": 69
@@ -2609,7 +2705,7 @@
   "region": "Canillo, Andorre",
   "alt_max": 2640,
   "rando_km": 128.4,
-  "vtt_km": 24.5,
+  "vtt_km": 24.4,
   "lacs_15km": 70,
   "activites": 0,
   "nautique": 5,
@@ -2634,7 +2730,7 @@
   "alt_max": 2560,
   "rando_km": 64.4,
   "vtt_km": 86.4,
-  "lacs_15km": 51,
+  "lacs_15km": 54,
   "activites": 0,
   "nautique": 9,
   "hebergements": 108
@@ -2646,7 +2742,7 @@
   "alt_max": 2560,
   "rando_km": 106.6,
   "vtt_km": 73.9,
-  "lacs_15km": 49,
+  "lacs_15km": 52,
   "activites": 0,
   "nautique": 9,
   "hebergements": 75
@@ -2658,7 +2754,7 @@
   "alt_max": 2625,
   "rando_km": 226.8,
   "vtt_km": 9.8,
-  "lacs_15km": 44,
+  "lacs_15km": 47,
   "activites": 0,
   "nautique": 8,
   "hebergements": 30
@@ -2668,7 +2764,7 @@
   "pays": "Suisse",
   "region": "Val de Bagnes, Valais, Suisse",
   "alt_max": 3330,
-  "rando_km": 228.0,
+  "rando_km": 228.1,
   "vtt_km": 58.1,
   "lacs_15km": 7,
   "activites": 0,
@@ -2682,7 +2778,7 @@
   "alt_max": 3330,
   "rando_km": 72.7,
   "vtt_km": 51.1,
-  "lacs_15km": 6,
+  "lacs_15km": 7,
   "activites": 1,
   "nautique": 43,
   "hebergements": 104
@@ -2694,7 +2790,7 @@
   "alt_max": 3330,
   "rando_km": 48.1,
   "vtt_km": 32.6,
-  "lacs_15km": 6,
+  "lacs_15km": 7,
   "activites": 1,
   "nautique": 43,
   "hebergements": 54
@@ -2706,7 +2802,7 @@
   "alt_max": 3330,
   "rando_km": 42.2,
   "vtt_km": 29.7,
-  "lacs_15km": 7,
+  "lacs_15km": 8,
   "activites": 1,
   "nautique": 43,
   "hebergements": 57
@@ -2730,7 +2826,7 @@
   "alt_max": 2927,
   "rando_km": 86.4,
   "vtt_km": 58.8,
-  "lacs_15km": 12,
+  "lacs_15km": 13,
   "activites": 0,
   "nautique": 14,
   "hebergements": 73
@@ -2745,7 +2841,7 @@
   "lacs_15km": 11,
   "activites": 0,
   "nautique": 0,
-  "hebergements": 307
+  "hebergements": 308
  },
  {
   "name": "Saas-Fee",
@@ -2776,7 +2872,7 @@
   "pays": "Suisse",
   "region": "Saastal, Valais, Suisse",
   "alt_max": 2347,
-  "rando_km": 210.2,
+  "rando_km": 210.1,
   "vtt_km": 38.4,
   "lacs_15km": 5,
   "activites": 1,
@@ -2814,7 +2910,7 @@
   "alt_max": 2980,
   "rando_km": 85.3,
   "vtt_km": 43.1,
-  "lacs_15km": 12,
+  "lacs_15km": 13,
   "activites": 1,
   "nautique": 5,
   "hebergements": 37
@@ -2826,7 +2922,7 @@
   "alt_max": 2374,
   "rando_km": 41.5,
   "vtt_km": 25.8,
-  "lacs_15km": 10,
+  "lacs_15km": 11,
   "activites": 1,
   "nautique": 12,
   "hebergements": 65
@@ -2838,7 +2934,7 @@
   "alt_max": 2420,
   "rando_km": 84.5,
   "vtt_km": 55.6,
-  "lacs_15km": 10,
+  "lacs_15km": 11,
   "activites": 0,
   "nautique": 39,
   "hebergements": 62
@@ -2850,7 +2946,7 @@
   "alt_max": 2640,
   "rando_km": 44.8,
   "vtt_km": 27.8,
-  "lacs_15km": 8,
+  "lacs_15km": 9,
   "activites": 1,
   "nautique": 43,
   "hebergements": 58
@@ -2980,8 +3076,8 @@
   "pays": "Suisse",
   "region": "Lötschental, Valais, Suisse",
   "alt_max": 3100,
-  "rando_km": 89.6,
-  "vtt_km": 45.2,
+  "rando_km": 89.7,
+  "vtt_km": 45.3,
   "lacs_15km": 7,
   "activites": 0,
   "nautique": 10,
@@ -3088,7 +3184,7 @@
   "pays": "Suisse",
   "region": "Gampel, Valais, Suisse",
   "alt_max": 2193,
-  "rando_km": 81.9,
+  "rando_km": 82.0,
   "vtt_km": 97.6,
   "lacs_15km": 9,
   "activites": 0,
@@ -3152,7 +3248,7 @@
   "vtt_km": 11.3,
   "lacs_15km": 10,
   "activites": 1,
-  "nautique": 27,
+  "nautique": 28,
   "hebergements": 36
  },
  {
@@ -3164,7 +3260,7 @@
   "vtt_km": 19.6,
   "lacs_15km": 5,
   "activites": 0,
-  "nautique": 20,
+  "nautique": 21,
   "hebergements": 45
  },
  {
@@ -3176,7 +3272,7 @@
   "vtt_km": 9.9,
   "lacs_15km": 4,
   "activites": 0,
-  "nautique": 16,
+  "nautique": 17,
   "hebergements": 56
  },
  {
@@ -3188,7 +3284,7 @@
   "vtt_km": 21.4,
   "lacs_15km": 0,
   "activites": 0,
-  "nautique": 32,
+  "nautique": 31,
   "hebergements": 23
  },
  {
@@ -3225,7 +3321,7 @@
   "lacs_15km": 3,
   "activites": 3,
   "nautique": 9,
-  "hebergements": 31
+  "hebergements": 32
  },
  {
   "name": "Moléson",
@@ -3237,7 +3333,7 @@
   "lacs_15km": 1,
   "activites": 1,
   "nautique": 8,
-  "hebergements": 25
+  "hebergements": 26
  },
  {
   "name": "La Berra",
@@ -3256,8 +3352,8 @@
   "pays": "Suisse",
   "region": "Singine, Fribourg, Suisse",
   "alt_max": 1751,
-  "rando_km": 72.9,
-  "vtt_km": 35.9,
+  "rando_km": 73.2,
+  "vtt_km": 36.0,
   "lacs_15km": 4,
   "activites": 0,
   "nautique": 3,
@@ -3284,7 +3380,7 @@
   "vtt_km": 4.4,
   "lacs_15km": 2,
   "activites": 0,
-  "nautique": 19,
+  "nautique": 20,
   "hebergements": 15
  },
  {
@@ -3296,7 +3392,7 @@
   "vtt_km": 7.4,
   "lacs_15km": 1,
   "activites": 1,
-  "nautique": 15,
+  "nautique": 16,
   "hebergements": 14
  },
  {
@@ -3304,11 +3400,11 @@
   "pays": "Suisse",
   "region": "Région de la Jungfrau, Berne, Suisse",
   "alt_max": 2400,
-  "rando_km": 102.2,
+  "rando_km": 102.1,
   "vtt_km": 25.2,
   "lacs_15km": 10,
   "activites": 1,
-  "nautique": 18,
+  "nautique": 17,
   "hebergements": 57
  },
  {
@@ -3316,11 +3412,11 @@
   "pays": "Suisse",
   "region": "Région de la Jungfrau, Berne, Suisse",
   "alt_max": 2400,
-  "rando_km": 138.3,
+  "rando_km": 138.0,
   "vtt_km": 23.0,
   "lacs_15km": 9,
   "activites": 0,
-  "nautique": 20,
+  "nautique": 19,
   "hebergements": 96
  },
  {
@@ -3332,7 +3428,7 @@
   "vtt_km": 21.8,
   "lacs_15km": 5,
   "activites": 0,
-  "nautique": 12,
+  "nautique": 11,
   "hebergements": 75
  },
  {
@@ -3340,11 +3436,11 @@
   "pays": "Suisse",
   "region": "Région de la Jungfrau, Berne, Suisse",
   "alt_max": 2500,
-  "rando_km": 116.7,
+  "rando_km": 116.8,
   "vtt_km": 23.6,
   "lacs_15km": 9,
   "activites": 1,
-  "nautique": 20,
+  "nautique": 19,
   "hebergements": 59
  },
  {
@@ -3357,7 +3453,7 @@
   "lacs_15km": 9,
   "activites": 1,
   "nautique": 13,
-  "hebergements": 37
+  "hebergements": 38
  },
  {
   "name": "Lenk",
@@ -3453,7 +3549,7 @@
   "lacs_15km": 8,
   "activites": 3,
   "nautique": 8,
-  "hebergements": 60
+  "hebergements": 61
  },
  {
   "name": "Engstligenalp",
@@ -3477,7 +3573,7 @@
   "lacs_15km": 8,
   "activites": 1,
   "nautique": 14,
-  "hebergements": 37
+  "hebergements": 38
  },
  {
   "name": "Kandersteg",
@@ -3489,7 +3585,7 @@
   "lacs_15km": 9,
   "activites": 2,
   "nautique": 12,
-  "hebergements": 31
+  "hebergements": 32
  },
  {
   "name": "Axalp",
@@ -3500,7 +3596,7 @@
   "vtt_km": 7.9,
   "lacs_15km": 8,
   "activites": 0,
-  "nautique": 27,
+  "nautique": 26,
   "hebergements": 36
  },
  {
@@ -3508,11 +3604,11 @@
   "pays": "Suisse",
   "region": "Lac de Thoune, Berne, Suisse",
   "alt_max": 1460,
-  "rando_km": 119.0,
+  "rando_km": 118.9,
   "vtt_km": 29.1,
   "lacs_15km": 3,
   "activites": 0,
-  "nautique": 37,
+  "nautique": 36,
   "hebergements": 49
  },
  {
@@ -3544,7 +3640,7 @@
   "pays": "Suisse",
   "region": "Gantrisch, Berne, Suisse",
   "alt_max": 1606,
-  "rando_km": 19.0,
+  "rando_km": 18.7,
   "vtt_km": 18.7,
   "lacs_15km": 6,
   "activites": 0,
@@ -3560,7 +3656,7 @@
   "vtt_km": 6.6,
   "lacs_15km": 2,
   "activites": 0,
-  "nautique": 20,
+  "nautique": 19,
   "hebergements": 12
  },
  {
@@ -3572,7 +3668,7 @@
   "vtt_km": 4.9,
   "lacs_15km": 7,
   "activites": 0,
-  "nautique": 33,
+  "nautique": 32,
   "hebergements": 47
  },
  {
@@ -3584,7 +3680,7 @@
   "vtt_km": 31.5,
   "lacs_15km": 7,
   "activites": 0,
-  "nautique": 29,
+  "nautique": 28,
   "hebergements": 127
  },
  {
@@ -3603,7 +3699,13 @@
   "name": "Rossberg",
   "pays": "Suisse",
   "region": "Simmental, Berne, Suisse",
-  "alt_max": 1464
+  "alt_max": 1464,
+  "rando_km": 69.3,
+  "vtt_km": 2.8,
+  "lacs_15km": 7,
+  "activites": 0,
+  "nautique": 3,
+  "hebergements": 8
  },
  {
   "name": "Jaunpass",
@@ -3634,7 +3736,7 @@
   "pays": "Suisse",
   "region": "Gantrisch, Berne, Suisse",
   "alt_max": 1590,
-  "rando_km": 80.2,
+  "rando_km": 80.0,
   "vtt_km": 20.5,
   "lacs_15km": 7,
   "activites": 0,
@@ -3650,7 +3752,7 @@
   "vtt_km": 11.3,
   "lacs_15km": 3,
   "activites": 0,
-  "nautique": 31,
+  "nautique": 30,
   "hebergements": 9
  },
  {
@@ -3718,8 +3820,8 @@
   "pays": "Suisse",
   "region": "Albula, Grisons, Suisse",
   "alt_max": 2865,
-  "rando_km": 138.3,
-  "vtt_km": 149.6,
+  "rando_km": 138.2,
+  "vtt_km": 149.7,
   "lacs_15km": 8,
   "activites": 1,
   "nautique": 5,
@@ -3803,7 +3905,7 @@
   "region": "Landwassertal, Grisons, Suisse",
   "alt_max": 2844,
   "rando_km": 109.8,
-  "vtt_km": 131.6,
+  "vtt_km": 134.5,
   "lacs_15km": 5,
   "activites": 1,
   "nautique": 7,
@@ -3827,7 +3929,7 @@
   "region": "Landwassertal, Grisons, Suisse",
   "alt_max": 2568,
   "rando_km": 94.3,
-  "vtt_km": 109.1,
+  "vtt_km": 114.5,
   "lacs_15km": 4,
   "activites": 1,
   "nautique": 6,
@@ -3839,7 +3941,7 @@
   "region": "Landwassertal, Grisons, Suisse",
   "alt_max": 2490,
   "rando_km": 95.5,
-  "vtt_km": 96.5,
+  "vtt_km": 101.8,
   "lacs_15km": 4,
   "activites": 1,
   "nautique": 5,
@@ -3863,7 +3965,7 @@
   "region": "Landwassertal, Grisons, Suisse",
   "alt_max": 2352,
   "rando_km": 102.2,
-  "vtt_km": 128.3,
+  "vtt_km": 130.2,
   "lacs_15km": 5,
   "activites": 1,
   "nautique": 10,
@@ -4107,7 +4209,7 @@
   "lacs_15km": 11,
   "activites": 1,
   "nautique": 2,
-  "hebergements": 36
+  "hebergements": 37
  },
  {
   "name": "Fideriser Heuberge",
@@ -4162,7 +4264,7 @@
   "pays": "Suisse",
   "region": "Engelberg-Titlis, Obwald, Suisse",
   "alt_max": 3020,
-  "rando_km": 121.0,
+  "rando_km": 120.9,
   "vtt_km": 17.7,
   "lacs_15km": 12,
   "activites": 1,
@@ -4226,7 +4328,7 @@
   "vtt_km": 31.2,
   "lacs_15km": 5,
   "activites": 0,
-  "nautique": 42,
+  "nautique": 41,
   "hebergements": 46
  },
  {
@@ -4306,11 +4408,11 @@
   "pays": "Suisse",
   "region": "Lac des Quatre-Cantons, Schwytz, Suisse",
   "alt_max": 1752,
-  "rando_km": 113.2,
-  "vtt_km": 18.4,
+  "rando_km": 112.9,
+  "vtt_km": 18.3,
   "lacs_15km": 6,
   "activites": 0,
-  "nautique": 71,
+  "nautique": 70,
   "hebergements": 79
  },
  {
@@ -4426,7 +4528,7 @@
   "pays": "Suisse",
   "region": "Appenzell, Appenzell Rhodes-Intérieures, Suisse",
   "alt_max": 1720,
-  "rando_km": 217.5,
+  "rando_km": 217.4,
   "vtt_km": 24.2,
   "lacs_15km": 13,
   "activites": 3,
@@ -4479,14 +4581,14 @@
   "lacs_15km": 45,
   "activites": 0,
   "nautique": 1,
-  "hebergements": 14
+  "hebergements": 15
  },
  {
   "name": "Nara",
   "pays": "Suisse",
   "region": "Val Blenio, Tessin, Suisse",
   "alt_max": 2123,
-  "rando_km": 84.9,
+  "rando_km": 85.0,
   "vtt_km": 76.9,
   "lacs_15km": 23,
   "activites": 0,
@@ -4546,7 +4648,7 @@
   "pays": "Allemagne",
   "region": "Werdenfels, Bavière, Allemagne",
   "alt_max": 2050,
-  "rando_km": 418.2,
+  "rando_km": 419.9,
   "vtt_km": 55.7,
   "lacs_15km": 11,
   "activites": 1,
@@ -4570,19 +4672,19 @@
   "pays": "Allemagne",
   "region": "Allgäu, Bavière, Allemagne",
   "alt_max": 1967,
-  "rando_km": 185.9,
+  "rando_km": 186.0,
   "vtt_km": 43.6,
   "lacs_15km": 17,
   "activites": 3,
   "nautique": 14,
-  "hebergements": 460
+  "hebergements": 461
  },
  {
   "name": "Oberstdorf – Nebelhorn",
   "pays": "Allemagne",
   "region": "Allgäu, Bavière, Allemagne",
   "alt_max": 2224,
-  "rando_km": 156.8,
+  "rando_km": 156.6,
   "vtt_km": 6.1,
   "lacs_15km": 18,
   "activites": 3,
@@ -4594,20 +4696,20 @@
   "pays": "Allemagne",
   "region": "Allgäu, Bavière, Allemagne",
   "alt_max": 1450,
-  "rando_km": 121.7,
+  "rando_km": 121.9,
   "vtt_km": 37.1,
   "lacs_15km": 18,
   "activites": 3,
   "nautique": 20,
-  "hebergements": 550
+  "hebergements": 551
  },
  {
   "name": "Oberjoch",
   "pays": "Allemagne",
   "region": "Allgäu, Bavière, Allemagne",
   "alt_max": 1559,
-  "rando_km": 164.0,
-  "vtt_km": 63.1,
+  "rando_km": 166.4,
+  "vtt_km": 63.0,
   "lacs_15km": 18,
   "activites": 2,
   "nautique": 42,
@@ -4623,7 +4725,7 @@
   "lacs_15km": 7,
   "activites": 0,
   "nautique": 53,
-  "hebergements": 119
+  "hebergements": 120
  },
  {
   "name": "Brauneck",
@@ -4643,10 +4745,10 @@
   "region": "Allgäu, Bavière, Allemagne",
   "alt_max": 1170,
   "rando_km": 59.0,
-  "vtt_km": 86.3,
+  "vtt_km": 86.5,
   "lacs_15km": 6,
   "activites": 1,
-  "nautique": 23,
+  "nautique": 24,
   "hebergements": 120
  },
  {
@@ -4654,11 +4756,11 @@
   "pays": "Allemagne",
   "region": "Allgäu, Bavière, Allemagne",
   "alt_max": 1338,
-  "rando_km": 58.9,
-  "vtt_km": 84.1,
+  "rando_km": 59.4,
+  "vtt_km": 84.4,
   "lacs_15km": 5,
   "activites": 0,
-  "nautique": 21,
+  "nautique": 22,
   "hebergements": 120
  },
  {
@@ -4666,11 +4768,11 @@
   "pays": "Allemagne",
   "region": "Allgäu, Bavière, Allemagne",
   "alt_max": 1665,
-  "rando_km": 91.5,
+  "rando_km": 91.1,
   "vtt_km": 19.1,
   "lacs_15km": 14,
   "activites": 2,
-  "nautique": 34,
+  "nautique": 35,
   "hebergements": 342
  },
  {
@@ -4678,11 +4780,11 @@
   "pays": "Allemagne",
   "region": "Allgäu, Bavière, Allemagne",
   "alt_max": 1405,
-  "rando_km": 84.6,
-  "vtt_km": 15.0,
+  "rando_km": 84.4,
+  "vtt_km": 15.1,
   "lacs_15km": 13,
   "activites": 2,
-  "nautique": 38,
+  "nautique": 39,
   "hebergements": 149
  },
  {
@@ -4695,7 +4797,7 @@
   "lacs_15km": 13,
   "activites": 2,
   "nautique": 33,
-  "hebergements": 167
+  "hebergements": 166
  },
  {
   "name": "Spitzingsee",
@@ -4713,18 +4815,24 @@
   "name": "Wendelstein",
   "pays": "Allemagne",
   "region": "Bayrischzell, Bavière, Allemagne",
-  "alt_max": 1723
+  "alt_max": 1723,
+  "rando_km": 247.9,
+  "vtt_km": 151.9,
+  "lacs_15km": 8,
+  "activites": 0,
+  "nautique": 29,
+  "hebergements": 134
  },
  {
   "name": "Grasgehren",
   "pays": "Allemagne",
   "region": "Allgäu, Bavière, Allemagne",
   "alt_max": 1655,
-  "rando_km": 89.5,
+  "rando_km": 89.1,
   "vtt_km": 15.9,
   "lacs_15km": 13,
   "activites": 2,
-  "nautique": 30,
+  "nautique": 31,
   "hebergements": 208
  },
  {
@@ -4783,7 +4891,7 @@
   "rando_km": 28.0,
   "vtt_km": 60.0,
   "lacs_15km": 0,
-  "activites": 2,
+  "activites": 1,
   "nautique": 7,
   "hebergements": 126
  },
@@ -4828,7 +4936,7 @@
   "pays": "Italie",
   "region": "Valtournenche, Vallée d'Aoste, Italie",
   "alt_max": 3899,
-  "rando_km": 140.9,
+  "rando_km": 140.8,
   "vtt_km": 5.1,
   "lacs_15km": 8,
   "activites": 0,
@@ -4887,7 +4995,13 @@
   "name": "Pila",
   "pays": "Italie",
   "region": "Aoste, Vallée d'Aoste, Italie",
-  "alt_max": 2740
+  "alt_max": 2740,
+  "rando_km": 112.9,
+  "vtt_km": 62.7,
+  "lacs_15km": 11,
+  "activites": 1,
+  "nautique": 2,
+  "hebergements": 103
  },
  {
   "name": "Courmayeur",
@@ -4930,7 +5044,7 @@
   "pays": "Italie",
   "region": "Vallée de Champorcher, Vallée d'Aoste, Italie",
   "alt_max": 2500,
-  "rando_km": 199.3,
+  "rando_km": 199.5,
   "vtt_km": 33.3,
   "lacs_15km": 7,
   "activites": 0,
@@ -5014,8 +5128,8 @@
   "pays": "Italie",
   "region": "Val Vermenagna, Piémont, Italie",
   "alt_max": 2060,
-  "rando_km": 197.7,
-  "vtt_km": 95.9,
+  "rando_km": 197.5,
+  "vtt_km": 95.8,
   "lacs_15km": 7,
   "activites": 0,
   "nautique": 0,
@@ -5074,7 +5188,7 @@
   "pays": "Italie",
   "region": "Lac Majeur, Piémont, Italie",
   "alt_max": 1491,
-  "rando_km": 148.2,
+  "rando_km": 149.6,
   "vtt_km": 119.9,
   "lacs_15km": 5,
   "activites": 0,
@@ -5134,8 +5248,8 @@
   "pays": "Italie",
   "region": "Val Tanaro, Piémont, Italie",
   "alt_max": 1578,
-  "rando_km": 152.8,
-  "vtt_km": 129.1,
+  "rando_km": 158.7,
+  "vtt_km": 133.7,
   "lacs_15km": 1,
   "activites": 0,
   "nautique": 0,
@@ -5146,8 +5260,8 @@
   "pays": "Liechtenstein",
   "region": "Triesenberg, Liechtenstein 🇱",
   "alt_max": 2000,
-  "rando_km": 174.1,
-  "vtt_km": 30.4,
+  "rando_km": 174.3,
+  "vtt_km": 32.0,
   "lacs_15km": 7,
   "activites": 1,
   "nautique": 23,
@@ -5159,11 +5273,11 @@
   "region": "Haute-Valteline, Lombardie, Italie",
   "alt_max": 2798,
   "rando_km": 120.1,
-  "vtt_km": 159.0,
+  "vtt_km": 162.5,
   "lacs_15km": 17,
   "activites": 0,
   "nautique": 0,
-  "hebergements": 191
+  "hebergements": 192
  },
  {
   "name": "Ponte di Legno",
@@ -5194,8 +5308,8 @@
   "pays": "Italie",
   "region": "Haute-Valteline, Lombardie, Italie",
   "alt_max": 3017,
-  "rando_km": 89.1,
-  "vtt_km": 88.9,
+  "rando_km": 88.9,
+  "vtt_km": 88.5,
   "lacs_15km": 18,
   "activites": 0,
   "nautique": 0,
@@ -5211,13 +5325,19 @@
   "lacs_15km": 23,
   "activites": 0,
   "nautique": 1,
-  "hebergements": 26
+  "hebergements": 25
  },
  {
   "name": "San Colombano",
   "pays": "Italie",
   "region": "Haute-Valteline, Lombardie, Italie",
-  "alt_max": 2360
+  "alt_max": 2360,
+  "rando_km": 75.7,
+  "vtt_km": 91.8,
+  "lacs_15km": 21,
+  "activites": 0,
+  "nautique": 0,
+  "hebergements": 93
  },
  {
   "name": "Aprica",
@@ -5248,7 +5368,7 @@
   "pays": "Italie",
   "region": "Valsassina, Lombardie, Italie",
   "alt_max": 1950,
-  "rando_km": 327.9,
+  "rando_km": 327.7,
   "vtt_km": 147.8,
   "lacs_15km": 7,
   "activites": 0,
@@ -5284,8 +5404,8 @@
   "pays": "Italie",
   "region": "Valmalenco, Lombardie, Italie",
   "alt_max": 2353,
-  "rando_km": 263.1,
-  "vtt_km": 25.3,
+  "rando_km": 263.7,
+  "vtt_km": 25.2,
   "lacs_15km": 28,
   "activites": 1,
   "nautique": 2,
@@ -5301,7 +5421,7 @@
   "lacs_15km": 12,
   "activites": 0,
   "nautique": 4,
-  "hebergements": 40
+  "hebergements": 41
  },
  {
   "name": "Passo Maniva",
@@ -5325,7 +5445,7 @@
   "lacs_15km": 24,
   "activites": 0,
   "nautique": 0,
-  "hebergements": 8
+  "hebergements": 9
  },
  {
   "name": "Spiazzi di Gromo",
@@ -5337,7 +5457,7 @@
   "lacs_15km": 16,
   "activites": 0,
   "nautique": 2,
-  "hebergements": 11
+  "hebergements": 12
  },
  {
   "name": "Monte Pora",
@@ -5397,7 +5517,7 @@
   "lacs_15km": 22,
   "activites": 1,
   "nautique": 1,
-  "hebergements": 111
+  "hebergements": 115
  },
  {
   "name": "Marilleva",
@@ -5409,40 +5529,40 @@
   "lacs_15km": 21,
   "activites": 1,
   "nautique": 1,
-  "hebergements": 108
+  "hebergements": 112
  },
  {
   "name": "Canazei",
   "pays": "Italie",
   "region": "Val di Fassa, Trentin, Italie",
   "alt_max": 2485,
-  "rando_km": 209.4,
+  "rando_km": 209.2,
   "vtt_km": 128.3,
-  "lacs_15km": 11,
+  "lacs_15km": 12,
   "activites": 1,
   "nautique": 5,
-  "hebergements": 284
+  "hebergements": 285
  },
  {
   "name": "Campitello di Fassa",
   "pays": "Italie",
   "region": "Val di Fassa, Trentin, Italie",
   "alt_max": 2485,
-  "rando_km": 215.0,
-  "vtt_km": 103.7,
-  "lacs_15km": 9,
+  "rando_km": 214.4,
+  "vtt_km": 103.0,
+  "lacs_15km": 10,
   "activites": 1,
   "nautique": 30,
-  "hebergements": 313
+  "hebergements": 314
  },
  {
   "name": "Pozza di Fassa",
   "pays": "Italie",
   "region": "Val di Fassa, Trentin, Italie",
   "alt_max": 2485,
-  "rando_km": 192.6,
+  "rando_km": 192.3,
   "vtt_km": 48.9,
-  "lacs_15km": 12,
+  "lacs_15km": 13,
   "activites": 1,
   "nautique": 5,
   "hebergements": 248
@@ -5452,9 +5572,9 @@
   "pays": "Italie",
   "region": "Val di Fassa, Trentin, Italie",
   "alt_max": 2095,
-  "rando_km": 170.9,
+  "rando_km": 170.5,
   "vtt_km": 47.8,
-  "lacs_15km": 12,
+  "lacs_15km": 13,
   "activites": 0,
   "nautique": 6,
   "hebergements": 195
@@ -5500,7 +5620,7 @@
   "pays": "Italie",
   "region": "Primiero, Trentin, Italie",
   "alt_max": 2216,
-  "rando_km": 144.1,
+  "rando_km": 145.3,
   "vtt_km": 46.8,
   "lacs_15km": 17,
   "activites": 0,
@@ -5512,9 +5632,9 @@
   "pays": "Italie",
   "region": "Val di Fassa, Trentin, Italie",
   "alt_max": 2513,
-  "rando_km": 137.8,
+  "rando_km": 137.6,
   "vtt_km": 26.4,
-  "lacs_15km": 14,
+  "lacs_15km": 15,
   "activites": 0,
   "nautique": 0,
   "hebergements": 32
@@ -5549,7 +5669,7 @@
   "region": "Andalo, Trentin, Italie",
   "alt_max": 2125,
   "rando_km": 118.0,
-  "vtt_km": 109.5,
+  "vtt_km": 111.0,
   "lacs_15km": 15,
   "activites": 1,
   "nautique": 11,
@@ -5560,8 +5680,8 @@
   "pays": "Italie",
   "region": "Monte Baldo, Trentin, Italie",
   "alt_max": 1583,
-  "rando_km": 142.0,
-  "vtt_km": 125.4,
+  "rando_km": 142.9,
+  "vtt_km": 125.5,
   "lacs_15km": 3,
   "activites": 2,
   "nautique": 63,
@@ -5584,12 +5704,12 @@
   "pays": "Italie",
   "region": "Trente, Trentin, Italie",
   "alt_max": 2090,
-  "rando_km": 228.2,
-  "vtt_km": 184.5,
+  "rando_km": 228.6,
+  "vtt_km": 184.6,
   "lacs_15km": 10,
   "activites": 0,
   "nautique": 21,
-  "hebergements": 50
+  "hebergements": 52
  },
  {
   "name": "Panarotta",
@@ -5622,7 +5742,7 @@
   "alt_max": 2518,
   "rando_km": 234.2,
   "vtt_km": 110.5,
-  "lacs_15km": 5,
+  "lacs_15km": 6,
   "activites": 2,
   "nautique": 51,
   "hebergements": 775
@@ -5631,31 +5751,37 @@
   "name": "Santa Cristina",
   "pays": "Italie",
   "region": "Val Gardena, Haut-Adige, Italie",
-  "alt_max": 2518
+  "alt_max": 2518,
+  "rando_km": 318.1,
+  "vtt_km": 142.8,
+  "lacs_15km": 6,
+  "activites": 1,
+  "nautique": 28,
+  "hebergements": 663
  },
  {
   "name": "Selva di Val Gardena",
   "pays": "Italie",
   "region": "Val Gardena, Haut-Adige, Italie",
   "alt_max": 2518,
-  "rando_km": 334.8,
+  "rando_km": 335.5,
   "vtt_km": 126.8,
-  "lacs_15km": 5,
+  "lacs_15km": 6,
   "activites": 1,
   "nautique": 11,
-  "hebergements": 619
+  "hebergements": 620
  },
  {
   "name": "Corvara",
   "pays": "Italie",
   "region": "Alta Badia, Haut-Adige, Italie",
   "alt_max": 2778,
-  "rando_km": 219.1,
+  "rando_km": 219.8,
   "vtt_km": 84.5,
-  "lacs_15km": 12,
+  "lacs_15km": 13,
   "activites": 0,
   "nautique": 0,
-  "hebergements": 272
+  "hebergements": 273
  },
  {
   "name": "La Villa",
@@ -5664,16 +5790,22 @@
   "alt_max": 2778,
   "rando_km": 177.7,
   "vtt_km": 65.3,
-  "lacs_15km": 14,
+  "lacs_15km": 15,
   "activites": 0,
   "nautique": 0,
-  "hebergements": 205
+  "hebergements": 206
  },
  {
   "name": "San Cassiano",
   "pays": "Italie",
   "region": "Alta Badia, Haut-Adige, Italie",
-  "alt_max": 2778
+  "alt_max": 2778,
+  "rando_km": 156.6,
+  "vtt_km": 60.4,
+  "lacs_15km": 16,
+  "activites": 0,
+  "nautique": 0,
+  "hebergements": 202
  },
  {
   "name": "Brunico – Kronplatz",
@@ -5685,7 +5817,7 @@
   "lacs_15km": 8,
   "activites": 0,
   "nautique": 8,
-  "hebergements": 221
+  "hebergements": 224
  },
  {
   "name": "San Vigilio di Marebbe",
@@ -5697,7 +5829,7 @@
   "lacs_15km": 12,
   "activites": 0,
   "nautique": 7,
-  "hebergements": 136
+  "hebergements": 137
  },
  {
   "name": "Valdaora – Kronplatz",
@@ -5709,7 +5841,7 @@
   "lacs_15km": 8,
   "activites": 0,
   "nautique": 8,
-  "hebergements": 221
+  "hebergements": 224
  },
  {
   "name": "Sesto – 3 Zinnen",
@@ -5728,9 +5860,9 @@
   "pays": "Italie",
   "region": "Castelrotto, Haut-Adige, Italie",
   "alt_max": 2220,
-  "rando_km": 192.9,
-  "vtt_km": 74.0,
-  "lacs_15km": 4,
+  "rando_km": 192.2,
+  "vtt_km": 73.3,
+  "lacs_15km": 5,
   "activites": 1,
   "nautique": 67,
   "hebergements": 475
@@ -5740,12 +5872,12 @@
   "pays": "Italie",
   "region": "Val Venosta, Haut-Adige, Italie",
   "alt_max": 2390,
-  "rando_km": 209.7,
-  "vtt_km": 149.7,
+  "rando_km": 209.6,
+  "vtt_km": 150.0,
   "lacs_15km": 4,
   "activites": 0,
   "nautique": 0,
-  "hebergements": 201
+  "hebergements": 202
  },
  {
   "name": "Gitschberg Jochtal",
@@ -5769,7 +5901,7 @@
   "lacs_15km": 5,
   "activites": 2,
   "nautique": 29,
-  "hebergements": 81
+  "hebergements": 80
  },
  {
   "name": "Pampeago",
@@ -5781,7 +5913,7 @@
   "lacs_15km": 15,
   "activites": 2,
   "nautique": 7,
-  "hebergements": 77
+  "hebergements": 76
  },
  {
   "name": "Predazzo",
@@ -5800,7 +5932,7 @@
   "pays": "Italie",
   "region": "Val d'Ega, Haut-Adige, Italie",
   "alt_max": 2337,
-  "rando_km": 151.9,
+  "rando_km": 151.8,
   "vtt_km": 64.8,
   "lacs_15km": 9,
   "activites": 2,
@@ -5980,24 +6112,24 @@
   "pays": "Italie",
   "region": "Alta Pusteria, Haut-Adige, Italie",
   "alt_max": 1610,
-  "rando_km": 77.9,
+  "rando_km": 77.6,
   "vtt_km": 73.2,
   "lacs_15km": 9,
   "activites": 1,
   "nautique": 4,
-  "hebergements": 177
+  "hebergements": 178
  },
  {
   "name": "Cortina d'Ampezzo",
   "pays": "Italie",
   "region": "Dolomites, Vénétie, Italie",
   "alt_max": 2828,
-  "rando_km": 157.3,
+  "rando_km": 157.4,
   "vtt_km": 50.6,
   "lacs_15km": 20,
   "activites": 0,
   "nautique": 0,
-  "hebergements": 67
+  "hebergements": 66
  },
  {
   "name": "Arabba",
@@ -6006,10 +6138,10 @@
   "alt_max": 3269,
   "rando_km": 168.2,
   "vtt_km": 85.7,
-  "lacs_15km": 12,
+  "lacs_15km": 13,
   "activites": 0,
   "nautique": 0,
-  "hebergements": 246
+  "hebergements": 247
  },
  {
   "name": "Civetta",
@@ -6135,19 +6267,25 @@
   "name": "Cimone",
   "pays": "Italie",
   "region": "Apennin toscan-émilien, Émilie-Romagne, Italie",
-  "alt_max": 1976
+  "alt_max": 1976,
+  "rando_km": 51.7,
+  "vtt_km": 104.0,
+  "lacs_15km": 7,
+  "activites": 1,
+  "nautique": 14,
+  "hebergements": 27
  },
  {
   "name": "Abetone",
   "pays": "Italie",
   "region": "Toscane, Toscane, Italie",
   "alt_max": 1892,
-  "rando_km": 195.5,
+  "rando_km": 195.3,
   "vtt_km": 102.8,
   "lacs_15km": 9,
   "activites": 0,
   "nautique": 5,
-  "hebergements": 25
+  "hebergements": 24
  },
  {
   "name": "Campo Felice",
@@ -6166,7 +6304,7 @@
   "pays": "Italie",
   "region": "Abruzzes, Abruzzes, Italie",
   "alt_max": 2056,
-  "rando_km": 38.4,
+  "rando_km": 40.5,
   "vtt_km": 18.6,
   "lacs_15km": 2,
   "activites": 0,
@@ -6219,7 +6357,7 @@
   "lacs_15km": 8,
   "activites": 0,
   "nautique": 4,
-  "hebergements": 25
+  "hebergements": 24
  },
  {
   "name": "Corno alle Scale",
@@ -6303,7 +6441,7 @@
   "lacs_15km": 20,
   "activites": 1,
   "nautique": 5,
-  "hebergements": 349
+  "hebergements": 351
  },
  {
   "name": "St. Christoph",
@@ -6315,7 +6453,7 @@
   "lacs_15km": 23,
   "activites": 1,
   "nautique": 5,
-  "hebergements": 294
+  "hebergements": 296
  },
  {
   "name": "Stuben",
@@ -6327,7 +6465,7 @@
   "lacs_15km": 26,
   "activites": 1,
   "nautique": 7,
-  "hebergements": 268
+  "hebergements": 270
  },
  {
   "name": "Lech",
@@ -6351,7 +6489,7 @@
   "lacs_15km": 20,
   "activites": 0,
   "nautique": 9,
-  "hebergements": 307
+  "hebergements": 309
  },
  {
   "name": "Warth-Schröcken",
@@ -6375,7 +6513,7 @@
   "lacs_15km": 6,
   "activites": 0,
   "nautique": 44,
-  "hebergements": 454
+  "hebergements": 455
  },
  {
   "name": "Ellmau",
@@ -6394,7 +6532,7 @@
   "pays": "Autriche",
   "region": "Wilder Kaiser – Brixental, Tyrol, Autriche",
   "alt_max": 1869,
-  "rando_km": 59.8,
+  "rando_km": 60.3,
   "vtt_km": 13.6,
   "lacs_15km": 1,
   "activites": 0,
@@ -6406,7 +6544,7 @@
   "pays": "Autriche",
   "region": "Wilder Kaiser – Brixental, Tyrol, Autriche",
   "alt_max": 1869,
-  "rando_km": 122.1,
+  "rando_km": 123.7,
   "vtt_km": 25.9,
   "lacs_15km": 5,
   "activites": 0,
@@ -6423,7 +6561,7 @@
   "lacs_15km": 5,
   "activites": 0,
   "nautique": 23,
-  "hebergements": 520
+  "hebergements": 521
  },
  {
   "name": "Westendorf",
@@ -6441,7 +6579,13 @@
   "name": "Hopfgarten",
   "pays": "Autriche",
   "region": "Wilder Kaiser – Brixental, Tyrol, Autriche",
-  "alt_max": 1869
+  "alt_max": 1869,
+  "rando_km": 27.9,
+  "vtt_km": 10.3,
+  "lacs_15km": 6,
+  "activites": 0,
+  "nautique": 22,
+  "hebergements": 427
  },
  {
   "name": "Ischgl",
@@ -6460,7 +6604,7 @@
   "pays": "Autriche",
   "region": "Kitzbüheler Alpen, Tyrol, Autriche",
   "alt_max": 2000,
-  "rando_km": 42.8,
+  "rando_km": 44.5,
   "vtt_km": 41.3,
   "lacs_15km": 3,
   "activites": 0,
@@ -6489,19 +6633,19 @@
   "lacs_15km": 23,
   "activites": 3,
   "nautique": 12,
-  "hebergements": 466
+  "hebergements": 468
  },
  {
   "name": "Fiss",
   "pays": "Autriche",
   "region": "Haute vallée de l'Inn, Tyrol, Autriche",
   "alt_max": 2828,
-  "rando_km": 88.3,
+  "rando_km": 88.2,
   "vtt_km": 91.9,
   "lacs_15km": 23,
   "activites": 3,
   "nautique": 13,
-  "hebergements": 486
+  "hebergements": 488
  },
  {
   "name": "Ladis",
@@ -6513,7 +6657,7 @@
   "lacs_15km": 23,
   "activites": 3,
   "nautique": 13,
-  "hebergements": 495
+  "hebergements": 497
  },
  {
   "name": "Zell am Ziller",
@@ -6568,8 +6712,8 @@
   "pays": "Autriche",
   "region": "Ötztal, Tyrol, Autriche",
   "alt_max": 3340,
-  "rando_km": 134.1,
-  "vtt_km": 96.7,
+  "rando_km": 134.3,
+  "vtt_km": 95.2,
   "lacs_15km": 26,
   "activites": 0,
   "nautique": 1,
@@ -6580,7 +6724,7 @@
   "pays": "Autriche",
   "region": "Zillertal, Tyrol, Autriche",
   "alt_max": 2500,
-  "rando_km": 93.4,
+  "rando_km": 94.1,
   "vtt_km": 28.3,
   "lacs_15km": 1,
   "activites": 0,
@@ -6592,7 +6736,7 @@
   "pays": "Autriche",
   "region": "Zillertal, Tyrol, Autriche",
   "alt_max": 2500,
-  "rando_km": 98.2,
+  "rando_km": 98.1,
   "vtt_km": 30.1,
   "lacs_15km": 4,
   "activites": 0,
@@ -6628,8 +6772,8 @@
   "pays": "Autriche",
   "region": "Wildschönau, Tyrol, Autriche",
   "alt_max": 2030,
-  "rando_km": 87.5,
-  "vtt_km": 53.7,
+  "rando_km": 87.3,
+  "vtt_km": 53.5,
   "lacs_15km": 5,
   "activites": 0,
   "nautique": 16,
@@ -6664,7 +6808,7 @@
   "pays": "Autriche",
   "region": "Pillerseetal, Tyrol, Autriche",
   "alt_max": 1860,
-  "rando_km": 77.6,
+  "rando_km": 77.5,
   "vtt_km": 47.5,
   "lacs_15km": 4,
   "activites": 0,
@@ -6676,12 +6820,12 @@
   "pays": "Autriche",
   "region": "Haute vallée de l'Inn, Tyrol, Autriche",
   "alt_max": 2750,
-  "rando_km": 158.0,
-  "vtt_km": 149.1,
+  "rando_km": 157.8,
+  "vtt_km": 149.3,
   "lacs_15km": 6,
   "activites": 0,
   "nautique": 2,
-  "hebergements": 174
+  "hebergements": 176
  },
  {
   "name": "Glacier du Stubai",
@@ -6700,19 +6844,19 @@
   "pays": "Autriche",
   "region": "Tuxertal, Tyrol, Autriche",
   "alt_max": 3250,
-  "rando_km": 114.7,
-  "vtt_km": 39.6,
+  "rando_km": 114.4,
+  "vtt_km": 39.4,
   "lacs_15km": 9,
   "activites": 0,
   "nautique": 0,
-  "hebergements": 40
+  "hebergements": 41
  },
  {
   "name": "Glacier du Kaunertal",
   "pays": "Autriche",
   "region": "Kaunertal, Tyrol, Autriche",
   "alt_max": 3113,
-  "rando_km": 148.0,
+  "rando_km": 147.9,
   "vtt_km": 2.1,
   "lacs_15km": 4,
   "activites": 0,
@@ -6784,7 +6928,7 @@
   "pays": "Autriche",
   "region": "Innsbruck, Tyrol, Autriche",
   "alt_max": 2340,
-  "rando_km": 228.7,
+  "rando_km": 229.4,
   "vtt_km": 68.3,
   "lacs_15km": 6,
   "activites": 2,
@@ -6796,7 +6940,7 @@
   "pays": "Autriche",
   "region": "Tyrol oriental, Tyrol, Autriche",
   "alt_max": 2426,
-  "rando_km": 78.0,
+  "rando_km": 78.3,
   "vtt_km": 7.1,
   "lacs_15km": 4,
   "activites": 0,
@@ -6808,7 +6952,7 @@
   "pays": "Autriche",
   "region": "Kitzbüheler Alpen, Tyrol, Autriche",
   "alt_max": 1604,
-  "rando_km": 61.8,
+  "rando_km": 63.5,
   "vtt_km": 21.7,
   "lacs_15km": 1,
   "activites": 0,
@@ -6869,7 +7013,7 @@
   "region": "Zugspitz Arena, Tyrol, Autriche",
   "alt_max": 1923,
   "rando_km": 161.7,
-  "vtt_km": 94.0,
+  "vtt_km": 94.1,
   "lacs_15km": 12,
   "activites": 1,
   "nautique": 9,
@@ -6893,7 +7037,7 @@
   "region": "Zugspitz Arena, Tyrol, Autriche",
   "alt_max": 2100,
   "rando_km": 144.4,
-  "vtt_km": 93.9,
+  "vtt_km": 94.0,
   "lacs_15km": 13,
   "activites": 1,
   "nautique": 9,
@@ -6988,7 +7132,7 @@
   "pays": "Autriche",
   "region": "Pillerseetal, Tyrol, Autriche",
   "alt_max": 1456,
-  "rando_km": 41.4,
+  "rando_km": 41.3,
   "vtt_km": 14.9,
   "lacs_15km": 1,
   "activites": 0,
@@ -7001,7 +7145,7 @@
   "region": "Tyrol oriental, Tyrol, Autriche",
   "alt_max": 2278,
   "rando_km": 44.6,
-  "vtt_km": 15.5,
+  "vtt_km": 15.8,
   "lacs_15km": 6,
   "activites": 2,
   "nautique": 13,
@@ -7012,7 +7156,7 @@
   "pays": "Autriche",
   "region": "Zillertal, Tyrol, Autriche",
   "alt_max": 2054,
-  "rando_km": 109.4,
+  "rando_km": 109.6,
   "vtt_km": 13.1,
   "lacs_15km": 2,
   "activites": 1,
@@ -7024,12 +7168,12 @@
   "pays": "Autriche",
   "region": "Seefeld, Tyrol, Autriche",
   "alt_max": 2064,
-  "rando_km": 129.2,
+  "rando_km": 129.5,
   "vtt_km": 14.7,
   "lacs_15km": 7,
   "activites": 0,
   "nautique": 37,
-  "hebergements": 631
+  "hebergements": 632
  },
  {
   "name": "Patscherkofel",
@@ -7041,14 +7185,14 @@
   "lacs_15km": 7,
   "activites": 0,
   "nautique": 42,
-  "hebergements": 156
+  "hebergements": 157
  },
  {
   "name": "Kitzbüheler Horn",
   "pays": "Autriche",
   "region": "Kitzbüheler Alpen, Tyrol, Autriche",
   "alt_max": 2000,
-  "rando_km": 43.8,
+  "rando_km": 45.5,
   "vtt_km": 29.4,
   "lacs_15km": 2,
   "activites": 0,
@@ -7060,24 +7204,24 @@
   "pays": "Autriche",
   "region": "Innsbruck, Tyrol, Autriche",
   "alt_max": 1804,
-  "rando_km": 257.5,
+  "rando_km": 258.3,
   "vtt_km": 79.1,
   "lacs_15km": 5,
   "activites": 2,
   "nautique": 41,
-  "hebergements": 273
+  "hebergements": 275
  },
  {
   "name": "Reutte – Hahnenkamm",
   "pays": "Autriche",
   "region": "Reutte, Tyrol, Autriche",
   "alt_max": 1900,
-  "rando_km": 143.5,
+  "rando_km": 143.8,
   "vtt_km": 31.4,
   "lacs_15km": 19,
   "activites": 0,
   "nautique": 33,
-  "hebergements": 167
+  "hebergements": 168
  },
  {
   "name": "Vent",
@@ -7125,7 +7269,7 @@
   "lacs_15km": 3,
   "activites": 0,
   "nautique": 39,
-  "hebergements": 111
+  "hebergements": 112
  },
  {
   "name": "Obertilliach",
@@ -7157,7 +7301,7 @@
   "region": "Zugspitz Arena, Tyrol, Autriche",
   "alt_max": 1820,
   "rando_km": 142.1,
-  "vtt_km": 100.2,
+  "vtt_km": 100.3,
   "lacs_15km": 14,
   "activites": 1,
   "nautique": 10,
@@ -7185,15 +7329,15 @@
   "lacs_15km": 19,
   "activites": 1,
   "nautique": 12,
-  "hebergements": 99
+  "hebergements": 83
  },
  {
   "name": "Saalbach",
   "pays": "Autriche",
   "region": "Glemmtal, Salzbourg, Autriche",
   "alt_max": 2096,
-  "rando_km": 81.2,
-  "vtt_km": 109.8,
+  "rando_km": 80.7,
+  "vtt_km": 109.3,
   "lacs_15km": 2,
   "activites": 0,
   "nautique": 14,
@@ -7204,8 +7348,8 @@
   "pays": "Autriche",
   "region": "Glemmtal, Salzbourg, Autriche",
   "alt_max": 2096,
-  "rando_km": 84.6,
-  "vtt_km": 106.6,
+  "rando_km": 83.9,
+  "vtt_km": 105.9,
   "lacs_15km": 1,
   "activites": 1,
   "nautique": 13,
@@ -7217,7 +7361,7 @@
   "region": "Saalfelden Leogang, Salzbourg, Autriche",
   "alt_max": 2096,
   "rando_km": 102.9,
-  "vtt_km": 85.8,
+  "vtt_km": 86.1,
   "lacs_15km": 4,
   "activites": 0,
   "nautique": 16,
@@ -7269,7 +7413,7 @@
   "lacs_15km": 6,
   "activites": 0,
   "nautique": 26,
-  "hebergements": 143
+  "hebergements": 144
  },
  {
   "name": "Maria Alm",
@@ -7305,7 +7449,7 @@
   "lacs_15km": 5,
   "activites": 0,
   "nautique": 32,
-  "hebergements": 114
+  "hebergements": 115
  },
  {
   "name": "Bad Gastein",
@@ -7384,12 +7528,12 @@
   "pays": "Autriche",
   "region": "Obertauern, Salzbourg, Autriche",
   "alt_max": 2313,
-  "rando_km": 96.2,
+  "rando_km": 96.9,
   "vtt_km": 23.2,
   "lacs_15km": 30,
   "activites": 0,
   "nautique": 1,
-  "hebergements": 104
+  "hebergements": 105
  },
  {
   "name": "Wildkogel (Neukirchen – Bramberg)",
@@ -7413,14 +7557,14 @@
   "lacs_15km": 20,
   "activites": 1,
   "nautique": 6,
-  "hebergements": 47
+  "hebergements": 48
  },
  {
   "name": "Lofer",
   "pays": "Autriche",
   "region": "Salzburger Saalachtal, Salzbourg, Autriche",
   "alt_max": 1670,
-  "rando_km": 78.7,
+  "rando_km": 78.0,
   "vtt_km": 39.9,
   "lacs_15km": 6,
   "activites": 0,
@@ -7437,7 +7581,7 @@
   "lacs_15km": 14,
   "activites": 0,
   "nautique": 8,
-  "hebergements": 138
+  "hebergements": 139
  },
  {
   "name": "Dachstein West",
@@ -7497,7 +7641,7 @@
   "lacs_15km": 18,
   "activites": 0,
   "nautique": 8,
-  "hebergements": 152
+  "hebergements": 153
  },
  {
   "name": "Uttendorf – Weissee",
@@ -7520,7 +7664,7 @@
   "vtt_km": 51.3,
   "lacs_15km": 11,
   "activites": 0,
-  "nautique": 19,
+  "nautique": 18,
   "hebergements": 70
  },
  {
@@ -7544,7 +7688,7 @@
   "vtt_km": 33.0,
   "lacs_15km": 9,
   "activites": 1,
-  "nautique": 13,
+  "nautique": 12,
   "hebergements": 168
  },
  {
@@ -7552,11 +7696,11 @@
   "pays": "Autriche",
   "region": "Salzburger Sportwelt, Salzbourg, Autriche",
   "alt_max": 1885,
-  "rando_km": 41.8,
+  "rando_km": 43.9,
   "vtt_km": 49.9,
   "lacs_15km": 16,
   "activites": 0,
-  "nautique": 10,
+  "nautique": 9,
   "hebergements": 101
  },
  {
@@ -7637,7 +7781,7 @@
   "region": "Brandnertal, Vorarlberg, Autriche",
   "alt_max": 2000,
   "rando_km": 104.1,
-  "vtt_km": 44.1,
+  "vtt_km": 44.2,
   "lacs_15km": 5,
   "activites": 1,
   "nautique": 21,
@@ -7684,24 +7828,24 @@
   "pays": "Autriche",
   "region": "Kleinwalsertal, Vorarlberg, Autriche",
   "alt_max": 1946,
-  "rando_km": 216.4,
+  "rando_km": 212.4,
   "vtt_km": 47.0,
   "lacs_15km": 18,
   "activites": 0,
   "nautique": 7,
-  "hebergements": 354
+  "hebergements": 355
  },
  {
   "name": "Ifen (Kleinwalsertal)",
   "pays": "Autriche",
   "region": "Kleinwalsertal, Vorarlberg, Autriche",
   "alt_max": 2030,
-  "rando_km": 170.7,
+  "rando_km": 167.9,
   "vtt_km": 35.9,
   "lacs_15km": 14,
   "activites": 0,
   "nautique": 7,
-  "hebergements": 306
+  "hebergements": 307
  },
  {
   "name": "Sonnenkopf (Klösterle)",
@@ -7732,8 +7876,8 @@
   "pays": "Autriche",
   "region": "Bregenzerwald, Vorarlberg, Autriche",
   "alt_max": 1467,
-  "rando_km": 51.4,
-  "vtt_km": 86.6,
+  "rando_km": 51.5,
+  "vtt_km": 86.7,
   "lacs_15km": 12,
   "activites": 0,
   "nautique": 61,
@@ -7756,8 +7900,8 @@
   "pays": "Autriche",
   "region": "Bregenzerwald, Vorarlberg, Autriche",
   "alt_max": 1600,
-  "rando_km": 71.1,
-  "vtt_km": 53.5,
+  "rando_km": 71.6,
+  "vtt_km": 53.8,
   "lacs_15km": 3,
   "activites": 0,
   "nautique": 7,
@@ -7768,11 +7912,11 @@
   "pays": "Autriche",
   "region": "Schladming-Dachstein, Styrie, Autriche",
   "alt_max": 2015,
-  "rando_km": 66.5,
+  "rando_km": 66.9,
   "vtt_km": 14.3,
   "lacs_15km": 24,
   "activites": 1,
-  "nautique": 7,
+  "nautique": 6,
   "hebergements": 497
  },
  {
@@ -7780,11 +7924,11 @@
   "pays": "Autriche",
   "region": "Schladming-Dachstein, Styrie, Autriche",
   "alt_max": 2015,
-  "rando_km": 75.2,
+  "rando_km": 75.5,
   "vtt_km": 17.2,
   "lacs_15km": 16,
   "activites": 1,
-  "nautique": 6,
+  "nautique": 5,
   "hebergements": 325
  },
  {
@@ -7792,11 +7936,11 @@
   "pays": "Autriche",
   "region": "Schladming-Dachstein, Styrie, Autriche",
   "alt_max": 2015,
-  "rando_km": 98.9,
+  "rando_km": 99.3,
   "vtt_km": 24.8,
   "lacs_15km": 16,
   "activites": 0,
-  "nautique": 8,
+  "nautique": 7,
   "hebergements": 452
  },
  {
@@ -7821,7 +7965,7 @@
   "lacs_15km": 3,
   "activites": 0,
   "nautique": 3,
-  "hebergements": 38
+  "hebergements": 40
  },
  {
   "name": "Kreischberg",
@@ -7857,7 +8001,7 @@
   "lacs_15km": 4,
   "activites": 0,
   "nautique": 3,
-  "hebergements": 18
+  "hebergements": 21
  },
  {
   "name": "Lachtal",
@@ -7900,12 +8044,12 @@
   "pays": "Autriche",
   "region": "Schladming-Dachstein, Styrie, Autriche",
   "alt_max": 2000,
-  "rando_km": 101.8,
+  "rando_km": 101.3,
   "vtt_km": 0.0,
   "lacs_15km": 2,
   "activites": 0,
   "nautique": 4,
-  "hebergements": 15
+  "hebergements": 18
  },
  {
   "name": "St. Lambrecht – Grebenzen",
@@ -7952,7 +8096,7 @@
   "vtt_km": 44.0,
   "lacs_15km": 13,
   "activites": 0,
-  "nautique": 8,
+  "nautique": 7,
   "hebergements": 489
  },
  {
@@ -8019,7 +8163,13 @@
   "name": "Nassfeld",
   "pays": "Autriche",
   "region": "Gailtal, Carinthie, Autriche",
-  "alt_max": 2002
+  "alt_max": 2002,
+  "rando_km": 158.6,
+  "vtt_km": 52.5,
+  "lacs_15km": 1,
+  "activites": 0,
+  "nautique": 4,
+  "hebergements": 51
  },
  {
   "name": "Bad Kleinkirchheim",
@@ -8062,12 +8212,12 @@
   "pays": "Autriche",
   "region": "Villach, Carinthie, Autriche",
   "alt_max": 1911,
-  "rando_km": 44.9,
+  "rando_km": 48.7,
   "vtt_km": 35.3,
   "lacs_15km": 12,
   "activites": 1,
   "nautique": 37,
-  "hebergements": 103
+  "hebergements": 104
  },
  {
   "name": "Mölltaler Gletscher",
@@ -8159,7 +8309,7 @@
   "region": "Carinthie centrale, Carinthie, Autriche",
   "alt_max": 1340,
   "rando_km": 2.5,
-  "vtt_km": 2.3,
+  "vtt_km": 2.5,
   "lacs_15km": 2,
   "activites": 0,
   "nautique": 4,
@@ -8175,7 +8325,7 @@
   "lacs_15km": 8,
   "activites": 0,
   "nautique": 6,
-  "hebergements": 66
+  "hebergements": 67
  },
  {
   "name": "Mallnitz – Ankogel",
@@ -8211,14 +8361,14 @@
   "lacs_15km": 3,
   "activites": 0,
   "nautique": 8,
-  "hebergements": 80
+  "hebergements": 82
  },
  {
   "name": "Hinterstoder – Höss",
   "pays": "Autriche",
   "region": "Pyhrn-Priel, Haute-Autriche, Autriche",
   "alt_max": 2000,
-  "rando_km": 115.1,
+  "rando_km": 115.7,
   "vtt_km": 4.5,
   "lacs_15km": 3,
   "activites": 0,
@@ -8270,7 +8420,7 @@
   "vtt_km": 25.5,
   "lacs_15km": 12,
   "activites": 0,
-  "nautique": 22,
+  "nautique": 21,
   "hebergements": 31
  },
  {
@@ -8283,7 +8433,7 @@
   "lacs_15km": 11,
   "activites": 0,
   "nautique": 29,
-  "hebergements": 24
+  "hebergements": 25
  },
  {
   "name": "Göstling – Hochkar",
@@ -8301,7 +8451,13 @@
   "name": "Unterberg",
   "pays": "Autriche",
   "region": "Wiener Alpen, Basse-Autriche, Autriche",
-  "alt_max": 1324
+  "alt_max": 1324,
+  "rando_km": 7.4,
+  "vtt_km": 0.0,
+  "lacs_15km": 0,
+  "activites": 0,
+  "nautique": 1,
+  "hebergements": 6
  },
  {
   "name": "Lackenhof – Ötscher",
@@ -8373,7 +8529,7 @@
   "lacs_15km": 4,
   "activites": 2,
   "nautique": 8,
-  "hebergements": 67
+  "hebergements": 66
  },
  {
   "name": "Krvavec",
@@ -8392,8 +8548,8 @@
   "pays": "Slovénie",
   "region": "Alpes juliennes, Slovénie 🇸",
   "alt_max": 1800,
-  "rando_km": 170.7,
-  "vtt_km": 19.9,
+  "rando_km": 170.8,
+  "vtt_km": 20.0,
   "lacs_15km": 11,
   "activites": 1,
   "nautique": 3,
@@ -8409,7 +8565,7 @@
   "lacs_15km": 13,
   "activites": 1,
   "nautique": 2,
-  "hebergements": 66
+  "hebergements": 67
  },
  {
   "name": "Cerkno",
@@ -8451,6 +8607,12 @@
   "name": "Stari vrh",
   "pays": "Slovénie",
   "region": "Škofja Loka, Slovénie 🇸",
-  "alt_max": 1217
+  "alt_max": 1217,
+  "rando_km": 12.7,
+  "vtt_km": 4.3,
+  "lacs_15km": 0,
+  "activites": 1,
+  "nautique": 0,
+  "hebergements": 5
  }
 ]
