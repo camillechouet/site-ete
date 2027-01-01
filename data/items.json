@@ -1149,7 +1149,7 @@
   "lacs_15km": 10,
   "activites": 0,
   "nautique": 16,
-  "hebergements": 31
+  "hebergements": 32
  },
  {
   "name": "Saint-Léger-les-Mélèzes",
@@ -1161,7 +1161,7 @@
   "lacs_15km": 12,
   "activites": 0,
   "nautique": 6,
-  "hebergements": 31
+  "hebergements": 32
  },
  {
   "name": "Réallon",
@@ -1197,7 +1197,7 @@
   "lacs_15km": 9,
   "activites": 0,
   "nautique": 5,
-  "hebergements": 33
+  "hebergements": 34
  },
  {
   "name": "Sauze-Super-Sauze",
@@ -2852,7 +2852,7 @@
   "vtt_km": 35.8,
   "lacs_15km": 8,
   "activites": 1,
-  "nautique": 1,
+  "nautique": 2,
   "hebergements": 88
  },
  {
@@ -2864,7 +2864,7 @@
   "vtt_km": 35.9,
   "lacs_15km": 7,
   "activites": 1,
-  "nautique": 1,
+  "nautique": 2,
   "hebergements": 88
  },
  {
@@ -2876,7 +2876,7 @@
   "vtt_km": 38.4,
   "lacs_15km": 5,
   "activites": 1,
-  "nautique": 2,
+  "nautique": 3,
   "hebergements": 88
  },
  {
@@ -3092,7 +3092,7 @@
   "vtt_km": 34.7,
   "lacs_15km": 8,
   "activites": 1,
-  "nautique": 7,
+  "nautique": 8,
   "hebergements": 32
  },
  {
@@ -3140,7 +3140,7 @@
   "vtt_km": 118.1,
   "lacs_15km": 11,
   "activites": 0,
-  "nautique": 10,
+  "nautique": 11,
   "hebergements": 31
  },
  {
@@ -3152,7 +3152,7 @@
   "vtt_km": 69.3,
   "lacs_15km": 8,
   "activites": 1,
-  "nautique": 10,
+  "nautique": 11,
   "hebergements": 55
  },
  {
@@ -3164,7 +3164,7 @@
   "vtt_km": 36.6,
   "lacs_15km": 7,
   "activites": 0,
-  "nautique": 6,
+  "nautique": 7,
   "hebergements": 31
  },
  {
@@ -3176,7 +3176,7 @@
   "vtt_km": 49.3,
   "lacs_15km": 7,
   "activites": 0,
-  "nautique": 7,
+  "nautique": 8,
   "hebergements": 73
  },
  {
@@ -3333,7 +3333,7 @@
   "lacs_15km": 1,
   "activites": 1,
   "nautique": 8,
-  "hebergements": 26
+  "hebergements": 27
  },
  {
   "name": "La Berra",
@@ -3729,7 +3729,7 @@
   "lacs_15km": 6,
   "activites": 0,
   "nautique": 20,
-  "hebergements": 21
+  "hebergements": 20
  },
  {
   "name": "Gantrisch-Gurnigel",
@@ -4060,7 +4060,7 @@
   "pays": "Suisse",
   "region": "Mesolcina, Grisons, Suisse",
   "alt_max": 2525,
-  "rando_km": 76.9,
+  "rando_km": 77.0,
   "vtt_km": 3.6,
   "lacs_15km": 27,
   "activites": 0,
@@ -4301,7 +4301,7 @@
   "region": "Schwytz, Schwytz, Suisse",
   "alt_max": 1593,
   "rando_km": 124.1,
-  "vtt_km": 59.5,
+  "vtt_km": 58.9,
   "lacs_15km": 6,
   "activites": 0,
   "nautique": 12,
@@ -4397,7 +4397,7 @@
   "region": "Schwytz, Schwytz, Suisse",
   "alt_max": 1328,
   "rando_km": 92.0,
-  "vtt_km": 79.2,
+  "vtt_km": 78.6,
   "lacs_15km": 4,
   "activites": 0,
   "nautique": 28,
@@ -4660,7 +4660,7 @@
   "pays": "Allemagne",
   "region": "Werdenfels, Bavière, Allemagne",
   "alt_max": 2650,
-  "rando_km": 223.3,
+  "rando_km": 226.5,
   "vtt_km": 52.7,
   "lacs_15km": 13,
   "activites": 0,
@@ -4725,7 +4725,7 @@
   "lacs_15km": 7,
   "activites": 0,
   "nautique": 53,
-  "hebergements": 120
+  "hebergements": 119
  },
  {
   "name": "Brauneck",
@@ -5368,8 +5368,8 @@
   "pays": "Italie",
   "region": "Valsassina, Lombardie, Italie",
   "alt_max": 1950,
-  "rando_km": 327.7,
-  "vtt_km": 147.8,
+  "rando_km": 330.0,
+  "vtt_km": 147.9,
   "lacs_15km": 7,
   "activites": 0,
   "nautique": 5,
@@ -5704,8 +5704,8 @@
   "pays": "Italie",
   "region": "Trente, Trentin, Italie",
   "alt_max": 2090,
-  "rando_km": 228.6,
-  "vtt_km": 184.6,
+  "rando_km": 229.0,
+  "vtt_km": 186.5,
   "lacs_15km": 10,
   "activites": 0,
   "nautique": 21,
@@ -6117,7 +6117,7 @@
   "lacs_15km": 9,
   "activites": 1,
   "nautique": 4,
-  "hebergements": 178
+  "hebergements": 179
  },
  {
   "name": "Cortina d'Ampezzo",
@@ -6292,7 +6292,7 @@
   "pays": "Italie",
   "region": "Abruzzes, Abruzzes, Italie",
   "alt_max": 1916,
-  "rando_km": 66.3,
+  "rando_km": 66.4,
   "vtt_km": 16.8,
   "lacs_15km": 3,
   "activites": 0,
@@ -7413,7 +7413,7 @@
   "lacs_15km": 6,
   "activites": 0,
   "nautique": 26,
-  "hebergements": 144
+  "hebergements": 145
  },
  {
   "name": "Maria Alm",
@@ -7421,7 +7421,7 @@
   "region": "Hochkönig, Salzbourg, Autriche",
   "alt_max": 1900,
   "rando_km": 67.7,
-  "vtt_km": 36.3,
+  "vtt_km": 34.6,
   "lacs_15km": 6,
   "activites": 1,
   "nautique": 22,
@@ -7449,7 +7449,7 @@
   "lacs_15km": 5,
   "activites": 0,
   "nautique": 32,
-  "hebergements": 115
+  "hebergements": 116
  },
  {
   "name": "Bad Gastein",
@@ -7581,7 +7581,7 @@
   "lacs_15km": 14,
   "activites": 0,
   "nautique": 8,
-  "hebergements": 139
+  "hebergements": 138
  },
  {
   "name": "Dachstein West",
@@ -7641,7 +7641,7 @@
   "lacs_15km": 18,
   "activites": 0,
   "nautique": 8,
-  "hebergements": 153
+  "hebergements": 152
  },
  {
   "name": "Uttendorf – Weissee",
@@ -8432,7 +8432,7 @@
   "vtt_km": 21.7,
   "lacs_15km": 11,
   "activites": 0,
-  "nautique": 29,
+  "nautique": 28,
   "hebergements": 25
  },
  {
