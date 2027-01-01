@@ -3692,25 +3692,176 @@
   "wiki": {
    "texte": "Le col de Marcieu est un col de montagne de France situé en Isère, dans le massif de la Chartreuse, à 1 066 mètres d'altitude. Il est emprunté par la RD 30C et le GR 965.",
    "source": "https://fr.wikipedia.org/wiki/Col_de_Marcieu"
-  }
+  },
+  "sommets": [
+   {
+    "nom": "Dent de Crolles",
+    "alt": 2062,
+    "km": 5.0
+   },
+   {
+    "nom": "Lance sud de Malissard",
+    "alt": 2045,
+    "km": 1.4
+   },
+   {
+    "nom": "Lance nord de Malissard",
+    "alt": 2036,
+    "km": 1.4
+   },
+   {
+    "nom": "Le Grand Som",
+    "alt": 2026,
+    "km": 6.8
+   },
+   {
+    "nom": "Dôme de Bellefont",
+    "alt": 1975,
+    "km": 0.9
+   }
+  ],
+  "refuges": [],
+  "activites": {
+   "escalade": 28,
+   "via ferrata": 3,
+   "luge": 1
+  },
+  "sentiers": 18
  },
  "Serre Chevalier": {
   "wiki": {
    "texte": "Serre Chevalier est une station de sports d'hiver située dans le département français des Hautes-Alpes en région Provence-Alpes-Côte d'Azur, précisément dans la vallée de la Guisane au nord-ouest de Briançon. Cette station a été créée en 1941 à l'occasion de la construction du téléphérique reliant Chantemerle au sommet du serre Chevalier.",
    "source": "https://fr.wikipedia.org/wiki/Serre_Chevalier"
-  }
+  },
+  "sommets": [
+   {
+    "nom": "Roche de Jabel",
+    "alt": 3570,
+    "km": 10.0
+   },
+   {
+    "nom": "Pointe des Arcas",
+    "alt": 3480,
+    "km": 8.2
+   },
+   {
+    "nom": "Pic du Rif",
+    "alt": 3478,
+    "km": 8.4
+   },
+   {
+    "nom": "Pic de Clouzis",
+    "alt": 3465,
+    "km": 7.1
+   },
+   {
+    "nom": "Pic Gardiner",
+    "alt": 3440,
+    "km": 7.3
+   }
+  ],
+  "refuges": [
+   "Gîte Lei Meidi",
+   "Cabane de Sachas",
+   "Chalet Alpin L'Eychauda"
+  ],
+  "activites": {
+   "escalade": 88,
+   "via ferrata": 13,
+   "golf": 1
+  },
+  "sentiers": 306
  },
  "Montgenèvre": {
   "wiki": {
    "texte": "Montgenèvre est une commune française située entre la vallée de la Clarée et le val de Suse, dans le département des Hautes-Alpes, dans la région Provence-Alpes-Côte d'Azur. En 2019, elle compte 454 habitants.",
    "source": "https://fr.wikipedia.org/wiki/Montgen%C3%A8vre"
-  }
+  },
+  "sommets": [
+   {
+    "nom": "Mont Chaberton",
+    "alt": 3132,
+    "km": 4.4
+   },
+   {
+    "nom": "Pointe des Rochers Charniers",
+    "alt": 3061,
+    "km": 6.4
+   },
+   {
+    "nom": "Pointe des Grands Becs",
+    "alt": 3041,
+    "km": 7.0
+   },
+   {
+    "nom": "Pointe des Trois Scies",
+    "alt": 3036,
+    "km": 5.8
+   },
+   {
+    "nom": "Rochers de Marapa",
+    "alt": 2909,
+    "km": 6.8
+   }
+  ],
+  "refuges": [
+   "Rifugio Combe d'Imbert",
+   "Rifugio alpino Balbieres",
+   "Auberge de la Cleida",
+   "Baita Gimont",
+   "Capanna Mautino",
+   "Rifugio militare alpino \"Brigata Alpina Taurinense\"",
+   "Casa Alpina"
+  ],
+  "activites": {
+   "escalade": 31,
+   "via ferrata": 9,
+   "golf": 4
+  },
+  "sentiers": 243
  },
  "Risoul": {
   "wiki": {
    "texte": "Risoul est une commune française située dans le département des Hautes-Alpes, dans la région Provence-Alpes-Côte d'Azur.",
    "source": "https://fr.wikipedia.org/wiki/Risoul"
-  }
+  },
+  "sommets": [
+   {
+    "nom": "Pointe de la Saume",
+    "alt": 3043,
+    "km": 9.9
+   },
+   {
+    "nom": "Mont Tailland",
+    "alt": 2940,
+    "km": 8.9
+   },
+   {
+    "nom": "La Main de Dieu",
+    "alt": 2934,
+    "km": 9.2
+   },
+   {
+    "nom": "Pic Saint-André",
+    "alt": 2863,
+    "km": 9.3
+   },
+   {
+    "nom": "Dent du Rocher",
+    "alt": 2817,
+    "km": 7.8
+   }
+  ],
+  "refuges": [
+   "Refuge de Basse Rua",
+   "Abri de la Crête de Martinat"
+  ],
+  "activites": {
+   "via ferrata": 2,
+   "escalade": 27,
+   "golf": 1
+  },
+  "sentiers": 359
  },
  "La Grave - La Meije": {
   "wiki": null,
@@ -3972,7 +4123,7 @@
    "escalade": 10,
    "golf": 1
   },
-  "sentiers": 608
+  "sentiers": 610
  },
  "Saint-Léger-les-Mélèzes": {
   "wiki": {
@@ -4014,7 +4165,7 @@
    "escalade": 10,
    "golf": 1
   },
-  "sentiers": 554
+  "sentiers": 556
  },
  "Réallon": {
   "wiki": {
@@ -12032,22 +12183,256 @@
   "wiki": {
    "texte": "Lenk im Simmental est une commune suisse du canton de Berne, située dans l'arrondissement administratif du Haut-Simmental-Gessenay, dans la vallée du Simmental dans l'Oberland bernois.",
    "source": "https://fr.wikipedia.org/wiki/Lenk_im_Simmental"
-  }
+  },
+  "sommets": [
+   {
+    "nom": "Wildstrubel",
+    "alt": 3244,
+    "km": 9.1
+   },
+   {
+    "nom": "Mittelgipfel",
+    "alt": 3242,
+    "km": 8.7
+   },
+   {
+    "nom": "Rohrbachstein",
+    "alt": 2950,
+    "km": 9.0
+   },
+   {
+    "nom": "Wysshore",
+    "alt": 2947,
+    "km": 8.4
+   },
+   {
+    "nom": "Gletscherhore",
+    "alt": 2943,
+    "km": 8.2
+   }
+  ],
+  "refuges": [
+   "Wildstrubelhütte",
+   "Wildhornhütte",
+   "Ammertenhütte",
+   "Iffigenalp"
+  ],
+  "activites": {
+   "escalade": 34,
+   "golf": 1
+  },
+  "sentiers": 132
  },
  "Betelberg (Lenk)": {
-  "wiki": null
+  "wiki": null,
+  "sommets": [
+   {
+    "nom": "Wildstrubel",
+    "alt": 3244,
+    "km": 9.5
+   },
+   {
+    "nom": "Mittelgipfel",
+    "alt": 3242,
+    "km": 9.5
+   },
+   {
+    "nom": "Rohrbachstein",
+    "alt": 2950,
+    "km": 8.1
+   },
+   {
+    "nom": "Wysshore",
+    "alt": 2947,
+    "km": 7.8
+   },
+   {
+    "nom": "Gletscherhore",
+    "alt": 2943,
+    "km": 8.0
+   }
+  ],
+  "refuges": [
+   "Wildstrubelhütte",
+   "Wildhornhütte",
+   "Ammertenhütte",
+   "Iffigenalp",
+   "Gîte de Lourantze"
+  ],
+  "activites": {
+   "escalade": 30,
+   "golf": 2
+  },
+  "sentiers": 115
  },
  "Meiringen-Hasliberg": {
-  "wiki": null
+  "wiki": null,
+  "sommets": [
+   {
+    "nom": "Mährenhorn",
+    "alt": 2923,
+    "km": 9.3
+   },
+   {
+    "nom": "Furtwangstock",
+    "alt": 2822,
+    "km": 9.9
+   },
+   {
+    "nom": "Grosses Engelhorn",
+    "alt": 2782,
+    "km": 8.8
+   },
+   {
+    "nom": "Urbachsengelhorn",
+    "alt": 2767,
+    "km": 8.7
+   },
+   {
+    "nom": "Graustock",
+    "alt": 2689,
+    "km": 8.5
+   }
+  ],
+  "refuges": [
+   "Reutsperre",
+   "Engelhornhütte",
+   "hubelhütte",
+   "Naturfreundehaus Brünig",
+   "Brochhütte"
+  ],
+  "activites": {
+   "escalade": 30
+  },
+  "sentiers": 110
  },
  "Saanenmöser – Schönried – Zweisimmen": {
-  "wiki": null
+  "wiki": null,
+  "sommets": [
+   {
+    "nom": "Giferspitz",
+    "alt": 2542,
+    "km": 7.4
+   },
+   {
+    "nom": "Lauenenhore",
+    "alt": 2477,
+    "km": 8.7
+   },
+   {
+    "nom": "Rothore",
+    "alt": 2410,
+    "km": 8.9
+   },
+   {
+    "nom": "Hinderi Spillgerte",
+    "alt": 2410,
+    "km": 7.9
+   },
+   {
+    "nom": "Wistätthorn",
+    "alt": 2362,
+    "km": 7.7
+   }
+  ],
+  "refuges": [
+   "Bärghus Gastlosen",
+   "Bergheim Wildgrimmi",
+   "Stierenberg",
+   "Fromatthütte",
+   "Grubenberghütte",
+   "Chalet Grat",
+   "Chalet Du Soldat",
+   "Ski- und Ferienhaus Obergestelen"
+  ],
+  "activites": {
+   "escalade": 7,
+   "via ferrata": 1,
+   "golf": 1
+  },
+  "sentiers": 81
  },
  "Gstaad – Saanen – Rougemont": {
-  "wiki": null
+  "wiki": null,
+  "sommets": [
+   {
+    "nom": "Giferspitz",
+    "alt": 2542,
+    "km": 8.7
+   },
+   {
+    "nom": "Lauenenhore",
+    "alt": 2477,
+    "km": 9.1
+   },
+   {
+    "nom": "Gummfluh",
+    "alt": 2458,
+    "km": 4.7
+   },
+   {
+    "nom": "Pointes de Sur Combe",
+    "alt": 2393,
+    "km": 4.3
+   },
+   {
+    "nom": "Vanil Noir",
+    "alt": 2388,
+    "km": 9.9
+   }
+  ],
+  "refuges": [
+   "Grubenberghütte",
+   "La Cabane des Choucas",
+   "Cabane de la Videmanette",
+   "CAS Les Marindes"
+  ],
+  "activites": {
+   "escalade": 20,
+   "via ferrata": 1,
+   "golf": 1
+  },
+  "sentiers": 64
  },
  "Wispile (Gstaad)": {
-  "wiki": null
+  "wiki": null,
+  "sommets": [
+   {
+    "nom": "Spitzhorn",
+    "alt": 2807,
+    "km": 8.6
+   },
+   {
+    "nom": "Niesehorn",
+    "alt": 2776,
+    "km": 9.8
+   },
+   {
+    "nom": "Inner Spitzhore",
+    "alt": 2764,
+    "km": 9.1
+   },
+   {
+    "nom": "Schafhore",
+    "alt": 2696,
+    "km": 9.6
+   },
+   {
+    "nom": "Giferspitz",
+    "alt": 2542,
+    "km": 4.4
+   }
+  ],
+  "refuges": [
+   "Cabane de la Videmanette",
+   "Cabane de Gelten SAC"
+  ],
+  "activites": {
+   "escalade": 22,
+   "via ferrata": 1,
+   "golf": 1
+  },
+  "sentiers": 84
  },
  "Wasserngrat (Gstaad)": {
   "wiki": null,
@@ -29275,7 +29660,7 @@
    "escalade": 9,
    "golf": 4
   },
-  "sentiers": 85
+  "sentiers": 86
  },
  "Mölltaler Gletscher": {
   "wiki": {
@@ -29630,7 +30015,7 @@
    "escalade": 2,
    "golf": 4
   },
-  "sentiers": 19
+  "sentiers": 20
  },
  "Arnoldstein – Dreiländereck": {
   "wiki": null,
@@ -30166,10 +30551,88 @@
   "wiki": {
    "texte": "Le col d'Ornon à 1 360 mètres d'altitude relie Bourg-d'Oisans via Ornon au nord à Entraigues via Chantelouve au sud.",
    "source": "https://fr.wikipedia.org/wiki/Col_d'Ornon"
-  }
+  },
+  "sommets": [
+   {
+    "nom": "Grande Roche de la Muzelle",
+    "alt": 3465,
+    "km": 8.7
+   },
+   {
+    "nom": "Le Grand Roux",
+    "alt": 3271,
+    "km": 8.7
+   },
+   {
+    "nom": "Pic du Clapier du Peyron",
+    "alt": 3169,
+    "km": 6.4
+   },
+   {
+    "nom": "Pointe de Malhaubert",
+    "alt": 3049,
+    "km": 1.5
+   },
+   {
+    "nom": "Le Petit Roux",
+    "alt": 3034,
+    "km": 8.9
+   }
+  ],
+  "refuges": [
+   "Refuge de la Muzelle",
+   "Bergerie de Cote Belle",
+   "Cabane ONF de l'Infernet",
+   "Au dessus de Gaudissard"
+  ],
+  "activites": {
+   "via ferrata": 4,
+   "escalade": 9,
+   "luge": 1,
+   "golf": 2
+  },
+  "sentiers": 1
  },
  "Vars": {
-  "wiki": null
+  "wiki": null,
+  "sommets": [
+   {
+    "nom": "Pics de la Font Sancte",
+    "alt": 3386,
+    "km": 9.2
+   },
+   {
+    "nom": "Pic des Heuvières",
+    "alt": 3271,
+    "km": 9.3
+   },
+   {
+    "nom": "Pic de Panestrel",
+    "alt": 3254,
+    "km": 7.9
+   },
+   {
+    "nom": "Pic des Houerts",
+    "alt": 3236,
+    "km": 5.9
+   },
+   {
+    "nom": "La Mortice Nord",
+    "alt": 3185,
+    "km": 5.7
+   }
+  ],
+  "refuges": [
+   "Refuge de Basse Rua"
+  ],
+  "activites": {
+   "escalade": 30,
+   "via ferrata": 2,
+   "parapente": 1,
+   "golf": 1,
+   "luge": 13
+  },
+  "sentiers": 281
  },
  "Larche": {
   "wiki": null,
